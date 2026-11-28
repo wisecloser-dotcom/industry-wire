@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-11-28T10:52:16Z"
+    "updated": "2026-11-28T23:49:46Z"
   },
   "tape": [
     {
@@ -273,8 +273,25 @@
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "General : T313 Tower Bank Protection Works Carried Out In March Before Collapse",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Bernama",
+          "http://www.bernama.com/en/news.php?id=2641004",
+          "28 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
       "new": true,
       "h": "Regulators shut Indiana's United Fidelity Bank, the biggest US failure since 2024",
       "sum": "The OCC closed Evansville-based United Fidelity Bank on 27 Nov, citing an unsafe or unsound condition, and named the FDIC receiver. First Citizens is taking $5.9B of assets, $4.5B of deposits and $3.1B of loans at a $2.6B discount, and runs its 22 branches from Saturday. The FDIC puts the cost to its insurance fund at about $1.83B.",
