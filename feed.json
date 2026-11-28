@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-11-28T23:49:46Z"
+    "label": "Morning edition",
+    "updated": "2026-11-28T23:55:36Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$59,800",
-      "chg": "−3.0%",
+      "val": "~$60,000",
+      "chg": "−2.2%",
       "dir": "down",
-      "asof": "Sat 28 Nov, 3pm SGT"
+      "asof": "Sun 29 Nov, 7:50am SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Wall Street's best week since April 2025",
-      "t": "leaves crypto behind: bitcoin sits under $60,000 and the Trump-linked WLFI token halved after a $20M ether sale."
+      "b": "OPEC+ meets as Iran keeps Hormuz shut",
+      "t": "claiming another tanker hit a mine on Sunday, while ministers are expected to hold first-quarter output targets steady."
     },
     {
-      "b": "OPEC+ meets Sunday as Hormuz risks persist",
-      "t": "with output targets expected to hold through March while Iran claims two more tankers hit mines."
+      "b": "Taiwan votes to revive nuclear power",
+      "t": "with 5.04M yes votes clearing the bar, a potential relief for chipmakers, though any reactor restart still needs safety reviews."
     },
     {
-      "b": "Biggest US bank failure since 2024",
-      "t": "as regulators shut Indiana's United Fidelity, handing $4.5B of deposits to First Citizens at a $1.83B cost to the FDIC fund."
+      "b": "Chip export controls face fresh scrutiny",
+      "t": "after Bloomberg traced a banned Nvidia Blackwell rack to a Shanghai site, days before Jensen Huang testifies to the Senate."
     }
   ],
   "sectors": [
@@ -215,11 +215,53 @@
     },
     {
       "s": "tech",
-      "tag": "Markets",
+      "tag": "Regulatory",
       "lead": true,
+      "new": true,
+      "h": "Banned Nvidia Blackwell rack turns up at a Shanghai data centre, Bloomberg reports",
+      "sum": "Loan papers show Shanghai Shuoyao pledged a GB300 NVL72 rack, which cannot be shipped to China without a US licence, for a 96M yuan ($14M) bank loan. Its serial number traces to Gigabyte. The site is linked to Alice Huang, founder of Singapore's US-blacklisted Megaspeed, which denies wrongdoing; Gigabyte says it follows the law.",
+      "why": "Evidence of leakage strengthens the case for tighter curbs on Southeast Asian buyers days before Jensen Huang testifies to the Senate.",
+      "src": [
+        [
+          "The Next Web (Bloomberg report)",
+          "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg",
+          "27 Nov"
+        ],
+        [
+          "The Decoder",
+          "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+          "27 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "OpenAI countersues Apple, accusing it of stealing secrets and pressuring suppliers",
+      "sum": "OpenAI filed counterclaims in a California court on 27 Nov alleging Apple took its trade secrets and leaned on shared suppliers working on OpenAI's devices. Apple sued OpenAI, its io Products unit and two former Apple staff in July over hardware secrets, with trial set for 19 Jul 2027. Apple called the counterclaims a distraction.",
+      "why": "The supplier fight could slow OpenAI's push into consumer hardware, where Apple controls much of the manufacturing base.",
+      "src": [
+        [
+          "9to5Mac",
+          "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+          "27 Nov"
+        ],
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/openai-countersues-apple-for-stealing-trade-secrets-ft-reports-5053798",
+          "27 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Anthropic jumps 11% to $91.88, closing back above its $83 IPO price",
-      "sum": "Anthropic shares gained 10.98% on Friday, their first close above the $83 IPO price after two sessions below it and a Wednesday low of $73.85. The stock debuted on Nasdaq on 19 Nov. Up to 303M more shares can be sold from 15 Dec, and it is due to join the Nasdaq 100 on 21 Dec.",
+      "sum": "Anthropic shares gained 10.98% on Friday, closing back above the $83 IPO price after two sessions below it and a Wednesday low of $73.85. The stock debuted on Nasdaq on 19 Nov. Up to 303M more shares can be sold from 15 Dec, and it is due to join the Nasdaq 100 on 21 Dec.",
       "why": "Trading in the biggest AI listing is a running gauge of whether investors will keep funding the sector's huge spending plans.",
       "src": [
         [
@@ -235,64 +277,10 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Nvidia pauses Southeast Asia server shipments while it checks export compliance",
-      "sum": "Nvidia told partners including Dell and Super Micro to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia, the FT reported, possibly only while they work through new US licence rules for the region. None of the three companies commented. The rules aim to close routes Chinese firms are believed to use to obtain AI chips.",
-      "why": "Southeast Asia's data-centre build-out relies on steady Nvidia supply, so a long pause could stall projects and their financing.",
-      "src": [
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports-5053574",
-          "26 Nov"
-        ],
-        [
-          "TechCrunch via Yahoo Finance",
-          "https://finance.yahoo.com/technology/articles/nvidia-hits-pause-chip-shipments-200354308.html",
-          "26 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "China Mobile and China Telecom open AI hardware tenders that could top 55B yuan",
-      "sum": "China Mobile's 20 Nov tender covers 52,160 AI accelerator cards, about 2.5 times the volume of its first batch in September. China Telecom's 16 Nov tender seeks 5,248 AI servers and related equipment with a bid ceiling of 25.8B yuan. Together the purchases could exceed 55B yuan, about $8.2B, Caixin reported.",
-      "why": "China's state carriers are shifting spending from networks to computing, making them some of the country's biggest buyers of AI hardware.",
-      "src": [
-        [
-          "Caixin",
-          "https://www.caixinglobal.com/2026-11-26/china-mobile-china-telecom-launch-major-ai-equipment-tenders-102508896.html",
-          "26 Nov"
-        ]
-      ]
-    },
-    {
       "s": "banking",
-      "tag": "Breaking",
+      "tag": "Regulatory",
       "lead": true,
-      "new": true,
-      "auto": true,
-      "h": "General : T313 Tower Bank Protection Works Carried Out In March Before Collapse",
-      "sum": "",
-      "why": "",
-      "src": [
-        [
-          "Bernama",
-          "http://www.bernama.com/en/news.php?id=2641004",
-          "28 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
+      "new": false,
       "h": "Regulators shut Indiana's United Fidelity Bank, the biggest US failure since 2024",
       "sum": "The OCC closed Evansville-based United Fidelity Bank on 27 Nov, citing an unsafe or unsound condition, and named the FDIC receiver. First Citizens is taking $5.9B of assets, $4.5B of deposits and $3.1B of loans at a $2.6B discount, and runs its 22 branches from Saturday. The FDIC puts the cost to its insurance fund at about $1.83B.",
       "why": "The largest collapse since Republic First in April 2024 puts regional lenders' balance sheets back in focus as the Fed prepares to hike.",
@@ -319,24 +307,19 @@
       "tag": "Rates",
       "lead": false,
       "new": false,
-      "h": "10-year Treasury yield jumps to 4.94% as traders price two Fed hikes by March",
-      "sum": "The 10-year yield rose 9 basis points to 4.94% in Friday's shortened session as stocks rallied, leaving it little changed on the week. Traders have fully priced two quarter-point Fed hikes by March 2027. The dollar index ended near 104 after its longest run of weekly gains since January 2025, and gold climbed to $3,668.50 an ounce.",
-      "why": "Higher long-term yields push up mortgage and corporate borrowing costs just as the Fed prepares to tighten again.",
+      "h": "Fed enters its blackout with a December hike fully priced as Treasury yields climb",
+      "sum": "Futures price a quarter-point rise from the current 3.75% to 4.00% range at the 9 Dec meeting, and about 71 basis points of hikes by mid-2027. Officials went quiet on 28 Nov. On Friday the 2-year yield closed at 4.69%, the 10-year at 4.94% and the 30-year at 5.33%, after October core PCE inflation hit 3.3%.",
+      "why": "Rising short and long rates lift borrowing costs for households and firms, and squeeze lenders holding older low-yield securities.",
       "src": [
         [
-          "Stocktwits via Yahoo Finance",
-          "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html",
-          "27 Nov"
+          "24/7 Wall St.",
+          "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/",
+          "28 Nov"
         ],
         [
-          "Cappnotes",
-          "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-          "27 Nov"
-        ],
-        [
-          "Avalon Capital Research",
-          "https://avaloncapitalresearch.substack.com/p/market-minute-nov-27-2026",
-          "27 Nov"
+          "BigGo Finance",
+          "https://finance.biggo.com/news/5701d7a5-20c1-40b7-980d-5c2a49a3ab15",
+          "28 Nov"
         ]
       ]
     },
@@ -365,19 +348,24 @@
       "s": "fintech",
       "tag": "Breaking",
       "lead": true,
-      "new": true,
-      "h": "Trump-linked WLFI token halves after a project wallet sells $20M of ether",
-      "sum": "World Liberty Financial's WLFI fell more than 50% to below $0.016 on Saturday, almost 96% under its peak near $0.46, hours after a project-linked wallet sold about 12,121 ETH for $20.06M. Most of the proceeds went to a Dolomite loan backed by about 5B WLFI. Its USD1 stablecoin briefly slipped to $0.94 against USDT on Binance.",
-      "why": "A dollar stablecoin losing its peg, even briefly, deepens doubts over politically linked crypto projects as US lawmakers step up scrutiny.",
+      "new": false,
+      "h": "Justin Sun urges exchanges to delist WLFI and USD1 after the token's 96% collapse",
+      "sum": "Sun, an early $30M investor, accused World Liberty Financial of insider selling and investor fraud on 28 Nov and urged regulators and exchanges to act. WLFI hit a record low near $0.016 after a project wallet sold 12,121 ETH for about $20M, and USD1 briefly fell to $0.94. World Liberty blamed Binance's automatic closing of futures positions.",
+      "why": "A politically linked stablecoin losing its peg, even briefly, sharpens regulators' focus on reserve access and redemption rules.",
       "src": [
         [
-          "TokenPost",
-          "https://www.tokenpost.com/news/investing/64098",
+          "Bitcoin.com News",
+          "https://news.bitcoin.com/crypto-news/justin-sun-demands-regulators-probe-trump-backed-wlfi-project/",
           "28 Nov"
         ],
         [
-          "Coinpedia",
-          "https://coinpedia.org/price-analysis/world-liberty-financial-wlfi-price-crashes-as-usd1-stablecoin-depegs-6-can-0-03-support-hold/",
+          "Beinsure",
+          "https://beinsure.com/news/world-liberty-financial-token-wlfi-crashes/",
+          "28 Nov"
+        ],
+        [
+          "EL7 Research",
+          "https://el7.ai/en/research/wlfi-usd1-depeg-nov-2026",
           "28 Nov"
         ]
       ]
@@ -387,14 +375,14 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Bitcoin slips under $60,000 as November ETF outflows hit a record $5.78B",
-      "sum": "Bitcoin traded near $59,800 early Saturday, down about 3% after touching $58,910, and ether fell 4.2% to $1,659, TokenPost data show. Friday's $389M of withdrawals took US spot bitcoin ETF outflows to $5.78B for November, above June's $4.51B record, and bitcoin fell 26.3% in the month to 27 Nov.",
+      "h": "Bitcoin hovers near $60,000 after November ETF outflows hit a record $5.78B",
+      "sum": "Bitcoin traded near $60,000 early Sunday in Asia, down about 2.2% over 24 hours after swinging between $58,759 and $62,105, CoinMarketCap data show. Friday's $389M of withdrawals took US spot bitcoin ETF outflows to $5.78B for November, above June's $4.51B record. The coin sits more than 50% below its October 2025 peak.",
       "why": "Crypto's failure to join the equity rebound suggests fresh money is staying away, with fund outflows the heaviest on record.",
       "src": [
         [
-          "TokenPost",
-          "https://www.tokenpost.com/news/investing/64055",
-          "28 Nov"
+          "CoinMarketCap",
+          "https://coinmarketcap.com/currencies/bitcoin/",
+          "29 Nov"
         ],
         [
           "crypto.news",
@@ -402,8 +390,8 @@
           "28 Nov"
         ],
         [
-          "Investing.com",
-          "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/11/28/crypto-market-today-november-28-2026-bitcoin-near-59500-as-fridays-rebound-fades/",
           "28 Nov"
         ]
       ]
@@ -457,38 +445,38 @@
     },
     {
       "s": "biotech",
-      "tag": "Regulatory",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "FDA clears Genentech's giredestrant pill for early breast cancer after surgery",
-      "sum": "The FDA approved giredestrant, sold as Wilserdly, on 23 Nov for stage I to III ER-positive, HER2-negative breast cancer at intermediate or high risk of recurrence. In the lidERA trial, 92.4% of patients were free of invasive disease at three years versus 89.6% on standard hormone therapy. A combination use in advanced disease was cleared on 16 Nov.",
-      "why": "It is the first new hormone drug for early breast cancer in about two decades, opening a large market to oral SERDs.",
+      "new": true,
+      "h": "Medicare sets 2028 prices for 13 drugs, cutting Lilly's Trulicity by 84%",
+      "sum": "CMS on 23 Nov set negotiated Medicare prices for 13 drugs from 1 Jan 2028, the first round to include Part B medicines, saving an estimated $9.2B, or 45%, before Part D discounts. Trulicity falls to $150 a month, the deepest cut, and Novartis's Cosentyx drops 67%. Botox was excluded under a court order.",
+      "why": "Wider, deeper cuts that now reach physician-administered drugs raise pressure on drugmakers' US revenue from ageing blockbusters.",
       "src": [
         [
-          "AJMC",
-          "https://www.ajmc.com/view/november-fda-approvals-bring-new-options-across-5-cancers",
-          "27 Nov"
-        ],
-        [
-          "Endocrine News",
-          "https://endocrinenews.endocrine.org/pharma-friday-november-27-2026",
-          "27 Nov"
+          "Becker's Hospital Review",
+          "https://www.beckershospitalreview.com/pharmacy/cms-cuts-medicare-prices-on-13-costly-drugs-8-things-to-know/",
+          "23 Nov"
         ]
       ]
     },
     {
       "s": "biotech",
-      "tag": "Deal",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Bayer pays $150M upfront for Hansoh's cancer drug in a deal worth up to $3.25B",
-      "sum": "Bayer licensed global rights outside Greater China to HS-20122, an early-stage antibody-drug conjugate that targets both EGFR and c-MET in solid tumours including lung cancer. It pays $150M upfront and up to $3.1B in milestones, plus tiered royalties. The deal, announced on 25 Nov, still needs antitrust clearance.",
-      "why": "Western drugmakers keep turning to Chinese labs for cancer drugs, and antibody-drug conjugates are among the most sought-after assets.",
+      "new": true,
+      "h": "FDA clears Neuralink for the first US pivotal trial of a brain implant",
+      "sum": "Neuralink said on 25 Nov the FDA approved its LINK Pivotal Study in adults with severe paralysis from ALS, testing whether they can control digital devices by thought across several clinical sites. More than 30 people have been implanted in earlier studies in the US, Canada and the UK. Enrolment size has not been disclosed.",
+      "why": "A pivotal trial is the last step before seeking marketing approval, bringing brain-computer interfaces closer to commercial use.",
       "src": [
         [
-          "Bayer",
-          "https://www.bayer.com/media/en-us/bayer-strengthens-next-generation-oncology-pipeline-through-global-licensing-agreement-with-hansoh-pharma/",
+          "Neuralink",
+          "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
           "25 Nov"
+        ],
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/neuralink-fda-approval-link-pivotal-study-als",
+          "26 Nov"
         ]
       ]
     },
@@ -520,47 +508,21 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Brent settles at $95.44 for its first weekly gain in November as Gulf attacks persist",
-      "sum": "Brent fell 1.2% on Friday to $95.44 a barrel but rose about 3% on the week, ending a losing streak, while WTI slipped 0.7% to $83.08. A deadly strike on Saudi Aramco's Jazan refinery and Houthi claims of an attack on Ras Tanura kept supply fears alive, and Hormuz traffic ran at about 54% of pre-war levels, Kpler data show.",
-      "why": "Strikes on Saudi plants and Iran's threats over Hormuz keep a risk premium in crude as OPEC+ meets on Sunday.",
-      "src": [
-        [
-          "The National",
-          "https://thenationalnews.com/business/energy/2026/11/27/oil-set-to-post-weekly-gain-as-middle-east-attacks-stoke-supply-concerns",
-          "27 Nov"
-        ],
-        [
-          "Reuters via AOL",
-          "https://www.aol.com/articles/brent-trades-near-months-high-015047000.html",
-          "27 Nov"
-        ],
-        [
-          "Bloomberg via Rigzone",
-          "https://www.rigzone.com/news/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article",
-          "27 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
       "tag": "Breaking",
       "lead": false,
       "new": true,
-      "h": "Iran says two tankers hit mines near Hormuz while using routes it calls unauthorised",
-      "sum": "Iran's Revolutionary Guards navy said early Saturday that two oil tankers struck mines and caught fire, one near Oman's Khasab port, after switching off navigation systems to use a southern route Tehran bars. It named no ships or casualties, and the claim has not been independently verified. CENTCOM separately dismissed other Iranian claims, saying ships pay no toll.",
-      "why": "Threats to vessels using alternative lanes could choke Hormuz traffic further, keeping a risk premium in crude as OPEC+ meets.",
+      "h": "Iran says another tanker hit a mine near Hormuz as it vows to keep the strait shut",
+      "sum": "Iran's army said early Sunday that one of three tankers entering a restricted zone east of the strait with transponders off hit a mine and caught fire, while the others turned back. It named no ships or casualties, and the claim is unverified. Iran says the strait stays closed until its demands in talks with the US are met.",
+      "why": "A second claimed mine strike in two days signals Tehran will target ships using alternative lanes, keeping a premium in crude.",
       "src": [
+        [
+          "Anadolu Agency",
+          "https://www.aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iranian-army/4141730",
+          "29 Nov"
+        ],
         [
           "Khaama Press",
           "https://www.khaama.com/iran-two-oil-tankers-naval-mines-strait-hormuz/",
-          "28 Nov"
-        ],
-        [
-          "OilPrice via NewsLantern",
-          "https://newslantern.com/news/25760/2026-11-28/iran-reports-fresh-tanker-explosions-as-hormuz-attacks-intensify",
           "28 Nov"
         ],
         [
@@ -572,26 +534,26 @@
     },
     {
       "s": "energy",
-      "tag": "Event",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Taiwan counts votes on reviving nuclear power as chipmakers' electricity use climbs",
-      "sum": "Counting is under way in Saturday's referendum on returning to nuclear power, held alongside local elections, with full results expected before midnight. The KMT-backed measure passes only if yes votes beat no and reach 5,000,959, a quarter of the electorate. Taipower filed a Maanshan restart plan in March, and safety checks could take 18 to 24 months.",
-      "why": "Chipmakers' power use topped 4.5B kWh in September, up 11.55%, so a yes vote could ease supply strains on TSMC and AI data centres.",
+      "new": true,
+      "h": "Taiwan votes to end its nuclear phase-out, opening a path to restart Maanshan",
+      "sum": "The referendum passed with 5,044,088 yes votes against 3,165,564 no on preliminary counts, above the 5,000,959 needed, a quarter of the electorate. The Cabinet said it respects the result but will move cautiously on safety, waste and consensus, as the vote does not authorise an immediate restart. Taipower's Maanshan plan cleared an initial review in September.",
+      "why": "A route back to nuclear could ease power strains on TSMC and AI data centres, though restarts may take years.",
       "src": [
         [
           "Focus Taiwan",
-          "https://focustaiwan.tw/politics/202611285002",
+          "https://focustaiwan.tw/politics/202611280030",
           "28 Nov"
         ],
         [
-          "Startup Fortune",
-          "https://startupfortune.com/taiwans-nuclear-referendum-puts-power-for-ai-chips-on-the-ballot/",
+          "VoltGrid News",
+          "https://voltgridnews.com/story/taiwan-nuclear-referendum-clears-threshold-5-04m-yes-3-17m-no",
           "28 Nov"
         ],
         [
-          "Asia Daily",
-          "https://asiadaily.org/news/21138/",
+          "The Inference",
+          "https://theinference.org/article/taiwan-s-binding-nuclear-referendum-passed-with-62-of-votes-and-tsmc-s-taiwan-risk-waits-for-2028",
           "28 Nov"
         ]
       ]
@@ -614,6 +576,27 @@
           "Just Auto",
           "https://www.just-auto.com/news/stellantis-plans-further-european-factory-halts/",
           "27 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Chinese carmakers' European sales jump 71% in October as VW and Stellantis slip",
+      "sum": "Six Chinese groups including Geely, BYD and Chery registered 167,259 cars across the EU, UK and EFTA in October, up 71.3%, lifting their share to 14.8% from about 9%, ACEA data show. The market grew 3.4%, while Volkswagen fell 7.6%, Stellantis 8% and Renault 9.8%. BYD's volume more than doubled to 38,755.",
+      "why": "Chinese brands are winning share faster than EU tariffs and quotas can slow them, adding pressure on European plants.",
+      "src": [
+        [
+          "Longbridge (etnet, ACEA data)",
+          "https://longbridge.com/en/news/306594289",
+          "24 Nov"
+        ],
+        [
+          "electrive",
+          "https://www.electrive.com/2026/11/24/acea-battery-electric-cars-capture-30-per-cent-of-eu-passenger-car-market/",
+          "24 Nov"
         ]
       ]
     },
@@ -644,38 +627,43 @@
       ]
     },
     {
-      "s": "autos",
+      "s": "retail",
       "tag": "Data",
-      "lead": false,
+      "lead": true,
       "new": false,
-      "h": "Battery EVs take 25% of new car sales in Europe this year, and 31% in October",
-      "sum": "Battery-electric cars made up 25% of registrations across the EU, Norway and Iceland from January to October, up seven points, ICCT data show, and 31% in October alone. Shares reached 32% in France and 29% in Germany but just 8% in Italy and 5% in Poland. Combustion-only cars fell nine points to 28%.",
-      "why": "Faster EV uptake lets most carmakers meet EU CO2 targets, though ICCT warns the incentive to keep pushing may then fade.",
+      "h": "Black Friday online sales hit a record $13.1B, beating Adobe's forecast",
+      "sum": "US shoppers spent $13.1B online on Black Friday, up 11.1% and above Adobe's $12.9B forecast, after a record $7.1B on Thanksgiving. Adobe expects $15.1B on Cyber Monday and $47.5B over the five days to Monday. Store visits ran 2.4% below last year by early evening, Passby data show.",
+      "why": "Online strength is offsetting softer store traffic, but with inflation at 3.8%, real spending growth is thinner than the headline.",
       "src": [
         [
-          "Automotive World (ICCT data)",
-          "https://automotiveworld.com/news/europes-battery-electric-share-reaches-25-for-2026",
+          "Stupid Dope (Adobe data)",
+          "https://stupiddope.com/2026/11/black-friday-online-sales-hit-a-record-13-1-billion-adobe-results-explained/",
+          "28 Nov"
+        ],
+        [
+          "Reuters via BusinessDay",
+          "https://www.businessday.co.za/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
+          "28 Nov"
+        ],
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
           "27 Nov"
         ]
       ]
     },
     {
       "s": "retail",
-      "tag": "Data",
-      "lead": true,
-      "new": false,
-      "h": "Black Friday online spending tops $9.7B by evening, on course to beat Adobe's forecast",
-      "sum": "US shoppers spent $9.7B online through 6:30pm ET on Black Friday, up 12.8% from a year earlier, Adobe said, putting the day on track for $13.0B to $13.4B against its $12.9B forecast. Salesforce projected US online sales of $18.7B for the day, up 4%. Adobe expects a record $15.1B on Cyber Monday.",
-      "why": "Online demand is beating forecasts, though with inflation at 3.8%, real growth is thinner than the headline figures suggest.",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "Holiday shoppers chase deals as toy prices rise 13% and inflation runs at 3.8%",
+      "sum": "Toy prices are up 13.2% since January and inflation is about a point higher than in each of the past two years, Reuters reports. The NRF expects November and December sales to rise 4.2% to just above $1 trillion, and says 82% of consumers are taking steps to manage holiday costs. Mattel cut its annual forecast this month.",
+      "why": "Price-driven sales growth masks weaker volumes, squeezing margins for discounters and toymakers that rely on the holiday quarter.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
-          "27 Nov"
-        ],
-        [
-          "E-commerce Paradise",
-          "https://ecommerceparadise.com/black-friday-online-sales-adobe/",
+          "Reuters via BusinessDay",
+          "https://www.businessday.co.za/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
           "28 Nov"
         ]
       ]
@@ -769,6 +757,22 @@
       "tag": "Deal",
       "lead": false,
       "new": true,
+      "h": "Qantas leans toward Boeing 787s for its next order of 20 widebody jets",
+      "sum": "Qantas is leaning toward ordering mostly Boeing jets in a 20-aircraft widebody deal that will eventually replace its A380s, Bloomberg reported on 27 Nov, with the 787 Dreamliner in focus. It holds purchase options for up to 10 jets from each maker. Qantas says no decision has been made; A380 retirements begin in 2028.",
+      "why": "Days after Malaysia Airlines' 787 commitment, a Qantas win would extend Boeing's widebody momentum against Airbus in Asia-Pacific.",
+      "src": [
+        [
+          "Paddle Your Own Kanoo (Bloomberg report)",
+          "https://paddleyourownkanoo.com/2026/11/27/qantas-leaning-towards-boeing-for-latest-widebody-aircraft-order-sources-claim",
+          "27 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Deal",
+      "lead": false,
+      "new": false,
       "h": "Malaysia Airlines' parent commits to 10 Boeing 787s with GE engines, plus six options",
       "sum": "Malaysia Aviation Group said on 25 Nov it will take 10 787 Dreamliners directly from Boeing, with options for six more, to replace its seven Airbus A350s as they retire from 2032 to 2035. It chose GE's GEnx-1B engines, the group's first use of the type. Boeing called the 787-10 deal a commitment still being finalised; no value was disclosed.",
       "why": "The win strengthens Boeing's 787 order book against the A350 as Southeast Asian carriers plan long-haul fleets for the 2030s.",
@@ -787,22 +791,6 @@
           "AFM",
           "https://afm.aero/malaysia-aviation-group-commits-to-10-boeing-787-10s-with-options-for-six-more",
           "27 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "US Air Force orders 15 more KC-46 tankers from Boeing for $2.8B",
-      "sum": "The award, posted on 24 Nov, covers Lot 13, the last under the fixed-price contract signed in 2011, with work due by the end of June 2030. Boeing has 203 KC-46s under contract including foreign sales and has delivered 116 to the US Air Force. Up to 75 more could follow under an extension, starting with Lot 14.",
-      "why": "Moving past the original fixed-price deal lets Boeing seek higher prices on future tankers, though the Air Force wants key flaws fixed first.",
-      "src": [
-        [
-          "Breaking Defense",
-          "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
-          "25 Nov"
         ]
       ]
     },
@@ -829,6 +817,27 @@
     },
     {
       "s": "property",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "CapitaLand-led group wins Jurong Lake District white site with S$1.82B bid",
+      "sum": "URA awarded the 3.7ha Town Hall Link site on 24 Nov to a consortium led by CapitaLand Development and Far East Organization, whose S$1.82B bid, about S$910 psf per plot ratio, beat Sim Lian's by 38.9%. The 99-year site can yield about 1,200 homes plus at least 40,000 sq m of offices.",
+      "why": "A likely record price for a white site outside the Central Area signals developer confidence in Jurong's planned business hub.",
+      "src": [
+        [
+          "The Smart Investor via Yahoo",
+          "https://sg.news.yahoo.com/top-stock-market-highlights-week-233000557.html",
+          "27 Nov"
+        ],
+        [
+          "Stacked Homes",
+          "https://stackedhomes.com/1-8-billion-bid-turn-jurong/",
+          "17 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "property",
       "tag": "Data",
       "lead": false,
       "new": false,
@@ -845,22 +854,6 @@
           "KL Property Talk",
           "https://www.klpropertytalk.com/2026/11/malaysias-new-residential-launches-surge-70-3-in-3q-2026/",
           "20 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Singapore condo resale prices hit a record as Huttons flags the most supply since 2013",
-      "sum": "SRX data show condo resale prices rose 1.3% in October from September and 3.8% from a year earlier to a record, though volumes fell 5.9% to about 987 units. Huttons expects up to 12,613 new private homes across 27 projects in 2027, the most since 2013, and prices up 2% to 5%.",
-      "why": "A wave of new launches could cap price gains just as resale values peak, shifting bargaining power toward buyers.",
-      "src": [
-        [
-          "Propwise",
-          "https://www.propwise.sg/sg-property-news-november-26-2026/",
-          "26 Nov"
         ]
       ]
     },
@@ -892,6 +885,22 @@
     },
     {
       "s": "sgmy",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "StarHub to merge with Keppel's M1, cutting Singapore to three mobile operators",
+      "sum": "The all-share deal values M1 at about S$1.06B: StarHub will issue about 651.7M new shares and take on up to S$380M of M1 net debt, leaving Keppel with 23% of StarHub. StarHub is also buying Circles Life's Singapore mobile business, with about 290,000 users. Both deals need regulatory approval and should close in the first half of 2027.",
+      "why": "Consolidation could ease the price war squeezing Singapore telcos, though regulators will weigh the hit to competition.",
+      "src": [
+        [
+          "The Smart Investor via Yahoo",
+          "https://sg.news.yahoo.com/top-stock-market-highlights-week-233000557.html",
+          "27 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
       "tag": "Regulatory",
       "lead": false,
       "new": false,
@@ -918,48 +927,27 @@
     },
     {
       "s": "sgmy",
-      "tag": "Regulatory",
+      "tag": "Outlook",
       "lead": false,
       "new": false,
-      "h": "Malaysia sues Google over YouTube content; Anwar says US$15B investment is safe",
-      "sum": "Regulator MCMC filed two suits against Google LLC seeking a combined RM600M, alleging YouTube failed to remove content on gambling and scams and republished videos. Anwar Ibrahim said on 27 Nov, after speaking to Alphabet's Ruth Porat, that Google's planned US$15B of data-centre investment in 2027 and 2028 would not be affected.",
-      "why": "Malaysia is testing whether it can enforce its Online Safety Act on big platforms without scaring off data-centre investors.",
+      "h": "KLCI seen holding 1,570 to 1,600 next week; ringgit capped by hawkish Fed bets",
+      "sum": "The FBM KLCI rose 32.73 points on the week to 1,589.24. Rakuten Trade expects a 1,570 to 1,600 range next week and favours banks and consumer stocks. The ringgit ended at 4.1190 per dollar from 4.1105, and Kenanga sees 4.10 to 4.13. MIER projects Malaysia's 2026 growth at 5.0% to 5.5%.",
+      "why": "Year-end buying may support Malaysian blue chips, but an expected Fed hike keeps the dollar firm against the ringgit.",
       "src": [
         [
-          "Bernama",
-          "https://www.bernama.com/en/general/news.php?id=2640337",
-          "27 Nov"
-        ],
-        [
-          "Malaysiakini",
-          "https://www.malaysiakini.com/news/890012-lawsuit-against-google-wont-affect-its-investments-in-malaysia-govt-assures",
-          "27 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "KLCI gains 2.1% on the week; ringgit seen holding between 4.10 and 4.13 per dollar",
-      "sum": "The FBM KLCI rose 1.16% to 1,589.24 on Friday, its fourth straight gain, for a weekly rise of 2.1%. The ringgit slipped to 4.1190 per dollar from 4.1105 a week earlier, and Kenanga expects it to trade between 4.10 and 4.13 next week. Singapore's STI rose 0.66% to 4,995.23.",
-      "why": "Asian rebounds are lifting Malaysian blue chips, but expected Fed hikes are keeping the dollar firm against the ringgit.",
-      "src": [
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/11/27/bursa-malaysia-ends-week-on-strong-note-as-klci-rallies-18-points",
-          "27 Nov"
-        ],
-        [
-          "Bernama",
-          "https://www.bernamabiz.com/news.php?id=2640659",
+          "Malay Mail (Bernama)",
+          "https://www.malaymail.com/news/money/2026/11/28/bursa-malaysia-braces-for-data-heavy-week-eyes-year-end-buying/245093",
           "28 Nov"
         ],
         [
-          "MT Newswires via Yahoo Finance",
-          "https://sg.finance.yahoo.com/news/singapore-shares-close-higher-bank-093241587.html",
-          "27 Nov"
+          "Malay Mail (Bernama)",
+          "https://www.malaymail.com/news/money/2026/11/28/ringgit-faces-limited-upside-in-week-ahead-on-hawkish-fed-bets/245092",
+          "28 Nov"
+        ],
+        [
+          "The Star (Bernama)",
+          "https://www.thestar.com.my/business/business-news/2026/11/26/malaysia-2026-gdp-projected-at-50-55-will-assess-us-tariff-impact",
+          "26 Nov"
         ]
       ]
     }
@@ -1006,6 +994,14 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "30",
+      "mon": "Nov",
+      "ev": "Germany November flash CPI",
+      "note": "Lagarde also appears before the European Parliament",
+      "key": false
+    },
+    {
       "dow": "Tue",
       "day": "1",
       "mon": "Dec",
@@ -1019,6 +1015,14 @@
       "mon": "Dec",
       "ev": "EU hybrid import quotas take effect",
       "note": "China-built hybrids capped at 191,780 cars to 18 Jun",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "1",
+      "mon": "Dec",
+      "ev": "Euro zone November flash CPI",
+      "note": "October inflation was 4.0%",
       "key": false
     },
     {
@@ -1050,7 +1054,7 @@
       "day": "4",
       "mon": "Dec",
       "ev": "US November jobs report",
-      "note": "8:30am ET; Reuters poll sees 90,000 jobs added",
+      "note": "8:30am ET; LSEG poll sees 90,000 jobs and 4.1% unemployment",
       "key": true
     },
     {
@@ -1082,7 +1086,7 @@
       "day": "9",
       "mon": "Dec",
       "ev": "Fed rate decision",
-      "note": "2pm ET; a quarter-point hike to 4.00% to 4.25% is almost fully priced",
+      "note": "2pm ET; futures fully price a quarter-point hike to 4.00% to 4.25%",
       "key": true
     },
     {
