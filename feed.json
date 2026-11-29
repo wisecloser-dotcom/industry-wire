@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-11-29T10:56:33Z"
+    "label": "Morning edition",
+    "updated": "2026-11-29T23:53:24Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$59,490",
-      "chg": "−0.4%",
-      "dir": "down",
-      "asof": "Sun 29 Nov, 2:20pm SGT"
+      "val": "~$59,380",
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Mon 30 Nov, 6:30am SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "OPEC+ set to hold output through March",
-      "t": "as Iraq disputes its capacity figure, Iran claims another mine strike near Hormuz and a deadly attack hits a Saudi refinery."
+      "b": "Spain swings right as Sánchez concedes",
+      "t": "with PP and Vox above the 176-seat majority, setting up a government likely to depend on the far right."
     },
     {
-      "b": "Space business shifts toward orbital computing",
-      "t": "as the FCC clears SpaceX for 1 million data-centre satellites and Airbus sells its Florida satellite plant to Cerberus."
+      "b": "Gulf supply risk climbs as OPEC+ stands pat",
+      "t": "with Iran claiming three tankers hit mines near Hormuz while the group delays its 2027 quota baselines to June."
     },
     {
-      "b": "Trade barriers tighten for Asian exporters",
-      "t": "with EU hybrid caps limiting China to 191,780 cars from Tuesday and Singapore refusing to bow to a proposed 20% US duty."
+      "b": "Washington sharpens its focus on AI chips",
+      "t": "as Hassett vows tighter curbs if top Nvidia chips reached China, days before Jensen Huang testifies to the Senate."
     }
   ],
   "sectors": [
@@ -152,8 +152,34 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "h": "Spain's PP and Vox win a majority as Sánchez concedes the snap election",
+      "sum": "With over 90% of votes counted, Alberto Núñez Feijóo's PP had about 134 of 350 seats and Vox about 53, clear of the 176 needed for a majority, while Pedro Sánchez's PSOE had about 115. Sánchez conceded and phoned Feijóo to congratulate him, EFE reported. Turnout ran about 15 points above 2023 by early evening.",
+      "why": "A PP government expected to lean on Vox could reshape fiscal and housing policy, a test for the Ibex 35 at Monday's open.",
+      "src": [
+        [
+          "LBC",
+          "https://www.lbc.co.uk/article/spain-election-right-sanchez-vox-party-5HjdnhY_2/",
+          "29 Nov"
+        ],
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+          "29 Nov"
+        ],
+        [
+          "AP via PBS NewsHour",
+          "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+          "29 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Wall Street books its best week since April 2025 as chipmakers lead a half-day rally",
       "sum": "The S&P 500 rose 1.60% to 7,297.49 on Friday, the Nasdaq 2.31% to 24,129.50 and the Dow 1.18% to 50,774.94 in a session cut short for Black Friday. For the week the S&P gained 5.6%, the Nasdaq 6.7% and the Dow 5.5%, the Dow's best week since October 2022.",
@@ -167,27 +193,6 @@
         [
           "TradingKey",
           "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey",
-          "27 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Spain votes in a snap election that polls suggest could hand PP and Vox a majority",
-      "sum": "About 38.6M Spaniards can vote for all 350 Congress seats, with 176 needed for a majority, until 8pm local time, 3am Monday in Singapore. The last polls gave Alberto Núñez Feijóo's PP 130 to 131 seats and Vox 57 to 63, while the state-run CIS survey had Pedro Sánchez's PSOE ahead.",
-      "why": "A change of government could reshape Spanish fiscal policy and move the Ibex 35, which slipped this week before the vote.",
-      "src": [
-        [
-          "Euronews",
-          "https://www.euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent",
-          "28 Nov"
-        ],
-        [
-          "Rio Times",
-          "https://www.riotimesonline.com/spain-election-29-november-2026-polls-markets",
           "27 Nov"
         ]
       ]
@@ -212,20 +217,25 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
-      "new": false,
-      "h": "Banned Nvidia Blackwell rack turns up at a Shanghai data centre, Bloomberg reports",
-      "sum": "Loan papers show Shanghai Shuoyao pledged a GB300 NVL72 rack, which cannot be shipped to China without a US licence, for a 96M yuan ($14M) bank loan. Its serial number traces to Gigabyte. The site is linked to Alice Huang, founder of Singapore's US-blacklisted Megaspeed, which denies wrongdoing; Gigabyte says it follows the law.",
-      "why": "Evidence of leakage strengthens the case for tighter curbs on Southeast Asian buyers days before Jensen Huang testifies to the Senate.",
+      "new": true,
+      "h": "White House vows tighter chip curbs if top Nvidia chips reached China",
+      "sum": "NEC director Kevin Hassett told CNN on Sunday that controls must be tightened if advanced chips got into \"bad hands\", without confirming they had, after Bloomberg tied a Blackwell rack to a Shanghai data centre. Trump praised Jensen Huang and said two coming Nvidia chips would make Blackwell obsolete, while Republican Michael McCaul faulted Trump's role in reinstating Huang.",
+      "why": "Huang's Senate testimony on Thursday could shape export rules for Asian buyers, including data centres in Singapore and Malaysia.",
       "src": [
         [
-          "The Next Web (Bloomberg report)",
-          "https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg",
-          "27 Nov"
+          "Bloomberg via Spokesman-Review",
+          "https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/",
+          "29 Nov"
         ],
         [
-          "The Decoder",
-          "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-          "27 Nov"
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
+          "30 Nov"
+        ],
+        [
+          "ABC News",
+          "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+          "29 Nov"
         ]
       ]
     },
@@ -320,17 +330,17 @@
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "Bank of England proposes lower capital needs for UK banks and warns on AI debt",
-      "sum": "The Financial Policy Committee proposed on 26 Nov the last step of its capital review, cutting its system-wide Tier 1 benchmark to around 13% from about 14%. It warned that AI-related financing is growing fast and turning \"circular and opaque\", with hyperscaler bond sales set to top $305B this year, about 8% of global investment-grade issuance.",
-      "why": "Lighter buffers free UK lenders to expand credit, while the warning flags AI borrowing as a growing source of financial risk.",
+      "h": "Peak Credit Union agrees to buy Southwest Heritage Bank, the year's largest such deal",
+      "sum": "Peak, a Washington credit union with $4.3B of assets, agreed an all-cash deal for Southwest Heritage Bank, a Scottsdale-based Bancorp 34 unit with $879M of assets; the price was not disclosed. It is the 12th proposed credit union purchase of a bank this year, six in the past 60 days, and should close in the second half of 2027.",
+      "why": "Credit unions are becoming a steady exit route for small community banks, adding a new kind of buyer to bank consolidation.",
       "src": [
         [
-          "Disruption Banking",
-          "https://disruptionbanking.com/2026/11/26/boe-lowers-capital-rules-for-uk-lenders-while-flagging-ai-debt-risks",
-          "26 Nov"
+          "Tyfone",
+          "https://tyfone.com/news/breaking-news/peak-credit-union-strikes-biggest-bank-deal-of-2026",
+          "28 Nov"
         ]
       ]
     },
@@ -339,23 +349,23 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "WLFI sinks to a record low about 95% below its peak as Binance reviews forced closures",
-      "sum": "WLFI fell to a record $0.01487 early Sunday, about 95% below its September 2025 peak, after a wallet labelled as World Liberty's reserve sold about 12,121 ETH for $20.1M. World Liberty says it repaid debt and cut its loans' liquidation price to about $0.00631, and Binance says it is reviewing automatic closures of WLFI perpetual positions.",
-      "why": "A politically linked token's slide, and USD1's brief dip to $0.94, sharpen regulators' focus on stablecoin reserves and redemption.",
+      "h": "WLFI trades near record lows as World Liberty props up a loan backed by its own token",
+      "sum": "WLFI fell to record lows near $0.015 over the weekend and traded around $0.016 on Sunday, about 95% below its peak, after heavy Binance selling. World Liberty sold ETH at an estimated $19.3M loss and pledged about 2B more WLFI to a Dolomite loan, cutting its liquidation price to about $0.00631. Binance is reviewing forced closures of WLFI perpetuals.",
+      "why": "The collapse, and the USD1 stablecoin's brief slide to $0.94, sharpen regulators' focus on stablecoin reserves and DeFi lending ties.",
       "src": [
         [
-          "Bloomingbit",
-          "https://en.bloomingbit.io/feed/news/125455",
+          "Gizmodo",
+          "https://gizmodo.com/trumps-wlfi-crypto-token-crashes-50-as-world-libertys-ftx-esque-loan-nearly-blows-up-2000846556",
+          "29 Nov"
+        ],
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
           "29 Nov"
         ],
         [
           "KuCoin News",
           "https://www.kucoin.com/news/flash/wlfi-cuts-liquidation-price-to-0-00631-amid-market-downturn",
-          "29 Nov"
-        ],
-        [
-          "crypto.news",
-          "https://crypto.news/wlfi-lost-95-of-its-peak-value-what-comes-next-for-trumps-crypto-venture/",
           "29 Nov"
         ]
       ]
@@ -365,13 +375,18 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Bitcoin holds below $60,000 as record ETF outflows leave over half of supply at a loss",
-      "sum": "Bitcoin traded near $59,490 on Sunday afternoon in Singapore, down about 0.4% on the day, after November's US spot ETF outflows hit a record $5.78B. CryptoQuant estimates about 55% of supply is held at a loss. Binance is moving 7,500 BTC from its user protection fund to its treasury, replacing it with $500M of USDC.",
-      "why": "Crypto's failure to join the equity rebound suggests fresh money is staying away, with fund outflows the heaviest on record.",
+      "h": "Bitcoin sits near $59,400 after seven weekly losses and a 23% November slide",
+      "sum": "Bitcoin traded around $59,377 on Coinbase late Sunday in New York, well below the $61,170 level where the week opened, after seven straight weekly losses. It is down about 23% this month after US spot ETF outflows hit a record $5.78B, and a widely watched fear and greed gauge sits at 11.",
+      "why": "Crypto's failure to join the equity rebound shows fresh money staying away, with fund outflows the heaviest on record.",
       "src": [
         [
-          "Business Upturn",
-          "https://businessupturn.com/usa/money/cryptocurrency/bitcoin-price-hovers-near-59-000-as-investor-losses-fuel-market-bottom-debate/",
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026",
+          "29 Nov"
+        ],
+        [
+          "CryptoTicker",
+          "https://cryptoticker.io/en/bitcoin-price-59500-eighth-losing-week-weekly-close",
           "29 Nov"
         ],
         [
@@ -432,7 +447,7 @@
       "s": "biotech",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "FDA pushes back its decision on Vertex's kidney drug povetacicept to February",
       "sum": "Vertex said on 25 Nov the FDA had extended its review of povetacicept for IgA nephropathy by up to three months, to no later than 28 Feb 2027, after classing its answer to a late-cycle information request as a major amendment. A decision had been due on 30 Nov. Shares fell more than 6% after hours, Reuters reported.",
       "why": "The delay gives rival IgA nephropathy drugs already on the market more time to win patients before Vertex can launch.",
@@ -451,43 +466,43 @@
     },
     {
       "s": "biotech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Medicare sets 2028 prices for 13 drugs, cutting Lilly's Trulicity by 84%",
-      "sum": "CMS on 23 Nov set negotiated Medicare prices for 13 drugs from 1 Jan 2028, the first round to include Part B medicines, saving an estimated $9.2B, or 45%, before Part D discounts. Trulicity falls to $150 a month, the deepest cut, and Novartis's Cosentyx drops 67%. Botox was excluded under a court order.",
-      "why": "Wider, deeper cuts that now reach physician-administered drugs raise pressure on drugmakers' US revenue from ageing blockbusters.",
+      "new": true,
+      "h": "FDA approves Rinvoq for vitiligo plus new BridgeBio and Cogent drugs in holiday week",
+      "sum": "AbbVie's Rinvoq became the first US systemic treatment for nonsegmental vitiligo, for patients 12 and older, the company said on 23 Nov. BridgeBio won full approval for Welgemda in limb-girdle muscular dystrophy type 2I/R9, plus a priority review voucher, and Cogent's bezuclastinib, sold as Ekitna, was cleared with sunitinib for previously treated advanced GIST.",
+      "why": "New uses for big franchises and rare-disease launches add revenue as drugmakers brace for deeper Medicare price cuts.",
       "src": [
         [
-          "Becker's Hospital Review",
-          "https://www.beckershospitalreview.com/pharmacy/cms-cuts-medicare-prices-on-13-costly-drugs-8-things-to-know/",
-          "23 Nov"
+          "PR Newswire (Biotech Today)",
+          "https://www.prnewswire.com/news-releases/a-41-billion-deal-and-three-new-approvals-fill-biotechs-holiday-week-302950406.html",
+          "25 Nov"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Event",
+      "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "OPEC+ set to hold quotas through March as Iraq rejects its capacity estimate",
-      "sum": "Two delegates told Bloomberg ministers have preliminarily agreed to keep quotas unchanged in the first quarter of 2027, with formal approval due at online meetings on Sunday. Iraq rejects a preliminary capacity estimate of 4.9M barrels a day, against the 5.2M it claims, and has warned it may quit OPEC; Kazakhstan also wants a higher figure.",
-      "why": "Capacity reviews will set 2027 baselines, so quota disputes could test the group's cohesion months after the UAE's exit.",
+      "h": "OPEC+ keeps output targets steady and pushes its 2027 quota decision to June",
+      "sum": "Ministers meeting online on 29 Nov changed no targets, and delegates said current levels hold through March. They endorsed a capacity audit as the reference for 2027 baselines but allowed more talks with the consultants until end-March, after Iraq rejected its 4.9M barrels-a-day estimate. New production levels are due at a 6 June meeting, or earlier if markets allow.",
+      "why": "Delaying baselines keeps quota fights with Iraq and Kazakhstan contained for now, months after the UAE quit the group over quotas.",
       "src": [
         [
-          "Bloomberg via Investing.com",
-          "https://www.investing.com/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027--bloomberg-5054498",
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/",
           "29 Nov"
         ],
         [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady",
-          "28 Nov"
+          "Turkish Post",
+          "https://turkishpost.com.tr/en/2026/11/30/opec-oil-output-2027-quotas-june/",
+          "30 Nov"
         ],
         [
-          "JBizNews",
-          "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/",
-          "27 Nov"
+          "FinChannel (Reuters)",
+          "https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11/",
+          "29 Nov"
         ]
       ]
     },
@@ -496,18 +511,23 @@
       "tag": "Breaking",
       "lead": false,
       "new": false,
-      "h": "Iran says a tanker hit a mine near Hormuz as its navy vows to keep the strait shut",
-      "sum": "Iran's navy said early Sunday that one of three tankers entering a restricted zone east of the strait with transponders off hit a mine and caught fire, while the other two turned back. Its army also said a US drone struck a fishing boat off Sirik, leaving one person missing. The claims have not been independently verified.",
-      "why": "A second claimed mine strike in two days signals Tehran will target ships using alternative lanes, keeping a premium in crude.",
+      "h": "Iran's Guards claim three tankers hit mines near Hormuz in a single day",
+      "sum": "The IRGC navy said on 29 Nov a supertanker carrying over 2M barrels struck a mine near Oman's Khasab, a second caught fire leaving the strait and a third was abandoned after a blast off Ghanam Island. No ships were named and the claims were not independently confirmed. CENTCOM has said shipping continues under US protection.",
+      "why": "Repeated claimed strikes on ships using other lanes keep war-risk premiums and insurance costs high for Gulf crude.",
       "src": [
         [
-          "Anadolu Agency",
-          "https://www.aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iranian-army/4141730",
+          "Arab Times",
+          "https://www.arabtimesonline.com/news/irgc-reports-three-oil-tanker-explosions-in-strait-of-hormuz-in-one-day/",
+          "30 Nov"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
           "29 Nov"
         ],
         [
-          "Express Tribune (Reuters, Anadolu)",
-          "https://tribune.com.pk/story/2642944/iran-says-us-drone-hit-fishing-boat-one-missing",
+          "ABC News live updates",
+          "https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648",
           "29 Nov"
         ]
       ]
@@ -516,15 +536,20 @@
       "s": "energy",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Strike on Saudi Arabia's Jazan refinery kills a worker and halts some operations",
-      "sum": "A projectile hit the 400,000 barrel-a-day Red Sea refinery on 26 Nov, starting a fire, killing a Nepalese worker and injuring several others, Saudi Arabia's energy ministry said. The Saudi-led coalition traced the launch to Hodeidah and said it destroyed 50 military targets in Yemen. The Houthis had claimed an attack on Ras Tanura a day earlier.",
+      "sum": "A projectile hit the 400,000 barrel-a-day Red Sea refinery on 26 Nov, killing a Nepalese worker and halting some operations, Saudi Arabia's energy ministry said. The Saudi-led coalition traced the launch to Hodeidah and struck targets in Yemen. The Houthis said on 29 Nov they had carried out five attacks on Saudi infrastructure in 48 hours.",
       "why": "Attacks on Saudi refineries add a second front to Gulf supply risk while the Strait of Hormuz stays closed.",
       "src": [
         [
           "Bloomberg via Rigzone",
           "https://www.rigzone.com/news/wire/deadly_houthi_strike_at_jazan_refinery_halts_some_operations-27-nov-2026-185180-article/",
           "27 Nov"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+          "29 Nov"
         ],
         [
           "Dawn",
@@ -537,7 +562,7 @@
       "s": "autos",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "EU hybrid import caps start Tuesday, limiting China to 191,780 cars until June",
       "sum": "Under a provisional safeguard adopted on 23 Nov, the EU will admit only set volumes of new hybrid cars by origin from 1 Dec to 18 Jun: 191,780 from China, 170,889 from Japan and 126,320 from Turkey. Cars above a quota will be refused entry rather than taxed, and battery-electric models are not covered.",
       "why": "The caps curb the hybrids Chinese brands have leaned on in Europe since EU duties on their EVs, and squeeze Japanese exporters too.",
@@ -546,6 +571,22 @@
           "TeslAnt",
           "https://teslant.com/en/news/eu-hybrid-import-quotas-from-1-december-china-191780-2026-11",
           "24 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Stellantis adds holiday shutdowns at French plants and cuts 500 temporary jobs at Sochaux",
+      "sum": "Stellantis will pause Peugeot 308 output at Mulhouse for several days in December and again from 23 Dec to 11 Jan, and halt Citroën C5 Aircross production at Rennes from 18 Dec to 5 Jan, Bloomberg reported. It cited weak demand and aggressive new rivals. Europe chief Emanuele Cappellano also warned of a dramatic jump in Italian factory power bills.",
+      "why": "Idle capacity and energy costs leave European plants exposed as cheaper Chinese brands gain, pushing Stellantis toward Leapmotor and Dongfeng tie-ups.",
+      "src": [
+        [
+          "Just Auto via Yahoo Finance",
+          "https://finance.yahoo.com/economy/articles/stellantis-plans-further-european-factory-105019312.html",
+          "27 Nov"
         ]
       ]
     },
@@ -572,22 +613,17 @@
     },
     {
       "s": "autos",
-      "tag": "Data",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Chinese carmakers' European sales jump 71% in October as VW and Stellantis slip",
-      "sum": "Six Chinese groups including Geely, BYD and Chery registered 167,259 cars across the EU, UK and EFTA in October, up 71.3%, lifting their share to 14.8% from about 9%, ACEA data show. The market grew 3.4%, while Volkswagen fell 7.6%, Stellantis 8% and Renault 9.8%. BYD's volume more than doubled to 38,755.",
-      "why": "Chinese brands are winning share faster than EU tariffs and quotas can slow them, adding pressure on European plants.",
+      "new": true,
+      "h": "Canadian MP says Tesla took about 90% of Canada's quota for China-built EVs",
+      "sum": "Conservative MP Adam Chambers said on 29 Nov he was told 90% of permits under the 49,000-car annual quota, which cuts the tariff from 100% to 6.1%, went to Tesla; Ottawa has not confirmed the figure. About 16,211 China-built EVs have entered since March, and Global Affairs Canada says a second China-based maker has begun imports.",
+      "why": "The quota tests how far Western markets will open to China-built EVs, and which carmakers capture the benefit.",
       "src": [
         [
-          "Longbridge (etnet, ACEA data)",
-          "https://longbridge.com/en/news/306594289",
-          "24 Nov"
-        ],
-        [
-          "electrive",
-          "https://www.electrive.com/2026/11/24/acea-battery-electric-cars-capture-30-per-cent-of-eu-passenger-car-market/",
-          "24 Nov"
+          "EVXL",
+          "https://evxl.co/2026/11/29/tesla-canada-china-ev-quota/",
+          "29 Nov"
         ]
       ]
     },
@@ -596,9 +632,9 @@
       "tag": "Data",
       "lead": true,
       "new": false,
-      "h": "Black Friday sales rise 5.8% as stores post their best day since 2022, Mastercard says",
-      "sum": "US retail sales excluding autos and gas rose 5.8% on Black Friday, with online up 13.4% and stores up 3.8%, Mastercard SpendingPulse said; the figures are not inflation-adjusted. Electronics and software rose 7.9%. Adobe counted a record $13.1B online, up 11.1%, and expects $15.1B on Cyber Monday.",
-      "why": "Spending is holding up in stores and online, but with inflation at 3.8%, real volume growth is much thinner than the headline.",
+      "h": "Cyber Monday set for a first $15B day after record Thanksgiving and Black Friday sales",
+      "sum": "Adobe expects US online spending of $15.1B on Cyber Monday, up 6.2%, after $7.1B on Thanksgiving, up 10.4% and above its forecast, and a record $13.1B on Black Friday. Mastercard SpendingPulse put Black Friday retail sales excluding autos and gas up 5.8%, with online up 13.4%. Adobe sees $47.5B over the five days to Cyber Monday.",
+      "why": "Spending is holding up, but with inflation at 3.8% much of the headline gain reflects higher prices rather than volumes.",
       "src": [
         [
           "Mastercard",
@@ -606,30 +642,14 @@
           "28 Nov"
         ],
         [
-          "Stupid Dope (Adobe data)",
-          "https://stupiddope.com/2026/11/black-friday-online-sales-hit-a-record-13-1-billion-adobe-results-explained/",
-          "28 Nov"
+          "The Boston Report (Adobe data)",
+          "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion",
+          "29 Nov"
         ],
         [
-          "Reuters via BusinessDay",
-          "https://www.businessday.co.za/world/2026-11-28-us-shoppers-confront-uphill-battle-in-black-friday-discount-quest/",
+          "Signal SCV (Adobe data)",
+          "https://signalscv.com/2026/11/adobe-thanksgiving-online-spending-hits-record-7-1b/",
           "28 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Forecast",
-      "lead": false,
-      "new": true,
-      "h": "Salesforce sees record $357B of Cyber Week online sales, a fifth of it shaped by AI",
-      "sum": "Salesforce forecasts global online sales of $357B for Cyber Week, 24 to 30 Nov, up 6%, with $75.8B, or about 21%, influenced by AI shopping tools. It says AI-driven retail traffic has more than doubled from a year earlier and that shoppers arriving via AI recommendations are over twice as likely to buy.",
-      "why": "AI assistants are turning into a sales channel, pushing retailers to make products easy for agents to find and buy.",
-      "src": [
-        [
-          "TipRanks",
-          "https://www.tipranks.com/news/salesforce-predicts-record-cyber-week-sales-as-ai-shopping-activity-surges",
-          "27 Nov"
         ]
       ]
     },
@@ -664,18 +684,18 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Hunger Games prequel tops $200M at home as Disney's Hexed misses holiday targets",
-      "sum": "Sunrise on the Reaping is set for about $83.5M over the five-day holiday and $231M domestic by Sunday, TheWrap estimates. Disney's Hexed, reported to cost at least $200M, is tracking about $34M, below early forecasts of $50M to $70M. The five-day market total, near $224M, trails last year's $290M.",
-      "why": "A weaker holiday than last year, and a soft start for a costly original, add pressure on studios' non-franchise bets.",
+      "h": "Hunger Games prequel wins Thanksgiving as Hexed stumbles and holiday takings fall 23%",
+      "sum": "Sunrise on the Reaping took $56.8M over the weekend and $83.5M over five days, studio estimates show. Focker In-Law opened with $39.5M over five days on a $90M budget, while Disney's Hexed, reported to cost $200M, drew $32M at home and $25M abroad. Holiday takings fell over 23% from last year, though 2026 is up 18.7%.",
+      "why": "A weak holiday and a soft start for a costly original add pressure on studios before Avengers: Doomsday and Dune: Part Three on 18 Dec.",
       "src": [
+        [
+          "AP via News4JAX",
+          "https://www.news4jax.com/business/2026/11/29/the-hunger-games-dominates-thanksgiving-box-office-while-disneys-hexed-starts-slow/",
+          "29 Nov"
+        ],
         [
           "TheWrap",
           "https://www.thewrap.com/culture-lifestyle/culture/hunger-games-crosses-200-million-in-u-s-as-hexed-struggles-at-thanksgiving-box-office/",
-          "28 Nov"
-        ],
-        [
-          "24/7 Wall St.",
-          "https://247wallst.com/investing/2026/11/28/disneys-200-million-hexed-is-missing-its-thanksgiving-box-office-targets/",
           "28 Nov"
         ]
       ]
@@ -698,9 +718,41 @@
     },
     {
       "s": "aero",
-      "tag": "Regulatory",
+      "tag": "Deal",
       "lead": true,
       "new": true,
+      "h": "Boeing lands 60 jet commitments and a $2.8B Air Force tanker contract in a day",
+      "sum": "Xiamen Airlines agreed to buy 50 737-8s worth about $7.4B at list prices, pending Chinese approvals, and Malaysia Aviation Group ordered 10 787-10s with options for six more, for delivery from 2032. The US Air Force added $2.82B to the KC-46A contract for 15 Lot 13 tankers, about 14% more than the previous lot.",
+      "why": "Orders from China and Southeast Asia support Boeing's recovery, though its shares remain down about 25% this year.",
+      "src": [
+        [
+          "24/7 Wall St. via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/boeing-just-picked-60-jets-154858169.html",
+          "25 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "White House seeks $5B for Golden Dome in the next stopgap as the 11 Dec deadline nears",
+      "sum": "A list sent to Congress on 23 Nov asks for funding exemptions for almost two dozen defense programs if lawmakers pass another continuing resolution, including $5B for Golden Dome, which gets no new money under the current one. It also seeks advance buying authority for the Trump-class battleship and faster spending on Tomahawk, PAC-3 and other munitions.",
+      "why": "Without exemptions, missile-defense and munitions makers face stalled work, with current government funding set to lapse on 11 Dec.",
+      "src": [
+        [
+          "Breaking Defense",
+          "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+          "24 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
       "h": "FCC clears SpaceX to launch up to 1 million satellites for orbital data centres",
       "sum": "FCC chairman Brendan Carr said on 25 Nov the agency had approved SpaceX's request for 1 million satellites working as orbital compute modules, calling it a historic first. SpaceX filed in January, and its IPO filing says deployment could begin as early as 2028. The satellites would also link with Starlink.",
       "why": "The licence gives SpaceX a head start in space-based AI computing, though building and launching at that scale is unproven.",
@@ -709,48 +761,6 @@
           "CBS News",
           "https://www.cbsnews.com/news/spacex-fcc-approval-data-centers-space/",
           "25 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "Airbus sells its Florida satellite plant to Cerberus ahead of a European space merger",
-      "sum": "Airbus agreed on 24 Nov to sell the US Space Systems business of Airbus US Space & Defense, a Merritt Island, Florida plant that has built more than 650 satellites including OneWeb's, to Cerberus Capital Management. Terms were not disclosed, and closing is expected by the end of 2026.",
-      "why": "Airbus will focus its US arm on autonomous military aviation as it prepares to merge satellite work with Thales and Leonardo from 2027.",
-      "src": [
-        [
-          "Aerospace Testing International",
-          "https://www.aerospacetestinginternational.com/news/airbus-to-sell-us-satellite-business-to-private-equity-firm-cerberus.html",
-          "26 Nov"
-        ],
-        [
-          "Seeking Alpha",
-          "https://seekingalpha.com/news/4676220-airbus-agrees-to-sell-u-s-space-business-as-european-satellite-venture-takes-shape",
-          "24 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Norse Atlantic's Norwegian airline files for bankruptcy after losing its 787 fleet",
-      "sum": "Norse Atlantic Airways AS, the operating unit of Oslo-listed Norse Atlantic ASA, petitioned Agder District Court for bankruptcy on 27 Nov, hours after lessors moved to end leases on all its Boeing 787-9s. It said it could not raise enough short-term funding. The parent and UK unit are not part of the filing and are exploring options.",
-      "why": "Jet fuel costs tied to the Middle East war are pushing thinly funded long-haul airlines out, cutting low-fare transatlantic capacity.",
-      "src": [
-        [
-          "AeroTime",
-          "https://www.aerotime.aero/articles/norse-atlantic-airways-files-for-bankruptcy",
-          "27 Nov"
-        ],
-        [
-          "ANI via The Tribune",
-          "https://www.tribuneindia.com/news/world/norse-atlantics-norwegian-unit-files-for-bankruptcy-amid-soaring-fuel-costs-linked-to-iran-war/",
-          "28 Nov"
         ]
       ]
     },
@@ -777,9 +787,30 @@
     },
     {
       "s": "property",
-      "tag": "Forecast",
+      "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "Hong Kong home prices dip 0.59% in October while rents hit a record high",
+      "sum": "The Rating and Valuation Department's price index fell to 319 in October from about 320.8, leaving prices up about 6.5% this year but nearly 20% below the 2021 peak. Rents rose 0.47% to a record 213.2, a 12th straight monthly gain. Ricacorp expects a similar dip in November and a full-year rise of 5.6% to 6%.",
+      "why": "US rate-hike fears are cooling Hong Kong's price recovery, while record rents keep landlords and investors interested.",
+      "src": [
+        [
+          "Dimsum Daily",
+          "https://www.dimsumdaily.hk/hong-kong-private-home-prices-dip-0-59-in-october-while-rents-hit-fresh-record-high/",
+          "26 Nov"
+        ],
+        [
+          "Zhitong via Longbridge",
+          "https://longbridge.com/en/news/306880802",
+          "26 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Forecast",
+      "lead": false,
+      "new": false,
       "h": "Singapore faces its biggest new private home pipeline since 2013 next year, Huttons says",
       "sum": "Up to 12,613 new private homes in 27 projects could launch in 2027, the most since 2013, Huttons estimates, with about 75% outside the core central region. It sees private prices rising 2% to 5% next year after about 3.8% in 2026. SRX data show condo resale prices hit a record in October, up 3.8% on the year.",
       "why": "A bigger pipeline could cool price growth and sharpen competition among developers that bid hard for land this year.",
@@ -788,27 +819,6 @@
           "Propwise (Huttons, SRX data)",
           "https://www.propwise.sg/sg-property-news-november-26-2026/",
           "26 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Malaysia has 186,318 unsold new homes from launches since 2020, PropLaunch says",
-      "sum": "The units are worth an estimated RM105.3B to RM230B and include 42,619 from projects launched from July to October; at the current sales pace they would take about 39 months to clear. Official data show third-quarter launches jumped 70.3% to 19,642 units, yet only 7.1% sold, and loan approval rates are the lowest since 2021.",
-      "why": "A swelling stock of unsold homes leaves developers facing pressure to slow launches or cut prices.",
-      "src": [
-        [
-          "Bernama",
-          "https://www.bernamabiz.com/news.php?id=2640216",
-          "27 Nov"
-        ],
-        [
-          "KL Property Talk",
-          "https://www.klpropertytalk.com/2026/11/malaysias-new-residential-launches-surge-70-3-in-3q-2026/",
-          "20 Nov"
         ]
       ]
     },
@@ -842,7 +852,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore will not kowtow for a US tariff deal, DPM Gan says, as it reviews chip rules",
       "sum": "Gan Kim Yong said on 27 Nov that Singapore would not pay any price for a concession and that talks need not end at either 20% or 10%. He said its US tariff, long 10%, was recently raised to 12.5%, and that Singapore is reviewing its processes to curb illicit transshipment of AI chips.",
       "why": "Singapore must keep US goodwill on tariffs and on access to the advanced chips its data-centre industry depends on.",
@@ -898,22 +908,6 @@
     }
   ],
   "week": [
-    {
-      "dow": "Sun",
-      "day": "29",
-      "mon": "Nov",
-      "ev": "OPEC+ ministerial meetings",
-      "note": "Online; a first-quarter rollover is agreed in principle",
-      "key": true
-    },
-    {
-      "dow": "Sun",
-      "day": "29",
-      "mon": "Nov",
-      "ev": "Spain snap election",
-      "note": "Polls close 3am Monday SGT; PP and Vox seen near a majority",
-      "key": false
-    },
     {
       "dow": "Mon",
       "day": "30",
@@ -1000,7 +994,7 @@
       "mon": "Dec",
       "ev": "Jensen Huang testifies to Senate Banking Committee",
       "note": "10am ET hearing on AI chip export controls",
-      "key": false
+      "key": true
     },
     {
       "dow": "Thu",
@@ -1043,6 +1037,14 @@
       "key": false
     },
     {
+      "dow": "Tue",
+      "day": "8",
+      "mon": "Dec",
+      "ev": "SpaceX lock-up expiry",
+      "note": "Last insider IPO lock-up ends; shares trade near the $135 IPO price",
+      "key": false
+    },
+    {
       "dow": "Wed",
       "day": "9",
       "mon": "Dec",
@@ -1072,6 +1074,14 @@
       "mon": "Dec",
       "ev": "Malaysia October industrial production",
       "note": "Plus October labour force and retail trade data",
+      "key": false
+    },
+    {
+      "dow": "Fri",
+      "day": "11",
+      "mon": "Dec",
+      "ev": "US government funding deadline",
+      "note": "Current stopgap lapses; White House wants Golden Dome and munitions exemptions",
       "key": false
     },
     {
@@ -1136,6 +1146,14 @@
       "mon": "Dec",
       "ev": "Malaysia November CPI and trade data",
       "note": "Department of Statistics releases",
+      "key": false
+    },
+    {
+      "dow": "Fri",
+      "day": "18",
+      "mon": "Dec",
+      "ev": "Avengers: Doomsday and Dune: Part Three open",
+      "note": "Two of the year's biggest releases land on the same day",
       "key": false
     },
     {
