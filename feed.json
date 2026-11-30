@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-11-29T23:53:24Z"
+    "updated": "2026-11-30T02:51:20Z"
   },
   "tape": [
     {
@@ -283,8 +283,59 @@
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Asia Stocks Rebound, But Nvidia And Fed Rate Hikes Keep Investors On Edge",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/11/30/asia-stocks-rebound-but-nvidia-and-fed-rate-hikes-keep-investors-on-edge/?utm_source=rss&utm_medium=rss&utm_campaign=asia-stocks-rebound-but-nvidia-and-fed-rate-hikes-keep-investors-on-edge",
+          "30 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
+      "h": "BOJ chief signals strong chance of December rate hike",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/boj-chief-signals-strong-chance-december-rate-hike-6591656",
+          "30 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
+      "h": "Bank of Japan likely to raise rates in December, may reach 2.25% in 2027, Maeda says",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/bank-of-japan-likely-to-raise-rates-in-december-may-reach-2-25-in-2027-maeda-says",
+          "30 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "Regulators shut Indiana's United Fidelity Bank, the biggest US failure since 2024",
       "sum": "The OCC closed Evansville-based United Fidelity Bank on 27 Nov, the seventh US bank failure this year, and its 22 branches reopened as First Citizens on Saturday. First Citizens takes $5.9B of assets and $4.5B of deposits at a $2.6B discount; the FDIC puts the cost to its fund at about $1.83B.",
