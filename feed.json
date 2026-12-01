@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-01T10:51:27Z"
+    "updated": "2026-12-01T20:54:45Z"
   },
   "tape": [
     {
@@ -225,8 +225,25 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "OpenAI expects cash burn to surge to $45 billion in 2026, The Information reports",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/openai-expects-cash-burn-surge-45-billion-in-2026-information-reports-6597241",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "Huang faces House investigators today as the Intelligence panel pulls out",
       "sum": "Jensen Huang gives a closed-door interview on 1 Dec US time to the leaders of the House Foreign Affairs and China committees, agreed under threat of subpoena. The Intelligence Committee withdrew, which its top Democrat Jim Himes blamed on chairman Rick Crawford. General counsel Tim Teter follows on 2 Dec, and Huang testifies publicly on 3 Dec.",
