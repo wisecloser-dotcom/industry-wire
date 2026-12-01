@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-11-30T23:51:27Z"
+    "label": "Midday edition",
+    "updated": "2026-12-01T04:51:54Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$90.44/bbl",
-      "chg": "−0.44%",
-      "dir": "down",
-      "asof": "Mon 30 Nov settle (Feb contract)"
+      "val": "$91.23/bbl",
+      "chg": "+0.87%",
+      "dir": "up",
+      "asof": "Tue 1 Dec, 11am SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$58,860",
-      "chg": "−1.96%",
-      "dir": "down",
-      "asof": "Mon 30 Nov, US afternoon"
+      "val": "~$59,300",
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Tue 1 Dec, Asian morning"
     },
     {
       "name": "USD/MYR",
       "val": "4.1230",
-      "chg": "+0.10%",
-      "dir": "up",
-      "asof": "Mon 30 Nov, 6pm close"
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Tue 1 Dec, 8am open"
     },
     {
-      "name": "Nikkei 225",
-      "val": "60,070.75",
-      "chg": "+2.32%",
+      "name": "Kospi",
+      "val": "~5,300",
+      "chg": "+1.5%",
       "dir": "up",
-      "asof": "Mon 30 Nov close"
+      "asof": "Tue 1 Dec, late morning Seoul"
     }
   ],
   "bigpic": [
     {
-      "b": "Tech rally ends Wall Street's rough November",
-      "t": "with the Nasdaq up 1.45% on Monday, though the S&P 500 and Nasdaq still logged their worst November since 2008."
+      "b": "Korea's exports double on AI chip demand",
+      "t": "with November shipments a record $121.6B and chip sales up 264.9%, a sign AI spending is holding up after November's tech sell-off."
     },
     {
-      "b": "Huang faces House investigators over China chips",
-      "t": "today, as Nvidia expands export-control compliance ahead of his public Senate Banking testimony on Thursday."
+      "b": "Nvidia's Huang faces Congress over China chips",
+      "t": "in a closed-door House interview today, before public Senate testimony on Thursday that could shape export rules for Asian buyers."
     },
     {
-      "b": "Oil and bitcoin close out brutal months",
-      "t": "with WTI down about 21%, its steepest drop since March 2020, and bitcoin about 24% lower, its worst since 2022."
+      "b": "Dollar near 20-month high before Fed hike",
+      "t": "as US 10-year yields near 4.97% and markets treat a 9 Dec quarter-point rise as certain, weighing on Asian currencies."
     }
   ],
   "sectors": [
@@ -152,26 +152,52 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Data",
       "lead": true,
       "new": true,
-      "h": "Nasdaq jumps 1.45% as tech rebounds, but November is the worst since 2008",
-      "sum": "The S&P 500 rose 0.65% to 7,344.73 on 30 Nov, the Nasdaq 1.45% to 24,479.21 and the Dow 0.10%, as chip and cybersecurity stocks rallied. Palo Alto Networks gained about 10% and Anthropic climbed back to $100 for the first time since 19 Nov. Even so, the S&P 500 and Nasdaq had their worst November since 2008.",
-      "why": "The rebound steadies sentiment before Friday's jobs report and a 9 Dec Fed meeting where a quarter-point hike is all but fully priced.",
+      "h": "South Korea's exports double to a record $121.6B in November on chips",
+      "sum": "South Korea's exports reached $121.64B in November, roughly double a year earlier, the trade ministry said on 1 Dec. Chip shipments rose 264.9% to $62.98B, over half the total, and sales to China and the US each grew more than 150%. The trade surplus was $48.61B, and exports this year passed $1 trillion on 19 Nov.",
+      "why": "The surge shows AI demand for memory chips is holding up after November's tech sell-off, supporting Asian supply chains.",
       "src": [
         [
-          "Yahoo Finance (Motley Fool)",
-          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
-          "30 Nov"
+          "Korea Herald",
+          "https://www.koreaherald.com/article/10955282",
+          "1 Dec"
         ],
         [
-          "Vista Global",
-          "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
-          "30 Nov"
+          "Korea JoongAng Daily (Yonhap)",
+          "https://www.koreajoongangdaily.com/business/koreas-monthly-exports-hit-1216-billion-in-november-on-record-chip-sales/12999341",
+          "1 Dec"
         ],
         [
-          "Inside AI",
-          "https://insideai.news/news/ai-in-business/bitcoin-falls-2/16297/",
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/market/2026/12/01/kospi-tops-5300-as-chip-exports-hit-record-high",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Asian stocks mixed as Seoul extends its chip rally and US futures edge higher",
+      "sum": "The Kospi rose about 1.5% and Taiwan's Taiex 0.3% on 1 Dec, while the Nikkei slipped 0.2% and the Hang Seng fell 1.1%, Reuters reported. By 11am Singapore time S&P 500 futures were up 0.35% and Nasdaq futures 0.57%, after the Philadelphia chip index jumped 2.7% on Monday.",
+      "why": "Chip stocks are carrying the rebound, but traders remain cautious before Friday's US jobs report and next week's Fed decision.",
+      "src": [
+        [
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+          "1 Dec"
+        ],
+        [
+          "SquawkNews",
+          "https://squawknews.com/news/997847-asian-session-market-picture-s-and-p-500-0-35-nasdaq-100-0-57-usd-jpy-0-08-wti-0-78-18",
+          "1 Dec"
+        ],
+        [
+          "SBS News",
+          "https://news.sbs.co.kr/english/article.do?news_id=N1008871416",
           "1 Dec"
         ]
       ]
@@ -181,10 +207,15 @@
       "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "China's factory PMI edges up to 49.4 in November but stays in contraction",
-      "sum": "China's official manufacturing PMI rose 0.1 point to 49.4 in November, still below the 50 line that separates growth from contraction, the statistics bureau said on 30 Nov. The production sub-index returned to expansion at 50.5 and high-tech manufacturing grew for a 22nd month, while the non-manufacturing index held at 49.7.",
-      "why": "Soft Chinese demand weighs on Asian exporters and commodity prices, even as tech-related output stays firm.",
+      "h": "China's private factory gauge slips to 51.6 as hiring shrinks and prices fall",
+      "sum": "The RatingDog China manufacturing PMI eased to 51.6 in November from 52.0, a three-month low but a 12th month of expansion. New orders grew at the slowest pace since August, staffing fell for the first time since May and output prices dropped the most since July 2025. The official PMI, published on Sunday, was 49.4.",
+      "why": "Falling factory-gate prices show China is still exporting deflation, squeezing margins for regional manufacturers that compete with it.",
       "src": [
+        [
+          "ActionForex",
+          "https://www.actionforex.com/live-comments/662579-china-ratingdog-pmi-manufacturing-falls-to-51-6-as-job-losses-return-and-price-cuts-accelerate/",
+          "1 Dec"
+        ],
         [
           "CGTN",
           "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html",
@@ -193,30 +224,19 @@
       ]
     },
     {
-      "s": "markets",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "India's economy grows 7.9% in July-September, beating forecasts despite a weak monsoon",
-      "sum": "Real GDP rose 7.9% from a year earlier in the quarter, up from 7.8% in April-June and above the 7.7% median of 11 forecasts, official data showed on 30 Nov. Manufacturing grew 9.3% and gross value added 7.8%, while farm output slowed to 2.1% after a deficient monsoon. Investment growth eased to 10.4%.",
-      "why": "Robust growth gives the RBI room to focus on inflation at Friday's decision, though higher input costs could slow the second half.",
-      "src": [
-        [
-          "Business Standard",
-          "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html",
-          "30 Nov"
-        ]
-      ]
-    },
-    {
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
-      "h": "Nvidia tightens export compliance as Huang faces House investigators today",
-      "sum": "Nvidia said on 30 Nov it is expanding its national-security and export-control compliance programmes, a day before reinstated CEO Jensen Huang gives a closed-door interview to the House Foreign Affairs and China committees; the Intelligence Committee pulled out. Lawmakers want to know how top Nvidia chips reached China. Huang testifies publicly to Senate Banking on 3 Dec.",
-      "why": "Tighter rules or chip tracking could hit Nvidia's sales and data-centre buyers across Asia, including in Singapore and Malaysia.",
+      "new": false,
+      "h": "Huang faces House investigators today as the Intelligence panel pulls out",
+      "sum": "Jensen Huang gives a closed-door interview on 1 Dec US time to the leaders of the House Foreign Affairs and China committees, agreed under threat of subpoena. The Intelligence Committee withdrew, which its top Democrat Jim Himes blamed on chairman Rick Crawford. General counsel Tim Teter follows on 2 Dec, and Huang testifies publicly on 3 Dec.",
+      "why": "Lawmakers want to know how top Nvidia chips reached China, and their findings could tighten export rules for Asian buyers.",
       "src": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
+          "30 Nov"
+        ],
         [
           "10bmnews",
           "https://10bmnews.com/nvidias-jensen-huang-to-appear-tuesday-for-closed-door-testimony-with-house-committees/",
@@ -226,88 +246,31 @@
           "Fortune",
           "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/",
           "28 Nov"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/investing/2026/11/30/nvidia-s-jensen-huang-is-about-to-testify-before-congress-here-s-what-investors-need-to-know/",
-          "30 Nov"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Memory chipmakers rebound as SK hynix jumps 11% and Micron, Sandisk rise premarket",
-      "sum": "SK hynix closed 11.4% higher at 1,237,000 won on 30 Nov after doubling its daily buyback order to 700,000 shares, and Samsung Electronics gained 7%. In US premarket trade Micron rose about 4% and Sandisk nearly 7%, Zhitong reported. Micron is still down about 27% for November after Friday's 7.6% bounce.",
-      "why": "Memory demand is a bellwether for AI data-centre spending, so the rebound tests whether November's sell-off has run its course.",
-      "src": [
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/market/2026/11/30/foreign-investors-buy-28-trillion-won-kospi-jumps-6-percent",
-          "30 Nov"
-        ],
-        [
-          "Zhitong via Longbridge",
-          "https://longbridge.com/en/news/307184025",
-          "30 Nov"
-        ],
-        [
-          "FinanceFeeds",
-          "https://financefeeds.com/micron-mu-stock-646-monday-sk-hynix-up-8-8-percent-november-month-end-bull-775-bear-601/",
-          "30 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "White House vows tighter chip curbs if top Nvidia chips reached China",
-      "sum": "NEC director Kevin Hassett told CNN on Sunday that controls must be tightened if advanced chips got into \"bad hands\", without confirming they had, after Bloomberg tied a Blackwell rack to a Shanghai data centre. Trump praised Jensen Huang and said two coming Nvidia chips would make Blackwell obsolete, while Republican Michael McCaul faulted Trump's role in reinstating Huang.",
-      "why": "Huang's Senate testimony on Thursday could shape export rules for Asian buyers, including data centres in Singapore and Malaysia.",
-      "src": [
-        [
-          "Bloomberg via Spokesman-Review",
-          "https://www.spokesman.com/stories/2026/nov/29/us-to-tighten-controls-if-chips-reached-china-hass/",
-          "29 Nov"
-        ],
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/world/2026/11/30/trump-says-nvidia-to-unveil-two-chips-that-will-make",
-          "30 Nov"
-        ],
-        [
-          "ABC News",
-          "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
-          "29 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Deal",
-      "lead": true,
       "new": true,
-      "h": "Challenger opens its books to Dai-ichi Life after a third bid valuing it at A$8.3B",
-      "sum": "Australian retirement-income provider Challenger granted Dai-ichi Life's Australian unit 30 business days of exclusive due diligence on 30 Nov after a non-binding A$12.40-a-share cash proposal valuing it at about A$8.31B. Challenger had rejected A$11.80 in October and A$12.20 on 19 Nov. Dai-ichi already owns about a fifth, and the board has not recommended the offer.",
-      "why": "A deal would give Dai-ichi Life full control of a major Australian retirement business as Japanese insurers push overseas for growth.",
+      "h": "Anthropic delays training of its next AI model to January to bolster security",
+      "sum": "Anthropic CEO Dario Amodei said on 30 Nov the company has delayed pre-training of its next model by at least six weeks, to January, to improve model-weight security and alignment, not because of any incident. His essay also urged federal rules, including outside safety testing and a waiting period before a far stronger model can help build the next.",
+      "why": "A leading lab slowing itself down adds weight to calls in Washington for binding rules on frontier AI development.",
       "src": [
         [
-          "Bushletter (ASX filing)",
-          "https://www.bushletter.com/challenger-opens-books-to-dai-ichi-12-40-offer/",
+          "Gizmodo",
+          "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
+          "30 Nov"
+        ],
+        [
+          "Sulat",
+          "https://news.sulat.com/2026/12/01/amodei-pace-frontier-part-2/",
           "1 Dec"
         ],
         [
-          "Life Insurance International",
-          "https://www.lifeinsuranceinternational.com/news/challenger-revised-takeover-proposal-daiichi-life/",
-          "30 Nov"
-        ],
-        [
-          "BigGo Finance",
-          "https://finance.biggo.com/news/3afb8322-adc7-4d38-9048-7877ed34ae46",
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/anthropic-delays-next-model-pretraining-six-weeks-january-amodei-november-30-2026",
           "30 Nov"
         ]
       ]
@@ -315,46 +278,20 @@
     {
       "s": "banking",
       "tag": "Rates",
-      "lead": false,
+      "lead": true,
       "new": false,
-      "h": "Japan's 10-year yield touches 2.69% as Ueda keeps a December hike in play",
-      "sum": "Japan's 10-year yield rose as much as 5 basis points to 2.69% on 30 Nov before settling near 2.64%, after Governor Kazuo Ueda said the BOJ will keep raising rates to adjust monetary support. Its next meeting is on 17-18 Dec, and markets price odds of about 86% to 87% of a rise to 1.5% from 1.25%.",
-      "why": "Higher Japanese rates could pull capital home and lift a weak yen, shifting flows across Asian bond and currency markets.",
+      "h": "Treasury yields climb toward 4.97% and the dollar holds near a 20-month high",
+      "sum": "The 10-year Treasury yield rose as much as 3 basis points to 4.9655% in Asian trade on 1 Dec, and the dollar index held near Monday's 20-month high of 104.59 after a 2.4% gain in November. A quarter-point Fed hike on 9 Dec is fully priced, and CME FedWatch shows about 8% odds of a half-point move.",
+      "why": "A firmer dollar and higher yields raise funding costs for Asian borrowers and keep pressure on currencies such as the ringgit.",
       "src": [
         [
-          "Japan Unpacked",
-          "https://japanunpacked.substack.com/p/ueda-points-to-december-dai-ichi",
-          "30 Nov"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+          "1 Dec"
         ],
-        [
-          "Trading Economics",
-          "https://tradingeconomics.com/japan/government-bond-yield/news/605280",
-          "30 Nov"
-        ],
-        [
-          "Reuters via The Standard",
-          "https://www.thestandard.com.hk/finance/article/349986/BOJ-chief-signals-strong-chance-of-December-rate-hike",
-          "30 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "A Fed hike is fully priced as the 10-year Treasury yield ends November near 4.92%",
-      "sum": "Markets put odds above 99% on a quarter-point rise to a 4.00% to 4.25% range at the 8-9 Dec meeting, with officials in their pre-meeting blackout. The 10-year Treasury yield ended Monday around 4.92%, broadly unchanged for November, after October core PCE inflation came in at 3.3%.",
-      "why": "Higher policy rates lift funding costs for households and firms and squeeze lenders still holding older low-yield securities.",
-      "src": [
         [
           "Trading Economics",
           "https://tradingeconomics.com/united-states/government-bond-yield/news/605548",
-          "30 Nov"
-        ],
-        [
-          "TradingNEWS",
-          "https://www.tradingnews.com/news/bitcoin-price-forecast-btc-usd-stuck-at-58861-as-5-78b-etf-exodus-blocks-path-to-64500-usd",
           "30 Nov"
         ],
         [
@@ -365,54 +302,86 @@
       ]
     },
     {
-      "s": "fintech",
-      "tag": "Markets",
-      "lead": true,
-      "new": true,
-      "h": "Bitcoin ends its worst month since 2022 as US ETFs bleed a record $5.8B",
-      "sum": "Bitcoin traded near $58,860 on Monday afternoon in New York, down about 2% on the day and roughly 24% below November's $77,425 open, its steepest monthly fall since 2022. US spot bitcoin ETFs had record net outflows of $5.78B from 1 to 27 Nov, $4.83B of it from BlackRock's IBIT. Ether traded near $1,640.",
-      "why": "Record fund outflows show institutional demand fading as rate hikes loom, squeezing exchanges and companies that hold bitcoin.",
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
+      "new": false,
+      "h": "Ueda says his speech was no December signal, cutting BOJ hike odds to about 75%",
+      "sum": "BOJ Governor Kazuo Ueda told reporters late on 30 Nov that his Nagoya speech was not meant to signal a December rate rise, after the 10-year JGB yield touched 2.69% and settled near 2.64%. Swap-implied odds of a hike to 1.5% on 18 Dec fell to about 75% from 86%. The yen traded near 159.6 per dollar on Tuesday.",
+      "why": "A later hike would keep the yen near levels that have drawn intervention before, unsettling Asian currency and bond markets.",
       "src": [
         [
-          "TradingNEWS",
-          "https://www.tradingnews.com/news/bitcoin-price-forecast-btc-usd-stuck-at-58861-as-5-78b-etf-exodus-blocks-path-to-64500-usd",
+          "Fixed Income News Australia",
+          "https://www.fixedincomenews.com.au/jgb-yields-rise-as-ueda-keeps-december-hike-in-play-then-clarifies/",
+          "1 Dec"
+        ],
+        [
+          "Trading Economics",
+          "https://tradingeconomics.com/japan/government-bond-yield/news/605280",
           "30 Nov"
         ],
         [
-          "Eurasia Business News",
-          "https://eurasiabusinessnews.com/2026/11/30/crypto-market-today-november-30-2026-bitcoin-ends-its-worst-month-since-2022-below-60000/",
-          "30 Nov"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "US shuts $5.9B United Fidelity Bank in its biggest bank failure since 2024",
+      "sum": "The OCC closed United Fidelity Bank of Evansville, Indiana, on 27 Nov as unsafe or unsound and named the FDIC receiver. First Citizens is taking substantially all its deposits and assets, and its 22 branches in four states and the US Virgin Islands reopen under its name. The FDIC put the cost to its insurance fund at $1.83B.",
+      "why": "The failure, with about $5.9B in assets, renews scrutiny of regional lenders as the Fed prepares to raise rates again.",
+      "src": [
+        [
+          "PYMNTS",
+          "https://pymnts.com/legal/bank-regulation/2026/first-citizens-acquires-collapsed-lender-united-fidelity-bank",
+          "29 Nov"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/11/30/crypto-market-today-nov-30-crypto-sell-off-deepens-as-bitcoin-heads-for-its-worst-month-since-2022-is-more-pain-ahead-for-crypto-investors/",
-          "30 Nov"
+          "Men's Journal",
+          "https://mensjournal.com/news/5-9-billion-us-bank-abruptly-shut-down-in-biggest-failure-since-2024",
+          "28 Nov"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "WLFI sinks to a record low near $0.013 as World Liberty's USD1 stablecoin regains its peg",
-      "sum": "World Liberty's WLFI token hit an all-time low of $0.0129 on Binance late Sunday US time and traded near $0.014 early Monday, about 96% below its September 2025 peak. The USD1 stablecoin, which briefly fell to $0.94 on Saturday, was back near $0.9995. Justin Sun, who is suing World Liberty, called for both to be delisted.",
-      "why": "The scare shows how fast a stablecoin tied to a troubled issuer can wobble, sharpening regulators' focus on reserves.",
+      "tag": "Markets",
+      "lead": true,
+      "new": true,
+      "h": "Strategy buys 1,195 more bitcoin as the coin steadies near $59,300",
+      "sum": "Strategy bought 1,195 bitcoin for about $71.5M at an average $59,842 between 23 and 29 Nov, lifting its holdings to 852,500 coins acquired for about $64.3B, or $75,424 each, a paper loss of roughly $13.5B. It also spent $227.1M buying back STRC preferred shares. Bitcoin was little changed near $59,300 in Asian trade on 1 Dec.",
+      "why": "The largest corporate holder is still buying, but deep paper losses limit how far bitcoin treasury firms can support prices.",
       "src": [
         [
-          "Unchained",
-          "https://unchainedcrypto.com/world-libertys-wlfi-sets-a-fresh-all-time-low-near-0-013-as-usd1-recovers-from-its-depeg/",
+          "The Block",
+          "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
           "30 Nov"
         ],
         [
-          "KuCoin daily report",
-          "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-30-2026",
-          "30 Nov"
-        ],
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "Moscow and SPB exchanges launch Russia's first regulated crypto trading",
+      "sum": "Moscow Exchange and SPB Exchange began trading bitcoin, ether and tether on 1 Dec, starting with pilot deals. Non-qualified investors can buy up to 300,000 roubles a year through one broker after passing a test, and coins stay in a depository account rather than personal wallets. Brokers including T-Investments and BCS are not yet offering access.",
+      "why": "Exchange-based access could draw Russian savers into crypto under state oversight, though crypto payments inside Russia remain banned.",
+      "src": [
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-          "29 Nov"
+          "Blockhead",
+          "https://blockhead.co/2026/12/01/russian-exchanges-open-crypto-trading-but-big-brokers-arent-ready",
+          "1 Dec"
         ]
       ]
     },
@@ -436,11 +405,16 @@
       "s": "biotech",
       "tag": "Data",
       "lead": true,
-      "new": true,
-      "h": "Summit's lung cancer drug beats Keytruda in a global trial, and its shares nearly double",
-      "sum": "In HARMONi-3's 603-patient squamous cohort, ivonescimab plus chemotherapy cut the risk of progression or death by 30% versus Merck's Keytruda plus chemo, extending median progression-free survival by about four months. Survival showed only an early favourable trend, and serious drug-related side effects hit 30.6% versus 23.1%. Summit shares rose 92% on 30 Nov.",
-      "why": "A head-to-head win over Merck's blockbuster could reshape first-line lung cancer care, though US approval likely depends on survival data.",
+      "new": false,
+      "h": "Akeso jumps 30% in Hong Kong after its lung cancer drug beats Keytruda",
+      "sum": "Akeso, which licensed ivonescimab to Summit Therapeutics, rose about 30% to HK$77.55 on 1 Dec after touching HK$97.57, its highest since 14 Oct, a day after Summit shares nearly doubled. In HARMONi-3's 603-patient squamous cohort, the drug plus chemotherapy cut the risk of progression or death by 30% versus Keytruda plus chemo; survival showed only an early favourable trend.",
+      "why": "A head-to-head win over Merck's blockbuster boosts Chinese drug developers, though US approval likely hinges on survival data.",
       "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/akeso-shares-surge-to-nearly-7week-high-after-positive-lung-cancer-trial-data-5057292",
+          "1 Dec"
+        ],
         [
           "Investing.com",
           "https://www.investing.com/news/stock-market-news/summit-shares-soar-over-70-after-lung-cancer-drug-beats-keytruda-in-global-trial-5056344",
@@ -450,10 +424,21 @@
           "Motley Fool",
           "https://www.fool.com/investing/2026/11/30/summit-stock-soars-87-after-head-to-head-win-over-keytruda/",
           "30 Nov"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Novartis slips as Rhapsido wins one of two skin-disease trials and misses the other",
+      "sum": "Remibrutinib, sold as Rhapsido, met its main goal in the RECHARGE-2 trial in moderate to severe hidradenitis suppurativa but missed it in RECHARGE-1, Novartis said on 30 Nov, though pooled data showed a significant benefit at both doses. Novartis plans to discuss the results with regulators. Its US-listed shares were down 3.25% at $149.07 by mid-morning in New York.",
+      "why": "Split results cloud a new use Jefferies valued at about $600M in risk-adjusted peak sales for a drug Novartis counts on for growth.",
+      "src": [
         [
-          "Yahoo Finance (market wrap)",
-          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-30-215805349.html",
+          "The FINANCIAL",
+          "https://finchannel.com/novartis-falls-as-rhapsidos-split-trial-results-complicate-growth-plans/143430/american-business-trends/2026/11/",
           "30 Nov"
         ]
       ]
@@ -485,54 +470,28 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Medicare sets 2028 prices for 13 more drugs, cutting Lilly's Trulicity by 84%",
-      "sum": "CMS said on 23 Nov that negotiated prices for 13 drugs, including four Part B medicines for the first time, take effect in 2028. Cuts range from 34% for Entyvio to 84% for Trulicity, with Tradjenta down 83% and Cosentyx 67%. CMS estimates net spending would have been $9.2B, or 45%, lower using 2025 data.",
-      "why": "Bringing Part B drugs into negotiation widens the hit to pharma revenue, and AbbVie's Botox was left out only under a court order.",
-      "src": [
-        [
-          "Becker's Hospital Review",
-          "https://www.beckershospitalreview.com/pharmacy/cms-cuts-medicare-prices-on-13-costly-drugs-8-things-to-know/",
-          "23 Nov"
-        ],
-        [
-          "Medical Daily",
-          "https://www.medicaldaily.com/medicare-2028-negotiated-drug-prices-trulicity-botox-481653",
-          "24 Nov"
-        ],
-        [
-          "FingerLakes1",
-          "https://www.fingerlakes1.com/2026/11/24/medicare-sets-2028-negotiated-prices-for-13-drugs/",
-          "24 Nov"
-        ]
-      ]
-    },
-    {
       "s": "energy",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Oil logs its biggest monthly drop since 2020 as Brent rolls to a $90 front month",
-      "sum": "Expiring January Brent settled up 22 cents at $95.66 a barrel on 30 Nov, while February, the benchmark from Tuesday, ended at $90.44. WTI fell 68 cents to $82.40. WTI lost about 21% in November and January Brent 18.7%, the steepest monthly falls since March 2020, as Gulf crude exports recovered to about 15M barrels a day.",
-      "why": "Recovering Gulf flows and forecasts of a 2027 surplus are outweighing attacks on tankers and Saudi energy sites.",
+      "new": true,
+      "h": "Oil edges up toward $91 after a Houthi drone strike on a Saudi gas plant",
+      "sum": "Brent rose about 0.3% to near $90.70 a barrel in early Asian trade on 1 Dec and was at $91.23 by 11am Singapore time, with WTI at $83.04. The Saudi-led coalition said a Houthi drone attack on a civilian gas plant in Khamis Mushait on 30 Nov caused a limited fire with no casualties and did not affect operations.",
+      "why": "Repeated strikes on Saudi energy sites keep a risk premium in prices even as recovering Gulf exports point to a 2027 surplus.",
       "src": [
         [
-          "The Circuitry (CNBC data)",
-          "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z",
-          "30 Nov"
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886",
+          "1 Dec"
         ],
         [
-          "The Library (market report)",
-          "https://thelibraryestate.com/futures-options-market-report-oil-settles-mixed-as-january-brent-expires-closing-a-steep-november-loss-nov-30-2026/",
-          "30 Nov"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+          "1 Dec"
         ],
         [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html",
-          "30 Nov"
+          "SquawkNews",
+          "https://squawknews.com/news/997847-asian-session-market-picture-s-and-p-500-0-35-nasdaq-100-0-57-usd-jpy-0-08-wti-0-78-18",
+          "1 Dec"
         ]
       ]
     },
@@ -540,7 +499,7 @@
       "s": "energy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "OPEC+ ends its meeting without 2027 quotas, pushing the decision to June",
       "sum": "OPEC+ ministers failed on 29 Nov to agree 2027 production baselines after Iraq challenged a capacity assessment, deferring the call to a 6 June meeting or earlier. They endorsed maximum sustainable capacity as the reference for baselines, with assessments due by end-March. Rystad's Jorge Leon said rolling over current quotas looked like the easiest option.",
       "why": "Without new quotas the group offers no supply response to the surplus that forecasters expect to build next year.",
@@ -590,11 +549,37 @@
     },
     {
       "s": "autos",
-      "tag": "M&A watch",
+      "tag": "Data",
       "lead": true,
+      "new": true,
+      "h": "Xpeng tops 60,000 deliveries for the first time as Li Auto has its best month since 2024",
+      "sum": "Xpeng delivered 60,041 vehicles in November, up 63.5% on the year and a record for a second month, helped by its new Mona L05. Li Auto delivered 45,250, up 36.4% and its most since December 2024, as its i6 SUV topped 20,000 in its first full month. Xpeng needs about 59,000 to 64,000 in December to hit its quarterly target.",
+      "why": "Fresh models are reviving growth at China's EV start-ups heading into a year-end sales push.",
+      "src": [
+        [
+          "CnEVPost (Xpeng)",
+          "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026/",
+          "1 Dec"
+        ],
+        [
+          "CnEVPost (Li Auto)",
+          "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026/",
+          "1 Dec"
+        ],
+        [
+          "Li Auto release via StockTitan",
+          "https://www.stocktitan.net/news/LI/li-auto-inc-november-2026-delivery-ocnvnmv6exh0.html",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "M&A watch",
+      "lead": false,
       "new": false,
       "h": "Tesla and SpaceX haggle over a merger ratio as Tesla holders seek a 20%-plus premium",
-      "sum": "No terms are set, but the share-exchange ratio is the main sticking point, with Tesla investors reportedly seeking a premium of 20% or more, 24/7 Wall St. said, citing reports. Evercore advises Tesla's committee, while Morgan Stanley and Goldman Sachs work with SpaceX. Tesla's 3 Dec annual meeting has no merger vote; its shares closed Friday at $400.",
+      "sum": "No terms are set, but the share-exchange ratio is the main sticking point, with Tesla investors reportedly seeking a premium of 20% or more, 24/7 Wall St. said, citing reports. Evercore advises Tesla's committee, while Morgan Stanley and Goldman Sachs work with SpaceX. Tesla's 3 Dec annual meeting will vote only on directors, executive pay and the auditor.",
       "why": "Musk has said a Tesla shareholder vote may or may not succeed, so the premium could decide whether a record deal happens.",
       "src": [
         [
@@ -603,9 +588,9 @@
           "30 Nov"
         ],
         [
-          "24/7 Wall St. (shareholder vote)",
-          "https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/",
-          "30 Nov"
+          "Wisevoter (meeting agenda)",
+          "https://wisevoter.com/world/us/2026/12/01/tesla-shareholder-vote-possible-spacex-merger",
+          "1 Dec"
         ],
         [
           "Gulf News (WSJ report)",
@@ -619,7 +604,7 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "EU hybrid import caps take effect today, limiting China to 191,780 cars until June",
+      "h": "EU hybrid import caps are now in force, limiting China to 191,780 cars until June",
       "sum": "Under a provisional safeguard adopted on 23 Nov, the EU will admit only set volumes of new hybrid cars by origin from 1 Dec to 18 Jun: 191,780 from China, 170,889 from Japan and 126,320 from Turkey. Cars above a quota will be refused entry rather than taxed, and battery-electric models are not covered.",
       "why": "The caps curb the hybrids Chinese brands have leaned on in Europe since EU duties on their EVs, and squeeze Japanese exporters too.",
       "src": [
@@ -631,35 +616,19 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "BYD could seal its first European plant deal in January, eyeing 140,000 cars a year",
-      "sum": "BYD's purchase of Ineos's Hambach plant in eastern France could be agreed as early as January, Reuters reported on 30 Nov, citing sources. BYD wants output there by end-2027, and three shifts could lift capacity to about 140,000 vehicles a year from 100,000. Paris has pressed for the roughly 900 jobs to be kept.",
-      "why": "A French factory would put BYD inside the EU ahead of planned local-content rules, raising pressure on Stellantis and Volkswagen.",
-      "src": [
-        [
-          "Reuters via RTÉ",
-          "https://www.rte.ie/news/business/2026/1130/1601094-how-chinas-byd-laid-base-for-first-european-car-plant/",
-          "30 Nov"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/chinas-byd-in-talks-to-buy-french-car-factory-from-ineos-automotive-5048383",
-          "24 Nov"
-        ]
-      ]
-    },
-    {
       "s": "retail",
       "tag": "Data",
       "lead": true,
       "new": false,
-      "h": "Cyber Monday spending runs 8.7% ahead as Adobe lifts its forecast to as much as $15.6B",
-      "sum": "US shoppers spent $8.7B online by 5pm New York time on Cyber Monday, up 8.7% from a year earlier, and Adobe raised its full-day forecast to as much as $15.6B from $15.1B. Salesforce counted $18.7B of global online sales by 5pm, up 7.4%. Black Friday set a record $13.1B in US online spending.",
+      "h": "Adobe lifts its Cyber Monday forecast to as much as $15.7B, a 7% to 10% gain",
+      "sum": "Adobe raised its estimate for US online spending on Cyber Monday to $15.2B to $15.7B from $15.1B, implying growth of about 7% to 10%, with video games, electronics and toys among the strongest categories. Shoppers had spent $8.7B by 5pm New York time, and Black Friday set a record $13.1B in US online sales. Final figures are due later.",
       "why": "Firm online spending eases worries about US consumers, though the NRF expected fewer holiday-weekend shoppers than last year.",
       "src": [
+        [
+          "Shattered (Adobe data)",
+          "https://shattered.io/adobe-cyber-monday-forecast-15-7-billion-gta-vi-iphone-duo-dec-1",
+          "1 Dec"
+        ],
         [
           "Zhitong via Longbridge (Adobe data)",
           "https://longbridge.com/en/news/307266340",
@@ -669,11 +638,22 @@
           "India Weekly (Adobe data)",
           "https://www.indiaweekly.biz/cyber-monday-2026-us-online-sales-record-adobe/",
           "30 Nov"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Restructuring",
+      "lead": false,
+      "new": true,
+      "h": "Collapsed Australian retailer David Jones to cut about 1,500 jobs as 19 stores close",
+      "sum": "David Jones, which entered administration last month, will shed about 1,500 jobs, roughly a quarter of its staff, as it shuts 19 stores this month, Reuters reported on 1 Dec. It owes creditors at least A$459M. Canberra offered affected staff temporary roles at Services Australia, and indicative bids for the business are due on Monday.",
+      "why": "The fall of a 188-year-old chain shows the strain on department stores as Australian unemployment sits at a five-year high.",
+      "src": [
         [
-          "NRF",
-          "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend",
-          "19 Nov"
+          "Reuters via Investing.com",
+          "https://investing.com/news/stock-market-news/australia-flags-government-job-openings-to-staff-facing-layoffs-from-retailer-david-jones-5057239",
+          "1 Dec"
         ]
       ]
     },
@@ -707,7 +687,7 @@
       "s": "media",
       "tag": "Jobs",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Netflix hires former Warner Bros. film chiefs to run a new five-film-a-year label",
       "sum": "Netflix hired Pam Abdy and Michael De Luca, Warner Bros.' film chiefs for four years, to lead a new label making five films a year of every size and budget, the LA Times reported on 30 Nov, citing a staff memo. They start on 7 Dec, having left Warner Bros. in October before Paramount Skydance bought it.",
       "why": "Netflix is adding proven hitmakers to its film slate as the Warner-Paramount combination reshapes Hollywood's studio ranks.",
@@ -760,15 +740,15 @@
       "s": "aero",
       "tag": "Deal",
       "lead": true,
-      "new": false,
-      "h": "Boeing lands 60 jet commitments and a $2.8B Air Force tanker contract in a day",
-      "sum": "Xiamen Airlines agreed to buy 50 737-8s worth about $7.4B at list prices, pending Chinese approvals, and Malaysia Aviation Group ordered 10 787-10s with options for six more, for delivery from 2032. The US Air Force added $2.82B to the KC-46A contract for 15 Lot 13 tankers, about 14% more than the previous lot.",
-      "why": "Orders from China and Southeast Asia support Boeing's recovery, though its shares remain down about 25% this year.",
+      "new": true,
+      "h": "Pentagon awards Amentum up to $5.2B for ICBM work and Sikorsky $1.8B for helicopters",
+      "sum": "The Defense Department on 30 Nov gave Amentum a task order worth up to $5.24B for systems engineering and integration on intercontinental ballistic missile development and sustainment, running to June 2035. Sikorsky won a $1.8B fixed-price deal, without competition, for 25 MH-60R helicopters for the Coast Guard, and the Navy set a $4B ceiling for shipyard construction work.",
+      "why": "Big sustainment and helicopter awards keep US defence backlogs growing as Congress faces an 11 Dec funding deadline.",
       "src": [
         [
-          "24/7 Wall St. via Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/boeing-just-picked-60-jets-154858169.html",
-          "25 Nov"
+          "US Defense Dept. contracts via Forth",
+          "https://www.forth.news/lists/dod/ChZuBoj8rNKK9W2Xgyfdq",
+          "30 Nov"
         ]
       ]
     },
@@ -776,7 +756,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Boeing set to win most of a 20-jet Qantas long-haul order, Bloomberg reports",
       "sum": "Qantas is poised to order 20 long-range aircraft, mostly Boeing 787 Dreamliners with some Airbus A350s, Bloomberg reported on 27 Nov, citing people familiar with the matter. Qantas said talks continue and no decision has been made. It has brought forward its A380 retirement to 2028, and the first of 12 A350-1000ULRs is due in April 2027.",
       "why": "Winning the bulk of the order would extend Boeing's run of widebody sales as Qantas renews its long-haul fleet.",
@@ -792,7 +772,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Airbus agrees to sell its US satellite factory to Cerberus",
       "sum": "Airbus will sell its US space business, a small-satellite plant near Kennedy Space Center in Florida, to Cerberus Capital Management for an undisclosed sum, with closing expected by the end of 2026. The site, once part of the OneWeb satellite venture, has built more than 650 satellites. Cerberus plans to build it into an independent US-owned satellite maker.",
       "why": "Cerberus is betting on US national-security demand for satellites, while Airbus builds a European space venture with Leonardo and Thales.",
@@ -827,9 +807,25 @@
     },
     {
       "s": "property",
-      "tag": "Deal",
+      "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "Hong Kong resale home prices fall for a seventh week to a 28-week low",
+      "sum": "Centaline's CCL index of second-hand home prices fell to 157.32 in the week to 22 Nov, its seventh straight weekly drop and a cumulative 2.41% decline, the longest losing run since late 2023. Centaline expects a further 1.47% fall by year-end, though official data still show prices up 6.5% in the first ten months of 2026.",
+      "why": "Higher borrowing costs are stalling a recovery that had lifted Hong Kong developers and banks' mortgage books this year.",
+      "src": [
+        [
+          "Mingtiandi",
+          "https://www.mingtiandi.com/real-estate/research-policy/hong-kong-second-hand-home-prices-drop-to-7-month-low/",
+          "30 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Deal",
+      "lead": false,
+      "new": false,
       "h": "Axia agrees to take Canada's Plaza Retail REIT private in a C$1.3B deal",
       "sum": "An Axia Real Assets affiliate will pay C$5.42 a unit in cash for Plaza Retail REIT, which owns shopping properties in Ontario, Quebec and Atlantic Canada, the companies said on 30 Nov. That is 2.1% above Friday's close and 16.1% above the price before Axia's first approach in July. Holders of about 35% of units back the deal.",
       "why": "Private buyers are still paying premiums for retail property even as higher interest rates weigh on listed REIT valuations.",
@@ -842,34 +838,39 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Restructuring",
-      "lead": false,
+      "s": "sgmy",
+      "tag": "Data",
+      "lead": true,
       "new": true,
-      "h": "Chiron plans a $1.2B sale of its outpatient medical unit and buys senior housing",
-      "sum": "Maryland-based REIT Chiron signed a non-binding letter of intent on 30 Nov to move much of its outpatient medical business into a new private company at an asset value of about $1.2B, expecting more than $1B in cash and a 20% stake. It also agreed to buy three Nashville-area senior housing communities with 561 homes for $365M.",
-      "why": "The moves shift Chiron's capital from outpatient medical offices toward private-pay senior housing.",
+      "h": "Malaysia's factory PMI slips to 50.0 as confidence hits a 15-month low",
+      "sum": "S&P Global's Malaysia manufacturing PMI fell to 50.0 in November from 51.0, signalling flat conditions, as output and new orders edged lower and new export orders fell for the first time in three months. Business confidence dropped to a 15-month low on Middle East instability, though hiring rose for a fourth straight month.",
+      "why": "Stalling factory momentum adds to risks for Malaysia's export-led growth as proposed US tariffs of 18% loom.",
       "src": [
         [
-          "WRE News",
-          "https://wrenews.com/chiron-medical-property-sale-nashville-senior-housing-acquisition/",
-          "30 Nov"
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2026/12/01/malaysias-manufacturing-pmi-slips-to-500-in-november",
+          "1 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
-      "tag": "Policy",
-      "lead": true,
+      "tag": "Markets",
+      "lead": false,
       "new": true,
-      "h": "Anwar says Malaysia's power supply is secure for two years despite data-centre demand",
-      "sum": "Prime Minister Anwar Ibrahim said on 30 Nov, after chairing an Energy Council meeting, that electricity supply poses no problem for the next two years even as data centres sharply raise power and water demand. He pointed to an initial deal to import Vietnamese power by undersea cable to Johor and Singapore. RON95 petrol stays at RM1.99 a litre.",
-      "why": "Reliable power is central to Johor's data-centre boom, which competes with Singapore for AI investment.",
+      "h": "KLCI slips below 1,600 on profit-taking as the ringgit opens flat at 4.1230",
+      "sum": "The FBM KLCI opened higher on 1 Dec but was down 11.56 points at 1,597.84 by 9.22am as banks including CIMB, Maybank and Public Bank fell, while Tenaga gained. The ringgit opened virtually unchanged at 4.1230 to the US dollar. Rakuten Trade expects the index to hold between 1,600 and 1,615.",
+      "why": "Bursa is lagging the chip-led gains in Seoul and Taipei as investors wait for next week's Fed decision.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/11/30/anwar-assures-malaysia-has-sufficient-energy-supply-for-next-two-years-despite-data-centre-demand/245419",
-          "30 Nov"
+          "Malay Mail (Bursa)",
+          "https://www.malaymail.com/news/money/2026/12/01/profit-takers-spoil-bursas-early-gains-despite-wall-street-comeback/245461",
+          "1 Dec"
+        ],
+        [
+          "Malay Mail (ringgit)",
+          "https://www.malaymail.com/news/money/2026/12/01/ringgit-starts-december-in-wait-and-see-mode-as-the-fed-looms/245436",
+          "1 Dec"
         ]
       ]
     },
@@ -877,7 +878,7 @@
       "s": "sgmy",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "AEM shares sink 10.8% after Cohu sues over chip-testing trade secrets",
       "sum": "Singapore's AEM Holdings closed 10.8% lower at S$5.43 on 30 Nov after disclosing that rival Cohu and its Delta Design unit sued it, three subsidiaries and CEO Samer Kabbani, alleging misuse of thermal-control trade secrets. AEM called the claims without merit and kept its FY2026 guidance. The shares are about 51% below October's high.",
       "why": "The suit adds legal risk for one of Singapore's main chip-test equipment makers, which faced an earlier patent suit from Advantest.",
@@ -890,22 +891,6 @@
         [
           "Business Times via Longbridge",
           "https://longbridge.com/en/news/307201759",
-          "30 Nov"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Milestone",
-      "lead": false,
-      "new": true,
-      "h": "Bursa Malaysia's 2026 IPOs reach about RM44B in value, beating its target",
-      "sum": "New listings on Bursa Malaysia this year have a combined market value of about RM44B, above the exchange's RM34B target, from 60 IPOs so far, matching all of 2025, CEO Fad'l Mohamed said on 30 Nov at the launch of its NEXT30 strategy. He wants bigger listings and more foreign investors, with a 2027 goal due in January.",
-      "why": "Shifting focus from the number of IPOs to their size aims to draw the larger, more liquid listings foreign funds look for.",
-      "src": [
-        [
-          "Bernama via Malay Mail",
-          "https://www.malaymail.com/news/money/2026/11/30/bursa-malaysia-beats-2026-ipo-market-cap-target-by-rm10b-eyes-bigger-listings/245386",
           "30 Nov"
         ]
       ]
@@ -942,8 +927,8 @@
       "dow": "Tue",
       "day": "1",
       "mon": "Dec",
-      "ev": "US ISM manufacturing",
-      "note": "Consensus 55.0 after 55.5; JOLTS too; Marvell reports after the close",
+      "ev": "US ISM manufacturing and JOLTS",
+      "note": "10am ET; Marvell reports after the close, with EPS seen at $1.10",
       "key": false
     },
     {
@@ -959,23 +944,15 @@
       "day": "1",
       "mon": "Dec",
       "ev": "Jensen Huang's closed-door House interview",
-      "note": "Foreign Affairs and China committees; general counsel Tim Teter follows on 2 Dec",
+      "note": "Foreign Affairs and China committee leaders; Intelligence panel withdrew; Tim Teter on 2 Dec",
       "key": false
     },
     {
       "dow": "Tue",
       "day": "1",
       "mon": "Dec",
-      "ev": "EU hybrid import quotas take effect",
-      "note": "China-built hybrids capped at 191,780 cars to 18 Jun",
-      "key": false
-    },
-    {
-      "dow": "Tue",
-      "day": "1",
-      "mon": "Dec",
-      "ev": "ASEAN Trade in Goods Agreement takes effect",
-      "note": "DEFA digital economy pact follows after 180 days",
+      "ev": "AWS re:Invent CEO keynote",
+      "note": "Matt Garman in Las Vegas, 8:30am PT; Sam Altman listed as a guest",
       "key": false
     },
     {
@@ -1007,7 +984,7 @@
       "day": "3",
       "mon": "Dec",
       "ev": "Tesla annual meeting",
-      "note": "4pm ET at Gigafactory Texas; no SpaceX merger vote on the agenda",
+      "note": "Gigafactory Texas; votes on directors, pay and auditor, with no SpaceX merger vote",
       "key": false
     },
     {
