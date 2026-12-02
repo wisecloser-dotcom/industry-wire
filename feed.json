@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-02T10:57:17Z"
+    "updated": "2026-12-02T16:30:16Z"
   },
   "tape": [
     {
@@ -218,8 +218,25 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Google to invest $17 billion in new data center campus in Georgia",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/google-invest-17-billion-in-new-data-center-campus-in-georgia-6599841",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": true,
       "h": "Lawmakers accuse Nvidia's Huang of willful blindness after a 12-hour China grilling",
       "sum": "In nearly 12 hours of closed-door questioning on 1 Dec, House members pressed Jensen Huang on AI chip smuggling to China and his ties to Alice Huang, a suspected Chinese spy. He denied sharing sensitive information but said she once had unmonitored access to his phone and computer. He faces a public Senate Banking hearing on 3 Dec.",
@@ -480,8 +497,25 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Brent Tops $96 as Iran Reports Two More Tanker Mine Strikes",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "OilPrice",
+          "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Brent tops $96 as Iran says another tanker caught fire after hitting a Hormuz mine",
       "sum": "Brent rose about 1.5% to $96.22 a barrel by early evening in Singapore on 2 Dec, while US crude traded near $87.50. Iran's navy said a tanker caught fire after striking a mine in the eastern Strait of Hormuz, a day after the Revolutionary Guards said five tankers hit mines. The claims have not been independently verified.",
