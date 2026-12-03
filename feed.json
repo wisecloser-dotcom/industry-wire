@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-03T10:57:33Z"
+    "updated": "2026-12-03T18:28:31Z"
   },
   "tape": [
     {
@@ -348,6 +348,23 @@
       "s": "fintech",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+          "3 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "h": "Bitcoin sinks about 12% to a two-year low as quantum-security warnings spook traders",
       "sum": "Bitcoin fell to about $53,800 on 3 Dec, down 11.9% in 24 hours, after briefly dropping below $53,000, its lowest in two years, as encryption warnings rattled crypto markets. More than $1.7B of leveraged bets, mostly bullish, were liquidated in a day. US spot bitcoin ETFs had taken in $190M on 2 Dec, ending a 10-day outflow streak.",
