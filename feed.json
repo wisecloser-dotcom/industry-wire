@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-03T23:54:19Z"
+    "label": "Midday edition",
+    "updated": "2026-12-04T04:49:44Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$92.94/bbl",
-      "chg": "−2.51%",
-      "dir": "down",
-      "asof": "Thu 3 Dec settle"
+      "val": "$93.13/bbl",
+      "chg": "+0.20%",
+      "dir": "up",
+      "asof": "Fri 4 Dec, Asia morning"
     },
     {
       "name": "Bitcoin",
-      "val": "~$52,000",
-      "chg": "−12.0%",
+      "val": "~$52,360",
+      "chg": "−2.5%",
       "dir": "down",
-      "asof": "Thu 3 Dec, US close (24h)"
+      "asof": "Fri 4 Dec, Asia morning (24h)"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1670",
-      "chg": "+0.16%",
-      "dir": "up",
-      "asof": "Thu 3 Dec, 6pm close"
+      "val": "4.1665",
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Fri 4 Dec, 8am open"
     },
     {
-      "name": "Nvidia",
-      "val": "$150.57",
-      "chg": "−0.76%",
-      "dir": "down",
-      "asof": "Thu 3 Dec close"
+      "name": "Kospi",
+      "val": "5,656.00",
+      "chg": "+2.50%",
+      "dir": "up",
+      "asof": "Fri 4 Dec, 9:46am KST"
     }
   ],
   "bigpic": [
     {
-      "b": "Bitcoin has its worst day since FTX",
-      "t": "as quantum-encryption warnings sent money into gold and cybersecurity stocks, with Palo Alto, CrowdStrike and Zscaler each up more than 13%."
+      "b": "India's central bank hikes by half a point",
+      "t": "lifting its repo rate to 6% after inflation broke above its 6% ceiling, while raising its growth forecast to 7.5%."
     },
     {
-      "b": "Huang concedes Nvidia chips reached China",
-      "t": "telling senators smuggling occurred, as the Senate Banking Committee moved to subpoena Nvidia's board and Commerce Secretary Howard Lutnick."
+      "b": "Memory chips and Chinese AI lift Asia",
+      "t": "as SK hynix regained a 1,000 trillion won value and MiniMax jumped after launching a model built to run on Huawei chips."
     },
     {
-      "b": "Hot US data firms Fed hike bets",
-      "t": "after jobless claims hit their lowest since 1969 and services activity jumped, with November payrolls due at 9:30pm Singapore time tonight."
+      "b": "US payrolls tonight set up the Fed",
+      "t": "with about 90,000 jobs expected at 9:30pm Singapore time and markets treating a quarter-point hike on 9 Dec as near certain."
     }
   ],
   "sectors": [
@@ -155,6 +155,32 @@
       "tag": "Markets",
       "lead": true,
       "new": true,
+      "h": "Asian shares head for a big weekly gain as memory chip stocks lift the Kospi",
+      "sum": "MSCI's Asia-Pacific index outside Japan rose 1.1% to a three-week high on 4 Dec, on course for a 5.7% weekly gain. The Kospi topped 5,600 for the first time since 4 Nov as SK hynix jumped about 6%, after Goldman Sachs upgraded Micron on tight DRAM supply. Hong Kong's Hang Seng slipped 0.6% by midday.",
+      "why": "Tight memory chip supply from AI servers keeps lifting chipmakers' earnings outlooks and pulling foreign money into Korean stocks.",
+      "src": [
+        [
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "4 Dec"
+        ],
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/market/2026/12/04/kospi-extends-gains-on-foreign-buying-as-sk-hynix-regains",
+          "4 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/finance/article/350447/Hong-Kong-stocks-retreated-slightly-by-midday",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
       "h": "Wall Street ends mixed as cybersecurity stocks soar and crypto shares sink",
       "sum": "The S&P 500 edged up 0.06% to 7,405.98 on 3 Dec and the Nasdaq rose 0.34%, while the Dow slipped 0.2%. Cybersecurity names jumped on encryption warnings, with Palo Alto up about 14%, and AMD gained about 6%. Nvidia fell 0.8% as Huang testified, and the 10-year Treasury yield stayed above 5%.",
       "why": "With yields above 5% and a Fed hike expected next week, investors are rotating sharply between sectors rather than buying broadly.",
@@ -175,19 +201,19 @@
       "s": "markets",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US November payrolls land tonight, the last big data point before next week's Fed decision",
-      "sum": "The November jobs report is due at 8:30am ET on 4 Dec, 9:30pm in Singapore. Forecasts range from 80,000 to 90,000 new jobs after 165,000 in October, with unemployment seen steady at 4.1%. Prediction markets put the odds of a quarter-point Fed hike on 9 Dec at about 94%.",
+      "sum": "The November jobs report is due at 8:30am ET on 4 Dec, 9:30pm in Singapore. A Reuters poll median sees 90,000 new jobs after 165,000 in October, with unemployment steady at 4.1%. Futures show a quarter-point Fed hike on 9 Dec as all but certain, with about a 10% chance of a half-point move.",
       "why": "A strong number could lock in a hike and lift yields, raising funding costs for banks, property and growth companies.",
       "src": [
         [
-          "Unusual Whales",
-          "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
-          "3 Dec"
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "4 Dec"
         ],
         [
-          "Startup Fortune",
-          "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/",
+          "Unusual Whales",
+          "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
           "3 Dec"
         ]
       ]
@@ -196,9 +222,9 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Huang concedes Nvidia chips were smuggled into China; senators move to subpoena its board",
-      "sum": "Testifying to the Senate Banking Committee on 3 Dec, Jensen Huang said computers containing Nvidia chips were being smuggled into China, and that Singapore-based Megaspeed had been on a no-sell list since June 2025. Senators moved to subpoena Nvidia's directors, and Commerce Secretary Howard Lutnick if he skips a 17 Dec hearing. Nvidia closed 0.8% lower.",
+      "sum": "Testifying to the Senate Banking Committee on 3 Dec, Jensen Huang said computers containing Nvidia chips were being smuggled into China, and that Singapore-based Megaspeed had been on a no-sell list since June 2025. Senators moved to subpoena Nvidia's directors. Senators Wyden and Warren separately asked Nvidia to explain, by 14 Dec, $23.7B billed to Singapore customers.",
       "why": "Closer scrutiny of Nvidia's sales channels raises the risk of tighter export rules for AI chips and the Southeast Asian data centres buying them.",
       "src": [
         [
@@ -210,61 +236,82 @@
           "NPR via MPR News",
           "https://www.mprnews.org/story/2026/12/03/npr-takeaways-nvidia-jensen-huang-senate-testimony",
           "3 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Markets",
-      "lead": false,
-      "new": true,
-      "h": "Cybersecurity stocks surge as officials urge a rapid move to quantum-safe encryption",
-      "sum": "Palo Alto Networks rose about 14% on 3 Dec, and CrowdStrike, Cloudflare and Zscaler each gained more than 13%, after US security agencies and eight tech firms urged faster adoption of post-quantum encryption. Cisco climbed 7.5%, also helped by a space computing deal with Thales Alenia Space. The agencies said there is no immediate, widespread threat.",
-      "why": "Firewall and network equipment makers stand to gain from a multi-year upgrade cycle as organisations replace older encryption.",
-      "src": [
-        [
-          "24/7 Wall St.",
-          "https://247wallst.com/investing/2026/12/03/michael-burry-said-hed-short-palo-alto-it-jumped-16-on-the-encryption-push-while-crowdstrike-and-cloudflare-surged-15/",
-          "3 Dec"
         ],
         [
-          "TipRanks",
-          "https://www.tipranks.com/news/cisco-stock-csco-jumps-on-encryption-fears-and-space-ai-deal",
-          "3 Dec"
-        ],
-        [
-          "Stock Analysis",
-          "https://stockanalysis.com/news/bitcoin-sinks-cybersecurity-stocks-jump-big-tech-encryption/",
+          "IBTimes UK",
+          "https://www.ibtimes.co.uk/nvidia-singapore-sales-23-6-billion-senators-1836476",
           "3 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Product",
       "lead": false,
       "new": true,
-      "h": "C3.ai plunges 34% after pulling its fiscal 2027 forecast to focus on its C3 Code tool",
-      "sum": "C3.ai withdrew its fiscal 2027 revenue guidance on 3 Dec, citing uncertainty as it stops selling separate platform and application products and moves to consumption pricing built around C3 Code. Second-quarter revenue fell 29.1% to $53.25M, though adjusted earnings of $0.17 a share beat forecasts of a loss. Shares closed down 34.5%.",
-      "why": "The reset shows how AI coding tools are forcing enterprise software firms to rethink licence-based business models.",
+      "h": "MiniMax shares jump as much as 46% after the Chinese AI lab launches its M4 model",
+      "sum": "MiniMax's Hong Kong shares rose as much as 45.6% to HK$193 on 4 Dec and were up about 27% at midday after it released M4, a multimodal model with 2.74 trillion parameters and a one-million-token context window. MiniMax says M4 runs efficiently on Huawei's Ascend 950DT and Alibaba's Zhenwu chips.",
+      "why": "Strong models on Chinese-made chips would cut local AI labs' reliance on Nvidia as US export curbs tighten.",
       "src": [
         [
-          "Seeking Alpha via TradingView",
-          "https://www.tradingview.com/news/seekingalpha:eba6a3941094b:0-c3-ai-shares-sink-as-company-withdraws-fiscal-2027-revenue-guidance/",
+          "The Standard",
+          "https://www.thestandard.com.hk/innovation/article/350449/MiniMax-jumps-fourfold-on-most-intelligent-model-M4-debut",
+          "4 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/finance/article/350432/Hang-Seng-opens-75-points-lower-MiniMax-surges-149-percent-on-new-product-launch",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Earnings",
+      "lead": false,
+      "new": true,
+      "h": "SentinelOne jumps 13% after hours on record new business and a raised outlook",
+      "sum": "SentinelOne's third-quarter revenue rose 22% to $314.7M and annual recurring revenue reached $1.276B, with a record $58M added, it said on 3 Dec. It raised its full-year revenue forecast to about $1.209B and approved a $300M buyback. Shares rose about 13% to $30 after hours, extending a sector rally driven by encryption warnings.",
+      "why": "Record new business backs hopes that quantum and AI threats will drive a sustained rise in corporate security spending.",
+      "src": [
+        [
+          "SentinelOne via Stock Titan",
+          "https://www.stocktitan.net/news/S/sentinel-one-announces-third-quarter-fiscal-year-2027-financial-w1mv74oo1pl1.html",
           "3 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+          "Investing.com",
+          "https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
           "3 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Data",
+      "tag": "Breaking",
       "lead": true,
       "new": true,
+      "h": "India's central bank raises its repo rate by half a point to 6% as inflation tops target",
+      "sum": "The Reserve Bank of India lifted its repo rate 50 basis points to 6% on 4 Dec in a unanimous vote, after a quarter-point hike in October, and kept its calibrated tightening stance. Retail inflation was 6.09% in October, above its 6% upper limit. It raised its growth forecast for the year to March 2027 to 7.5%.",
+      "why": "Faster Indian tightening raises loan costs for borrowers and lenders' funding costs as central banks worldwide turn toward hikes.",
+      "src": [
+        [
+          "Business Standard",
+          "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+          "4 Dec"
+        ],
+        [
+          "Business Upturn",
+          "https://businessupturn.com/finance/economy/rbi-hikes-repo-rate-by-50-bps-to-6-00-and-keeps-calibrated-tightening-stance-raises-fy27-gdp-forecast-to-7-5/",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "US jobless claims hit lowest since 1969 and services jump, firming bets on a Fed hike",
       "sum": "Initial jobless claims fell 10,000 to 181,000 in the week to 28 Nov, well below the 195,000 expected, though Thanksgiving may have distorted the data. The ISM services index rose to 55.8 in November from 54.5, with new orders at 61.9, while its employment gauge slipped to 48.9. The Fed meets on 8 and 9 Dec.",
       "why": "A tight labour market strengthens the case for higher rates, lifting bank lending margins but raising borrowers' costs and credit risk.",
@@ -285,36 +332,20 @@
       "s": "banking",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Katayama and Bessent pledge close currency coordination after the yen's slide past 160",
-      "sum": "Japan's Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent agreed in a 25-minute call late on 3 Dec to stay vigilant and coordinate closely on currencies. Katayama said Tokyo would not hesitate to act decisively and that both sides see an undervalued yen as undesirable. The dollar hit a four-month high of 161.47 yen on 2 Dec.",
+      "sum": "Japan's Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent agreed in a call late on 3 Dec to stay vigilant and coordinate closely on currencies, with Katayama saying Tokyo would act decisively if needed. The dollar hit 161.47 yen on 2 Dec, and the dollar index reached 105.11 on 4 Dec, its highest since March 2025.",
       "why": "Joint signals raise the chance of intervention, which could jolt bond yields and funding costs for banks across Asia.",
       "src": [
         [
           "Reuters via Lufkin Daily News",
           "https://lufkindailynews.com/news_reuters/business/japan-us-finance-chiefs-reaffirm-fx-cooperation-as-yen-slumps/article_719de6d7-8a02-5a00-9cc8-8b8aae53deee.html",
           "3 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Earnings",
-      "lead": false,
-      "new": true,
-      "h": "RBC narrowly misses estimates but lifts its dividend, while TD raises profit and buybacks",
-      "sum": "Royal Bank of Canada's fourth-quarter adjusted earnings rose 7% to C$4.13 a share, a cent below forecasts, and it raised its quarterly dividend by 13 cents to C$1.89, it said on 3 Dec. TD's adjusted earnings rose to C$2.44 a share from C$2.18, and it is targeting C$10B or more of buybacks in fiscal 2027.",
-      "why": "Results show volatile bond markets and higher rates starting to weigh on trading income and on household borrowers.",
-      "src": [
-        [
-          "RBC slides via Investing.com",
-          "https://uk.investing.com/news/stock-market-news/rbc-q4-2026-slides-record-segment-revenues-slight-eps-miss-93CH-5016818",
-          "3 Dec"
         ],
         [
-          "TD Bank Group",
-          "https://td.mediaroom.com/2026-12-03-TD-Bank-Group-Reports-Fourth-Quarter-and-Fiscal-2026-Results",
-          "3 Dec"
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "4 Dec"
         ]
       ]
     },
@@ -322,9 +353,9 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Bitcoin has its worst day since FTX as investors swap crypto for gold",
-      "sum": "Bitcoin fell 13.66% on 3 Dec, its biggest one-day drop since November 2022, dipping below $51,000 to its lowest since August 2024 as quantum-encryption warnings rattled holders. Crypto liquidations reached $2.72B by mid-afternoon in New York. Gold rose more than 2% to a two-week high near $3,760 an ounce as some money moved into bullion.",
+      "sum": "Bitcoin fell 13.66% on 3 Dec, its biggest one-day drop since November 2022, dipping below $51,000 to its lowest since August 2024 as quantum-encryption warnings rattled holders. It slid a further 2.5% to about $52,360 in Asian trade on 4 Dec, while gold rose more than 2% on 3 Dec to a two-week high near $3,760 an ounce.",
       "why": "The rout hits exchanges, miners and bitcoin treasury companies, and pressures blockchains to speed up quantum-resistant upgrades.",
       "src": [
         [
@@ -333,9 +364,9 @@
           "3 Dec"
         ],
         [
-          "TokenPost",
-          "https://tokenpost.com/news/investing/67789",
-          "3 Dec"
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "4 Dec"
         ],
         [
           "Stock Analysis",
@@ -348,7 +379,7 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Strategy sinks about 15% as bitcoin's slide drags Coinbase and Circle lower",
       "sum": "Strategy, one of the largest corporate bitcoin holders, fell about 15.5% to $70.96 on 3 Dec, two days after its removal from MSCI equity indexes took effect. Coinbase and Circle each dropped about 12% in early trading as bitcoin touched its realized price, the average cost basis of coins held, for the first time since March 2023.",
       "why": "Companies built on holding or trading crypto face tighter funding and lower fee income as prices and confidence fall.",
@@ -385,7 +416,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Dexcom falls 16% as Medicare's draft glucose monitor coverage proves narrower than hoped",
       "sum": "Medicare contractors proposed covering continuous glucose monitors for type 2 diabetes patients not on insulin only if they miss blood sugar goals after at least three months on other drugs, excluding those managing through lifestyle alone. Dexcom fell 15.9% to $71.54 on 3 Dec and Abbott about 5%. Public comments close on 16 Jan.",
       "why": "A narrower Medicare market caps a major growth path for sensor makers, with Baird seeing the target pool shrink 30% to 40%.",
@@ -406,7 +437,7 @@
       "s": "biotech",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Biogen jumps about 15% as litifilimab wins in skin lupus despite two systemic misses",
       "sum": "Biogen's monthly antibody litifilimab met its main goal and all key secondary goals in the Phase 3 AMETHYST trial in cutaneous lupus, it said on 3 Dec, but missed in the TOPAZ-1 and TOPAZ-2 studies in systemic lupus, partly because of high placebo responses. Biogen plans to discuss a filing with regulators.",
       "why": "A first targeted therapy for cutaneous lupus would open a market Biogen puts at 300,000 or more US patients with no approved targeted drugs.",
@@ -428,13 +459,13 @@
       "tag": "Regulatory",
       "lead": false,
       "new": true,
-      "h": "FDA grants accelerated approval to Deciphera's tirabrutinib for a rare brain lymphoma",
-      "sum": "The FDA approved Velexbru, an oral drug from Deciphera, on 3 Dec for adults with primary central nervous system lymphoma that has returned after earlier treatment including high-dose methotrexate. In a 47-patient study, 68% of patients responded, with responses lasting a median 9.3 months. Continued approval depends on a confirmatory trial.",
-      "why": "Relapsed brain lymphoma has few options, and accelerated approvals let targeted cancer drugs reach small patient groups faster.",
+      "h": "Proposed US curbs push investors to rethink biotech deals with Chinese drugmakers",
+      "sum": "US investors are reworking or pausing partnerships with Chinese drug developers ahead of Treasury rules that would extend national-security investment curbs to biotech, Reuters reported on 3 Dec. The rules, proposed in October, are due to be finalised by March. An Arcstone analysis found 9 of 56 large China-linked licensing deals since January 2025 used structures that could face scrutiny.",
+      "why": "China is a major source of licensed drug candidates, so limits on deal structures could raise costs for US and European pharma pipelines.",
       "src": [
         [
-          "FDA",
-          "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+          "Reuters via N Globe",
+          "https://nglobenews.com/en/article/us-china-biotech-investment-curbs-deals-rethink-2026-12-03",
           "3 Dec"
         ]
       ]
@@ -445,7 +476,7 @@
       "lead": true,
       "new": false,
       "h": "Oil drops 2.5% as US stockpiles grow, outweighing new attacks on Gulf shipping",
-      "sum": "Brent settled down $2.39, or 2.5%, at $92.94 a barrel on 3 Dec and US crude fell 3% to $84.36, ending a two-day rally. US commercial crude stocks rose 3.3M barrels last week. Iranian state media claimed Saudi sites at Abqaiq and Khurais were targeted, a claim not independently verified.",
+      "sum": "Brent settled down $2.39, or 2.5%, at $92.94 a barrel on 3 Dec and US crude fell 3% to $84.36, ending a two-day rally, as US commercial crude stocks rose 3.3M barrels. Brent edged up 0.2% to $93.13 in Asian trade on 4 Dec. Iranian state media claimed Saudi sites were targeted, a claim not independently verified.",
       "why": "Ample non-Gulf supply is capping prices even as war risks keep tanker insurance and freight costs high.",
       "src": [
         [
@@ -457,6 +488,11 @@
           "Reuters via Business Recorder",
           "https://www.brecorder.com/news/40451875/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks",
           "3 Dec"
+        ],
+        [
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "4 Dec"
         ]
       ]
     },
@@ -464,7 +500,7 @@
       "s": "energy",
       "tag": "Outlook",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Chevron cuts US shale spending 15% in 2027 and shifts money to overseas projects",
       "sum": "Chevron set a 2027 capital budget of $18.5B to $19.5B on 2 Dec, below the midpoint of its long-term range. Spending on US shale falls about 15% to roughly $5B, while international upstream investment rises to as much as $10.5B from $8.1B, led by Argentina, Guyana, West Africa and the eastern Mediterranean.",
       "why": "Majors are steering capital toward long-life offshore and overseas fields, slowing investment in the US shale patch.",
@@ -496,7 +532,7 @@
       "s": "autos",
       "tag": "Event",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Tesla investors re-elect Musk and Denholm as SpaceX merger talks continue",
       "sum": "Tesla shareholders re-elected Elon Musk, chair Robyn Denholm and JB Straubel to three-year terms on 3 Dec, based on preliminary results, despite ISS and Glass Lewis opposing Denholm. They also backed an advisory vote on 2025 pay. Denholm said merger talks with SpaceX are progressing but no agreement exists.",
       "why": "A Tesla-SpaceX combination would be among the largest corporate deals on record and change who controls the carmaker.",
@@ -517,11 +553,16 @@
       "s": "autos",
       "tag": "Policy",
       "lead": false,
-      "new": true,
-      "h": "US House set to vote next week on writing a ban on Chinese connected cars into law",
-      "sum": "A bill barring connected vehicles from Chinese makers such as BYD from the US market should clear the House next week, Senator Bernie Moreno said, with its text due out that week and the Senate to follow. Tariffs and technology rules already largely keep Chinese cars out of the US.",
-      "why": "A statutory ban would lock Chinese EV makers out of the US for longer, pushing them harder into Asian and European markets.",
+      "new": false,
+      "h": "Mercedes and the UAW back a revised bill to bar Chinese cars from the US until 2042",
+      "sum": "A bipartisan bill released on 2 Dec would keep Chinese vehicles out of the US until at least 2042, applying to carmakers with 20% or more Chinese ownership through 2029 and 15% from 2030. Mercedes-Benz, just under 20% Chinese-owned, and the UAW back it. A House vote, needing a two-thirds majority, is planned for next week.",
+      "why": "A statutory ban would lock Chinese EV makers out of the world's most profitable car market for a generation, pushing them into Asia and Europe.",
       "src": [
+        [
+          "Reuters via WBOW",
+          "https://1027wbow.com/2026/12/03/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/",
+          "3 Dec"
+        ],
         [
           "Bloomberg via Claims Journal",
           "https://www.claimsjournal.com/news/national/2026/12/02/341606.htm",
@@ -554,7 +595,7 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Victoria's Secret sinks about 23% as cost pressures blunt a raised sales forecast",
       "sum": "Victoria's Secret's third-quarter sales rose 11% to $1.64B, with comparable sales up 10%, and it raised its full-year sales forecast to $7.197B to $7.237B on 3 Dec. But it kept its earnings outlook, citing transportation costs, and will wind down Adore Me. Shares were down about 23% by midday.",
       "why": "Freight and operating costs are eating into holiday gains, showing how hard it is for retailers to turn sales into profit.",
@@ -576,6 +617,27 @@
       "tag": "Earnings",
       "lead": false,
       "new": true,
+      "h": "Ulta Beauty lifts its full-year outlook after comparable sales rise 5.8%",
+      "sum": "Ulta's third-quarter net sales rose 7.8% to $3.08B and comparable sales grew 5.8%, with earnings up 14.8% to $5.90 a share, it said on 3 Dec. It raised its full-year forecast for comparable sales growth to 4.4% to 4.5%, from 3.2% to 3.7%, and earnings to $29.05 to $29.25 a share. Shares edged up after hours.",
+      "why": "Steady beauty spending shows shoppers still pay for small treats even as many trade down on everyday goods.",
+      "src": [
+        [
+          "Ulta Beauty filing (SEC)",
+          "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm",
+          "3 Dec"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/ulta-beauty-q3-fy2026-raises-guidance-eps-5-90-december-3-2026",
+          "3 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Earnings",
+      "lead": false,
+      "new": false,
       "h": "Dollar General raises its profit outlook as same-store sales climb 3.1%",
       "sum": "Dollar General's third-quarter net sales rose 4.5% to $11.13B and earnings rose to $1.49 a share from $1.28, it said on 3 Dec. It lifted its full-year earnings forecast to about $7.90 to $8.00 a share and same-store sales growth to 2.6% to 2.9%. Shares fell about 5% before the open.",
       "why": "Gains at dollar stores show shoppers trading down to cheaper chains as high prices and rates squeeze household budgets.",
@@ -588,26 +650,10 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Earnings",
-      "lead": false,
-      "new": true,
-      "h": "Kroger's identical sales rise just 0.1%, missing forecasts despite a 17% profit gain",
-      "sum": "Kroger's identical sales excluding fuel rose 0.1% in the third quarter, below the 0.6% expected, though adjusted earnings rose 17% to $1.23 a share, it said on 3 Dec. It now sees full-year identical sales at the low end of 0.2% to 0.8%, while raising its earnings forecast to $5.20 to $5.35 a share.",
-      "why": "Flat grocery volumes and price cuts show supermarkets fighting discounters and online rivals for cautious shoppers.",
-      "src": [
-        [
-          "Stock Analysis",
-          "https://stockanalysis.com/news/kr-q3-fy2026-earnings-sales-outlook/",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
       "s": "media",
       "tag": "Restructuring",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Skydance signals up to 8,000 Warner Bros job cuts as it chases $6B in savings",
       "sum": "Skydance, the company formed from Paramount's merger with Warner Bros. Discovery, has signalled to investors that up to 8,000 jobs could go, about half of Warner Bros. staff in the US and Canada, a source told Yahoo Finance on 3 Dec. Large layoff waves are expected early next year as it seeks at least $6B in cost cuts.",
       "why": "Deep cuts at a combined studio giant would shrink Hollywood production jobs and shift more spending toward streaming.",
@@ -624,6 +670,22 @@
       "tag": "Product",
       "lead": false,
       "new": true,
+      "h": "Disney+ adds more than 100 live channels and rival services such as Starz in a US overhaul",
+      "sum": "Disney+ is bringing over 100 live channels from Hulu + Live TV into its app for subscribers to that service, with cloud DVR, and adding premium add-ons starting with Starz and some Paramount+ with Showtime programming, it was reported on 2 Dec. The standalone Hulu app stays, and more live TV features are due in the coming months.",
+      "why": "Turning Disney+ into a hub for live TV and rivals' services puts it in direct competition with YouTube TV and other bundlers.",
+      "src": [
+        [
+          "Broadband TV News",
+          "https://www.broadbandtvnews.com/2026/12/02/disney-adds-live-tv-and-rival-streaming-services-in-us-expansion/",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "media",
+      "tag": "Product",
+      "lead": false,
+      "new": false,
       "h": "YouTube TV raises its base plan by $7 to $89.99 a month, citing content costs",
       "sum": "YouTube TV is lifting the price of its full base plan to $89.99 a month from $82.99, its second increase in two years, saying it reflects rising content costs and investment in the service, TechCrunch reported on 3 Dec. Prices for its cheaper genre plans, including the $71.99 sports and news package, are unchanged.",
       "why": "Rising sports and network fees keep pushing live TV streaming prices toward old cable bills, testing subscriber loyalty.",
@@ -636,26 +698,10 @@
       ]
     },
     {
-      "s": "media",
-      "tag": "Forecast",
-      "lead": false,
-      "new": false,
-      "h": "Dentsu lifts its ad outlook and sees global spending reach $1.16 trillion in 2027",
-      "sum": "Dentsu now estimates global advertising grew 6.5% in 2026, up from the 5.0% it forecast in May, and expects 6.3% growth to $1.16 trillion in 2027. Digital will take 71.4% of spending, led by retail media, up 12.9%. It sees linear TV shrinking 2.2% while connected TV grows 6.9%.",
-      "why": "Ad money keeps shifting to platforms, retailers and streaming, squeezing traditional broadcasters and publishers.",
-      "src": [
-        [
-          "Medianews4u",
-          "https://www.medianews4u.com/global-ad-spend-to-reach-1-16-trillion-in-2027-as-digital-takes-71-4-share-dentsu/",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
       "s": "aero",
       "tag": "M&A watch",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Air France-KLM renames itself Aravel Group as it prepares to take control of SAS",
       "sum": "Air France-KLM unveiled Aravel Group as the new name of its parent company on 3 Dec, keeping the Air France, KLM and Transavia brands. It plans to lift its SAS stake from almost 20% to 60.5%, with chief executive Ben Smith hoping to close in the first quarter of 2027, subject to approval, making Copenhagen a third hub.",
       "why": "Taking SAS would extend Europe's airline consolidation and give the group a Nordic hub to compete for long-haul traffic.",
@@ -671,7 +717,7 @@
       "s": "aero",
       "tag": "Outlook",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Airbus needs a record 160 December deliveries to hit its 870-jet goal for 2026",
       "sum": "Airbus delivered about 82 jets in November by IBA's provisional count, leaving it needing a record 160 in December to reach its 870 target, against a previous monthly high of 138, Reuters reported on 2 Dec. Boeing has already said it will miss its 737 goal of 500 and expects 787 deliveries at the low end of 90 to 100.",
       "why": "Delivery shortfalls delay cash for planemakers and leave airlines short of fuel-efficient jets as fuel costs climb.",
@@ -687,7 +733,7 @@
       "s": "aero",
       "tag": "Product",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Nvidia and SpaceX unveil an orbital AI computing platform, with a first launch in 2027",
       "sum": "Nvidia unveiled Kyber Galaxy, a compact Vera Rubin system with 72 Rubin GPUs and 36 Vera CPUs designed to run on SpaceX's Starmind satellites, at its GTC event in Washington on 1 Dec. The first launch is planned for 2027, and the FCC has conditionally authorised up to one million Starmind satellites.",
       "why": "Orbital data centres could open a new market for launch providers and satellite makers as AI demand strains power grids on Earth.",
@@ -703,7 +749,7 @@
       "s": "property",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "US mortgage rates hold at 7.21% as pending home sales fall nearly 15% on the year",
       "sum": "The average 30-year US mortgage rate was unchanged at 7.21% in the week to 3 Dec, against 6.19% a year earlier, Freddie Mac said. Redfin data showed pending home sales in the four weeks to 29 Nov down 14.7% from a year earlier, and the median sale price down 0.7% to $384,613.",
       "why": "Borrowing costs a full point above last year are freezing buyers, squeezing homebuilders, brokers and mortgage lenders.",
@@ -764,37 +810,37 @@
     },
     {
       "s": "sgmy",
-      "tag": "Deal",
+      "tag": "Policy",
       "lead": true,
       "new": true,
-      "h": "Gamuda wins RM2.1B Sydney metro station job, lifting its order book to a record RM68B",
-      "sum": "Gamuda won a RM2.1B contract to design and build Pyrmont station on Sydney Metro West, its fourth package on the line, giving it seven of the nine stations, The Star reported on 3 Dec. The award includes rights to develop property above the station worth an estimated A$630M. Works run to April 2031.",
-      "why": "Overseas rail wins give Malaysian builders steadier earnings as they also compete for data centre and infrastructure work at home.",
+      "h": "Malaysia raises grid connection charges for new data centres more than tenfold",
+      "sum": "New data centre projects in Malaysia will pay a load connection charge of RM89.64 per kilowatt, up from RM8.50, and must source at least 30% of their power from renewables, the Digital Ministry told Parliament on 3 Dec. Data centres already draw about 7% of Peninsular Malaysia's electricity, after RM385.7B of approved investment since 2021.",
+      "why": "Higher grid costs and green-power rules raise the price of building in one of Asia's fastest-growing data centre hubs.",
       "src": [
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/03/gamudas-order-book-swells-to-rm68bil-after-latest-sydney-metro-win",
-          "3 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/04/digital-ministry-malaysias-rm3857b-data-centre-boom-draws-7pc-of-peninsulas-electricity-supply/245836",
+          "4 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/04/the-price-of-malaysias-data-centre-boom-rm8964-per-kw-to-connect-2868-million-litres-of-water-daily/245858",
+          "4 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
-      "tag": "Markets",
+      "tag": "Setback",
       "lead": false,
       "new": true,
-      "h": "Singapore's STI reclaims 5,000 while the KLCI slips below 1,600 on profit-taking",
-      "sum": "The Straits Times Index rose 0.87% to 5,015.80 on 3 Dec on broad buying, with no single local catalyst. In Kuala Lumpur, the FBM KLCI fell 0.41% to 1,596.05, a third straight loss, as investors took profits in heavyweights including Maxis and IHH Healthcare.",
-      "why": "Singapore is drawing steady regional inflows while Malaysian shares contend with a ringgit near one-year lows.",
+      "h": "UOB-Kay Hian says a data breach exposed details of about 85,000 clients",
+      "sum": "Singapore brokerage UOB-Kay Hian said on 3 Dec that an intruder may have accessed systems for account opening and e-statements, detected on 30 Nov, exposing holdings and transaction data for about 82,600 clients and ID details of about 2,400 applicants. Trading is unaffected. MAS put the financial sector on heightened alert after a separate breach at Azalea.",
+      "why": "Back-to-back breaches raise pressure on Singapore's brokers and fund managers to spend more on cyber defences.",
       "src": [
         [
-          "Business Upturn",
-          "https://businessupturn.com/asia/southeast-asia/singapore/singapore-stocks-rise-as-straits-times-index-advances-0-87/",
-          "3 Dec"
-        ],
-        [
           "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-falls-for-third-straight-day-breaches-1600-level",
+          "https://www.thestar.com.my/tech/tech-news/2026/12/03/singapore039s-uob-kay-hian-says-data-breach-exposed-85000-clients",
           "3 Dec"
         ]
       ]
@@ -822,16 +868,8 @@
       "day": "4",
       "mon": "Dec",
       "ev": "US November jobs report",
-      "note": "9:30pm SGT; forecasts of 80,000 to 90,000 jobs, unemployment seen at 4.1%",
+      "note": "9:30pm SGT tonight; Reuters poll median of 90,000 jobs, unemployment seen at 4.1%",
       "key": true
-    },
-    {
-      "dow": "Fri",
-      "day": "4",
-      "mon": "Dec",
-      "ev": "Reserve Bank of India decision",
-      "note": "Comes after 7.9% growth in July to September",
-      "key": false
     },
     {
       "dow": "Mon",
