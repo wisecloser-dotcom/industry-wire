@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-04T10:56:03Z"
+    "updated": "2026-12-04T18:32:46Z"
   },
   "tape": [
     {
@@ -215,8 +215,25 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "BBC",
+          "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
       "new": true,
       "h": "OpenAI's sales run rate stalls near $50B, about 20% short of its own target, WSJ says",
       "sum": "OpenAI ended November with annualised revenue of about $50B, roughly flat over two months and nearly 20% below its internal fourth-quarter outlook, the Wall Street Journal reported, citing a lacklustre debut for GPT-6.2. CoreWeave fell about 6% and Oracle about 4% in overnight trading. Reuters said it could not verify the report.",
@@ -346,8 +363,25 @@
     },
     {
       "s": "fintech",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Bitcoin sinks below $51,000 to a two-year low as its encryption-driven rout deepens",
       "sum": "Bitcoin fell to about $50,800 on 4 Dec, its lowest since 2024, extending a 3 Dec plunge that was its biggest one-day drop since November 2022, as warnings that AI could break encryption rattled holders. Ether traded near $1,550. JPMorgan analysts said extremely bearish positioning could set up a short-covering rebound.",
