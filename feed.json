@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-04T09:47:30Z"
+    "label": "Evening edition",
+    "updated": "2026-12-04T10:56:03Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$93.13/bbl",
-      "chg": "+0.20%",
-      "dir": "up",
-      "asof": "Fri 4 Dec, Asia morning"
+      "val": "$90.93/bbl",
+      "chg": "−2.19%",
+      "dir": "down",
+      "asof": "Fri 4 Dec, 6:35pm SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$52,360",
-      "chg": "−2.5%",
+      "val": "~$51,000",
+      "chg": "−6.7%",
       "dir": "down",
-      "asof": "Fri 4 Dec, Asia morning (24h)"
+      "asof": "Fri 4 Dec, 4pm SGT (intraday)"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1665",
-      "chg": "flat",
-      "dir": "flat",
-      "asof": "Fri 4 Dec, 8am open"
+      "val": "4.1855",
+      "chg": "+0.44%",
+      "dir": "up",
+      "asof": "Fri 4 Dec, 6pm close"
     },
     {
       "name": "Kospi",
-      "val": "5,656.00",
-      "chg": "+2.50%",
-      "dir": "up",
-      "asof": "Fri 4 Dec, 9:46am KST"
+      "val": "5,241.52",
+      "chg": "−5.02%",
+      "dir": "down",
+      "asof": "Fri 4 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "India's central bank hikes by half a point",
-      "t": "lifting its repo rate to 6% after inflation broke above its 6% ceiling, while raising its growth forecast to 7.5%."
+      "b": "An OpenAI sales shortfall jolts the AI trade",
+      "t": "as a report of a stalled $50B run rate sank the Kospi 5% and pushed Nasdaq futures down about 2%."
     },
     {
-      "b": "Memory chips and Chinese AI lift Asia",
-      "t": "as SK hynix regained a 1,000 trillion won value and MiniMax jumped after launching a model built to run on Huawei chips."
+      "b": "Payrolls tonight seal next week's Fed call",
+      "t": "with markets pricing about a 92% chance of a quarter-point hike on 9 Dec, as a firm dollar drags the ringgit to a one-year low."
     },
     {
-      "b": "US payrolls tonight set up the Fed",
-      "t": "with about 90,000 jobs expected at 9:30pm Singapore time and markets treating a quarter-point hike on 9 Dec as near certain."
+      "b": "Bitcoin sinks to a two-year low",
+      "t": "near $51,000 as encryption fears linger, while crypto leaders promise faster quantum-proof upgrades for their networks."
     }
   ],
   "sectors": [
@@ -155,62 +155,24 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "sum": "",
-      "why": "",
+      "h": "Kospi sinks 5% and Nasdaq futures slide as an OpenAI report revives AI spending fears",
+      "sum": "South Korea's Kospi closed down 5.02% at 5,241.52 on 4 Dec after rising almost 3% earlier, and the Nikkei fell 2.7%, after the Wall Street Journal said OpenAI's sales were trailing its own target. SK hynix fell 6.3% and SoftBank 7%. Nasdaq 100 futures were down about 1.9% at 5:35am ET.",
+      "why": "The reversal shows how heavily chipmakers and AI infrastructure firms now depend on OpenAI turning its spending plans into revenue.",
       "src": [
         [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": true,
-      "h": "Asian shares head for a big weekly gain as memory chip stocks lift the Kospi",
-      "sum": "MSCI's Asia-Pacific index outside Japan rose 1.1% to a three-week high on 4 Dec, on course for a 5.7% weekly gain. The Kospi topped 5,600 for the first time since 4 Nov as SK hynix jumped about 6%, after Goldman Sachs upgraded Micron on tight DRAM supply. Hong Kong's Hang Seng slipped 0.6% by midday.",
-      "why": "Tight memory chip supply from AI servers keeps lifting chipmakers' earnings outlooks and pulling foreign money into Korean stocks.",
-      "src": [
-        [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "TradingKey",
+          "https://www.tradingkey.com/analysis/stocks/more/262334729-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
           "4 Dec"
         ],
         [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/market/2026/12/04/kospi-extends-gains-on-foreign-buying-as-sk-hynix-regains",
+          "TipRanks",
+          "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
           "4 Dec"
         ],
         [
-          "The Standard",
-          "https://www.thestandard.com.hk/finance/article/350447/Hong-Kong-stocks-retreated-slightly-by-midday",
+          "AFP via Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/04/asian-tech-stocks-tumble-as-openai-revenue-shortfall-revives-fears-over-ai-spending/245937",
           "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Wall Street ends mixed as cybersecurity stocks soar and crypto shares sink",
-      "sum": "The S&P 500 edged up 0.06% to 7,405.98 on 3 Dec and the Nasdaq rose 0.34%, while the Dow slipped 0.2%. Cybersecurity names jumped on encryption warnings, with Palo Alto up about 14%, and AMD gained about 6%. Nvidia fell 0.8% as Huang testified, and the 10-year Treasury yield stayed above 5%.",
-      "why": "With yields above 5% and a Fed hike expected next week, investors are rotating sharply between sectors rather than buying broadly.",
-      "src": [
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-          "3 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
-          "3 Dec"
         ]
       ]
     },
@@ -220,25 +182,62 @@
       "lead": false,
       "new": false,
       "h": "US November payrolls land tonight, the last big data point before next week's Fed decision",
-      "sum": "The November jobs report is due at 8:30am ET on 4 Dec, 9:30pm in Singapore. A Reuters poll median sees 90,000 new jobs after 165,000 in October, with unemployment steady at 4.1%. Futures show a quarter-point Fed hike on 9 Dec as all but certain, with about a 10% chance of a half-point move.",
+      "sum": "The November jobs report is due at 8:30am ET on 4 Dec, 9:30pm in Singapore. Economists expect roughly 86,000 to 93,000 new jobs after 165,000 in October, with unemployment steady at 4.1%. CME FedWatch puts the odds of a quarter-point Fed hike on 9 Dec at about 92%.",
       "why": "A strong number could lock in a hike and lift yields, raising funding costs for banks, property and growth companies.",
       "src": [
         [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "TipRanks",
+          "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
           "4 Dec"
         ],
         [
-          "Unusual Whales",
-          "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
-          "3 Dec"
+          "Yahoo Finance",
+          "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "European shares snap a six-day winning run as technology stocks slide",
+      "sum": "The STOXX 600 fell 0.25% to 654.91 in early trade on 4 Dec, ending six straight sessions of gains, as the technology sector dropped 1.24% after the OpenAI report. ASML fell 4.4%. The index was still on track for a weekly gain after its strongest week since mid-May.",
+      "why": "Europe's biggest AI suppliers, led by ASML, are exposed to any slowdown in data centre spending by US cloud and AI companies.",
+      "src": [
+        [
+          "Reuters via KFGO",
+          "https://kfgo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": true,
+      "new": true,
+      "h": "OpenAI's sales run rate stalls near $50B, about 20% short of its own target, WSJ says",
+      "sum": "OpenAI ended November with annualised revenue of about $50B, roughly flat over two months and nearly 20% below its internal fourth-quarter outlook, the Wall Street Journal reported, citing a lacklustre debut for GPT-6.2. CoreWeave fell about 6% and Oracle about 4% in overnight trading. Reuters said it could not verify the report.",
+      "why": "OpenAI's growth underpins large cloud, chip and data centre contracts, so a slowdown raises doubts about the pace of AI infrastructure spending.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
+          "4 Dec"
+        ],
+        [
+          "Stocktwits",
+          "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
+          "4 Dec"
         ]
       ]
     },
     {
       "s": "tech",
       "tag": "Regulatory",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Huang concedes Nvidia chips were smuggled into China; senators move to subpoena its board",
       "sum": "Testifying to the Senate Banking Committee on 3 Dec, Jensen Huang said computers containing Nvidia chips were being smuggled into China, and that Singapore-based Megaspeed had been on a no-sell list since June 2025. Senators moved to subpoena Nvidia's directors. Senators Wyden and Warren separately asked Nvidia to explain, by 14 Dec, $23.7B billed to Singapore customers.",
@@ -265,9 +264,9 @@
       "s": "tech",
       "tag": "Product",
       "lead": false,
-      "new": true,
-      "h": "MiniMax shares jump as much as 46% after the Chinese AI lab launches its M4 model",
-      "sum": "MiniMax's Hong Kong shares rose as much as 45.6% to HK$193 on 4 Dec and were up about 27% at midday after it released M4, a multimodal model with 2.74 trillion parameters and a one-million-token context window. MiniMax says M4 runs efficiently on Huawei's Ascend 950DT and Alibaba's Zhenwu chips.",
+      "new": false,
+      "h": "MiniMax closes up 17% after launching M4, a model built to run on Chinese chips",
+      "sum": "MiniMax's Hong Kong shares jumped as much as 45.6% on 4 Dec after it released M4, a multimodal model with 2.74 trillion parameters and a one-million-token context window, before paring gains to close up 17.2% at HK$155.4. MiniMax says M4 runs efficiently on Huawei's Ascend 950DT and Alibaba's Zhenwu chips.",
       "why": "Strong models on Chinese-made chips would cut local AI labs' reliance on Nvidia as US export curbs tighten.",
       "src": [
         [
@@ -276,38 +275,17 @@
           "4 Dec"
         ],
         [
-          "The Standard",
-          "https://www.thestandard.com.hk/finance/article/350432/Hang-Seng-opens-75-points-lower-MiniMax-surges-149-percent-on-new-product-launch",
+          "Longbridge",
+          "https://longbridge.com/en/news/307729422",
           "4 Dec"
         ]
       ]
     },
     {
-      "s": "tech",
-      "tag": "Earnings",
-      "lead": false,
-      "new": true,
-      "h": "SentinelOne jumps 13% after hours on record new business and a raised outlook",
-      "sum": "SentinelOne's third-quarter revenue rose 22% to $314.7M and annual recurring revenue reached $1.276B, with a record $58M added, it said on 3 Dec. It raised its full-year revenue forecast to about $1.209B and approved a $300M buyback. Shares rose about 13% to $30 after hours, extending a sector rally driven by encryption warnings.",
-      "why": "Record new business backs hopes that quantum and AI threats will drive a sustained rise in corporate security spending.",
-      "src": [
-        [
-          "SentinelOne via Stock Titan",
-          "https://www.stocktitan.net/news/S/sentinel-one-announces-third-quarter-fiscal-year-2027-financial-w1mv74oo1pl1.html",
-          "3 Dec"
-        ],
-        [
-          "Investing.com",
-          "https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
-      "tag": "Breaking",
+      "tag": "Rates",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "India's central bank raises its repo rate by half a point to 6% as inflation tops target",
       "sum": "The Reserve Bank of India lifted its repo rate 50 basis points to 6% on 4 Dec in a unanimous vote, after a quarter-point hike in October, and kept its calibrated tightening stance. Retail inflation was 6.09% in October, above its 6% upper limit. It raised its growth forecast for the year to March 2027 to 7.5%.",
       "why": "Faster Indian tightening raises loan costs for borrowers and lenders' funding costs as central banks worldwide turn toward hikes.",
@@ -321,27 +299,6 @@
           "Business Upturn",
           "https://businessupturn.com/finance/economy/rbi-hikes-repo-rate-by-50-bps-to-6-00-and-keeps-calibrated-tightening-stance-raises-fy27-gdp-forecast-to-7-5/",
           "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US jobless claims hit lowest since 1969 and services jump, firming bets on a Fed hike",
-      "sum": "Initial jobless claims fell 10,000 to 181,000 in the week to 28 Nov, well below the 195,000 expected, though Thanksgiving may have distorted the data. The ISM services index rose to 55.8 in November from 54.5, with new orders at 61.9, while its employment gauge slipped to 48.9. The Fed meets on 8 and 9 Dec.",
-      "why": "A tight labour market strengthens the case for higher rates, lifting bank lending margins but raising borrowers' costs and credit risk.",
-      "src": [
-        [
-          "ISM via PR Newswire",
-          "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
-          "3 Dec"
-        ],
-        [
-          "Startup Fortune",
-          "https://startupfortune.com/us-jobless-claims-fall-to-181000-a-57-year-low-a-week-before-the-feds-december-9-meeting/",
-          "3 Dec"
         ]
       ]
     },
@@ -367,48 +324,64 @@
       ]
     },
     {
-      "s": "fintech",
-      "tag": "Markets",
-      "lead": true,
-      "new": false,
-      "h": "Bitcoin has its worst day since FTX as investors swap crypto for gold",
-      "sum": "Bitcoin fell 13.66% on 3 Dec, its biggest one-day drop since November 2022, dipping below $51,000 to its lowest since August 2024 as quantum-encryption warnings rattled holders. It slid a further 2.5% to about $52,360 in Asian trade on 4 Dec, while gold rose more than 2% on 3 Dec to a two-week high near $3,760 an ounce.",
-      "why": "The rout hits exchanges, miners and bitcoin treasury companies, and pressures blockchains to speed up quantum-resistant upgrades.",
+      "s": "banking",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "Swiss Re falls more than 5% after setting a 2027 profit goal below forecasts",
+      "sum": "Swiss Re targeted 2027 net income of more than $4.2B and earnings of $15 a share on 4 Dec, short of the $4.54B Vontobel analysts expected, and loosened its combined ratio goal to below 87% from below 85% this year. It also plans a buyback of up to $1B. Shares fell more than 5% in Zurich.",
+      "why": "A looser cost target points to thinner underwriting margins, a warning sign for reinsurers' earnings after a run of strong profits.",
       "src": [
         [
-          "TokenPost",
-          "https://www.tokenpost.com/news/investing/67674",
-          "3 Dec"
-        ],
-        [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "Reuters via MarketScreener",
+          "https://www.marketscreener.com/news/reinsurer-swiss-re-s-2027-net-income-outlook-misses-expectations-ce7851d2d98ef32d",
           "4 Dec"
         ],
         [
-          "Stock Analysis",
-          "https://stockanalysis.com/news/gold-two-week-high-bitcoin-selloff/",
-          "3 Dec"
+          "Reuters via KFGO",
+          "https://kfgo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
+          "4 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
       "tag": "Markets",
-      "lead": false,
+      "lead": true,
       "new": false,
-      "h": "Strategy sinks about 15% as bitcoin's slide drags Coinbase and Circle lower",
-      "sum": "Strategy, one of the largest corporate bitcoin holders, fell about 15.5% to $70.96 on 3 Dec, two days after its removal from MSCI equity indexes took effect. Coinbase and Circle each dropped about 12% in early trading as bitcoin touched its realized price, the average cost basis of coins held, for the first time since March 2023.",
-      "why": "Companies built on holding or trading crypto face tighter funding and lower fee income as prices and confidence fall.",
+      "h": "Bitcoin sinks below $51,000 to a two-year low as its encryption-driven rout deepens",
+      "sum": "Bitcoin fell to about $50,800 on 4 Dec, its lowest since 2024, extending a 3 Dec plunge that was its biggest one-day drop since November 2022, as warnings that AI could break encryption rattled holders. Ether traded near $1,550. JPMorgan analysts said extremely bearish positioning could set up a short-covering rebound.",
+      "why": "The rout hits exchanges, miners and bitcoin treasury companies, and pressures blockchains to speed up quantum-resistant upgrades.",
       "src": [
         [
-          "Motley Fool via Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-3-221641054.html",
+          "AFP via Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/04/asian-tech-stocks-tumble-as-openai-revenue-shortfall-revives-fears-over-ai-spending/245937",
+          "4 Dec"
+        ],
+        [
+          "TokenPost",
+          "https://www.tokenpost.com/news/investing/67674",
           "3 Dec"
         ],
         [
           "The Block",
-          "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+          "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "Crypto leaders push back on quantum panic as BNB Chain targets a switch within weeks",
+      "sum": "Binance co-founder Changpeng Zhao said on 3 Dec that BNB Chain aims to move to post-quantum cryptography within four to eight weeks, while Strategy's Michael Saylor said no practical AI or quantum attack on bitcoin has been shown. Their remarks followed a 2 Dec NSA call to speed up encryption upgrades.",
+      "why": "How quickly major blockchains can swap their cryptography will decide whether the security scare does lasting damage to crypto adoption.",
+      "src": [
+        [
+          "The Block",
+          "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
           "3 Dec"
         ]
       ]
@@ -454,6 +427,22 @@
       "s": "biotech",
       "tag": "Data",
       "lead": false,
+      "new": true,
+      "h": "AstraZeneca's Tagrisso with chemo keeps 41% of lung cancer patients alive at five years",
+      "sum": "Updated FLAURA2 results presented at ESMO Asia in Singapore on 4 Dec showed Tagrisso plus chemotherapy cut the risk of death by 28% versus Tagrisso alone in EGFR-mutated advanced lung cancer. Median survival was 47.5 months against 37.6 months, and 41% of patients on the combination were alive after five years versus 26.9%.",
+      "why": "Stronger survival data help AstraZeneca defend Tagrisso, one of its biggest sellers, as rival lung cancer drugs reach the market.",
+      "src": [
+        [
+          "AstraZeneca",
+          "https://www.astrazeneca.com/media-centre/press-releases/2026/tagrisso-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer.html",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Data",
+      "lead": false,
       "new": false,
       "h": "Biogen jumps about 15% as litifilimab wins in skin lupus despite two systemic misses",
       "sum": "Biogen's monthly antibody litifilimab met its main goal and all key secondary goals in the Phase 3 AMETHYST trial in cutaneous lupus, it said on 3 Dec, but missed in the TOPAZ-1 and TOPAZ-2 studies in systemic lupus, partly because of high placebo responses. Biogen plans to discuss a filing with regulators.",
@@ -472,60 +461,49 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "Proposed US curbs push investors to rethink biotech deals with Chinese drugmakers",
-      "sum": "US investors are reworking or pausing partnerships with Chinese drug developers ahead of Treasury rules that would extend national-security investment curbs to biotech, Reuters reported on 3 Dec. The rules, proposed in October, are due to be finalised by March. An Arcstone analysis found 9 of 56 large China-linked licensing deals since January 2025 used structures that could face scrutiny.",
-      "why": "China is a major source of licensed drug candidates, so limits on deal structures could raise costs for US and European pharma pipelines.",
-      "src": [
-        [
-          "Reuters via N Globe",
-          "https://nglobenews.com/en/article/us-china-biotech-investment-curbs-deals-rethink-2026-12-03",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
       "s": "energy",
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Oil drops 2.5% as US stockpiles grow, outweighing new attacks on Gulf shipping",
-      "sum": "Brent settled down $2.39, or 2.5%, at $92.94 a barrel on 3 Dec and US crude fell 3% to $84.36, ending a two-day rally, as US commercial crude stocks rose 3.3M barrels. Brent edged up 0.2% to $93.13 in Asian trade on 4 Dec. Iranian state media claimed Saudi sites were targeted, a claim not independently verified.",
+      "h": "Oil heads for a weekly loss as US supply swells, despite new mine strikes near Hormuz",
+      "sum": "Brent fell 2.2% to $90.93 a barrel early on 4 Dec in New York, on course for a weekly drop of more than 3%, after US crude stocks rose 3.3M barrels and output hit a record. Iran's Revolutionary Guards said three tankers struck naval mines near the Strait of Hormuz, a claim not independently verified.",
       "why": "Ample non-Gulf supply is capping prices even as war risks keep tanker insurance and freight costs high.",
       "src": [
         [
-          "The Circuitry",
-          "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0",
-          "3 Dec"
+          "TipRanks",
+          "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
+          "4 Dec"
         ],
         [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40451875/oil-falls-as-investors-weigh-mounting-supply-against-gulf-shipping-attacks",
-          "3 Dec"
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/",
+          "4 Dec"
         ],
         [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/markets/news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-126120400065_1.html",
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
           "4 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Outlook",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Chevron cuts US shale spending 15% in 2027 and shifts money to overseas projects",
-      "sum": "Chevron set a 2027 capital budget of $18.5B to $19.5B on 2 Dec, below the midpoint of its long-term range. Spending on US shale falls about 15% to roughly $5B, while international upstream investment rises to as much as $10.5B from $8.1B, led by Argentina, Guyana, West Africa and the eastern Mediterranean.",
-      "why": "Majors are steering capital toward long-life offshore and overseas fields, slowing investment in the US shale patch.",
+      "new": true,
+      "h": "Apollo and CPP Investments agree a C$14B takeover of Capital Power, with Temasek investing",
+      "sum": "Apollo funds and CPP Investments will buy Canadian power producer Capital Power for C$85 a share in cash, a 23% premium to its 2 Dec close, valuing its equity at C$14B and the company at C$21B including debt, it said on 3 Dec. OMERS and Temasek are co-investing. Closing is expected in the second half of 2027.",
+      "why": "Big investors are paying up for gas and power plants as AI data centres and electrification lift North American electricity demand.",
       "src": [
         [
-          "OilPrice.com",
-          "https://oilprice.com/Company-News/Chevron-Cuts-US-Shale-Spending-as-Overseas-Oil-Investment-Surges.html",
+          "Capital Power via BNN Bloomberg",
+          "https://www.bnnbloomberg.ca/press-releases/2026/12/03/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
           "3 Dec"
+        ],
+        [
+          "OilPrice.com",
+          "https://oilprice.com/Company-News/Apollo-and-CPP-Investments-to-Buy-Capital-Power-in-C14-Billion-Deal.html",
+          "4 Dec"
         ]
       ]
     },
@@ -568,6 +546,27 @@
     },
     {
       "s": "autos",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "Hyundai opens its first new Korean car plant in 30 years, a 200,000-a-year EV factory",
+      "sum": "Hyundai Motor held a completion ceremony on 3 Dec for its Ulsan EV plant, built for 2.6 trillion won ($1.97B) on a former test track and able to make up to 200,000 electric vehicles a year. Mass production of its first model, the Genesis GV90 electric SUV, began in October.",
+      "why": "Hyundai is betting on home-built EVs as Korea aims to lift domestic EV output to 2 million a year by 2030 amid Chinese competition.",
+      "src": [
+        [
+          "Korea JoongAng Daily",
+          "https://www.koreajoongangdaily.com/business/hyundai-opens-first-dedicated-ev-plant-in-korea-where-its-export-journey-began-1/13003831",
+          "3 Dec"
+        ],
+        [
+          "UPI",
+          "https://www.upi.com/Top_News/World-News/2026/12/03/hyundai-motor-ulsan/8231796341311/",
+          "3 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
       "tag": "Policy",
       "lead": false,
       "new": false,
@@ -583,27 +582,6 @@
         [
           "Bloomberg via Claims Journal",
           "https://www.claimsjournal.com/news/national/2026/12/02/341606.htm",
-          "2 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "BYD tops 500,000 monthly sales as Geely, Leapmotor and Xpeng set November records",
-      "sum": "BYD sold 500,170 new energy vehicles in November, up 4.2% from a year earlier, as battery-electric sales jumped 35.8% to a record and exports rose 31% to 172,834, offsetting a 28% drop in hybrids. Geely sold a record 312,237 vehicles, Leapmotor 111,823 and Xpeng 60,041, while Nio's deliveries fell 5.4%.",
-      "why": "Surging exports and record volumes from Chinese rivals intensify price competition for carmakers across Asia, Europe and emerging markets.",
-      "src": [
-        [
-          "CnEVPost",
-          "https://cnevpost.com/2026/12/01/roundup-nov-2026-deliveries-automakers-china/",
-          "1 Dec"
-        ],
-        [
-          "electrive",
-          "https://www.electrive.com/2026/12/02/byd-sells-half-a-million-nevs-in-a-single-month-for-the-first-time-this-year/",
           "2 Dec"
         ]
       ]
@@ -634,6 +612,27 @@
       "tag": "Earnings",
       "lead": false,
       "new": true,
+      "h": "Kroger lifts its profit outlook, but grocery sales barely grow",
+      "sum": "Kroger's third-quarter sales rose to $34.87B and adjusted earnings to $1.23 a share, ahead of forecasts, it said on 3 Dec. But identical sales excluding fuel grew just 0.1%, against about 0.6% expected. It raised its full-year adjusted earnings forecast to $5.20 to $5.35 a share and approved a $2B buyback. Shares slipped.",
+      "why": "Near-flat grocery sales show shoppers stretching budgets, leaving supermarkets to lean on online and advertising income for growth.",
+      "src": [
+        [
+          "Kroger filing (SEC)",
+          "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
+          "3 Dec"
+        ],
+        [
+          "Proactive via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/kroger-shares-slip-sluggish-grocery-155100795.html",
+          "3 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Earnings",
+      "lead": false,
+      "new": false,
       "h": "Ulta Beauty lifts its full-year outlook after comparable sales rise 5.8%",
       "sum": "Ulta's third-quarter net sales rose 7.8% to $3.08B and comparable sales grew 5.8%, with earnings up 14.8% to $5.90 a share, it said on 3 Dec. It raised its full-year forecast for comparable sales growth to 4.4% to 4.5%, from 3.2% to 3.7%, and earnings to $29.05 to $29.25 a share. Shares edged up after hours.",
       "why": "Steady beauty spending shows shoppers still pay for small treats even as many trade down on everyday goods.",
@@ -646,22 +645,6 @@
         [
           "The Company Chronicle",
           "https://thecompanychronicle.com/story/ulta-beauty-q3-fy2026-raises-guidance-eps-5-90-december-3-2026",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Earnings",
-      "lead": false,
-      "new": false,
-      "h": "Dollar General raises its profit outlook as same-store sales climb 3.1%",
-      "sum": "Dollar General's third-quarter net sales rose 4.5% to $11.13B and earnings rose to $1.49 a share from $1.28, it said on 3 Dec. It lifted its full-year earnings forecast to about $7.90 to $8.00 a share and same-store sales growth to 2.6% to 2.9%. Shares fell about 5% before the open.",
-      "why": "Gains at dollar stores show shoppers trading down to cheaper chains as high prices and rates squeeze household budgets.",
-      "src": [
-        [
-          "RTTNews",
-          "https://www.rttnews.com/3720204/dollar-general-raises-fy26-outlook-following-q3-profit-revenue-growth-but-shares-fall-5-update.aspx",
           "3 Dec"
         ]
       ]
@@ -686,7 +669,7 @@
       "s": "media",
       "tag": "Product",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Disney+ adds more than 100 live channels and rival services such as Starz in a US overhaul",
       "sum": "Disney+ is bringing over 100 live channels from Hulu + Live TV into its app for subscribers to that service, with cloud DVR, and adding premium add-ons starting with Starz and some Paramount+ with Showtime programming, it was reported on 2 Dec. The standalone Hulu app stays, and more live TV features are due in the coming months.",
       "why": "Turning Disney+ into a hub for live TV and rivals' services puts it in direct competition with YouTube TV and other bundlers.",
@@ -742,22 +725,6 @@
         [
           "Reuters via WHBL",
           "https://whbl.com/2026/12/02/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets/",
-          "2 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Product",
-      "lead": false,
-      "new": false,
-      "h": "Nvidia and SpaceX unveil an orbital AI computing platform, with a first launch in 2027",
-      "sum": "Nvidia unveiled Kyber Galaxy, a compact Vera Rubin system with 72 Rubin GPUs and 36 Vera CPUs designed to run on SpaceX's Starmind satellites, at its GTC event in Washington on 1 Dec. The first launch is planned for 2027, and the FCC has conditionally authorised up to one million Starmind satellites.",
-      "why": "Orbital data centres could open a new market for launch providers and satellite makers as AI demand strains power grids on Earth.",
-      "src": [
-        [
-          "Aerospace Global News",
-          "https://aerospaceglobalnews.com/news/nvidia-and-spacex-build-ai-supercomputers-orbit/",
           "2 Dec"
         ]
       ]
@@ -827,9 +794,35 @@
     },
     {
       "s": "sgmy",
-      "tag": "Policy",
+      "tag": "Markets",
       "lead": true,
       "new": true,
+      "h": "Ringgit slides to a one-year low and the KLCI falls 0.9% as regional tech stocks sell off",
+      "sum": "The ringgit closed at 4.1855 per US dollar on 4 Dec, from 4.1670 a day earlier, its weakest in about a year, as traders priced in a Fed hike next week. The FBM KLCI fell 0.85% to 1,582.41, with losers beating gainers 747 to 337, while Singapore's STI slipped 0.13% to 5,008.1.",
+      "why": "A weaker ringgit raises import costs for Malaysian companies and households, while lifting exporters' earnings in ringgit terms.",
+      "src": [
+        [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/04/ringgit-slips-against-greenback-as-caution-persists-ahead-of-fed-meeting",
+          "4 Dec"
+        ],
+        [
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar",
+          "4 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/04/bursa-malaysia-ends-week-lower-tracking-regional-losses-amid-cautious-sentiment/245971",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Malaysia raises grid connection charges for new data centres more than tenfold",
       "sum": "New data centre projects in Malaysia will pay a load connection charge of RM89.64 per kilowatt, up from RM8.50, and must source at least 30% of their power from renewables, the Digital Ministry told Parliament on 3 Dec. Data centres already draw about 7% of Peninsular Malaysia's electricity, after RM385.7B of approved investment since 2021.",
       "why": "Higher grid costs and green-power rules raise the price of building in one of Asia's fastest-growing data centre hubs.",
@@ -848,9 +841,30 @@
     },
     {
       "s": "sgmy",
-      "tag": "Setback",
+      "tag": "Outlook",
       "lead": false,
       "new": true,
+      "h": "Fitch lifts Malaysia's credit outlook to positive for the first time since 2008",
+      "sum": "Fitch affirmed Malaysia's BBB+ rating and raised its outlook to positive from stable on 2 Dec, citing stronger tax collection and broad investment in manufacturing, data centres and chips. It expects 5.3% growth this year, against a 2.1% median for BBB-rated peers, and sees the 3% deficit goal for 2028 as achievable.",
+      "why": "An eventual upgrade would cut Malaysia's borrowing costs and could draw more foreign money into its bonds and stocks.",
+      "src": [
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/02/fitch-lifts-malaysias-credit-outlook-to-positive-for-the-first-time-since-2008/245605",
+          "2 Dec"
+        ],
+        [
+          "The Rakyat Post",
+          "https://www.therakyatpost.com/news/2026/12/04/malaysia-gets-first-positive-fitch-ratings-outlook-in-18-years/",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Setback",
+      "lead": false,
+      "new": false,
       "h": "UOB-Kay Hian says a data breach exposed details of about 85,000 clients",
       "sum": "Singapore brokerage UOB-Kay Hian said on 3 Dec that an intruder may have accessed systems for account opening and e-statements, detected on 30 Nov, exposing holdings and transaction data for about 82,600 clients and ID details of about 2,400 applicants. Trading is unaffected. MAS put the financial sector on heightened alert after a separate breach at Azalea.",
       "why": "Back-to-back breaches raise pressure on Singapore's brokers and fund managers to spend more on cyber defences.",
@@ -858,22 +872,6 @@
         [
           "The Star",
           "https://www.thestar.com.my/tech/tech-news/2026/12/03/singapore039s-uob-kay-hian-says-data-breach-exposed-85000-clients",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "FTSE Russell names 20 newcomers, from Inari to Westports, for the 50-stock KLCI",
-      "sum": "Bursa Malaysia and FTSE Russell named 20 stocks joining the FBM KLCI as it grows to 50 members on 21 Dec, including Sime Darby, IJM, Inari Amertron, Westports, Top Glove, Dialog and Eco-Shop. All 30 current members stay. Newcomers enter at half weight, with the rest added in June 2027, lifting coverage to 70.5% of Main Market value.",
-      "why": "Funds tracking the benchmark must buy the newcomers, shifting money toward tech, healthcare, industrial and mid-cap names.",
-      "src": [
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut",
           "3 Dec"
         ]
       ]
@@ -885,7 +883,7 @@
       "day": "4",
       "mon": "Dec",
       "ev": "US November jobs report",
-      "note": "9:30pm SGT tonight; Reuters poll median of 90,000 jobs, unemployment seen at 4.1%",
+      "note": "9:30pm SGT tonight; forecasts range from 86,000 to 93,000 jobs, unemployment seen at 4.1%",
       "key": true
     },
     {
