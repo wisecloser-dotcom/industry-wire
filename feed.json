@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-05T04:59:54Z"
+    "label": "Evening edition",
+    "updated": "2026-12-05T10:59:55Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$43,500",
-      "chg": "−17% (24h)",
+      "val": "~$44,700",
+      "chg": "−12.4% (24h)",
       "dir": "down",
-      "asof": "Sat 5 Dec, 10am SGT"
+      "asof": "Sat 5 Dec, 5:30pm SGT"
     },
     {
       "name": "USD/MYR",
@@ -55,24 +55,24 @@
     },
     {
       "name": "Nvidia",
-      "val": "$133.97",
-      "chg": "−3.49%",
+      "val": "$138.81",
+      "chg": "−7.81%",
       "dir": "down",
-      "asof": "Fri 4 Dec after hours"
+      "asof": "Fri 4 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Nvidia's governance crisis widens",
-      "t": "as its board probe extends to a former sales chief and shares drop another 3.5% after a 7.8% Friday slide."
+      "b": "Nvidia's Washington troubles deepen",
+      "t": "as a transcript shows Huang said he did not recall 138 times, while a board probe delays its quarterly filing to 9 Dec."
     },
     {
-      "b": "Bitcoin plunges to $41,700, triggering margin calls",
-      "t": "as quantum fears and a leverage unwind force Trump Media to post $25M and Metaplanet to weigh selling 15% of its coins."
+      "b": "Bitcoin crash drives crypto fear to a record",
+      "t": "with CoinMarketCap's gauge at 2 of 100, bitcoin ETFs losing $1.25B in two days and Standard Chartered halving its forecasts."
     },
     {
       "b": "Fed set to hike despite shrinking payrolls",
-      "t": "with a quarter-point rise fully priced for 9 Dec and the 2-year to 10-year Treasury gap at its narrowest since 2024."
+      "t": "as economists expect quarter-point rises on 9 Dec and again in March, with US inflation data due the following day."
     }
   ],
   "sectors": [
@@ -156,18 +156,23 @@
       "lead": true,
       "new": false,
       "h": "AI rout sinks the Nasdaq 2.4% as Nvidia, AMD and Broadcom tumble about 8%",
-      "sum": "The S&P 500 fell 1.47% to 7,297.07 on 4 Dec and the Nasdaq dropped 2.37% to 24,186.78, while the Dow lost 0.77%. The Philadelphia chip index sank 6.4%, Oracle 9.4% and CoreWeave 12.2% after a report that OpenAI's sales are trailing its targets. Anthropic bucked the trend, rising 4.1%.",
+      "sum": "The S&P 500 fell 1.47% to 7,297.07 on 4 Dec and the Nasdaq dropped 2.37% to 24,186.78, while the Dow lost 0.77%. CoreWeave sank 12.2% and Oracle 9.4% after a report that OpenAI's sales are trailing its targets. The VIX rose 8.3% to 19.99, and the S&P 500 ended the week roughly flat.",
       "why": "Chip and AI infrastructure stocks now drive the index, so doubts about AI returns quickly hit the whole market.",
       "src": [
+        [
+          "N Globe News",
+          "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04",
+          "4 Dec"
+        ],
+        [
+          "Ad Hoc News",
+          "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-19-99-up-8-29-prozent-on-tech-sell-off/70647764",
+          "4 Dec"
+        ],
         [
           "Yahoo Finance",
           "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
           "4 Dec"
-        ],
-        [
-          "KuCoin News",
-          "https://www.kucoin.com/news/flash/us-markets-drop-on-nvidia-and-ai-sector-sell-off-nonfarm-payrolls-decline",
-          "5 Dec"
         ]
       ]
     },
@@ -199,11 +204,11 @@
     },
     {
       "s": "tech",
-      "tag": "Breaking",
+      "tag": "Regulatory",
       "lead": true,
       "new": false,
-      "h": "Nvidia's board probe widens to its ex-sales chief as shares slide 3.5% after hours",
-      "sum": "Nvidia's late-filing notice on 4 Dec said it is probing retired sales head Jay Puri over an unreported relationship, alongside its review of Jensen Huang's ties to a former Megaspeed executive, and is re-checking some controlled shipments in Taiwan. It found material control weaknesses but no misstated accounts. Shares fell 7.8% to $138.81, then 3.5% after hours.",
+      "h": "Nvidia delays its quarterly filing as its board probe widens to a former sales chief",
+      "sum": "Nvidia's late-filing notice on 4 Dec said it is probing retired sales head Jay Puri over an unreported relationship, alongside its review of Jensen Huang's ties to a former Megaspeed executive. It found material control weaknesses but no misstated accounts. Shares fell 7.8% to $138.81 and slipped further after hours. The 10-Q is now due by 9 Dec.",
       "why": "Governance doubts at the dominant AI chip supplier add risk for the whole AI supply chain, days after tough Senate scrutiny.",
       "src": [
         [
@@ -212,13 +217,39 @@
           "4 Dec"
         ],
         [
+          "FinanceFeeds",
+          "https://financefeeds.com/nvidia-nvda-stock-138-saturday-after-late-10-q-filing-material-weakness-bull-151-bear-125/",
+          "5 Dec"
+        ],
+        [
           "Fortune",
           "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/",
           "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "Huang said 'I do not recall' 138 times in House testimony, transcript shows",
+      "sum": "The House Foreign Affairs and China committees on 4 Dec released the transcript of Jensen Huang's sworn 1 Dec interview, in which he said he did not recall 138 times and did not know 122 times. The chairmen accused him of wilful blindness on national security and urged chip export legislation before year-end. President Trump said Huang made a mistake.",
+      "why": "Bipartisan frustration raises the odds of tighter chip export laws that could limit Nvidia's China sales.",
+      "src": [
+        [
+          "House Foreign Affairs Committee",
+          "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+          "4 Dec"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+          "5 Dec"
+        ],
+        [
+          "NPR",
+          "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
           "4 Dec"
         ]
       ]
@@ -293,9 +324,30 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Outlook",
       "lead": false,
       "new": true,
+      "h": "Economists expect Fed hikes on 9 Dec and again in March, Bloomberg survey shows",
+      "sum": "Nearly all economists in a Bloomberg survey published on 4 Dec expect a quarter-point hike next week, lifting the Fed's target range to 4% to 4.25%, followed by another in March. About 80% see inflation risks tilted higher. ABN Amro expects December to be the last hike, arguing inflation will ease enough for a hold.",
+      "why": "A longer hiking cycle would keep funding costs climbing for banks and borrowers even as the job market weakens.",
+      "src": [
+        [
+          "TokenPost, citing Bloomberg",
+          "https://www.tokenpost.com/news/regulation/68496",
+          "4 Dec"
+        ],
+        [
+          "ABN Amro",
+          "https://www.abnamro.com/research/en/our-research/fomc-preview-decembers-hike-should-be-the-last",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
+      "new": false,
       "h": "Treasury curve flattens to its narrowest since 2024 as traders bet on more Fed hikes",
       "sum": "The 2-year Treasury yield ended the week at 4.81% and the 10-year at 5.01%, leaving the gap between them near 0.21 percentage points, the smallest since December 2024. Traders fully price a quarter-point Fed hike on 9 Dec and see two more by June. The dollar index rose for a seventh straight week to 104.95.",
       "why": "A flatter curve squeezes banks' lending margins, since they fund at short-term rates and lend at longer ones.",
@@ -313,49 +365,28 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "India's central bank raises its repo rate by half a point to 6% as inflation tops target",
-      "sum": "The Reserve Bank of India lifted its repo rate 50 basis points to 6% on 4 Dec in a unanimous vote, after a quarter-point hike in October, and kept its calibrated tightening stance. Retail inflation was 6.09% in October, above its 6% upper limit. It raised its growth forecast for the year to March 2027 to 7.5%.",
-      "why": "Faster Indian tightening raises loan costs for borrowers and lenders' funding costs as central banks worldwide turn toward hikes.",
-      "src": [
-        [
-          "Business Standard",
-          "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
-          "4 Dec"
-        ],
-        [
-          "Business Upturn",
-          "https://businessupturn.com/finance/economy/rbi-hikes-repo-rate-by-50-bps-to-6-00-and-keeps-calibrated-tightening-stance-raises-fy27-gdp-forecast-to-7-5/",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin plunges to $41,700, its lowest since early 2024, before steadying near $43,500",
-      "sum": "Bitcoin fell from about $47,500 to below $42,000 in roughly half an hour late on 4 Dec, touching $41,666 on Bitstamp, its lowest since January 2024. It traded at $43,469 at 10am Singapore time on 5 Dec, down nearly 17% in a day. Net futures selling of about $8.3B since Thursday dwarfed $349M in spot sales.",
-      "why": "A leverage-driven crash below $42,000 tests lenders and companies that borrowed against bitcoin, raising the risk of forced selling.",
+      "h": "Bitcoin hovers near $44,600 as a crypto fear gauge hits a record low of 2",
+      "sum": "Bitcoin traded near $44,600 on 5 Dec after touching about $41,700 late on 4 Dec, capping a two-day fall of $13,426, its largest ever in dollar terms. CoinMarketCap's fear and greed index hit 2 out of 100, a record low. US spot bitcoin ETFs lost about $1.25B over Thursday and Friday, Farside data show.",
+      "why": "Record fear and heavy ETF outflows show big investors retreating, raising the risk of more forced selling by leveraged holders.",
       "src": [
+        [
+          "Bitcoin.com News",
+          "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/",
+          "5 Dec"
+        ],
+        [
+          "crypto.news",
+          "https://crypto.news/bitcoin-breaks-42000-rebound-levels/",
+          "5 Dec"
+        ],
         [
           "CoinDesk",
           "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
           "4 Dec"
-        ],
-        [
-          "The Defiant",
-          "https://thedefiant.io/news/markets/bitcoin-falls-below-42-000-before-rebounding-to-45-000",
-          "5 Dec"
-        ],
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/finance/2026/12/05/bitcoin-plunges-to-43000-on-first-trust-crisis-since-ftx",
-          "5 Dec"
         ]
       ]
     },
@@ -363,7 +394,7 @@
       "s": "fintech",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Margin calls hit bitcoin borrowers as Trump Media posts $25M and Metaplanet mulls sales",
       "sum": "Trump Media sent $25M to meet a Blockchain.com margin call on a $200M bitcoin-backed loan, Reuters reported on 4 Dec, and Maple Finance said calls are going out across the industry. Metaplanet dropped its 100,000-coin goal and may sell about 15% of its 44,000 bitcoin. Strategy's paper loss on its holdings reached about $27B.",
       "why": "Companies that piled into bitcoin as a treasury asset now face pressure to sell into a falling market, which could deepen the slide.",
@@ -387,17 +418,17 @@
     },
     {
       "s": "fintech",
-      "tag": "Outlook",
+      "tag": "Forecast",
       "lead": false,
-      "new": false,
-      "h": "Crypto leaders push back on quantum panic as BNB Chain targets a switch within weeks",
-      "sum": "Binance co-founder Changpeng Zhao said on 3 Dec that BNB Chain aims to move to post-quantum cryptography within four to eight weeks, while Strategy's Michael Saylor said no practical AI or quantum attack on bitcoin has been shown. Their remarks followed a 2 Dec NSA call to speed up encryption upgrades.",
-      "why": "How quickly major blockchains can swap their cryptography will decide whether the security scare does lasting damage to crypto adoption.",
+      "new": true,
+      "h": "Standard Chartered halves its bitcoin forecasts and now sees $60,000 by end-2026",
+      "sum": "Standard Chartered's Geoff Kendrick cut his end-2026 bitcoin forecast to $60,000 from $100,000 and his 2030 target to $250,000 from $500,000 in a 4 Dec report, citing AI and quantum computing risks. Citing Presidio Bitcoin, he said about 6.5M bitcoin, roughly a third of supply, sit in wallets a powerful quantum computer could attack.",
+      "why": "A major bank cutting its outlook shows quantum security worries becoming a mainstream factor in how investors value crypto.",
       "src": [
         [
-          "The Block",
-          "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-          "3 Dec"
+          "Bitcoin Magazine",
+          "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
+          "4 Dec"
         ]
       ]
     },
@@ -405,7 +436,7 @@
       "s": "biotech",
       "tag": "Product",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Lilly launches its orforglipron weight-loss pill in China, the first approved there",
       "sum": "Eli Lilly said on 4 Dec that its GLP-1 pill orforglipron, sold as Foundayo in the US, is now shipping to hospitals, pharmacies and approved online platforms across China after approval in November. It is the first GLP-1 weight-loss pill cleared in China, where it competes with injections from Novo Nordisk, Pfizer and Innovent.",
       "why": "An early lead in China's huge obesity market gives Lilly an edge over Novo Nordisk, whose rival pill is not yet approved there.",
@@ -418,6 +449,22 @@
         [
           "Reuters via SRN",
           "https://d2233.cms.socastsrm.com/2026/12/04/eli-lilly-says-its-glp-1-weight-loss-pill-has-launched-in-china/",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "FDA approves Roche's Gazyva for lupus after strong late-stage trial results",
+      "sum": "The FDA cleared Roche's Gazyva for adults with moderate to severe systemic lupus on standard therapy, the company said on 4 Dec. In the ALLEGORY trial, 76.7% of patients responded at week 52 versus 53.5% on placebo, and 80% cut steroids to 7.5mg a day or less versus 54.1%. Europe's regulators have backed approval.",
+      "why": "It moves an established cancer antibody into lupus, which affects more than 200,000 people in the US, widening Roche's autoimmune business.",
+      "src": [
+        [
+          "Roche via GlobeNewswire",
+          "https://www.globenewswire.com/news-release/2026/12/04/3415768/0/en/fda-approves-roche-s-gazyva-gazyvaro-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus.html",
           "4 Dec"
         ]
       ]
@@ -444,53 +491,43 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
+      "s": "energy",
+      "tag": "Markets",
+      "lead": true,
       "new": false,
-      "h": "Alvotech wins FDA nods for copies of Prolia, Xgeva, Simponi and Eylea in a single day",
-      "sum": "The FDA approved Alvotech's denosumab biosimilars Sybdensi and Fidoncy, copies of the bone drugs Prolia and Xgeva that partner Dr. Reddy's will sell in the US, and Gomosdi, a copy of Simponi, the company said on 4 Dec. It also cleared Jyelei, an interchangeable copy of the eye drug Eylea that Teva will sell.",
-      "why": "More copies of big biologics add price pressure in denosumab and aflibercept, two large markets already open to competition.",
+      "h": "Brent posts a 4% weekly loss as US job cuts and rising stockpiles stoke glut worries",
+      "sum": "Brent settled 1.4% lower at $91.63 a barrel on 4 Dec, down about 4% for the week, while WTI fell 1.43% to $83.15 but edged up 0.2% on the week, after US payrolls unexpectedly shrank and crude stocks rose. Gulf crude and fuel loadings in November stayed above 80% of prewar levels, Vortexa data showed.",
+      "why": "Signs of a looming glut are outweighing Gulf shipping attacks, squeezing producers' revenue and budgets.",
       "src": [
         [
-          "Alvotech via GlobeNewswire",
-          "https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html",
-          "4 Dec"
+          "Reuters via AsiaOne",
+          "https://www.asiaone.com/money/oil-falls-after-us-employment-declines-crude-inventories-build",
+          "5 Dec"
         ],
         [
-          "Alvotech via GlobeNewswire",
-          "https://www.globenewswire.com/news-release/2026/12/04/3415761/0/en/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria.html",
-          "4 Dec"
-        ],
-        [
-          "Alvotech via GlobeNewswire",
-          "https://www.globenewswire.com/news-release/2026/12/04/3415385/0/en/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea.html",
+          "EnergyNow",
+          "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
           "4 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Markets",
-      "lead": true,
-      "new": false,
-      "h": "Oil posts a weekly loss as US supply swells and a payrolls miss stokes glut worries",
-      "sum": "Brent settled 1.4% lower at $91.63 a barrel on 4 Dec and WTI fell 1.4% to $83.15, leaving both down for the week after US payrolls unexpectedly shrank. Macquarie sees a 2027 surplus of about 3M barrels a day. Iran's Revolutionary Guards said tankers hit mines near Hormuz, a claim not independently verified.",
-      "why": "Forecasts of a large 2027 glut are outweighing Gulf shipping risks, pressuring producers' budgets and pricing power.",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "h": "Iran says a tanker exploded near Hormuz and threatens all Gulf oil exports",
+      "sum": "Iran's Revolutionary Guards navy said an unnamed tanker exploded east of the Strait of Hormuz while transferring crude to another ship on what it called an illegal route, state media reported early on 5 Dec. It said no oil would leave the region while the US naval blockade of Iran remains. The claim has not been independently verified.",
+      "why": "Repeated threats keep a risk premium in Gulf shipping and insurance costs even as forecasts of a 2027 glut weigh on prices.",
       "src": [
         [
-          "Rigzone",
-          "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article",
-          "4 Dec"
+          "Middle East Eye",
+          "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
+          "5 Dec"
         ],
         [
-          "EnergyNow",
-          "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
-          "4 Dec"
-        ],
-        [
-          "Gulf News",
-          "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+          "TASS",
+          "https://tass.com/world/2229979",
           "4 Dec"
         ]
       ]
@@ -499,7 +536,7 @@
       "s": "energy",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Petronas buys 30% of Equinor's Bay du Nord oil project off Newfoundland",
       "sum": "Petronas agreed on 4 Dec to take a 30% stake in the Bay du Nord deepwater project, leaving operator Equinor with 40% and Shell with 30%; terms were not disclosed. The first phase targets more than 400M barrels, with a final investment decision planned for early 2027 and first oil in 2031.",
       "why": "A third partner spreads the cost of a remote deepwater build and keeps the project on course for a 2027 investment decision.",
@@ -512,31 +549,10 @@
       ]
     },
     {
-      "s": "energy",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Apollo and CPP Investments agree a C$14B takeover of Capital Power, with Temasek investing",
-      "sum": "Apollo funds and CPP Investments will buy Canadian power producer Capital Power for C$85 a share in cash, a 23% premium to its 2 Dec close, valuing its equity at C$14B and the company at C$21B including debt, it said on 3 Dec. OMERS and Temasek are co-investing. Closing is expected in the second half of 2027.",
-      "why": "Big investors are paying up for gas and power plants as AI data centres and electrification lift North American electricity demand.",
-      "src": [
-        [
-          "Capital Power via BNN Bloomberg",
-          "https://www.bnnbloomberg.ca/press-releases/2026/12/03/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
-          "3 Dec"
-        ],
-        [
-          "OilPrice.com",
-          "https://oilprice.com/Company-News/Apollo-and-CPP-Investments-to-Buy-Capital-Power-in-C14-Billion-Deal.html",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
       "s": "autos",
       "tag": "Product",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Tesla to roll out city-street driving assistance in China within six weeks",
       "sum": "Tesla said on 4 Dec that an upgraded system named Tesla Assisted Driving, which can handle intersections, pedestrians and cyclists under driver supervision, will reach eligible cars in China in batches over two to six weeks. Its China version had been limited to highway features. The package costs about $8,000, and cars built before 2023 do not qualify.",
       "why": "Urban driver assistance is a key selling point in China, where Tesla's sales fell 15% in the first ten months as local rivals advanced.",
@@ -565,22 +581,6 @@
         [
           "Rallies.ai",
           "https://rallies.ai/news/morgan-stanley-lifts-ford-general-motors-price-targets-on-resilient-us-auto-demand-e80fd0c24f5a8e7d",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Restructuring",
-      "lead": false,
-      "new": false,
-      "h": "Stellantis vows deeper cost cuts as chip and material prices squeeze its turnaround",
-      "sum": "Chief executive Antonio Filosa told a Goldman Sachs conference on 3 Dec that Stellantis will cut harder on plants and salaries, and stood by its goal of positive industrial free cash flow in 2027. Its programme targets €6B a year in savings. Shares have fallen about two-thirds this year, and UBS has cut the stock to sell.",
-      "why": "Rising memory-chip and material costs are a new squeeze on carmakers trying to rebuild profits.",
-      "src": [
-        [
-          "CBT News",
-          "https://www.cbtnews.com/stellantis-cost-cuts-to-go-deeper/",
           "4 Dec"
         ]
       ]
@@ -662,20 +662,15 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": false,
-      "new": false,
-      "h": "Victoria's Secret sinks about 23% as cost pressures blunt a raised sales forecast",
-      "sum": "Victoria's Secret's third-quarter sales rose 11% to $1.64B, with comparable sales up 10%, and it raised its full-year sales forecast to $7.197B to $7.237B on 3 Dec. But it kept its earnings outlook, citing transportation costs, and will wind down Adore Me. Shares were down about 23% by midday.",
-      "why": "Freight and operating costs are eating into holiday gains, showing how hard it is for retailers to turn sales into profit.",
+      "new": true,
+      "h": "Dollar General beats profit forecasts but says core shoppers remain stretched",
+      "sum": "Dollar General earned $1.49 a share in its third quarter, above the $1.41 analysts expected, on sales of $11.13B, and raised the low end of its full-year same-store sales forecast to 2.6%. Chief executive Todd Vasos said core shoppers remain financially constrained, while higher-income customers added traffic.",
+      "why": "Wealthier shoppers trading down are helping discounters, but strained low-income customers limit spending beyond essentials.",
       "src": [
         [
-          "Investing.com",
-          "https://www.investing.com/news/company-news/victorias-secret-q3-2026-slides-record-sales-shares-drop-21-93CH-5064909",
-          "3 Dec"
-        ],
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/victorias-secret-q3-adore-me-wind-down-guidance-raise-stock-down-23-december-3-2026",
-          "3 Dec"
+          "Finexus",
+          "https://api.finexus.net/api/news/earnings/133139/html",
+          "4 Dec"
         ]
       ]
     },
@@ -745,16 +740,21 @@
     },
     {
       "s": "aero",
-      "tag": "Deal",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Safran agrees to buy 70% of night-vision maker Theon at a 62% premium",
-      "sum": "France's Safran will pay €47 a share for 70.1% of Greek night-vision specialist Theon International, valuing its equity at €3.65B, 62% above its three-month average price, it said on 3 Dec. It will then offer the same price to other holders. Completion is expected in the second half of 2027, with about €100M in yearly synergies after five years.",
-      "why": "It shows big defence groups paying steep prices to lock in niche equipment makers as European military spending rises.",
+      "h": "Airbus needs a record of about 160 deliveries in December to hit its 870-jet goal",
+      "sum": "Airbus handed over about 83 jets in November, Cirium data showed, leaving it needing roughly 160 in December, above the monthly record of 138 set in December 2019, to reach its 2026 target of 870. Boeing delivered about 43 jets in November, including seven 787s, IBA data showed. Official figures are due on 7 and 8 Dec.",
+      "why": "Year-end deliveries drive both planemakers' cash flow, and a shortfall would ripple through suppliers' 2027 plans.",
       "src": [
         [
           "Investing.com",
-          "https://www.investing.com/news/stock-market-news/safran-to-buy-nightvision-maker-theon-in-365-billion-deal-at-62-premium-5063402",
+          "https://investing.com/news/company-news/airbus-on-track-for-record-december-after-83-november-deliveries-93CH-5062386",
+          "2 Dec"
+        ],
+        [
+          "Reuters via Euronext",
+          "https://live.euronext.com/en/financial-news/airbus-boeing-need-busy-december-hit-2026-jet-delivery-targets",
           "3 Dec"
         ]
       ]
@@ -764,10 +764,15 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "SpaceX shares fall nearly 5% in the AI sell-off ahead of Tuesday's lock-up expiry",
-      "sum": "SpaceX fell about 4.8% to $132.06 by midday on 4 Dec as the OpenAI revenue report hit AI-linked stocks, which now matter more to the rocket maker as its AI business grows. Tesla chair Robyn Denholm said merger talks with SpaceX are progressing but no deal is guaranteed. The last insider lock-up from its IPO ends on 8 Dec.",
+      "h": "SpaceX slips below its $135 IPO price in the AI sell-off ahead of Tuesday's lock-up expiry",
+      "sum": "SpaceX fell about 5% to roughly $132 on 4 Dec, below its $135 IPO price, as the OpenAI revenue report hit AI-linked stocks. Tesla chair Robyn Denholm told shareholders the two companies have not agreed a merger and one cannot be guaranteed. The last insider lock-up from the IPO ends on 8 Dec.",
       "why": "Fresh share supply and AI doubts will test demand for SpaceX stock as insiders gain freedom to sell.",
       "src": [
+        [
+          "CEO Economy",
+          "https://ceoeconomy.com/article/spacex-shares-sink-below-ipo-price-as-tesla-chair-says-no-merger-deal",
+          "4 Dec"
+        ],
         [
           "Motley Fool",
           "https://www.fool.com/investing/2026/12/04/why-spacex-stock-is-down-today/",
@@ -853,19 +858,24 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Wong and Anwar seal a boundary update and nuclear safety pact at their Ipoh retreat",
-      "sum": "At their 13th Leaders' Retreat on 5 Dec, the prime ministers exchanged an update to the 1995 Johor Strait boundary deal, changing coordinates but not the line, plus a nuclear safety pact. The RTS Link still has no start date. Cross-border taxi quotas rose to 500 a side, and Singapore has conditionally approved 900MW of power imports from Johor.",
+      "h": "Wong and Anwar target a February 2027 RTS Link start and seal a boundary update",
+      "sum": "At their 13th Leaders' Retreat in Perak ending 5 Dec, the prime ministers signed a Johor Strait boundary coordinates update and a nuclear safety pact, and said the RTS Link should start in February 2027. The Johor-Singapore economic zone drew RM88.83B of approved investment from January 2025 to June 2026, and bilateral trade rose 41.4% in January to September.",
       "why": "Energy links, transport and the Johor-Singapore economic zone are the main channels for cross-border investment between the two economies.",
       "src": [
         [
-          "AsiaOne",
-          "https://www.asiaone.com/singapore/singapore-malaysia-leaders-retreat-ipoh-energy-cooperation-connectivity-energy",
+          "Singapore PMO joint statement",
+          "https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/",
           "5 Dec"
         ],
         [
-          "Singapore MFA",
-          "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/pm-lawrence-wong-to-visit-ipoh--malaysia--dec-2026-/",
-          "4 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/05/woodlands-settled-rts-link-expected-to-open-by-end-feb-2027-or-slightly-later-says-anwar/246043",
+          "5 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/05/with-rm8883b-in-approved-investments-anwar-and-wong-eye-next-phase-of-johor-singapore-special-economic-zone/246074",
+          "5 Dec"
         ]
       ]
     },
@@ -873,7 +883,7 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "KLCI to grow to 50 stocks on 21 Dec, adding Inari, Sime Darby, Top Glove and 17 more",
       "sum": "FTSE Russell and Bursa Malaysia said on 4 Dec that the benchmark FBM KLCI will expand from 30 to 50 constituents on 21 Dec, lifting its coverage of Main Market value to about 70.5% from 58.8%. The 20 newcomers, including Inari Amertron, Dialog, IJM and Westports, enter at half weight, with full weight from the June 2027 review.",
       "why": "Funds tracking the KLCI must buy the newcomers, shifting flows toward mid-sized Malaysian firms and broadening the benchmark.",
@@ -890,23 +900,23 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Ringgit slides to a one-year low and the KLCI falls 0.9% as regional tech stocks sell off",
-      "sum": "The ringgit closed at 4.1855 per US dollar on 4 Dec, from 4.1670 a day earlier, its weakest in about a year, as traders priced in a Fed hike next week. The FBM KLCI fell 0.85% to 1,582.41, with losers beating gainers 747 to 337, while Singapore's STI slipped 0.13% to 5,008.1.",
+      "h": "Ringgit ends the week about 1.6% weaker at a one-year low as a Fed hike nears",
+      "sum": "The ringgit closed at 4.1855 per US dollar on 4 Dec, from 4.1190 a week earlier, while the FBM KLCI slipped 6.83 points over the week to 1,582.41. Bank Muamalat's Mohd Afzanizam Abdul Rashid expects the currency to trade between 4.16 and 4.20 next week as markets price a Fed hike on 9 Dec.",
       "why": "A weaker ringgit raises import costs for Malaysian companies and households, while lifting exporters' earnings in ringgit terms.",
       "src": [
         [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/business/2026/12/04/ringgit-slips-against-greenback-as-caution-persists-ahead-of-fed-meeting",
-          "4 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/05/ringgit-could-test-rm420-against-us-dollar-next-week-as-fed-decision-looms/246098",
+          "5 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/05/bursa-malaysia-likely-to-tread-cautiously-next-week-as-global-monetary-policy-takes-centre-stage/246099",
+          "5 Dec"
         ],
         [
           "The Star",
           "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar",
-          "4 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/04/bursa-malaysia-ends-week-lower-tracking-regional-losses-amid-cautious-sentiment/245971",
           "4 Dec"
         ]
       ]
@@ -949,8 +959,8 @@
       "dow": "Tue",
       "day": "8",
       "mon": "Dec",
-      "ev": "Adobe earnings and China November trade data",
-      "note": "Adobe fiscal fourth-quarter results after the US close",
+      "ev": "China November trade data",
+      "note": "Customs figures on exports and imports",
       "key": false
     },
     {
@@ -981,7 +991,7 @@
       "dow": "Wed",
       "day": "9",
       "mon": "Dec",
-      "ev": "Broadcom earnings",
+      "ev": "Broadcom and Adobe earnings",
       "note": "Fiscal fourth-quarter results after the US close",
       "key": false
     },
