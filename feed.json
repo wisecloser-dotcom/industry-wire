@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-05T10:59:55Z"
+    "label": "Morning edition",
+    "updated": "2026-12-05T23:59:15Z"
   },
   "tape": [
     {
@@ -26,13 +26,6 @@
       "asof": "Fri 4 Dec close"
     },
     {
-      "name": "VIX",
-      "val": "19.99",
-      "chg": "+8.29%",
-      "dir": "up",
-      "asof": "Fri 4 Dec close"
-    },
-    {
       "name": "Brent crude",
       "val": "$91.63/bbl",
       "chg": "−1.41%",
@@ -41,15 +34,15 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$44,700",
-      "chg": "−12.4% (24h)",
+      "val": "~$43,800",
+      "chg": "−12.2% (24h)",
       "dir": "down",
-      "asof": "Sat 5 Dec, 5:30pm SGT"
+      "asof": "Sat 5 Dec, 1:35pm ET"
     },
     {
       "name": "USD/MYR",
       "val": "4.1855",
-      "chg": "+0.44%",
+      "chg": "+1.61% (week)",
       "dir": "up",
       "asof": "Fri 4 Dec, 6pm close"
     },
@@ -63,16 +56,16 @@
   ],
   "bigpic": [
     {
-      "b": "Nvidia's Washington troubles deepen",
-      "t": "as a transcript shows Huang said he did not recall 138 times, while a board probe delays its quarterly filing to 9 Dec."
+      "b": "AI labs confirm flaws in internet encryption",
+      "t": "as OpenAI and Anthropic say unreleased models found long-standing weaknesses, while wallet security fears briefly sent bitcoin below $41,000."
     },
     {
-      "b": "Bitcoin crash drives crypto fear to a record",
-      "t": "with CoinMarketCap's gauge at 2 of 100, bitcoin ETFs losing $1.25B in two days and Standard Chartered halving its forecasts."
+      "b": "Iran escalates threats to Gulf shipping",
+      "t": "claiming five tankers burned near Hormuz on Saturday as another ship was hit off the UAE, though Brent still fell 4% last week."
     },
     {
-      "b": "Fed set to hike despite shrinking payrolls",
-      "t": "as economists expect quarter-point rises on 9 Dec and again in March, with US inflation data due the following day."
+      "b": "A pivotal week for the Fed and Nvidia",
+      "t": "with a quarter-point rate hike priced for Wednesday, Nvidia's delayed quarterly filing due the same day and US inflation data on Thursday."
     }
   ],
   "sectors": [
@@ -156,7 +149,7 @@
       "lead": true,
       "new": false,
       "h": "AI rout sinks the Nasdaq 2.4% as Nvidia, AMD and Broadcom tumble about 8%",
-      "sum": "The S&P 500 fell 1.47% to 7,297.07 on 4 Dec and the Nasdaq dropped 2.37% to 24,186.78, while the Dow lost 0.77%. CoreWeave sank 12.2% and Oracle 9.4% after a report that OpenAI's sales are trailing its targets. The VIX rose 8.3% to 19.99, and the S&P 500 ended the week roughly flat.",
+      "sum": "The S&P 500 fell 1.47% to 7,297.07 on 4 Dec and the Nasdaq dropped 2.37% to 24,186.78, while the Dow lost 0.77%. The Philadelphia semiconductor index sank 6.4% after a report that OpenAI's sales are trailing its targets, with CoreWeave down 12.2% and Oracle 9.4%. The S&P 500 ended the week roughly flat.",
       "why": "Chip and AI infrastructure stocks now drive the index, so doubts about AI returns quickly hit the whole market.",
       "src": [
         [
@@ -165,8 +158,8 @@
           "4 Dec"
         ],
         [
-          "Ad Hoc News",
-          "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-at-19-99-up-8-29-prozent-on-tech-sell-off/70647764",
+          "The Weekend Spread",
+          "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
           "4 Dec"
         ],
         [
@@ -178,34 +171,50 @@
     },
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Outlook",
       "lead": false,
-      "new": false,
-      "h": "Kospi sinks 5% and Nasdaq futures slide as an OpenAI report revives AI spending fears",
-      "sum": "South Korea's Kospi closed down 5.02% at 5,241.52 on 4 Dec after rising almost 3% earlier, and the Nikkei fell 2.7%, after the Wall Street Journal said OpenAI's sales were trailing its own target. SK hynix fell 6.3% and SoftBank 7%. Nasdaq 100 futures were down about 1.9% at 5:35am ET.",
-      "why": "The reversal shows how heavily chipmakers and AI infrastructure firms now depend on OpenAI turning its spending plans into revenue.",
+      "new": true,
+      "h": "Fed hike, US inflation data and Broadcom results set up a pivotal week for markets",
+      "sum": "Futures price a roughly 92% to 97% chance that the Fed lifts rates a quarter point to 4% to 4.25% on 9 Dec, with new projections due. Broadcom, which guided to about $34.8B in quarterly revenue, and Adobe report that evening. November CPI follows on 10 Dec, and federal funding lapses after 11 Dec.",
+      "why": "After the AI sell-off, guidance on rates and chip demand will show whether the rout deepens or stabilises.",
       "src": [
         [
-          "TradingKey",
-          "https://www.tradingkey.com/analysis/stocks/more/262334729-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
-          "4 Dec"
+          "Regards of Wallstreet",
+          "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+          "5 Dec"
         ],
         [
-          "TipRanks",
-          "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment",
-          "4 Dec"
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
+          "5 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Breaking",
+      "lead": true,
+      "new": true,
+      "h": "OpenAI and Anthropic say unreleased AI models found flaws in internet encryption",
+      "sum": "In a joint statement on 5 Dec, OpenAI and Anthropic said unreleased models uncovered long-standing mathematical weaknesses in some of the cryptography protecting the internet. They said NIST's post-quantum standards are unaffected, there is no immediate public threat and they will withhold their methods. Both plan to move their systems to post-quantum encryption in the first half of 2027.",
+      "why": "Banks, payment networks and crypto wallets rely on public-key cryptography, so security upgrades could become an urgent, costly priority.",
+      "src": [
+        [
+          "Engadget",
+          "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+          "5 Dec"
         ],
         [
-          "AFP via Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/04/asian-tech-stocks-tumble-as-openai-revenue-shortfall-revives-fears-over-ai-spending/245937",
-          "4 Dec"
+          "The Hacker News",
+          "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "5 Dec"
         ]
       ]
     },
     {
       "s": "tech",
       "tag": "Regulatory",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Nvidia delays its quarterly filing as its board probe widens to a former sales chief",
       "sum": "Nvidia's late-filing notice on 4 Dec said it is probing retired sales head Jay Puri over an unreported relationship, alongside its review of Jensen Huang's ties to a former Megaspeed executive. It found material control weaknesses but no misstated accounts. Shares fell 7.8% to $138.81 and slipped further after hours. The 10-Q is now due by 9 Dec.",
@@ -232,7 +241,7 @@
       "s": "tech",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Huang said 'I do not recall' 138 times in House testimony, transcript shows",
       "sum": "The House Foreign Affairs and China committees on 4 Dec released the transcript of Jensen Huang's sworn 1 Dec interview, in which he said he did not recall 138 times and did not know 122 times. The chairmen accused him of wilful blindness on national security and urged chip export legislation before year-end. President Trump said Huang made a mistake.",
       "why": "Bipartisan frustration raises the odds of tighter chip export laws that could limit Nvidia's China sales.",
@@ -259,39 +268,18 @@
       "tag": "Setback",
       "lead": false,
       "new": false,
-      "h": "OpenAI's sales run rate stalls near $50B, about 20% short of its own target, WSJ says",
-      "sum": "OpenAI ended November with annualised revenue of about $50B, roughly flat over two months and nearly 20% below its internal fourth-quarter outlook, the Wall Street Journal reported, citing a lacklustre debut for GPT-6.2. CoreWeave fell about 6% and Oracle about 4% in overnight trading. Reuters said it could not verify the report.",
-      "why": "OpenAI's growth underpins large cloud, chip and data centre contracts, so a slowdown raises doubts about the pace of AI infrastructure spending.",
+      "h": "TSMC says its US plan stays at $265B, disputing the $365B total cited at its Arizona event",
+      "sum": "At the 4 Dec groundbreaking for its fifth Phoenix fab, chief executive C.C. Wei referred to another $100B and President Trump put TSMC's US total at $365B. TSMC later said that $100B was announced in July and its plan remains $265B, while a White House official stood by the higher figure. TSMC's US shares fell nearly 5% that day.",
+      "why": "The size of TSMC's US build-out sets how much leading-edge chip capacity US customers can source at home.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
-          "4 Dec"
+          "Focus Taiwan",
+          "https://focustaiwan.tw/business/202612050002",
+          "5 Dec"
         ],
         [
-          "Stocktwits",
-          "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Milestone",
-      "lead": false,
-      "new": false,
-      "h": "TSMC pledges another $100B for Arizona, lifting its planned US total to $365B",
-      "sum": "TSMC chief executive C.C. Wei announced the extra $100B on 4 Dec at a groundbreaking for the fifth phase of its Phoenix campus, attended by President Trump. The site, which TSMC first backed with $12B in 2020, makes chips for Apple, Nvidia, AMD, Broadcom and Qualcomm. Nvidia's Jensen Huang did not attend.",
-      "why": "It moves more leading-edge chipmaking onto US soil, reducing customers' reliance on Taiwan for advanced AI chips.",
-      "src": [
-        [
-          "Fox Business",
-          "https://www.foxbusiness.com/politics/chip-giant-tsmc-announces-surprise-100b-us-investment-trump-visits-massive-arizona-construction-site",
-          "4 Dec"
-        ],
-        [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "Yahoo Finance",
+          "https://finance.yahoo.com/technology/articles/trump-admin-reportedly-insists-tsmc-072222410.html",
           "4 Dec"
         ]
       ]
@@ -301,7 +289,7 @@
       "tag": "Data",
       "lead": true,
       "new": false,
-      "h": "US payrolls unexpectedly shrink by 6,000, but a Fed hike next week still looks likely",
+      "h": "US payrolls unexpectedly shrink by 6,000, but a Fed hike on 9 Dec still looks likely",
       "sum": "Employers cut 6,000 jobs in November against forecasts for a gain near 90,000, and September and October were revised down by a combined 78,000, the BLS said on 4 Dec. Unemployment slipped to 4.0% as fewer people sought work. Futures still priced a 94.6% chance of a quarter-point hike on 9 Dec, and the 10-year yield fell to 5.01%.",
       "why": "A shrinking job market alongside inflation near 4% leaves the Fed raising rates into a slowdown, squeezing borrowers and credit quality.",
       "src": [
@@ -324,11 +312,32 @@
     },
     {
       "s": "banking",
-      "tag": "Outlook",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
+      "h": "Fed sets a 10 Dec board vote on final Basel III and big-bank surcharge capital rules",
+      "sum": "The Fed board will meet in open session at 10am ET on 10 Dec to consider final rules revising risk-based capital requirements, including the Basel III endgame and the surcharge on the largest global banks. Fed staff estimated in March that the proposals would cut aggregate core capital requirements for the biggest banks by 2.4%.",
+      "why": "Lower capital requirements would free up balance sheet at the largest US banks for lending, trading and buybacks.",
+      "src": [
+        [
+          "Federal Reserve notice",
+          "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261210open.htm",
+          "3 Dec"
+        ],
+        [
+          "Latin Times",
+          "https://www.latintimes.com/fed-basel-iii-gsib-surcharge-proposals-finalization-602058",
+          "1 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Outlook",
+      "lead": false,
+      "new": false,
       "h": "Economists expect Fed hikes on 9 Dec and again in March, Bloomberg survey shows",
-      "sum": "Nearly all economists in a Bloomberg survey published on 4 Dec expect a quarter-point hike next week, lifting the Fed's target range to 4% to 4.25%, followed by another in March. About 80% see inflation risks tilted higher. ABN Amro expects December to be the last hike, arguing inflation will ease enough for a hold.",
+      "sum": "Nearly all economists in a Bloomberg survey published on 4 Dec expect a quarter-point hike on 9 Dec, lifting the Fed's target range to 4% to 4.25%, followed by another in March. About 80% see inflation risks tilted higher. ABN Amro expects December to be the last hike, arguing inflation will ease enough for a hold.",
       "why": "A longer hiking cycle would keep funding costs climbing for banks and borrowers even as the job market weakens.",
       "src": [
         [
@@ -344,75 +353,44 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
+      "s": "fintech",
+      "tag": "Markets",
+      "lead": true,
       "new": false,
-      "h": "Treasury curve flattens to its narrowest since 2024 as traders bet on more Fed hikes",
-      "sum": "The 2-year Treasury yield ended the week at 4.81% and the 10-year at 5.01%, leaving the gap between them near 0.21 percentage points, the smallest since December 2024. Traders fully price a quarter-point Fed hike on 9 Dec and see two more by June. The dollar index rose for a seventh straight week to 104.95.",
-      "why": "A flatter curve squeezes banks' lending margins, since they fund at short-term rates and lend at longer ones.",
+      "h": "Bitcoin briefly slides below $41,000, half its level a month ago, before steadying",
+      "sum": "Bitcoin touched $40,906.74 early on 5 Dec, US time, its lowest since January 2024 and about 50% below a month earlier, then traded near $43,800 that afternoon. It lost about 25% over the week, and CoinGlass data showed $4.48B of crypto positions liquidated in 24 hours. OpenAI and Anthropic said the encryption flaws their models found pose no immediate threat.",
+      "why": "Steep losses strain bitcoin-backed lenders, miners and corporate treasuries, raising the risk of forced selling if prices slide further.",
       "src": [
         [
-          "Stocktwits via Yahoo Finance",
-          "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-004116555.html",
-          "4 Dec"
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html",
+          "5 Dec"
         ],
         [
-          "CMC Markets",
-          "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings",
-          "4 Dec"
+          "CoinDesk",
+          "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+          "5 Dec"
+        ],
+        [
+          "The Block",
+          "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "5 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
       "tag": "Markets",
-      "lead": true,
-      "new": false,
-      "h": "Bitcoin hovers near $44,600 as a crypto fear gauge hits a record low of 2",
-      "sum": "Bitcoin traded near $44,600 on 5 Dec after touching about $41,700 late on 4 Dec, capping a two-day fall of $13,426, its largest ever in dollar terms. CoinMarketCap's fear and greed index hit 2 out of 100, a record low. US spot bitcoin ETFs lost about $1.25B over Thursday and Friday, Farside data show.",
-      "why": "Record fear and heavy ETF outflows show big investors retreating, raising the risk of more forced selling by leveraged holders.",
-      "src": [
-        [
-          "Bitcoin.com News",
-          "https://news.bitcoin.com/crypto-news/bitcoin-price-cvdd-record-fear-greed-index-2-rsi/",
-          "5 Dec"
-        ],
-        [
-          "crypto.news",
-          "https://crypto.news/bitcoin-breaks-42000-rebound-levels/",
-          "5 Dec"
-        ],
-        [
-          "CoinDesk",
-          "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Setback",
       "lead": false,
-      "new": false,
-      "h": "Margin calls hit bitcoin borrowers as Trump Media posts $25M and Metaplanet mulls sales",
-      "sum": "Trump Media sent $25M to meet a Blockchain.com margin call on a $200M bitcoin-backed loan, Reuters reported on 4 Dec, and Maple Finance said calls are going out across the industry. Metaplanet dropped its 100,000-coin goal and may sell about 15% of its 44,000 bitcoin. Strategy's paper loss on its holdings reached about $27B.",
-      "why": "Companies that piled into bitcoin as a treasury asset now face pressure to sell into a falling market, which could deepen the slide.",
+      "new": true,
+      "h": "Bitcoin mined in 2009 and 2010, worth about $414M, moves for the first time",
+      "sum": "About 9,450 bitcoin from 189 untouched mining rewards earned between December 2009 and June 2010 moved to new addresses from 2 to 5 Dec, The Block reported. Arkham said a single entity, likely not Satoshi Nakamoto, made most transfers. None has reached exchanges, and one analyst said the moves look like a custody upgrade against future quantum attacks.",
+      "why": "Moves by early holders are closely watched, since any sale of long-dormant coins would add supply to a fragile market.",
       "src": [
         [
           "The Block",
-          "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
-          "4 Dec"
-        ],
-        [
-          "CoinDesk",
-          "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-          "4 Dec"
-        ],
-        [
-          "TheStreet",
-          "https://thestreet.com/crypto/markets/saylors-paper-loss-on-bitcoin-hits-27-billion",
-          "4 Dec"
+          "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "5 Dec"
         ]
       ]
     },
@@ -420,7 +398,7 @@
       "s": "fintech",
       "tag": "Forecast",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Standard Chartered halves its bitcoin forecasts and now sees $60,000 by end-2026",
       "sum": "Standard Chartered's Geoff Kendrick cut his end-2026 bitcoin forecast to $60,000 from $100,000 and his 2030 target to $250,000 from $500,000 in a 4 Dec report, citing AI and quantum computing risks. Citing Presidio Bitcoin, he said about 6.5M bitcoin, roughly a third of supply, sit in wallets a powerful quantum computer could attack.",
       "why": "A major bank cutting its outlook shows quantum security worries becoming a mainstream factor in how investors value crypto.",
@@ -457,7 +435,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "FDA approves Roche's Gazyva for lupus after strong late-stage trial results",
       "sum": "The FDA cleared Roche's Gazyva for adults with moderate to severe systemic lupus on standard therapy, the company said on 4 Dec. In the ALLEGORY trial, 76.7% of patients responded at week 52 versus 53.5% on placebo, and 80% cut steroids to 7.5mg a day or less versus 54.1%. Europe's regulators have backed approval.",
       "why": "It moves an established cancer antibody into lupus, which affects more than 200,000 people in the US, widening Roche's autoimmune business.",
@@ -473,27 +451,43 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "FDA clears Velexbru, the first drug approved specifically for a rare brain lymphoma",
-      "sum": "The FDA granted accelerated approval to Deciphera's tirabrutinib, sold as Velexbru, for adults with primary central nervous system lymphoma that returned or resisted treatment including high-dose methotrexate, it was reported on 4 Dec. In the 47-patient PROSPECT trial, 68% of patients responded and 44% had complete responses, lasting a median 9.3 months.",
-      "why": "It opens a new market for brain-penetrating targeted drugs in a cancer that had no therapy approved specifically for it.",
+      "new": true,
+      "h": "FDA clears Alvotech and Teva's interchangeable Eylea copy for a US launch this quarter",
+      "sum": "The FDA approved Alvotech's AVT06, to be sold as Jyelei, as an interchangeable biosimilar to Regeneron's eye drug Eylea 2mg, the company said on 4 Dec. Teva holds exclusive US commercial rights, and a settlement with Regeneron gives the partners a licensed US entry date in the fourth quarter of 2026. It is their third US approval together.",
+      "why": "More low-cost copies of Eylea intensify price competition in the US market for eye injections, pressuring Regeneron's sales.",
       "src": [
         [
-          "Memorial Sloan Kettering",
-          "https://www.mskcc.org/news/fda-approves-tirabrutinib-for-primary-central-nervous-system-lymphoma",
-          "4 Dec"
-        ],
-        [
-          "STAT",
-          "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+          "Alvotech via GlobeNewswire",
+          "https://globenewswire.com/news-release/2026/12/04/3415386/0/en/alvotech-receives-u-s-fda-approval-for-avt06-its-biosimilar-to-eylea.html",
           "4 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "h": "Iran says five tankers caught fire near Hormuz as another ship is hit off the UAE",
+      "sum": "Iran's Revolutionary Guards said five tankers exploded and burned on 5 Dec while transferring crude to larger ships on routes Tehran bans east of the Strait of Hormuz, a claim that could not be independently verified. Separately, UKMTO said a vessel was struck by an unknown projectile in the Gulf of Oman early that day, with all crew accounted for.",
+      "why": "Repeated attacks raise shipping and insurance costs for Gulf crude and threaten ports such as Fujairah that let exports bypass Hormuz.",
+      "src": [
+        [
+          "AP via WRTV",
+          "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/",
+          "5 Dec"
+        ],
+        [
+          "AFP via Arab News",
+          "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317",
+          "5 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Brent posts a 4% weekly loss as US job cuts and rising stockpiles stoke glut worries",
       "sum": "Brent settled 1.4% lower at $91.63 a barrel on 4 Dec, down about 4% for the week, while WTI fell 1.43% to $83.15 but edged up 0.2% on the week, after US payrolls unexpectedly shrank and crude stocks rose. Gulf crude and fuel loadings in November stayed above 80% of prewar levels, Vortexa data showed.",
@@ -507,27 +501,6 @@
         [
           "EnergyNow",
           "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Breaking",
-      "lead": false,
-      "new": true,
-      "h": "Iran says a tanker exploded near Hormuz and threatens all Gulf oil exports",
-      "sum": "Iran's Revolutionary Guards navy said an unnamed tanker exploded east of the Strait of Hormuz while transferring crude to another ship on what it called an illegal route, state media reported early on 5 Dec. It said no oil would leave the region while the US naval blockade of Iran remains. The claim has not been independently verified.",
-      "why": "Repeated threats keep a risk premium in Gulf shipping and insurance costs even as forecasts of a 2027 glut weigh on prices.",
-      "src": [
-        [
-          "Middle East Eye",
-          "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-carrying-out-ship-ship-transfer-crude-explodes-hormuz-irgc-says",
-          "5 Dec"
-        ],
-        [
-          "TASS",
-          "https://tass.com/world/2229979",
           "4 Dec"
         ]
       ]
@@ -550,8 +523,29 @@
     },
     {
       "s": "autos",
-      "tag": "Product",
+      "tag": "Policy",
       "lead": true,
+      "new": false,
+      "h": "Mercedes and the UAW back a revised bill to bar Chinese cars from the US until 2042",
+      "sum": "A bipartisan bill released on 2 Dec would keep Chinese vehicles out of the US until at least 2042, applying to carmakers with 20% or more Chinese ownership through 2029 and 15% from 2030. Mercedes-Benz, just under 20% Chinese-owned, and the UAW back it. A House vote, needing a two-thirds majority, is planned for the week of 7 Dec.",
+      "why": "A statutory ban would lock Chinese EV makers out of the world's most profitable car market for a generation, pushing them into Asia and Europe.",
+      "src": [
+        [
+          "Reuters via WBOW",
+          "https://1027wbow.com/2026/12/03/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/",
+          "3 Dec"
+        ],
+        [
+          "Bloomberg via Claims Journal",
+          "https://www.claimsjournal.com/news/national/2026/12/02/341606.htm",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Product",
+      "lead": false,
       "new": false,
       "h": "Tesla to roll out city-street driving assistance in China within six weeks",
       "sum": "Tesla said on 4 Dec that an upgraded system named Tesla Assisted Driving, which can handle intersections, pedestrians and cyclists under driver supervision, will reach eligible cars in China in batches over two to six weeks. Its China version had been limited to highway features. The package costs about $8,000, and cars built before 2023 do not qualify.",
@@ -566,43 +560,22 @@
     },
     {
       "s": "autos",
-      "tag": "Markets",
+      "tag": "Restructuring",
       "lead": false,
-      "new": false,
-      "h": "Ford jumps 5.4% after a Morgan Stanley upgrade as GM gets a higher price target",
-      "sum": "Morgan Stanley raised Ford to overweight from equal-weight on 4 Dec with a $15 target, up from $13, citing a growing order backlog at Ford Energy. It lifted its GM target to $112 from $95, expecting 2027 US vehicle sales to hold roughly flat. Ford closed up 5.4% at $11.91 as the S&P 500 fell.",
-      "why": "The call bets that replacement demand keeps US car sales steady despite high borrowing costs and affordability pressures.",
+      "new": true,
+      "h": "Audi weighs leaving the US market if its Georgia plant stalls, Bild reports",
+      "sum": "Internal Volkswagen documents seen by Bild outline a possible US exit for Audi if its planned $4B Georgia factory falls through. Audi, which imports every car it sells in the US, expects about 161,000 US sales this year and an operating loss near €1B there. It said Georgia is a decisive step toward a more profitable US business.",
+      "why": "Tariffs on imported cars are forcing brands without US factories to choose between costly local plants and retreat.",
       "src": [
         [
-          "GuruFocus",
-          "https://www.gurufocus.com/news/9240698/ford-f-stock-is-up-54-today-morgan-stanley-upgrade",
+          "Electrek",
+          "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/",
           "4 Dec"
         ],
         [
-          "Rallies.ai",
-          "https://rallies.ai/news/morgan-stanley-lifts-ford-general-motors-price-targets-on-resilient-us-auto-demand-e80fd0c24f5a8e7d",
+          "Audi Club North America",
+          "https://audiclubna.org/audi-isnt-going-anywhere-its-here-to-stay-in-the-u-s/",
           "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Mercedes and the UAW back a revised bill to bar Chinese cars from the US until 2042",
-      "sum": "A bipartisan bill released on 2 Dec would keep Chinese vehicles out of the US until at least 2042, applying to carmakers with 20% or more Chinese ownership through 2029 and 15% from 2030. Mercedes-Benz, just under 20% Chinese-owned, and the UAW back it. A House vote, needing a two-thirds majority, is planned for next week.",
-      "why": "A statutory ban would lock Chinese EV makers out of the world's most profitable car market for a generation, pushing them into Asia and Europe.",
-      "src": [
-        [
-          "Reuters via WBOW",
-          "https://1027wbow.com/2026/12/03/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/",
-          "3 Dec"
-        ],
-        [
-          "Bloomberg via Claims Journal",
-          "https://www.claimsjournal.com/news/national/2026/12/02/341606.htm",
-          "2 Dec"
         ]
       ]
     },
@@ -637,32 +610,6 @@
       "tag": "Earnings",
       "lead": false,
       "new": false,
-      "h": "Ulta and Kroger shares rise after both lift their full-year profit forecasts",
-      "sum": "Ulta Beauty rose 5.9% and Kroger 3.8% on 4 Dec as investors moved out of tech. Ulta raised its comparable sales growth forecast to 4.4% to 4.5% after third-quarter comparable sales rose 5.8%. Kroger lifted its adjusted earnings outlook to $5.20 to $5.35 a share, though identical sales grew just 0.1%.",
-      "why": "Retailers with steady demand and raised guidance are drawing money as investors pull back from AI stocks.",
-      "src": [
-        [
-          "AP via WPTF",
-          "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
-          "4 Dec"
-        ],
-        [
-          "Ulta Beauty filing (SEC)",
-          "https://www.sec.gov/Archives/edgar/data/0001403568/000110465926134325/ulta-ex99d1.htm",
-          "3 Dec"
-        ],
-        [
-          "Kroger filing (SEC)",
-          "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-          "3 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Earnings",
-      "lead": false,
-      "new": true,
       "h": "Dollar General beats profit forecasts but says core shoppers remain stretched",
       "sum": "Dollar General earned $1.49 a share in its third quarter, above the $1.41 analysts expected, on sales of $11.13B, and raised the low end of its full-year same-store sales forecast to 2.6%. Chief executive Todd Vasos said core shoppers remain financially constrained, while higher-income customers added traffic.",
       "why": "Wealthier shoppers trading down are helping discounters, but strained low-income customers limit spending beyond essentials.",
@@ -671,6 +618,27 @@
           "Finexus",
           "https://api.finexus.net/api/news/earnings/133139/html",
           "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Restructuring",
+      "lead": false,
+      "new": true,
+      "h": "The Children's Place will close all its stores after its November bankruptcy filing",
+      "sum": "The children's apparel chain, which also owns Gymboree, said it will shut all of its stores less than a month after filing for Chapter 11 in New Jersey. It is running discounts of up to 60%, will stop honouring gift cards and loyalty rewards after 12 Dec, and is still seeking a buyer for its assets.",
+      "why": "Heavy debt and weak demand are pushing more mall-based apparel chains into liquidation during the key holiday season.",
+      "src": [
+        [
+          "ABC7 New York",
+          "https://abc7ny.com/post/childrens-place-closing-stores-filing-bankruptcy/20113939",
+          "3 Dec"
+        ],
+        [
+          "WGCU",
+          "https://wgcu.org/section/business/2026-12-05/the-childrens-place-stores-to-close-after-companys-bankruptcy-gift-cards-credits-cards-good-til-dec-12",
+          "5 Dec"
         ]
       ]
     },
@@ -742,7 +710,7 @@
       "s": "aero",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Airbus needs a record of about 160 deliveries in December to hit its 870-jet goal",
       "sum": "Airbus handed over about 83 jets in November, Cirium data showed, leaving it needing roughly 160 in December, above the monthly record of 138 set in December 2019, to reach its 2026 target of 870. Boeing delivered about 43 jets in November, including seven 787s, IBA data showed. Official figures are due on 7 and 8 Dec.",
       "why": "Year-end deliveries drive both planemakers' cash flow, and a shortfall would ripple through suppliers' 2027 plans.",
@@ -855,8 +823,34 @@
     },
     {
       "s": "sgmy",
-      "tag": "Event",
+      "tag": "Policy",
       "lead": true,
+      "new": true,
+      "h": "Malaysia and Singapore to compare notes on US tariff threats and widening chip curbs",
+      "sum": "After their leaders' retreat on 5 Dec, Anwar said Malaysia will meet US chipmakers on ways to soften tariffs and AI chip export limits, and the two countries will share notes. Wong said technology restrictions will keep widening. Both are among 14 economies facing proposed US Section 301 tariffs, with up to 18% mooted for Malaysia.",
+      "why": "Chips and data centres anchor both economies' investment pipelines, so US trade curbs could slow projects in Johor and Singapore.",
+      "src": [
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069",
+          "5 Dec"
+        ],
+        [
+          "The Star",
+          "https://www.thestar.com.my/news/nation/2026/12/05/malaysia-engaging-with-us-chipmakers-amid-tariff-export-concerns-says-pm-anwar",
+          "5 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/11/26/us-proposes-tariffs-of-up-to-18pc-on-malaysian-goods-with-25pc-on-the-table/244776",
+          "26 Nov"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Event",
+      "lead": false,
       "new": false,
       "h": "Wong and Anwar target a February 2027 RTS Link start and seal a boundary update",
       "sum": "At their 13th Leaders' Retreat in Perak ending 5 Dec, the prime ministers signed a Johor Strait boundary coordinates update and a nuclear safety pact, and said the RTS Link should start in February 2027. The Johor-Singapore economic zone drew RM88.83B of approved investment from January 2025 to June 2026, and bilateral trade rose 41.4% in January to September.",
@@ -894,32 +888,6 @@
           "4 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Ringgit ends the week about 1.6% weaker at a one-year low as a Fed hike nears",
-      "sum": "The ringgit closed at 4.1855 per US dollar on 4 Dec, from 4.1190 a week earlier, while the FBM KLCI slipped 6.83 points over the week to 1,582.41. Bank Muamalat's Mohd Afzanizam Abdul Rashid expects the currency to trade between 4.16 and 4.20 next week as markets price a Fed hike on 9 Dec.",
-      "why": "A weaker ringgit raises import costs for Malaysian companies and households, while lifting exporters' earnings in ringgit terms.",
-      "src": [
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/05/ringgit-could-test-rm420-against-us-dollar-next-week-as-fed-decision-looms/246098",
-          "5 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/05/bursa-malaysia-likely-to-tread-cautiously-next-week-as-global-monetary-policy-takes-centre-stage/246099",
-          "5 Dec"
-        ],
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/04/ringgit-extends-losses-hits-fresh-one-year-low-against-us-dollar",
-          "4 Dec"
-        ]
-      ]
     }
   ],
   "week": [
@@ -928,7 +896,7 @@
       "day": "7",
       "mon": "Dec",
       "ev": "Airbus official November deliveries",
-      "note": "Cirium data point to about 83 jets; Eli Lilly also holds an investor meeting",
+      "note": "Tracking data point to 82 to 88 jets; Toll Brothers reports after the US close",
       "key": false
     },
     {
@@ -952,7 +920,7 @@
       "day": "8",
       "mon": "Dec",
       "ev": "SpaceX lock-up expiry",
-      "note": "Last insider IPO lock-up ends; Lululemon results and Boeing's November deliveries also due",
+      "note": "About 797.6M shares freed; Lululemon results and Boeing's November deliveries also due",
       "key": false
     },
     {
@@ -968,7 +936,7 @@
       "day": "9",
       "mon": "Dec",
       "ev": "Fed rate decision",
-      "note": "2pm ET; a quarter-point hike to 4% to 4.25% is fully priced",
+      "note": "2pm ET; a quarter-point hike to 4% to 4.25% is almost fully priced",
       "key": true
     },
     {
@@ -1015,6 +983,14 @@
       "dow": "Thu",
       "day": "10",
       "mon": "Dec",
+      "ev": "Fed board vote on bank capital rules",
+      "note": "10am ET; final Basel III endgame and big-bank surcharge rules",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "10",
+      "mon": "Dec",
       "ev": "Swiss National Bank decision",
       "note": "Policy rate at 0%; economists have raised the odds of a hike",
       "key": false
@@ -1040,7 +1016,7 @@
       "day": "11",
       "mon": "Dec",
       "ev": "US government funding deadline",
-      "note": "Stopgap lapses; White House wants Golden Dome exemptions, and a film tax credit could ride along",
+      "note": "Senate leaders weigh a stopgap to March; Nasdaq-100 annual reshuffle due after the close",
       "key": false
     },
     {
@@ -1048,7 +1024,7 @@
       "day": "12",
       "mon": "Dec",
       "ev": "ASH annual meeting",
-      "note": "Blood cancer data in New Orleans; runs to 15 Dec",
+      "note": "Blood cancer data in New Orleans to 15 Dec; BeOne's MANGROVE trial is the 13 Dec plenary",
       "key": false
     },
     {
@@ -1160,7 +1136,7 @@
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "Plus the third estimate of third-quarter GDP",
+      "note": "Plus the third estimate of third-quarter GDP; FDA decision due on Kite's anito-cel",
       "key": false
     }
   ]
