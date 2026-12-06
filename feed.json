@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-06T10:54:11Z"
+    "updated": "2026-12-06T22:56:34Z"
   },
   "tape": [
     {
@@ -834,8 +834,25 @@
     },
     {
       "s": "sgmy",
-      "tag": "Policy",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Singapore mortgage rates may have further room to rise, with Fed widely expected to hike this week",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week",
+          "6 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
       "new": false,
       "h": "Malaysia and Singapore to compare notes on US tariff threats and widening chip curbs",
       "sum": "After their leaders' retreat on 5 Dec, Anwar said Malaysia will meet US chipmakers on ways to soften tariffs and AI chip export limits, and the two countries will share notes. Wong said technology restrictions will keep widening. Both are among 14 economies facing proposed US Section 301 tariffs, with up to 18% mooted for Malaysia.",
