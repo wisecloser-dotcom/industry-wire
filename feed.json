@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-06T04:59:21Z"
+    "label": "Evening edition",
+    "updated": "2026-12-06T10:54:11Z"
   },
   "tape": [
     {
@@ -42,9 +42,9 @@
     {
       "name": "Bitcoin",
       "val": "~$44,000",
-      "chg": "+4.1% (intraday)",
-      "dir": "up",
-      "asof": "Sun 6 Dec, 11am SGT"
+      "chg": "−1.8% (24h)",
+      "dir": "down",
+      "asof": "Sun 6 Dec, 4pm SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Encryption scare rattles tech and crypto",
-      "t": "after OpenAI and Anthropic said unreleased models found cryptographic flaws; bitcoin is steadier near $44,000 after losing about a quarter in a week."
+      "b": "Crypto heads for its worst week since 2020",
+      "t": "as the AI encryption scare deepens; bitcoin hovers near $44,000, ether is at its lowest since early 2023 and Strategy's paper loss nears $27.5B."
     },
     {
-      "b": "Gulf tanker attacks spread beyond Hormuz",
-      "t": "as a tanker is hit off Fujairah and Iran claims five ships burned, while Saudi Arabia cuts Asian crude prices to two-decade lows."
+      "b": "Gulf attacks reach Saudi soil",
+      "t": "as Houthi drones target Riyadh and tankers are struck off the UAE, while US-Iran mediation stays stalled despite talks at the Doha Forum."
     },
     {
-      "b": "A pivotal week for the Fed and Nvidia",
-      "t": "with a quarter-point hike priced for Wednesday, Nvidia's delayed quarterly filing due the same day and US inflation data on Thursday."
+      "b": "Wall Street goes nearly round the clock",
+      "t": "from Sunday night, as a likely Fed hike, Nvidia's filing deadline and Broadcom results on Wednesday test markets after the AI rout."
     }
   ],
   "sectors": [
@@ -178,22 +178,22 @@
     },
     {
       "s": "markets",
-      "tag": "Outlook",
+      "tag": "Milestone",
       "lead": false,
-      "new": false,
-      "h": "Fed hike, US inflation data and Broadcom results set up a pivotal week for markets",
-      "sum": "Futures price a roughly 92% to 97% chance that the Fed lifts rates a quarter point to 4% to 4.25% on 9 Dec, with new projections due. Broadcom, which guided to about $34.8B in quarterly revenue, and Adobe report that evening. November CPI follows on 10 Dec, and federal funding lapses after 11 Dec.",
-      "why": "After the AI sell-off, guidance on rates and chip demand will show whether the rout deepens or stabilises.",
+      "new": true,
+      "h": "Nasdaq and NYSE Arca start trading US stocks 23 hours a day from Sunday night",
+      "sum": "From 9pm ET on 6 Dec, 10am Monday in Singapore, Nasdaq and NYSE Arca add an overnight session to 4am, so listed stocks, ADRs and ETFs can trade almost nonstop until 8pm Friday. Only limit orders are accepted overnight, within 20% price bands, and the main NYSE keeps its current hours.",
+      "why": "Asian investors can now trade US stocks in their own daytime, though thinner overnight liquidity may bring wider spreads and sharper swings.",
       "src": [
         [
-          "Regards of Wallstreet",
-          "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
-          "5 Dec"
+          "Morgan Lewis",
+          "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions",
+          "4 Dec"
         ],
         [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
-          "5 Dec"
+          "24/7 Wall St. via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-arca-set-launch-180219276.html",
+          "30 Nov"
         ]
       ]
     },
@@ -203,7 +203,7 @@
       "lead": true,
       "new": false,
       "h": "OpenAI and Anthropic say unreleased AI models found flaws in internet encryption",
-      "sum": "In a joint statement on 5 Dec, OpenAI and Anthropic said unreleased models found long-standing weaknesses in some cryptography protecting the internet but see no immediate public threat; NIST's post-quantum standards are unaffected. Both will move to post-quantum encryption in the first half of 2027. Cloudflare had already pulled its own deadline forward to end-2027 from 2029.",
+      "sum": "In a joint statement on 5 Dec, OpenAI and Anthropic said unreleased models found long-standing weaknesses in some internet cryptography but no immediate public threat; NIST's post-quantum standards are unaffected. Both will move their systems to post-quantum encryption in the first half of 2027 and are adding safeguards so their models cannot help build attacks.",
       "why": "Banks, payment networks and crypto wallets rely on public-key cryptography, so security upgrades could become an urgent, costly priority.",
       "src": [
         [
@@ -212,14 +212,14 @@
           "5 Dec"
         ],
         [
+          "AP via WALB",
+          "https://www.walb.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades/",
+          "6 Dec"
+        ],
+        [
           "The Hacker News",
           "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
           "5 Dec"
-        ],
-        [
-          "PostQuantum.com",
-          "https://postquantum.com/security-pqc/cloudflare-post-quantum-acceleration/",
-          "3 Dec"
         ]
       ]
     },
@@ -251,17 +251,22 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "SK Hynix's Solidigm scraps a $45B memory chip plant planned for upstate New York",
-      "sum": "Solidigm, the US unit of SK Hynix, ended its option on 3 Dec to develop the Marcy Nanocenter near Utica, where it had planned two NAND flash plants worth $45B and up to 5,000 jobs. Governor Kathy Hochul's office confirmed the withdrawal. Micron is still building a $100B memory campus elsewhere in the state.",
-      "why": "Losing one of the largest planned US chip projects dents Washington's push to bring memory production home as AI demand soars.",
+      "h": "TSMC adds $100B to its Arizona plans as Trump attends a new fab groundbreaking",
+      "sum": "TSMC chief executive C.C. Wei announced another $100B for Arizona on 4 Dec at a groundbreaking on its 900-acre south Phoenix campus, lifting planned US investment to about $365B from $265B. Executives said the build would create 40,000 construction jobs, and Wei said TSMC would employ 18,000 people directly.",
+      "why": "It deepens the shift of leading-edge chipmaking to the US, reducing chip designers' reliance on Taiwan for advanced production.",
       "src": [
         [
-          "Investing.com via Yahoo Finance",
-          "https://uk.finance.yahoo.com/news/sk-hynix-solidigm-drops-45b-134218927.html",
+          "Al Jazeera",
+          "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
           "4 Dec"
+        ],
+        [
+          "City of Phoenix",
+          "https://www.phoenix.gov/newsroom/ced-news/tsmc-announces-additional--100-billion-investment-in-arizona.html",
+          "16 Jul"
         ]
       ]
     },
@@ -295,6 +300,27 @@
       "s": "banking",
       "tag": "Regulatory",
       "lead": false,
+      "new": true,
+      "h": "SEC charges Freedom Holding and its CEO with fraud over $4B of shares owed to clients",
+      "sum": "The SEC sued Kazakhstan-based Freedom Holding and chief executive Timur Turlov on 4 Dec, alleging its brokerage showed clients US shares it never bought, a liability that grew to almost $4B by 2026 and stayed off its books. Its shares fell 32% in morning trading that day. Freedom denies the claims and says no client was harmed.",
+      "why": "The case puts custody and trade-execution practices at fast-growing cross-border retail brokers under regulatory scrutiny.",
+      "src": [
+        [
+          "Reuters via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/us-sec-charges-kazakhstans-freedom-173620726.html",
+          "4 Dec"
+        ],
+        [
+          "The Moscow Times",
+          "https://www.themoscowtimes.com/2026/12/05/russian-born-financier-fide-president-faces-fraud-charges-in-u-s-a812458",
+          "5 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "Fed sets a 10 Dec board vote on final Basel III and big-bank surcharge capital rules",
       "sum": "The Fed board will meet in open session at 10am ET on 10 Dec to consider final rules revising risk-based capital requirements, including the Basel III endgame and the surcharge on the largest global banks. Fed staff estimated in March that the proposals would cut aggregate core capital requirements for the biggest banks by 2.4%.",
@@ -313,49 +339,28 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Outlook",
-      "lead": false,
-      "new": false,
-      "h": "Economists expect Fed hikes on 9 Dec and again in March, Bloomberg survey shows",
-      "sum": "Nearly all economists in a Bloomberg survey published on 4 Dec expect a quarter-point hike on 9 Dec, lifting the Fed's target range to 4% to 4.25%, followed by another in March. Governor Christopher Waller has said a half-point move is probably necessary, while New York Fed President John Williams favours a more gradual pace.",
-      "why": "A longer hiking cycle would keep funding costs climbing for banks and borrowers even as the job market weakens.",
-      "src": [
-        [
-          "TokenPost, citing Bloomberg",
-          "https://www.tokenpost.com/news/regulation/68496",
-          "4 Dec"
-        ],
-        [
-          "J.P. Morgan Wealth Management",
-          "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting",
-          "2 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin steadies near $44,000 after its slide below $41,000 and heavy ETF outflows",
-      "sum": "Bitcoin was quoted at about $44,007 on 6 Dec, up roughly 4% intraday, after touching $40,906.74 on 5 Dec, its lowest since January 2024. US spot bitcoin ETFs had about $1.25B of net outflows on 3 and 4 Dec, Farside data showed, with BlackRock's IBIT accounting for about three-quarters.",
-      "why": "Steep losses strain bitcoin-backed lenders, miners and corporate treasuries, raising the risk of forced selling if prices slide further.",
+      "h": "Bitcoin heads for its worst week since 2020 as ether falls to its lowest since early 2023",
+      "sum": "Bitcoin traded near $44,000 on 6 Dec, down about 26% from Monday's open of $59,927 after touching $40,782 on Saturday; a weekly close below $44,766 would be its weakest week since March 2020. Ether fell to about $1,242, its lowest since January 2023, and Aave recorded a record $511M of liquidations this week.",
+      "why": "Forced liquidations and ETF outflows can feed on each other, straining crypto lenders, miners and companies holding bitcoin.",
       "src": [
         [
-          "TokenPost",
-          "https://www.tokenpost.com/news/investing/69602",
+          "CryptoTicker",
+          "https://cryptoticker.io/en/bitcoin-weakest-week-since-march-2020-44000-ftx/",
           "6 Dec"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-briefly-falls-below-41-181600450.html",
-          "5 Dec"
+          "Financial Watch",
+          "https://financialwatchngr.com/2026/12/06/ether-falls-1242-lowest-price-since-january-2023-aave-liquidations/",
+          "6 Dec"
         ],
         [
           "crypto.news",
-          "https://crypto.news/bitcoin-breaks-42000-rebound-levels/",
-          "5 Dec"
+          "https://crypto.news/why-is-bitcoin-price-down-today-5/",
+          "6 Dec"
         ]
       ]
     },
@@ -363,31 +368,46 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Bitcoin mined in 2009 and 2010, worth about $414M, moves for the first time",
-      "sum": "About 9,450 bitcoin from 189 untouched mining rewards earned between December 2009 and June 2010 moved to new addresses from 2 to 5 Dec, The Block reported. Arkham said a single entity, likely not Satoshi Nakamoto, made most transfers. None has reached exchanges, and one analyst said the moves look like a custody upgrade against future quantum attacks.",
-      "why": "Moves by early holders are closely watched, since any sale of long-dormant coins would add supply to a fragile market.",
+      "new": true,
+      "h": "Strategy's paper loss on bitcoin nears $27.5B as its shares sink to a 34-month low",
+      "sum": "Strategy's 852,500 bitcoin, bought at an average $75,424, were worth about $36.8B with bitcoin near $43,200, a paper loss of roughly $27.5B. Its shares closed at $64.40 on 4 Dec, the lowest in 34 months. It holds a $3.71B dollar reserve, and its chief executive has said it may sell bitcoin if that lifts bitcoin per share.",
+      "why": "As the largest corporate holder, any selling by Strategy would add supply and test the model copied by other bitcoin treasury firms.",
       "src": [
         [
-          "The Block",
-          "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+          "Bitcoinist",
+          "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock",
+          "6 Dec"
+        ],
+        [
+          "TokenPost",
+          "https://www.tokenpost.com/news/investing/69601",
           "5 Dec"
+        ],
+        [
+          "Investing.com via Yahoo Finance",
+          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html",
+          "6 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Forecast",
+      "tag": "Milestone",
       "lead": false,
-      "new": false,
-      "h": "Standard Chartered halves its bitcoin forecasts and now sees $60,000 by end-2026",
-      "sum": "Standard Chartered's Geoff Kendrick cut his end-2026 bitcoin forecast to $60,000 from $100,000 and his 2030 target to $250,000 from $500,000 in a 4 Dec report, citing AI and quantum computing risks. Citing Presidio Bitcoin, he said about 6.5M bitcoin, roughly a third of supply, sit in wallets a powerful quantum computer could attack.",
-      "why": "A major bank cutting its outlook shows quantum security worries becoming a mainstream factor in how investors value crypto.",
+      "new": true,
+      "h": "Bitcoin developers pledge quantum-resistant upgrade proposals by end of January",
+      "sum": "Nine Bitcoin Core developers, including Pieter Wuille and Matt Corallo, committed on 3 Dec to draft proposals by end-January 2027 for quantum-resistant signatures and a new output type. Custodian River said it moved 32,231 bitcoin, worth about $1.4B, to keep coins out of wallets with exposed public keys.",
+      "why": "A credible upgrade path is key to restoring confidence in bitcoin's security, though any change must win broad user support.",
       "src": [
         [
-          "Bitcoin Magazine",
-          "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000",
-          "4 Dec"
+          "TradingView",
+          "https://www.tradingview.com/news/cryptonews:87f438702094b:0-nine-bitcoin-core-devs-pledge-post-quantum-proposals-by-end-of-january-2027/",
+          "6 Dec"
+        ],
+        [
+          "Investing.com via Yahoo Finance",
+          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-hovers-near-44k-security-060407781.html",
+          "6 Dec"
         ]
       ]
     },
@@ -448,24 +468,24 @@
       "s": "energy",
       "tag": "Event",
       "lead": true,
-      "new": false,
-      "h": "Tankers are hit off the UAE as Iran claims five ships burned near Hormuz",
-      "sum": "An India-flagged tanker anchored about 18 nautical miles east of Fujairah was hit by an unidentified projectile on 5 Dec, the latest of several strikes off the UAE since 4 Dec; its fire was put out and the crew were safe, UKMTO said. Iran's Revolutionary Guards also claimed five tankers burned east of Hormuz, which could not be verified.",
-      "why": "Repeated attacks raise shipping and insurance costs for Gulf crude and threaten ports such as Fujairah that let exports bypass Hormuz.",
+      "new": true,
+      "h": "Houthi drones target Riyadh as tanker strikes off the UAE widen the Gulf conflict",
+      "sum": "Saudi-led coalition defences destroyed three Houthi drones aimed at the Riyadh area and one at the south on 6 Dec, after a missile hit a Farasan Island port on 5 Dec with limited damage. An India-flagged tanker was struck off Fujairah on 5 Dec and Iran claimed five tankers burned near Hormuz, while US-Iran mediation remains stalled.",
+      "why": "Attacks reaching Saudi soil widen the risk from shipping lanes to Gulf oil infrastructure, keeping freight and insurance costs high.",
       "src": [
+        [
+          "Arab News",
+          "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-southern-region-3015404",
+          "6 Dec"
+        ],
+        [
+          "Gulf News",
+          "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-dec-6-2026-1.500772934",
+          "6 Dec"
+        ],
         [
           "AFP via Arab News",
           "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317",
-          "5 Dec"
-        ],
-        [
-          "SBS News",
-          "https://news.sbs.co.kr/english/article.do?news_id=N1008879264",
-          "5 Dec"
-        ],
-        [
-          "AP via WRTV",
-          "https://www.wrtv.com/news/politics/iran-claims-5-oil-tankers-have-exploded-and-other-mideast-news/",
           "5 Dec"
         ]
       ]
@@ -474,7 +494,7 @@
       "s": "energy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Saudi Arabia cuts its January crude price for Asia to the lowest since at least 2003",
       "sum": "Saudi Aramco set its January Arab Light price for Asia at $8 a barrel below the Oman/Dubai average, $1 lower than for December, a pricing document reviewed by Reuters on 5 Dec showed. Reuters records show that is the lowest since at least 2003, and the cut was within refiners' expectations.",
       "why": "Deeper discounts for Asian buyers point to ample supply, squeezing producers' revenue even as Gulf shipping attacks continue.",
@@ -493,22 +513,22 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Brent posts a 4% weekly loss as US job cuts and rising stockpiles stoke glut worries",
-      "sum": "Brent settled 1.4% lower at $91.63 a barrel on 4 Dec, down about 4% for the week, while WTI fell 1.43% to $83.15 but edged up 0.2% on the week, after US payrolls unexpectedly shrank and crude stocks rose. Gulf crude and fuel loadings in November stayed above 80% of prewar levels, Vortexa data showed.",
-      "why": "Signs of a looming glut are outweighing Gulf shipping attacks, squeezing producers' revenue and budgets.",
+      "new": true,
+      "h": "UN shipping talks end without a carbon price, pushing any levy to 2029 at the earliest",
+      "sum": "Talks at the International Maritime Organization ended on 4 Dec without agreement on a global carbon price for shipping, after the US threatened sanctions on countries backing it. Any regime is now unlikely before 2029, with a first compliance year of 2030 at the earliest, and talks resume in April 2027.",
+      "why": "The delay keeps demand for conventional fuel oil strong and slows investment in ships running on LNG, ammonia and biofuels.",
       "src": [
         [
-          "Reuters via AsiaOne",
-          "https://www.asiaone.com/money/oil-falls-after-us-employment-declines-crude-inventories-build",
-          "5 Dec"
+          "Reuters via MarineLink",
+          "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813?_fcb=1796547638",
+          "4 Dec"
         ],
         [
-          "EnergyNow",
-          "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
-          "4 Dec"
+          "City News Service",
+          "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-5-6-december-2026-amyyop0m",
+          "5 Dec"
         ]
       ]
     },
@@ -538,6 +558,32 @@
       "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "US car sales fall about 6% in November on fewer selling days and costly loans",
+      "sum": "US new-vehicle sales fell roughly 6.5% from a year earlier to about 1.2M in November, a month with two fewer selling days, while the annualised selling rate held at 15.7M. Ford's sales dropped 8.9% to 150,255, GM's fell 10.5% and Stellantis's 20.6%, while Honda and Nissan posted gains.",
+      "why": "High loan rates and a shrinking job market are squeezing demand, pressuring carmakers' volumes and pricing heading into 2027.",
+      "src": [
+        [
+          "MarkLines",
+          "https://www.marklines.com/en/e-newsletter/latest-contents-20261204",
+          "4 Dec"
+        ],
+        [
+          "CBT News",
+          "https://www.cbtnews.com/weekly-roundup-china-vehicle-ban-nears-house-vote-november-saar-holds-at-15-7m-ford-sales-fall-8-9",
+          "5 Dec"
+        ],
+        [
+          "Auto Finance News",
+          "https://www.autofinancenews.net/allposts/sales-and-marketing/us-auto-sales-decline-6-4-yoy-in-november-despite-higher-daily-selling-rate/",
+          "2 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "BYD tops 500,000 monthly sales for the first time this year as exports jump 31%",
       "sum": "BYD sold 500,170 new energy vehicles in November, up 4.2% from a year earlier, with overseas sales up 31% to 172,834, about 35% of the total. Sales of battery-electric passenger cars rose 35.8% to 322,520, while plug-in hybrids fell 28.2% to 170,567.",
       "why": "Rising exports show China's biggest EV maker leaning on foreign markets as home demand cools and the US weighs a long-term ban.",
@@ -550,26 +596,10 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Product",
-      "lead": false,
-      "new": false,
-      "h": "Tesla to roll out city-street driving assistance in China within six weeks",
-      "sum": "Tesla said on 4 Dec that an upgraded system named Tesla Assisted Driving, which can handle intersections, pedestrians and cyclists under driver supervision, will reach eligible cars in China in batches over two to six weeks. Its China version had been limited to highway features. The package costs about $8,000, and cars built before 2023 do not qualify.",
-      "why": "Urban driver assistance is a key selling point in China, where Tesla's sales fell 15% in the first ten months as local rivals advanced.",
-      "src": [
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/tesla-to-deliver-assisted-driving-upgrade-in-china-5066884",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
       "s": "retail",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Record Thanksgiving crowds and online spending put holiday sales on a strong track",
       "sum": "About 220M people shopped over the five-day Thanksgiving weekend, up 8%, including a record 154M in stores, the NRF said. Adobe counted a record $15.6B of US online spending on Cyber Monday, up 9.5%, and Salesforce put US Cyber Week online sales at $83.5B, up 4.8%.",
       "why": "Strong early spending supports the NRF's forecast of a first $1T holiday season, though falling payrolls cloud the outlook for 2027.",
@@ -588,26 +618,21 @@
     },
     {
       "s": "retail",
-      "tag": "Data",
+      "tag": "Outlook",
       "lead": false,
-      "new": false,
-      "h": "US consumer sentiment climbs to a 10-month high as inflation expectations ease",
-      "sum": "The University of Michigan's preliminary December sentiment index rose to 55.7, its highest in 10 months, figures released on 4 Dec showed. Consumers' expectations for inflation over the next year fell to 3.5% from 3.7%, offering some relief to retailers heading into the final weeks of holiday shopping.",
-      "why": "A better mood supports holiday spending, though November job losses in retail and delivery show demand remains fragile.",
+      "new": true,
+      "h": "Moody's cuts Nike to A3 and warns its turnaround will take longer",
+      "sum": "Moody's lowered Nike's senior unsecured rating to A3 from A2 on 3 Dec and kept a negative outlook, expecting revenue and earnings to shrink in fiscal 2027 and 2028 amid heavy markdowns and rising costs. It sees free cash flow after dividends at minus $800M to $1.2B a year and leverage near 2.9 times in fiscal 2028.",
+      "why": "A weaker credit profile at the biggest sportswear brand signals a longer, costlier recovery and may test its commitment to the dividend.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+          "StockAnalysis",
+          "https://stockanalysis.com/news/moodys-downgrades-nike-a3-negative-outlook/",
           "4 Dec"
         ],
         [
-          "AP via WPTF",
-          "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
-          "4 Dec"
-        ],
-        [
-          "Bureau of Labor Statistics",
-          "https://www.bls.gov/news.release/empsit.htm",
+          "Nation Thailand",
+          "https://nationthailand.com/business/corporate/40074258",
           "4 Dec"
         ]
       ]
@@ -662,17 +687,17 @@
     },
     {
       "s": "media",
-      "tag": "Data",
+      "tag": "M&A watch",
       "lead": false,
       "new": true,
-      "h": "Hunger Games prequel stays on top as Violent Night 2 opens below forecasts",
-      "sum": "Lionsgate's The Hunger Games: Sunrise on the Reaping led Friday with $6.42M and was on course for about $22M over 4 to 6 Dec, lifting its domestic total to about $268M. Universal's Violent Night 2 took $3.05M on Friday, pointing to an $8M debut against early forecasts of $10M to $12M.",
-      "why": "A soft early December leaves cinemas relying on the 18 Dec openings of Avengers: Doomsday and Dune: Part Three to finish the year.",
+      "h": "Skydance weighs selling or closing Australia's Network 10",
+      "sum": "Skydance has hired Bank of America and law firm Jones Day to review options for Network 10, including a sale, closure or a cost-cutting partnership, Mediaweek reported on 4 Dec, citing the Australian Financial Review. The network lost $80M in 2025, down from $162M in 2024.",
+      "why": "It shows the merged Paramount and Warner Bros owner pruning loss-making broadcast assets as it chases at least $6B of savings.",
       "src": [
         [
-          "Yahoo Entertainment",
-          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-hunger-games-sunrise-163812998.html",
-          "5 Dec"
+          "Mediaweek",
+          "https://www.mediaweek.com.au/skydance-weighs-sale-or-closure-of-network-10",
+          "4 Dec"
         ]
       ]
     },
@@ -680,7 +705,7 @@
       "s": "aero",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Hegseth presses Congress for a $1.5T defence budget to rebuild munitions",
       "sum": "At the Reagan National Defense Forum on 5 Dec, Pete Hegseth called President Trump's $1.5T military request for 2027 a bare minimum, up from the $901B Congress approved for 2026, as the Iran war drains interceptor and missile stocks. He also pressed allies toward spending 5% of GDP on defence.",
       "why": "A budget that size would fund multiyear orders for munitions, drones and ships, giving contractors reason to expand capacity.",
@@ -699,17 +724,17 @@
     },
     {
       "s": "aero",
-      "tag": "Setback",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "Boeing's 737 ramp-up slows as its former Spirit fuselage plant struggles with quality",
-      "sum": "Boeing's Wichita fuselage factory, reabsorbed with Spirit AeroSystems about a year ago, is taking longer than expected to adopt new quality checks, slowing plans to steady 737 output at 47 a month before moving to 52, Bloomberg reported on 4 Dec. Boeing plans an extra $1B for Wichita buildings, and its shares are down about 20% this year.",
-      "why": "Delays at the fuselage source cap 737 deliveries, Boeing's main cash engine, and push back its recovery targets.",
+      "new": true,
+      "h": "Airbus needs a record 160 deliveries in December to hit its 2026 target",
+      "sum": "Airbus delivered about 82 jets in November and Boeing 43, provisional IBA data cited by Reuters on 3 Dec showed. Airbus would need to hand over a record 160 aircraft in December to meet its goal of 870 for the year, with official November figures due this week.",
+      "why": "Deliveries drive planemakers' cash flow, so a shortfall would weigh on year-end earnings and suppliers' schedules.",
       "src": [
         [
-          "Bloomberg via Spokesman-Review",
-          "https://www.spokesman.com/stories/2026/dec/04/boeings-path-to-profit-threatened-by-737-factory-d/",
-          "4 Dec"
+          "Reuters via Emirates 24|7",
+          "https://www.emirates247.com/business/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets/8416",
+          "3 Dec"
         ]
       ]
     },
@@ -837,7 +862,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Malaysia says US chip curbs have not dented investment and eyes a tariff deal by March",
       "sum": "Economy Minister Akmal Nasrullah said on 6 Dec that new US licence rules on advanced chips have not significantly hurt investor commitments, citing Google's planned US$15B for 2027 to 2028. He expects US tariff talks to conclude in the first quarter of 2027 and said both governments agreed the final draft of the Johor-Singapore zone master plan.",
       "why": "Malaysia's data centre and chip packaging boom depends on US chip access and tariff terms, so investor confidence is closely watched.",
@@ -907,6 +932,14 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "7",
+      "mon": "Dec",
+      "ev": "Nasdaq and NYSE Arca start 23-hour trading",
+      "note": "Overnight session opens 9pm ET Sunday, 10am Monday in Singapore",
+      "key": false
+    },
+    {
       "dow": "Tue",
       "day": "8",
       "mon": "Dec",
@@ -936,6 +969,14 @@
       "mon": "Dec",
       "ev": "China November trade data",
       "note": "Customs figures on exports and imports",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "8",
+      "mon": "Dec",
+      "ev": "Anwar's official visit to Thailand",
+      "note": "Talks with PM Anutin on border trade, transport links and energy",
       "key": false
     },
     {
