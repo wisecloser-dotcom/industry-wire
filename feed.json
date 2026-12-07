@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-07T00:01:21Z"
+    "label": "Midday edition",
+    "updated": "2026-12-07T04:50:12Z"
   },
   "tape": [
     {
@@ -34,24 +34,24 @@
     },
     {
       "name": "Brent crude",
-      "val": "$91.63/bbl",
-      "chg": "−1.41%",
-      "dir": "down",
-      "asof": "Fri 4 Dec settle"
+      "val": "~$92.9/bbl",
+      "chg": "+1.3%",
+      "dir": "up",
+      "asof": "Mon 7 Dec, Asian trade"
     },
     {
       "name": "Bitcoin",
-      "val": "~$46,600",
-      "chg": "+6.5% (24h)",
+      "val": "~$47,100",
+      "chg": "+7% (24h)",
       "dir": "up",
-      "asof": "Sun 6 Dec, US afternoon"
+      "asof": "Mon 7 Dec, 11:45am SGT"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1855",
-      "chg": "+1.61% (week)",
-      "dir": "up",
-      "asof": "Fri 4 Dec, 6pm close"
+      "val": "4.1850",
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Mon 7 Dec, 8am open"
     },
     {
       "name": "Nvidia",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Houthi drone hits a Riyadh skyscraper",
-      "t": "as Iran says more tankers burned near Hormuz, carrying the Gulf war into Saudi cities while oil markets still weigh a supply glut."
+      "b": "Fed set to hike as Trump demands cuts",
+      "t": "with all 93 economists in a Reuters poll expecting a rise to 4% to 4.25% on Wednesday and US inflation data due Thursday."
     },
     {
-      "b": "Trump demands a 'giant' rate cut",
-      "t": "days before the Fed under Kevin Warsh is all but certain to raise rates on Wednesday, with US inflation data due Thursday."
+      "b": "Houthis hit a Saudi island power plant",
+      "t": "a day after striking a Riyadh tower, as tanker attacks off the UAE spread and Brent climbs back toward $93."
     },
     {
-      "b": "Washington moves to police AI code-breaking",
-      "t": "as the NSA weighs clearances for cryptography research and the DOJ says it has no evidence of Nvidia crimes; bitcoin rebounds above $46,000."
+      "b": "Cyber fears hit banks and crypto",
+      "t": "as StanChart's digital shutdown drags Hong Kong lenders lower and Ethereum's foundation calls a key curve insecure; bitcoin regains $47,000."
     }
   ],
   "sectors": [
@@ -155,19 +155,45 @@
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "US stocks start trading 23 hours a day at 10am Singapore time today",
-      "sum": "Nasdaq and NYSE Arca open an overnight session at 9pm ET on Sunday, 10am Monday in Singapore, running to 4am ET, so listed stocks, ADRs and ETFs can trade almost nonstop until 8pm Friday. Only limit orders within 20% price bands are allowed overnight, and the main NYSE keeps its usual hours.",
-      "why": "Asian investors can trade US stocks in their own daytime, though thin overnight liquidity may mean wider spreads and sharper swings.",
+      "h": "Wall Street's first 23-hour session opens quietly in Asia, with Nvidia the busiest name",
+      "sum": "Nasdaq, NYSE Arca and other venues began near round-the-clock US stock trading at 9pm ET on Sunday, 10am Monday in Singapore, and Nasdaq reported its systems running normally. Overnight trading had been about 0.9% of average daily volume, and Virtu's Doug Cifu said 99% of it comes from retail investors.",
+      "why": "Asian investors can now trade US stocks in their own daytime, though thin liquidity may mean wider spreads and sharper swings.",
       "src": [
+        [
+          "Reuters via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html",
+          "7 Dec"
+        ],
+        [
+          "Chip Dispatch",
+          "https://chipdispatch.com/articles/nasdaq-s-23-hour-trading-opens-quietly-nvidia-leads-volume",
+          "7 Dec"
+        ],
         [
           "Morgan Lewis",
           "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions",
           "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Asian stocks mixed as Fed week begins; Singapore falls 1.1% and Hong Kong banks slide",
+      "sum": "By late morning on 7 Dec the Kospi was up 0.9% after Friday's 5% slump, Japan's Nikkei was flat and Singapore's Straits Times Index was down 1.1%. S&P 500 futures were 0.2% lower and Nasdaq futures 0.5% lower, while the 10-year Treasury yield held near 5.02% and the dollar sat at 160.8 yen.",
+      "why": "With a US rate hike all but certain, investors are weighing how far tighter money and AI doubts will hurt Asian shares.",
+      "src": [
+        [
+          "GazeWire",
+          "https://gazewire.com/economy/capital-markets/asian-markets-cautious-after-wall-street-tech-rout-fed-rate-bets-firm",
+          "7 Dec"
         ],
         [
-          "24/7 Wall St. via Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-arca-set-launch-180219276.html",
-          "30 Nov"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia",
+          "7 Dec"
         ]
       ]
     },
@@ -202,6 +228,32 @@
       "tag": "Regulatory",
       "lead": true,
       "new": true,
+      "h": "Nvidia slips in first overnight session as DOJ probes an ex-Megaspeed executive",
+      "sum": "The DOJ is investigating former Megaspeed executive Alice Huang over possible unregistered work for a foreign government, CBS reported on 6 Dec; she has not been charged and denies wrongdoing. Nvidia fell as much as 2.7% in overnight trading. It must file its delayed quarterly report by Wednesday, and Jensen Huang faces a classified House Intelligence hearing on Thursday.",
+      "why": "Each new probe deepens governance doubts at the AI industry's key chip supplier, whose shares have fallen almost 40% since early October.",
+      "src": [
+        [
+          "Investing.com, citing CBS",
+          "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
+          "6 Dec"
+        ],
+        [
+          "Bloomberg via Business Standard",
+          "https://www.business-standard.com/amp/world-news/nvidia-ceo-jensen-huang-to-confront-more-questions-as-scandal-deepens-126120700090_1.html",
+          "7 Dec"
+        ],
+        [
+          "House Intelligence Committee",
+          "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+          "4 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
       "h": "NSA weighs clearances and first-look rights over AI code-breaking research",
       "sum": "The NSA is considering requiring security clearances for AI staff doing sensitive cryptography work, curbing commercial models' ability to find encryption flaws and getting first sight of major findings, Reuters reported on 6 Dec. Google, OpenAI and Anthropic have paused such research at its request, after unreleased models found weaknesses in internet encryption.",
       "why": "Rules on who may probe encryption would shape AI labs' research and how quickly banks and crypto networks learn of flaws.",
@@ -225,30 +277,9 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "Attorney General says the DOJ has no evidence Nvidia or Jensen Huang committed a crime",
-      "sum": "Todd Blanche told ABC's This Week on 6 Dec that Nvidia is a cooperative partner, not a target, in export-control probes including one into Singapore's Megaspeed, though he said that view could change. Lawmakers from both parties still question Huang's Senate testimony, and Nvidia's delayed quarterly filing, which flagged control weaknesses, is due by 9 Dec.",
-      "why": "Lower legal risk at the dominant AI chip supplier helps the AI supply chain, but the delayed filing keeps governance doubts alive.",
-      "src": [
-        [
-          "ABC News",
-          "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442",
-          "6 Dec"
-        ],
-        [
-          "Investing.com",
-          "https://investing.com/news/company-news/nvidia-faces-potential-accounting-restatement-over-megaspeed-transactions-5069590",
-          "6 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
       "tag": "Product",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Apple discusses an App Store for AI agents to protect its app business, Bloomberg says",
       "sum": "Apple has held internal talks about a dedicated store for AI agents, where installing an iPhone app could also add that app's agent, Bloomberg's Mark Gurman reported on 6 Dec. The App Store brings in more than $20B a year, and Apple plans to begin reviewing Siri agent integrations for the store in spring 2027.",
       "why": "If AI agents replace apps as the main way people use phones, Apple's store fees and search income could come under pressure.",
@@ -269,41 +300,51 @@
       "s": "banking",
       "tag": "Rates",
       "lead": true,
-      "new": true,
-      "h": "Trump demands a 'giant' rate cut days before the Fed is expected to raise rates",
-      "sum": "Trump called for a big cut on 6 Dec, saying US rates are far too high, while CME FedWatch priced a 95.6% chance of a quarter-point hike on 9 Dec and 4.4% for half a point. Payrolls fell by 6,000 in November, but the Fed's preferred inflation gauge ran at 3.8% in October.",
+      "new": false,
+      "h": "Fed all but certain to hike on Wednesday despite Trump's call for a 'giant' cut",
+      "sum": "Futures fully price a quarter-point Fed rise on 9 Dec, and all 93 economists in a Reuters poll expect a move to 4% to 4.25%, even though payrolls fell by 6,000 in November. Markets imply 89 basis points of tightening by July. Trump demanded a big cut on 6 Dec.",
       "why": "Open White House pressure tests Fed chair Kevin Warsh's independence as banks and borrowers brace for higher funding costs.",
       "src": [
+        [
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40452403/asia-shares-edge-down-with-wary-eye-on-nvidia",
+          "7 Dec"
+        ],
+        [
+          "Newsquawk week ahead",
+          "https://www.newsquawk.com/content/research_sheets/production/original/000/042/823/Week_in_Focus__December_7_11th_2026___Highlights_Include__FOMC__US_CPI__RBA__RBNZ__SNB__BoC_and_UK_GDP__1_.pdf",
+          "6 Dec"
+        ],
         [
           "The Wealth Advisor",
           "https://www.thewealthadvisor.com/article/trump-demands-giant-rate-cut-just-fed-prepares-raise-rates",
           "6 Dec"
-        ],
-        [
-          "SBS Biz",
-          "https://news.sbs.co.kr/english/article.do?news_id=N1008880093",
-          "6 Dec"
-        ],
-        [
-          "Bureau of Labor Statistics",
-          "https://www.bls.gov/news.release/empsit.htm",
-          "4 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Markets",
       "lead": false,
       "new": true,
-      "h": "India's central bank surprises with a half-point hike to 6% as inflation tops 6%",
-      "sum": "The Reserve Bank of India raised its repo rate by 50 basis points to 6% on 4 Dec, when about 90% of economists polled by Reuters expected a quarter point. Retail inflation passed 6% in October for the first time in two years, and the RBI raised its growth forecast for the year to March 2027 to 7.5%.",
-      "why": "Oil-driven inflation is pushing more Asian central banks to tighten, raising borrowing costs in the region's fastest-growing big economy.",
+      "h": "Hong Kong bank shares slide after StanChart shuts digital banking in six markets",
+      "sum": "Standard Chartered suspended online and mobile banking in Hong Kong, Singapore, India, Pakistan, Kenya and Botswana from 5 Dec to add cybersecurity controls, restoring services in phases from 6 Dec. No breach has been reported, and Singapore's MAS is following up. On 7 Dec Bank of East Asia fell 7.4% and BOC Hong Kong 4.8% on security-spending fears.",
+      "why": "Banks across Asia may face higher security costs as AI-era cyber risks prompt precautionary shutdowns that disrupt customers.",
       "src": [
         [
-          "Reuters via Nation Thailand",
-          "https://www.nationthailand.com/news/world/40074266",
-          "4 Dec"
+          "Capital Times",
+          "https://capitaltimes.asia/business/banking-finance/standard-chartered-digital-banking-outage-cybersecurity-controls/",
+          "6 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/307882636",
+          "7 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/news/article/350592/Standard-Chartered-pauses-online-banking-services-to-tighten-security-as-mobile-app-resumes",
+          "6 Dec"
         ]
       ]
     },
@@ -332,19 +373,45 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Bitcoin rebounds above $46,000 as AI labs play down the encryption threat",
-      "sum": "Bitcoin traded near $46,600 on Sunday afternoon in the US, up about 6.5% in 24 hours after falling below $41,000 on Saturday, though still down more than 20% on the week. Ether rose about 8.7% to around $1,444. Reassurance from OpenAI and Anthropic that the flaws pose no immediate threat helped, and short covering may have added to gains.",
+      "new": false,
+      "h": "Bitcoin climbs back above $47,000 as AI labs play down the encryption threat",
+      "sum": "Bitcoin traded around $47,000 in Asian hours on 7 Dec, up about 7% in 24 hours, after sliding below $41,000 at the weekend to its lowest in about three years. Ether rose about 7% to near $1,430. US spot bitcoin ETFs saw $1.8B of outflows last week, and Glassnode data put realised losses from panic selling at about $4B.",
       "why": "A rebound eases strain on leveraged traders and bitcoin-holding companies, but the security questions behind the sell-off remain open.",
       "src": [
         [
-          "The Block",
-          "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
-          "6 Dec"
+          "EconoTimes",
+          "https://econotimes.com/Bitcoin-Trades-at-46-516-After-Moving-Above-47-000-During-Crypto-Rebound-1784016",
+          "7 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/06/crypto-market-today-dec-6-crypto-rally-as-openai-and-anthropic-calm-crypto-security-fears/",
+          "KuCoin daily report",
+          "https://www.kucoin.com/fil/news/articles/crypto-daily-market-report-december-7-2026",
+          "7 Dec"
+        ],
+        [
+          "TokenPost",
+          "https://www.tokenpost.com/news/investing/70124",
+          "7 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Ethereum Foundation says the BN254 curve is insecure and urges Tornado Cash exits",
+      "sum": "The Ethereum Foundation said on 6 Dec that BN254, an elliptic curve some protocols use to verify zero-knowledge proofs, should be treated as insecure even against non-quantum attackers, and told Tornado Cash users to withdraw in the coming weeks. It said Ethereum itself and ordinary wallets are not at risk. The TORN token briefly fell more than 40%.",
+      "why": "Rollups, bridges and privacy apps built on BN254 may need costly upgrades, adding to the cryptography worries weighing on crypto.",
+      "src": [
+        [
+          "Blockhead",
+          "https://www.blockhead.co/2026/12/07/ethereum-foundation-calls-bn254-curve-insecure/",
+          "7 Dec"
+        ],
+        [
+          "Ethereum Foundation on X",
+          "https://x.com/ethereumfndn/status/2129579712187949567",
           "6 Dec"
         ]
       ]
@@ -395,7 +462,7 @@
       "s": "biotech",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Biogen's lupus drug wins in a skin-disease trial but fails in two systemic lupus studies",
       "sum": "Biogen said on 3 Dec that once-monthly litifilimab met its main goal and all key secondary goals in the AMETHYST trial in cutaneous lupus, and it will discuss a filing with regulators. Both TOPAZ trials in systemic lupus missed their primary endpoints amid high placebo responses. Shares jumped about 17% in morning trading.",
       "why": "A first approval in skin lupus would open a market with few targeted drugs, while the systemic miss limits the drug's largest opportunity.",
@@ -433,24 +500,24 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "h": "Houthi drone hits a Riyadh skyscraper as more tankers burn near the Strait of Hormuz",
-      "sum": "A drone struck Al Faisaliah Tower in central Riyadh on 6 Dec, causing limited damage and no injuries, Saudi civil defence said; the Houthis, who have also threatened Aramco's headquarters, called it retaliation for Saudi strikes on Sanaa. Iran said two tankers caught fire after hitting mines near Hormuz, and UKMTO reported a tanker hit off Khor Fakkan.",
-      "why": "Strikes on Saudi cities and steady tanker attacks raise the risk to Gulf oil infrastructure and keep shipping and insurance costs high.",
+      "h": "Oil climbs as Houthis hit a Saudi island power plant and tanker attacks spread",
+      "sum": "Brent rose about 1.3% to near $92.90 a barrel in Asian trade on 7 Dec after the Saudi-led coalition said the Houthis attacked a power plant on Farasan Island, with no injuries reported, a day after a drone hit a Riyadh tower. Maritime firm Marisks counted six possible tanker attacks off the UAE's east coast in about 48 hours.",
+      "why": "Repeated strikes near Gulf energy sites keep a risk premium in crude and lift shipping and insurance costs, even as supply recovers.",
       "src": [
         [
-          "Times of Israel",
-          "https://www.timesofisrael.com/houthis-strike-skyscraper-in-central-riyadh-with-drone-after-threatening-attack/",
-          "6 Dec"
+          "24 News HD",
+          "https://www.24newshd.tv/07-Dec-2026/oil-prices-rise-middle-east-supply-concerns",
+          "7 Dec"
         ],
         [
-          "Arab News",
-          "https://www.arabnews.com/saudi-arabia/houthi-drone-strike-targets-office-tower-in-riyadh-civil-defense-says-3015404",
-          "6 Dec"
+          "Xinhua",
+          "https://english.news.cn/20261207/0cb7c0d0a2184db886621405d71b47e9/c.html",
+          "7 Dec"
         ],
         [
-          "Reuters via Arab News",
-          "https://www.arabnews.pk/middle-east/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz-3009158",
-          "6 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
+          "7 Dec"
         ]
       ]
     },
@@ -501,19 +568,19 @@
       "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "Mercedes and the UAW back a revised bill to bar Chinese cars from the US until 2042",
-      "sum": "A bipartisan bill released on 2 Dec would keep Chinese vehicles out of the US until at least 2042, applying to carmakers with 20% or more Chinese ownership through 2029 and 15% from 2030. Mercedes-Benz, just under 20% Chinese-owned, and the UAW back it. A House vote, needing a two-thirds majority, is planned for the week of 7 Dec.",
+      "h": "House votes this week on a bill to bar Chinese cars from the US until at least 2042",
+      "sum": "The House plans to vote between 9 and 11 Dec, under rules needing a two-thirds majority, on a bipartisan bill banning carmakers more than 20% Chinese-owned, falling to 15% from 2030, plus Chinese connected-car software from model year 2027. Mercedes-Benz and the UAW back it, and sponsors aim to clear the Senate before Congress ends on 3 Jan.",
       "why": "A statutory ban would lock Chinese EV makers out of the world's most profitable car market for a generation, pushing them into Asia and Europe.",
       "src": [
+        [
+          "Paul Tan",
+          "https://paultan.org/2026/12/06/us-lawmakers-agree-on-bill-to-ban-chinese-cars-for-at-least-15-years-house-to-vote-next-week/",
+          "6 Dec"
+        ],
         [
           "Reuters via WBOW",
           "https://1027wbow.com/2026/12/03/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/",
           "3 Dec"
-        ],
-        [
-          "Bloomberg via Claims Journal",
-          "https://www.claimsjournal.com/news/national/2026/12/02/341606.htm",
-          "2 Dec"
         ]
       ]
     },
@@ -522,14 +589,14 @@
       "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "China's November car sales fall 24% as EVs top 70% of the market for the first time",
-      "sum": "Passenger car retail sales in China fell 24% from a year earlier to 1.693M in November, preliminary CPCA data showed on 3 Dec. New energy vehicle sales fell 10% to 1.189M, an 11th straight monthly drop, but their share rose to a record 70.2% as high oil prices hurt demand for petrol cars.",
-      "why": "A shrinking home market pushes Chinese carmakers to export harder, sharpening price competition abroad, including in Southeast Asia.",
+      "h": "BYD overtakes Tesla in EV sales outside China and closes in on Volkswagen",
+      "sum": "BYD sold 1.07M electric and plug-in hybrid cars outside China from January to October, up 91.7% from a year earlier and ahead of Tesla's 1.042M, SNE Research data reported on 7 Dec showed. Volkswagen Group led with 1.073M, just 3,500 units ahead, while BYD's sales in Asia outside China more than doubled.",
+      "why": "Chinese brands gaining share abroad puts pressure on rivals' prices and margins in Europe and Southeast Asia.",
       "src": [
         [
-          "CnEVPost",
-          "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
-          "3 Dec"
+          "SBS Biz, citing SNE Research",
+          "https://news.sbs.co.kr/english/article.do?news_id=N1008880708",
+          "7 Dec"
         ]
       ]
     },
@@ -538,24 +605,14 @@
       "tag": "Data",
       "lead": false,
       "new": false,
-      "h": "US car sales fall about 6% in November on fewer selling days and costly loans",
-      "sum": "US new-vehicle sales fell roughly 6.5% from a year earlier to about 1.2M in November, a month with two fewer selling days, while the annualised selling rate held at 15.7M. Ford's sales dropped 8.9% to 150,255, GM's fell 10.5% and Stellantis's 20.6%, while Honda and Nissan posted gains.",
-      "why": "High loan rates and a shrinking job market are squeezing demand, pressuring carmakers' volumes and pricing heading into 2027.",
+      "h": "China's November car sales fall 24% as EVs top 70% of the market for the first time",
+      "sum": "Passenger car retail sales in China fell 24% from a year earlier to 1.693M in November, preliminary CPCA data showed on 3 Dec. New energy vehicle sales fell 10% to 1.189M, an 11th straight monthly drop, but their share rose to a record 70.2% as high oil prices hurt demand for petrol cars.",
+      "why": "A shrinking home market pushes Chinese carmakers to export harder, sharpening price competition abroad, including in Southeast Asia.",
       "src": [
         [
-          "MarkLines",
-          "https://www.marklines.com/en/e-newsletter/latest-contents-20261204",
-          "4 Dec"
-        ],
-        [
-          "CBT News",
-          "https://www.cbtnews.com/weekly-roundup-china-vehicle-ban-nears-house-vote-november-saar-holds-at-15-7m-ford-sales-fall-8-9",
-          "5 Dec"
-        ],
-        [
-          "Auto Finance News",
-          "https://www.autofinancenews.net/allposts/sales-and-marketing/us-auto-sales-decline-6-4-yoy-in-november-despite-higher-daily-selling-rate/",
-          "2 Dec"
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca/",
+          "3 Dec"
         ]
       ]
     },
@@ -584,7 +641,7 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Victoria's Secret plunges 23% as it shuts Adore Me, then claws back 10%",
       "sum": "Victoria's Secret said on 3 Dec it will wind down Adore Me, bought for about $400M, at a pre-tax cost of $28M to $38M. Quarterly sales rose 11% to $1.637B and it raised its full-year sales forecast, but adjusted profit was flat and shares fell more than 23% that day before rebounding 10.2% to $76.29 on 4 Dec.",
       "why": "Writing off acquired brands shows the pressure on mall-based apparel chains to cut costs even as sales recover.",
@@ -605,7 +662,7 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Ulta Beauty lifts its outlook as store visits climb and quarterly sales rise 7.8%",
       "sum": "Ulta's sales rose 7.8% to about $3.1B in the quarter to 31 Oct, with comparable sales up 5.8% as transactions rose 4%, and earnings per share climbed 14.8% to $5.90. It raised its full-year earnings forecast to $29.05 to $29.25 a share, and the stock closed 6.4% higher on 4 Dec.",
       "why": "Rising beauty traffic suggests shoppers keep paying for small treats even as US job growth stalls.",
@@ -642,7 +699,7 @@
       "s": "media",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Hunger Games prequel tops a slow box office weekend as Violent Night 2 opens soft",
       "sum": "Lionsgate's The Hunger Games: Sunrise on the Reaping led North America for a third weekend with about $22M, taking it to $267.8M at home and $502M worldwide. Universal's Violent Night 2 opened with $7.5M, below the original's $13.4M, and the weekend totalled an estimated $73.5M. Year-to-date takings are up 17.1%.",
       "why": "Strong year-to-date receipts support cinema chains, though a soft early December puts more weight on the big releases due 18 Dec.",
@@ -705,7 +762,7 @@
       "s": "aero",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Houthis tell airlines to avoid Saudi airspace, then hit a Riyadh tower a day later",
       "sum": "Houthi military spokesman Yahya Saree said on 5 Dec that Saudi airspace, except over Mecca and Medina, would be a theatre of military operations and told all airlines to stay out; he also urged investors to leave the kingdom. A Houthi drone struck Riyadh's Al Faisaliah Tower on 6 Dec, causing limited damage and no injuries.",
       "why": "Saudi airspace is a major corridor for Gulf and Europe-Asia flights, so reroutes would lengthen journeys and raise airlines' fuel costs.",
@@ -820,7 +877,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Anwar orders ministries to gauge the hit from US chip curbs on Malaysian jobs",
       "sum": "Anwar told the trade and finance ministries on 6 Dec to engage chipmakers directly on how new US semiconductor curbs would affect operations, warning that tens of thousands of workers could be affected. He said Malaysia and Singapore have begun talks on a joint response, while Economy Minister Akmal Nasrullah said investment pledges have held up so far.",
       "why": "Chips and data centres anchor Malaysia's investment boom, so tighter US curbs put factory jobs and new projects at risk.",
@@ -834,6 +891,22 @@
           "Malay Mail",
           "https://www.malaymail.com/news/malaysia/2026/12/06/malaysias-investment-momentum-holds-despite-tighter-us-chip-restrictions-economy-minister-says/246182",
           "6 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Event",
+      "lead": false,
+      "new": true,
+      "h": "Anwar opens a Bangkok visit as Malaysia-Thailand trade jumps 29.8% this year",
+      "sum": "Anwar began a two-day official visit to Bangkok on 7 Dec for talks with Thai Prime Minister Anutin on trade, investment, border connectivity and security, plus a roundtable with Thai business leaders. Bilateral trade rose 29.8% to RM127.3B in January to October, already beyond the two countries' US$30B target for next year.",
+      "why": "Thailand is Malaysia's second-largest Asean trading partner, so smoother border trade and transport links help manufacturers and exporters on both sides.",
+      "src": [
+        [
+          "The Star",
+          "https://www.thestar.com.my/news/nation/2026/12/07/anwar-to-make-two-day-official-visit-to-thailand",
+          "7 Dec"
         ]
       ]
     },
@@ -860,32 +933,6 @@
     },
     {
       "s": "sgmy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Wong and Anwar target a February 2027 RTS Link start and seal a boundary update",
-      "sum": "At their 13th Leaders' Retreat in Perak ending 5 Dec, the prime ministers signed a Johor Strait boundary coordinates update and a nuclear safety pact, and said the RTS Link should start in February 2027. The Johor-Singapore economic zone drew RM88.83B of approved investment from January 2025 to June 2026, and bilateral trade rose 41.4% in January to September.",
-      "why": "Energy links, transport and the Johor-Singapore economic zone are the main channels for cross-border investment between the two economies.",
-      "src": [
-        [
-          "Singapore PMO joint statement",
-          "https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/",
-          "5 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/05/woodlands-settled-rts-link-expected-to-open-by-end-feb-2027-or-slightly-later-says-anwar/246043",
-          "5 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/05/with-rm8883b-in-approved-investments-anwar-and-wong-eye-next-phase-of-johor-singapore-special-economic-zone/246074",
-          "5 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
       "tag": "Markets",
       "lead": false,
       "new": false,
@@ -907,15 +954,7 @@
       "day": "7",
       "mon": "Dec",
       "ev": "Airbus official November deliveries",
-      "note": "Tracking data point to 82 to 88 jets; Toll Brothers reports after the US close",
-      "key": false
-    },
-    {
-      "dow": "Mon",
-      "day": "7",
-      "mon": "Dec",
-      "ev": "Nasdaq and NYSE Arca start 23-hour trading",
-      "note": "Overnight session opens 9pm ET Sunday, 10am Monday in Singapore",
+      "note": "Needs a record 160 jets in December to hit its 870 goal; Toll Brothers reports after the US close",
       "key": false
     },
     {
@@ -923,7 +962,7 @@
       "day": "8",
       "mon": "Dec",
       "ev": "Reserve Bank of Australia decision",
-      "note": "Final 2026 meeting, after third-quarter growth slowed to 0.3%",
+      "note": "Markets price a hold at 4.85% after November's hike",
       "key": false
     },
     {
@@ -954,14 +993,6 @@
       "dow": "Tue",
       "day": "8",
       "mon": "Dec",
-      "ev": "Anwar's official visit to Thailand",
-      "note": "Arrives 7 Dec; talks with PM Anutin on border trade, transport links and energy",
-      "key": false
-    },
-    {
-      "dow": "Tue",
-      "day": "8",
-      "mon": "Dec",
       "ev": "San Antonio Breast Cancer Symposium",
       "note": "Runs to 11 Dec; a key venue for breast cancer trial data",
       "key": false
@@ -979,7 +1010,7 @@
       "day": "9",
       "mon": "Dec",
       "ev": "Fed rate decision",
-      "note": "2pm ET, 3am Thursday in Singapore; a quarter-point hike to 4% to 4.25% is almost fully priced",
+      "note": "2pm ET, 3am Thursday in Singapore; all 93 economists in a Reuters poll expect a hike to 4% to 4.25%",
       "key": true
     },
     {
@@ -995,7 +1026,23 @@
       "day": "9",
       "mon": "Dec",
       "ev": "Bank of Canada decision",
-      "note": "Policy rate at 2.50%",
+      "note": "Seen raising its 2.50% rate by a quarter point",
+      "key": false
+    },
+    {
+      "dow": "Wed",
+      "day": "9",
+      "mon": "Dec",
+      "ev": "Reserve Bank of New Zealand decision",
+      "note": "Markets price about 88% odds of a hike to 3%",
+      "key": false
+    },
+    {
+      "dow": "Wed",
+      "day": "9",
+      "mon": "Dec",
+      "ev": "House vote window on Chinese car ban",
+      "note": "Runs 9 to 11 Dec; a two-thirds majority is needed",
       "key": false
     },
     {
@@ -1034,8 +1081,16 @@
       "dow": "Thu",
       "day": "10",
       "mon": "Dec",
+      "ev": "Jensen Huang's classified House hearing",
+      "note": "Nvidia's chief appears before the House Intelligence Committee",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "10",
+      "mon": "Dec",
       "ev": "Swiss National Bank decision",
-      "note": "Policy rate at 0%; economists have raised the odds of a hike",
+      "note": "Widely expected to hold at 0%",
       "key": false
     },
     {
