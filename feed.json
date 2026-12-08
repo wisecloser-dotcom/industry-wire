@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-08T04:57:12Z"
+    "label": "Evening edition",
+    "updated": "2026-12-08T11:03:10Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "~$89.60/bbl",
+      "val": "$89.63/bbl",
       "chg": "−0.3%",
       "dir": "down",
-      "asof": "Tue 8 Dec, 12pm SGT"
+      "asof": "Tue 8 Dec, 1pm SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,000",
-      "chg": "−1%",
+      "val": "~$46,900",
+      "chg": "−0.4%",
       "dir": "down",
-      "asof": "Tue 8 Dec, 12pm SGT"
+      "asof": "Tue 8 Dec, 11am SGT"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1575",
-      "chg": "−0.07%",
+      "val": "4.1415",
+      "chg": "−0.5%",
       "dir": "down",
-      "asof": "Tue 8 Dec, 8am open"
+      "asof": "Tue 8 Dec, 5pm SGT"
     },
     {
       "name": "Kospi",
-      "val": "5,251.64",
-      "chg": "+0.53%",
+      "val": "5,328.41",
+      "chg": "+2.00%",
       "dir": "up",
-      "asof": "Tue 8 Dec, 11:22am KST"
+      "asof": "Tue 8 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Asia shakes off an early chip selloff",
-      "t": "as the Kospi and Nikkei recover from steep opening drops, with Nvidia's filing deadline and a Fed hike both due on Wednesday."
+      "b": "Asian chip stocks bounce back",
+      "t": "as the Kospi jumps 2% and the Nikkei tops 60,000, while Nvidia rises premarket ahead of Wednesday's filing deadline."
     },
     {
-      "b": "China's trade surplus nears a record",
-      "t": "after November exports rose 30.2%, as Chinese EV stocks slip ahead of an EU plan to curb reliance on Chinese supplies."
+      "b": "Central banks stay on a tightening path",
+      "t": "with a Fed hike expected on Wednesday and the Bank of Japan reportedly set to lift rates to 1.5% on 18 Dec."
     },
     {
-      "b": "Central banks keep policy tight",
-      "t": "as Australia holds at 4.85% and says policy must stay restrictive, while markets price a near-certain Fed hike to 4% to 4.25%."
+      "b": "Oil slides despite Hormuz mine strikes",
+      "t": "as Brent falls for a fourth day below $90 on surplus signs and Saudi price cuts for Asian buyers."
     }
   ],
   "sectors": [
@@ -154,19 +154,24 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Asian stocks recover from an early chip slump as Kospi swings from a 2% drop to a gain",
-      "sum": "Korea's Kospi opened 2.11% lower on 8 Dec but was up 0.53% at 5,251.64 by late morning, and Japan's Nikkei recovered from a dip below 58,600 to trade near 59,660. Shanghai stocks rose about 0.9% and Nasdaq 100 futures gained about 0.5% after Monday's US selloff.",
-      "why": "Dip-buying suggests the AI selloff is losing steam, though Nvidia's filing deadline and Wednesday's Fed decision still loom.",
+      "new": false,
+      "h": "Kospi jumps 2% and the Nikkei tops 60,000 as Asian chip stocks rebound",
+      "sum": "Korea's Kospi closed 2.00% higher at 5,328.41 on 8 Dec, and Japan's Nikkei rose 0.65% to 60,012.33 after falling as much as 1.7% early. SoftBank Group jumped 7.5% and Tokyo Electron 5.4%, while Hong Kong's Hang Seng gained 0.9%. Malaysia's KLCI bucked the trend with a 1.15% fall.",
+      "why": "The rebound suggests investors see the AI selloff as overdone, though Nvidia's filing deadline and Wednesday's Fed decision still loom.",
       "src": [
         [
-          "Yonhap via PiQ",
-          "https://piqmarkets.com/story/kospi-pares-2-11-opening-drop-to-trade-0-53-higher",
+          "MoneyToday",
+          "https://www.mt.co.kr/en/stock/2026/12/08/2026120815252393399",
           "8 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
+          "International Business Times AU",
+          "https://www.ibtimes.com.au/nikkei-225-recovers-above-60000-softbank-ai-stocks-1880076",
+          "8 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/308052912",
           "8 Dec"
         ]
       ]
@@ -176,6 +181,27 @@
       "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "Japan's economy shrank more than first thought in the third quarter",
+      "sum": "Revised Cabinet Office figures on 8 Dec showed Japan's real GDP fell 0.2% in July to September from the previous quarter, an annualised 0.8% drop against a first estimate of 0.1%. Exports fell 0.9% and private consumption slipped 0.2%, a second straight quarterly decline. The Bank of Japan meets on 17 and 18 Dec.",
+      "why": "Weaker growth complicates the Bank of Japan's plan to keep raising rates while a soft yen pushes up import prices.",
+      "src": [
+        [
+          "Edge Consultancy",
+          "https://edgeconsultancykw.com/japan-gdp-q3-2026-second-preliminary/",
+          "8 Dec"
+        ],
+        [
+          "International Business Times AU",
+          "https://www.ibtimes.com.au/nikkei-225-recovers-above-60000-softbank-ai-stocks-1880076",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "China's November exports jump 30.2% as its trade surplus nears a record",
       "sum": "China's exports rose 30.2% from a year earlier in November and imports 41.8%, leaving a $117.54B monthly surplus, customs data showed on 8 Dec. The surplus for January to November reached $1.16T, close to 2025's full-year record of $1.19T, and exports to the US climbed 40.2% to $47.4B.",
       "why": "A swelling surplus invites more trade pushback from Europe and others, while strong imports point to firmer demand inside China.",
@@ -193,69 +219,43 @@
       ]
     },
     {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Wall Street fell on Monday as Nvidia and Tesla slid ahead of an expected Fed hike",
-      "sum": "The S&P 500 fell 1.02% to 7,222.54 on 7 Dec, the Nasdaq lost 1.49% and the Dow 0.67%, while the VIX rose to about 23.3. Technology shares dropped 2.24% and a chip stock ETF fell 4.2%; a 4% gain in Meta made communication services the only clearly rising sector.",
-      "why": "Losses centred on AI and chip names show investors cutting risk before Wednesday's Fed decision and Thursday's inflation data.",
-      "src": [
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026",
-          "7 Dec"
-        ],
-        [
-          "Vista Partners",
-          "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/",
-          "7 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-slides-as-nvidia-s-troubles-deepen-and-tesla-plunges-10-on-spacex-merger-fallout/",
-          "7 Dec"
-        ]
-      ]
-    },
-    {
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
       "new": false,
-      "h": "Nvidia faces Wednesday's filing deadline after a 16.5% four-day slide",
-      "sum": "Nvidia closed at $130.87 on 7 Dec, down 5.7% on the day and 16.5% over four sessions, after CBS reported a confidential 2020 agreement with Chinese regulators tied to its Mellanox purchase and an investor sued directors over Jensen Huang's reinstatement. Its delayed quarterly report, flagged for internal-control weaknesses, is due by 9 Dec.",
-      "why": "Governance and export-control doubts at the leading AI chip supplier are now weighing on the whole semiconductor sector.",
+      "h": "Nvidia aims to file its overdue report on Wednesday as its shares bounce premarket",
+      "sum": "Semafor reported late on 7 Dec that Nvidia's finance team expects to file its delayed quarterly report on 9 Dec, the last day of its grace period, though some directors would prefer more time. The shares rose about 2.5% in premarket trading on 8 Dec after a 16.5% four-day slide to $130.87.",
+      "why": "Missing the deadline could limit Nvidia's capital raising and buybacks, deepening doubts over governance at the leading AI chip supplier.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-plunge-secret-china-190209269.html",
+          "ZeroHedge, citing Semafor",
+          "https://www.zerohedge.com/markets/nvidia-jumps-report-it-targets-fed-day-delayed-10-q-some-directors-would-rather-blow",
           "7 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/",
-          "7 Dec"
-        ],
-        [
-          "KuCoin",
-          "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
+          "GlobalEye24",
+          "https://globaleye24.com/news/ai-and-chip-stocks-rebound-premarket-as-tesla-extends-slide-4483",
           "8 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/article/jensen-huangs-odds-of-exiting-nvidia-again-are-nearly-a-coin-flip-as-a-key-nvidia-filing-deadline-looms-175647763.html",
+          "7 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Forecast",
+      "tag": "Product",
       "lead": false,
       "new": true,
-      "h": "Nomura cuts Samsung and SK hynix targets, flagging US curbs as a risk to memory demand",
-      "sum": "Nomura lowered its SK hynix target by 19.1% to 3.8M won and Samsung Electronics' by 11.9% to 590,000 won, its first cuts in about six months, Seoul Economic Daily reported on 8 Dec. It estimates possible US restrictions could reduce global memory demand by about 3% in 2027 and 7.5% in 2028, but still sees demand outpacing supply.",
-      "why": "Memory makers dominate Korea's stock market, so any threat to chip demand ripples quickly through the Kospi and AI hardware suppliers.",
+      "h": "Nvidia, Microsoft and OpenAI form a group to make AI agents' context portable",
+      "sum": "Nvidia, Microsoft, OpenAI and Notion launched an Interoperable Context working group on 8 Dec to let skills, instructions and knowledge move between AI agents. Rather than a new protocol, members commit to supporting existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins. Anthropic and Google are not among the collaborators.",
+      "why": "Shared standards could make it easier for businesses to switch between AI agent platforms, reducing vendor lock-in.",
       "src": [
         [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/market/2026/12/08/nomura-cuts-samsung-sk-hynix-targets-after-six-month-hold",
+          "ShiftDelete.Net",
+          "https://shiftdelete.net/en/nvidia-microsoft-openai-interoperable-context-ai-agents",
           "8 Dec"
         ]
       ]
@@ -264,7 +264,7 @@
       "s": "tech",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "CoreWeave raises $3B from Jane Street at a 25% premium to fund its AI contracts",
       "sum": "Jane Street agreed on 7 Dec to buy $3B of CoreWeave stock and pre-funded warrants at $60 a share, plus 50M more warrants exercisable at $95. CoreWeave also priced a $4.3B loan backed by customer contracts and says its existing contracts are now funded through 2027. Its shares fell 5.6% on Monday.",
       "why": "The money eases doubts about whether AI cloud providers can finance the data centres their customers have already ordered.",
@@ -286,24 +286,19 @@
       "tag": "Rates",
       "lead": true,
       "new": false,
-      "h": "Fed set to raise rates on Wednesday as policymakers differ on how far hikes must go",
-      "sum": "Futures price about a 95% chance of a quarter-point rise to 4% to 4.25% on 9 Dec. Core PCE inflation reached a three-year high of 3.3% in October, and Bank of America expects three hikes in a row. Fed policymaker Waller wants a quarter-point move paired with a signal of another in January. The 10-year Treasury yield is near 5%.",
-      "why": "A hike despite falling payrolls would raise funding costs for banks and borrowers and test the Fed's independence from White House pressure.",
+      "h": "Fed set to raise rates on Wednesday despite a surprise drop in November payrolls",
+      "sum": "CME FedWatch put the odds of a quarter-point rise to 4% to 4.25% at 94.6% after payrolls fell by 6,000 in November against forecasts of an 86,000 gain, while unemployment dipped to 4.0%. Core PCE inflation hit a three-year high of 3.3% in October. The decision is due at 2pm ET on 9 Dec.",
+      "why": "A hike despite job losses would lift funding costs for banks and borrowers and show the Fed putting inflation ahead of growth.",
       "src": [
+        [
+          "InvestmentNews",
+          "https://www.investmentnews.com/equities/soft-jobs-report-seals-the-deal-for-december-rate-hike/269339",
+          "7 Dec"
+        ],
         [
           "Yahoo Finance",
           "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
           "7 Dec"
-        ],
-        [
-          "Longbridge",
-          "https://longbridge.com/en/news/307995924",
-          "8 Dec"
-        ],
-        [
-          "Saxo",
-          "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-08-december-2026-08122026",
-          "8 Dec"
         ]
       ]
     },
@@ -312,19 +307,14 @@
       "tag": "Rates",
       "lead": false,
       "new": true,
-      "h": "Australia's central bank holds at 4.85% and says policy must stay restrictive for a time",
-      "sum": "The Reserve Bank of Australia kept its cash rate at 4.85% on 8 Dec in a unanimous vote, after a 6 to 3 split in November. It expects inflation to return to its target band late next year but to stay above 3% for most of 2027. Its next decision is on 9 Feb.",
-      "why": "Keeping rates at an 18-year high prolongs pressure on Australian borrowers and signals no early easing in the Asia-Pacific region.",
+      "h": "Bank of Japan set to lift rates to 1.5% this month but wary of a quick follow-up",
+      "sum": "The BOJ is expected to raise its policy rate from 1.25% to 1.5% at its 17 to 18 Dec meeting, the highest since 1995, Reuters reported on 7 Dec, citing four sources. Officials are reluctant to hike again in January unless the yen slides sharply, after the dollar briefly topped 160 yen.",
+      "why": "Higher Japanese rates raise borrowing costs in a major source of global capital and could pull money home from overseas markets.",
       "src": [
         [
-          "ABC News",
-          "https://www.abc.net.au/news/2026-12-08/reserve-bank-december-interest-rates-on-hold/107474602",
-          "8 Dec"
-        ],
-        [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
-          "8 Dec"
+          "Reuters via WHBL",
+          "https://whbl.com/2026/12/07/boj-set-to-raise-rates-in-december-cautious-of-back-to-back-hike-sources-say/",
+          "7 Dec"
         ]
       ]
     },
@@ -332,28 +322,65 @@
       "s": "banking",
       "tag": "Policy",
       "lead": false,
-      "new": true,
-      "h": "EU lawmakers back Hernández de Cos to succeed Lagarde as ECB president",
-      "sum": "The European Parliament's economic affairs committee endorsed Pablo Hernández de Cos on 7 Dec by 41 votes to 1, with 4 abstentions. A plenary vote is due at the 14 to 17 Dec session, and he is set to take over on 7 Feb when Christine Lagarde leaves early. The committee also backed Markus Brunnermeier as chief economist.",
-      "why": "The new president will steer euro-area rate policy just as the ECB weighs raising borrowing costs again.",
+      "new": false,
+      "h": "Lagarde's likely successor backs a measured pace of ECB rate hikes",
+      "sum": "At his 7 Dec hearing, Pablo Hernández de Cos said he was comfortable with the ECB's gradual tightening because the latest oil shock had lifted inflation only slightly. Parliament's economic committee then backed him by 41 votes to 1, with a plenary vote due at the 14 to 17 Dec session. The ECB is expected to raise rates next week.",
+      "why": "His stance points to steady rather than aggressive tightening for euro-area borrowers and banks into 2027.",
       "src": [
         [
-          "Eunews",
-          "https://www.eunews.it/en/2026/12/07/de-cos-president-of-the-ecb-yes-from-the-economic-affairs-committee/",
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/ecbs-next-boss-de-cos-backs-measured-tightening-5071394",
           "7 Dec"
         ],
         [
-          "Kiprinform",
-          "https://www.kiprinform.com/en/news/european-parliament-committee-backs-hernandez-de-cos-as-next-ecb-president-41-votes-to-1/",
+          "Eunews",
+          "https://www.eunews.it/en/2026/12/07/de-cos-president-of-the-ecb-yes-from-the-economic-affairs-committee/",
           "7 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Milestone",
+      "tag": "Markets",
       "lead": true,
+      "new": false,
+      "h": "Bitcoin hovers near $47,000 as ETF outflows and a likely Fed hike weigh",
+      "sum": "Bitcoin traded around $46,900 early on 8 Dec, about 15% above Saturday's low near $40,800. US spot bitcoin ETFs lost $1.8B last week, and ether funds posted a 10th straight week of outflows. A widely watched crypto fear and greed gauge stood at 7, signalling extreme fear.",
+      "why": "Crypto prices remain highly sensitive to interest rates, and steady fund outflows show institutional demand has yet to return.",
+      "src": [
+        [
+          "CoinGabbar",
+          "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-market-moves-dec-8-2026",
+          "8 Dec"
+        ],
+        [
+          "Bacoor News",
+          "https://news.bacoor.io/market-2026-12-07/",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": true,
+      "h": "ICE seeks approval to let traders post USDC stablecoin as margin for crypto futures",
+      "sum": "ICE Futures U.S. has filed a rule change with the CFTC that would let futures brokers accept Circle's USDC as customer collateral for certain cryptocurrency futures. The regulator received the filing on 6 Dec and has listed it for a 10-day review, Markets Media reported on 8 Dec.",
+      "why": "Accepting a stablecoin as margin at a major exchange operator would tie crypto more closely to regulated derivatives markets.",
+      "src": [
+        [
+          "Markets Media",
+          "https://marketsmedia.com/ice-futures-u-s-files-to-accept-stablecoin-as-collateral",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Milestone",
+      "lead": false,
+      "new": false,
       "h": "BlackRock, Coinbase and Strategy back a push to make Bitcoin quantum-safe",
       "sum": "A group of nine firms including BlackRock, Coinbase, Fidelity Digital Assets and Strategy said on 7 Dec it will help fund, review and test post-quantum signature designs for Bitcoin. Nine Bitcoin Core contributors aim to publish draft proposals by the end of January 2027, though any change still needs network-wide consensus.",
       "why": "A credible upgrade path could calm fears that AI and quantum advances threaten Bitcoin's encryption, which drove last weekend's selloff.",
@@ -367,53 +394,6 @@
           "Investing.com",
           "https://ph.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-2740551",
           "8 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Bitcoin's rebound stalls near $47,000 as traders wait for the Fed",
-      "sum": "Bitcoin traded around $47,180 early on 8 Dec in Asia and ether slipped 2.6% to about $1,430, after both recovered from last weekend's lows as encryption fears eased. Coinbase shares rose 7.9% on Monday, but a widely watched crypto fear and greed gauge stood at 7, signalling extreme fear.",
-      "why": "With a Fed hike expected on Wednesday and heavy ETF outflows, crypto prices remain highly sensitive to interest rate expectations.",
-      "src": [
-        [
-          "Investing.com",
-          "https://ph.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-2740551",
-          "8 Dec"
-        ],
-        [
-          "KuCoin",
-          "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-8-2026",
-          "8 Dec"
-        ],
-        [
-          "The Block",
-          "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
-          "7 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Strategy adds 500 bitcoin despite about $24B of paper losses on its holdings",
-      "sum": "Michael Saylor's Strategy bought 500 BTC for about $24.1M between 30 Nov and 6 Dec, paying an average $48,270 each, lifting its holdings to 853,000 BTC at an average cost of $75,409. It sold $319.7M of common stock, which also funded a buyback of preferred shares.",
-      "why": "The largest corporate holder buying at a loss makes its share sales and preferred payouts a key test of bitcoin treasury models.",
-      "src": [
-        [
-          "The Block",
-          "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
-          "7 Dec"
-        ],
-        [
-          "Strategy (SEC filing)",
-          "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526488929/mstr-20261207.htm",
-          "7 Dec"
         ]
       ]
     },
@@ -461,21 +441,16 @@
     },
     {
       "s": "biotech",
-      "tag": "Product",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Novo Nordisk sets a 21 Dec Danish launch for its Wegovy pill, with Sweden on 24 Dec",
-      "sum": "Novo Nordisk will start selling its once-daily Wegovy pill in Denmark on 21 Dec and Sweden on 24 Dec, after a US launch in January. A 30-pill pack of the 1.5mg starter dose will cost 1,374 Danish crowns, about $201, matching the injection, with 4mg, 9mg and 25mg doses due next year.",
-      "why": "A faster European rollout helps Novo try to win back obesity market share lost to Eli Lilly.",
+      "new": true,
+      "h": "FDA widens Roche's Gazyva approval to systemic lupus",
+      "sum": "Genentech said on 4 Dec that the FDA approved Gazyva for adults with moderate to severe systemic lupus on standard therapy, widening an earlier approval for lupus nephritis. In the 303-patient ALLEGORY trial, 76.7% of patients on Gazyva responded at week 52 versus 53.5% on placebo, and more were able to cut steroid doses.",
+      "why": "A wider lupus label opens a large autoimmune market for an antibody first approved for blood cancers.",
       "src": [
         [
-          "Reuters via WKZO",
-          "https://wkzo.com/2026/12/07/novo-nordisk-to-launch-its-wegovy-obesity-pill-in-denmark-on-december-21/",
-          "7 Dec"
-        ],
-        [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/healthcare/articles/novo-nordisk-launch-wegovy-obesity-070405324.html",
+          "Pharmacy Times",
+          "https://www.pharmacytimes.com/view/fda-approves-obinutuzumab-for-adult-patients-with-systemic-lupus-erythematosus",
           "7 Dec"
         ]
       ]
@@ -485,23 +460,23 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Oil extends its slide below $90 as Gulf exports recover despite tanker attacks",
-      "sum": "Brent traded near $89.60 a barrel and WTI near $81.20 in Asia on 8 Dec, after Brent fell 1.9% on Monday. Gulf crude exports are recovering even though five tankers were attacked off the UAE from Friday to Sunday and another was hit in the Strait of Hormuz on Monday.",
-      "why": "Prices below $90 squeeze producer revenue, while repeated attacks keep shipping and insurance costs high for Gulf exporters.",
+      "h": "Oil falls for a fourth day as supply signs outweigh mine strikes on Hormuz tankers",
+      "sum": "Brent slipped 0.3% to $89.63 a barrel early on 8 Dec, its lowest since 24 Nov. Iran's Revolutionary Guards said three tankers hit mines in unauthorised Hormuz channels on Monday, but traders focused on OPEC+ keeping quotas into 2027 and Saudi Aramco cutting January prices for Asia to their lowest in decades.",
+      "why": "Cheaper crude eases inflation pressure for importers, while repeated attacks keep Gulf shipping and insurance costs high.",
       "src": [
         [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-shake-off-early-tech-jitters/",
+          "Reuters via Arab News",
+          "https://www.arabnews.com/energy/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-3015608",
           "8 Dec"
         ],
         [
-          "gCaptain",
-          "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
-          "7 Dec"
+          "Reuters via AsiaOne",
+          "https://www.asiaone.com/asia/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz",
+          "8 Dec"
         ],
         [
-          "Reuters via Lufkin Daily News",
-          "https://lufkindailynews.com/news_reuters/business/oil-settles-down-almost-2-on-mixed-supply-outlook/article_38fe19fa-b2eb-5081-b812-5ed00b08e25d.html",
+          "AP via OPB",
+          "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
           "7 Dec"
         ]
       ]
@@ -510,7 +485,7 @@
       "s": "energy",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's daily crude imports jump 24% in November to their highest since February",
       "sum": "China imported 50.31M tonnes of crude in November, about 12.24M barrels a day, customs data showed on 8 Dec. The daily rate was 24% above October's and topped the 2025 average of 11.55M barrels, though total volume was 1.15% lower than a year earlier.",
       "why": "Stronger Chinese buying helps soak up recovering Gulf supply and could slow the slide toward a global oil surplus.",
@@ -550,9 +525,51 @@
     },
     {
       "s": "autos",
-      "tag": "Policy",
+      "tag": "Data",
       "lead": true,
       "new": true,
+      "h": "China car sales sink 22.9% in November as exports jump and Tesla's local sales slide",
+      "sum": "China's passenger car retail sales fell 22.9% from a year earlier to 1.717M in November, while exports rose 46.8% to 882,000, CPCA data showed on 8 Dec. Electric and plug-in hybrid models took a record 72.6% of retail sales. Tesla's China retail sales fell 25.4%, but its Shanghai exports jumped 130%.",
+      "why": "A shrinking home market is pushing Chinese carmakers to export more, adding to trade tensions with Europe and others.",
+      "src": [
+        [
+          "China EV Home",
+          "https://chinaevhome.com/2026/12/08/china-passenger-car-retail-sales-fall-22-9-yoy-in-nov-nev-share-reaches-72-6/",
+          "8 Dec"
+        ],
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/08/tesla-china-retail-shanghai-plant-exports-nov-2026/",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "LG Energy Solution restarts 13 of 15 plants after a cyberattack as shares jump 7%",
+      "sum": "LG Energy Solution halted 15 battery plants in six countries from 6 Dec after a suspected ransomware attack. By the morning of 8 Dec, 13 had resumed, with all expected back by 9 Dec, and it found no theft of technology or loss of plant control. Its shares were up 7.6% in early afternoon trade in Seoul.",
+      "why": "The incident, its third security breach in 13 months, shows how cyberattacks can disrupt EV battery supply across continents.",
+      "src": [
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/market/2026/12/08/lg-energy-solution-jumps-7-percent-as-plants-resume-output",
+          "8 Dec"
+        ],
+        [
+          "MoneyToday",
+          "https://www.mt.co.kr/en/stock/2026/12/08/2026120815252393399",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Chinese EV and battery stocks fall as the EU readies a plan to cut reliance on China",
       "sum": "BYD fell 3.3%, CATL 3.2% and NIO 3.1% in Hong Kong on 8 Dec ahead of the EU's DiversifyEU package, due on 9 Dec. Drafts reported by Bloomberg list 835 products, about 16% of EU imports and nearly half sourced from China, with permanent magnets and inverters first in line and tariffs, quotas and minimum prices among later options.",
       "why": "Europe is a key export market for Chinese carmakers and battery makers, so new barriers there would hit their growth plans.",
@@ -566,53 +583,6 @@
           "Clash Report",
           "https://clashreport.com/world/articles/eu-diversifyeu-tariffs-export-curbs-china-6gv07ekcgoq",
           "7 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Tesla tumbles 10.4% after merger talks with SpaceX collapse over valuation",
-      "sum": "Tesla closed near $368 on 7 Dec after a filing said special committees at both companies could not agree terms, including valuation, and had been dissolved. A combination would have been worth about $3.5T. SpaceX shares fell 2.9% to $128.20, a day before its last IPO lock-up ends.",
-      "why": "Without a SpaceX deal, Tesla must justify its trillion-dollar valuation through its own cars, robotaxis and AI projects.",
-      "src": [
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026",
-          "7 Dec"
-        ],
-        [
-          "Fortune",
-          "https://fortune.com/2026/12/07/elon-musk-tesla-spacex-3-6-trillion-merger-talks-collapse-valuation-disagreement-shareholder-approval-dan-ives-ai-business-empire/",
-          "7 Dec"
-        ],
-        [
-          "Tesla (SEC filing)",
-          "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
-          "7 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "House votes this week on a bill to bar Chinese cars from the US until at least 2042",
-      "sum": "The House plans to vote between 9 and 11 Dec, under rules needing a two-thirds majority, on a bipartisan bill banning carmakers more than 20% Chinese-owned, falling to 15% from 2030, plus Chinese connected-car software from model year 2027. Mercedes-Benz and the UAW back it, and sponsors aim to clear the Senate before Congress ends on 3 Jan.",
-      "why": "A statutory ban would lock Chinese EV makers out of the world's most profitable car market for a generation, pushing them into Asia and Europe.",
-      "src": [
-        [
-          "Paul Tan",
-          "https://paultan.org/2026/12/06/us-lawmakers-agree-on-bill-to-ban-chinese-cars-for-at-least-15-years-house-to-vote-next-week/",
-          "6 Dec"
-        ],
-        [
-          "Reuters via WBOW",
-          "https://1027wbow.com/2026/12/03/mercedes-benz-uaw-back-revised-legislation-to-ban-chinese-vehicles-in-us/",
-          "3 Dec"
         ]
       ]
     },
@@ -639,9 +609,30 @@
     },
     {
       "s": "retail",
-      "tag": "Outlook",
+      "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "UK retail sales growth slows to 0.6% as Black Friday fails to lift November",
+      "sum": "UK retail sales rose 0.6% from a year earlier in the four weeks to 28 Nov, down from 1.4% growth a year before, the BRC-KPMG monitor showed on 8 Dec. Non-food sales fell 1.1% and in-store non-food sales 2.6%, while online sales rose 0.8%. KPMG pointed to higher interest rates and energy prices.",
+      "why": "Weak discretionary spending heading into Christmas points to a tough season for UK fashion, electronics and department store chains.",
+      "src": [
+        [
+          "FashionUnited",
+          "https://fashionunited.uk/news/retail/uk-clothing-and-footwear-sales-face-subdued-november-as-black-friday-disappoints/2026120891750",
+          "8 Dec"
+        ],
+        [
+          "Retail Sector",
+          "https://www.retailsector.co.uk/746196-uk-retail-sales-growth-slows-to-0-6-in-november-despite-black-friday/",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Outlook",
+      "lead": false,
+      "new": false,
       "h": "Deutsche Bank cuts Hermès and LVMH to hold, seeing luxury sales growth halve",
       "sum": "Deutsche Bank downgraded Hermès and LVMH to hold on 7 Dec, cutting Hermès' price target to €1,355 from €1,920 and LVMH's to €435 from €590. It expects luxury sector sales growth to slow to about 2% in the fourth quarter from about 4% in the third, citing weaker consumers, higher oil prices and volatile markets.",
       "why": "Slowing growth at the industry's strongest brands suggests even wealthy shoppers are pulling back, a warning for the holiday season.",
@@ -659,27 +650,17 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Shopify jumps nearly 10% as Meta takes its Muse shopping agent into Europe",
-      "sum": "Shopify shares rose almost 10% in early trading on 7 Dec after Meta launched its Muse AI agent in the EU; Muse checks out through Shopify's Shop Pay. Shopify merchants sold a record $18.1B from Black Friday to Cyber Monday, up 24%, and orders from AI channels rose 6.6 times.",
-      "why": "AI shopping agents could become a major new sales channel, changing how consumers find and pay for products online.",
+      "s": "media",
+      "tag": "Forecast",
+      "lead": true,
+      "new": true,
+      "h": "WPP Media lifts its 2026 ad growth forecast to 11% as AI search ads take off",
+      "sum": "WPP Media raised its 2026 global advertising growth forecast to 11.0% from 8.9%, putting revenue at $1.31T excluding US political ads, and expects 8.5% growth in 2027. Ads in AI answers should rise from $9.8B this year to $22.9B in 2027, while streaming TV ad revenue grows 16.5% and traditional broadcast falls 6.9%.",
+      "why": "Money is moving fast toward social platforms, AI search and streaming, shrinking traditional broadcasters' share of ad budgets.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/shopify-soars-9-meta-takes-154801267.html",
-          "7 Dec"
-        ],
-        [
-          "Shopify",
-          "https://shopify.com/news/bfcm-data-2026",
-          "1 Dec"
-        ],
-        [
-          "Seeking Alpha",
-          "https://seekingalpha.com/news/4679996-shopify-advances-10-percent-as-one-month-slide-reverses",
+          "PPC Land",
+          "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/",
           "7 Dec"
         ]
       ]
@@ -687,7 +668,7 @@
     {
       "s": "media",
       "tag": "Event",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Netflix leads Golden Globe nominations with 32 as The Odyssey tops films with nine",
       "sum": "Netflix earned 32 nominations for the 84th Golden Globes, announced on 7 Dec, including 19 in television, where its series Beef leads with five. The Odyssey leads all films with nine, and A24 tops film distributors with 18. The ceremony airs on CBS and Paramount+ on 10 Jan.",
@@ -707,33 +688,17 @@
     },
     {
       "s": "media",
-      "tag": "Deal",
+      "tag": "Product",
       "lead": false,
-      "new": false,
-      "h": "YouTube will pay $415M for five years of global Oscars rights from 2029, filings show",
-      "sum": "Google's YouTube will pay the Academy $83M a year through 2033 to stream the Oscars free worldwide, with no revenue share, according to municipal bond filings reported by Deadline on 4 Dec. Disney's ABC, the current broadcaster, is due to pay $145M in 2027 and $149.3M in 2028.",
-      "why": "The deal values the Oscars well below ABC's current fee, showing how big live events are moving to online platforms.",
+      "new": true,
+      "h": "Deutsche Telekom lets subscribers switch monthly between Netflix, Disney+ and HBO Max",
+      "sum": "Deutsche Telekom launched MagentaTV Smart+ on 8 Dec at €13 a month on a 24-month contract, with the first six months free. It bundles one ad-supported tier of Netflix, Disney+ or HBO Max with RTL+ Premium and MagentaTV, and customers can switch streaming service every month.",
+      "why": "Telecom bundles with easy switching could raise churn for streamers while giving them cheaper access to new subscribers.",
       "src": [
         [
-          "WRIF, citing Deadline",
-          "https://wrif.com/2026/12/04/youtube-to-stream-oscars-globally-starting-in-2029/",
-          "4 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "media",
-      "tag": "Restructuring",
-      "lead": false,
-      "new": false,
-      "h": "Skydance signals up to 8,000 Warner Bros job cuts as it chases $6B in savings",
-      "sum": "Skydance, the company formed from Paramount's merger with Warner Bros. Discovery, has signalled to investors that up to 8,000 jobs could go, about half of Warner Bros. staff in the US and Canada, a source told Yahoo Finance on 3 Dec. Large layoff waves are expected early next year as it seeks at least $6B in cost cuts.",
-      "why": "Deep cuts at a combined studio giant would shrink Hollywood production jobs and shift more spending toward streaming.",
-      "src": [
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/media-advertising/articles/skydance-prepares-massive-layoffs-warner-110000297.html",
-          "3 Dec"
+          "Broadband TV News",
+          "https://www.broadbandtvnews.com/2026/12/08/deutsche-telekom-bundles-netflix-disney-and-hbo-max-with-monthly-switching-option/",
+          "8 Dec"
         ]
       ]
     },
@@ -741,7 +706,7 @@
       "s": "aero",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Pentagon's $1.5T budget push stalls as Congress races toward a Friday shutdown deadline",
       "sum": "A proposed $350B Republican defense add-on has been dropped, leaving a $1.15T base request, though the Pentagon still wants about $45B to replenish munitions. House Republicans favour a stopgap to 19 March, while the Senate is preparing a larger package with the annual defense policy bill before funding lapses late on 11 Dec.",
       "why": "The final budget sets how many missiles, ships and aircraft contractors will build in 2027 and beyond.",
@@ -760,17 +725,22 @@
     },
     {
       "s": "aero",
-      "tag": "Deal",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "Blue Origin raises over $10B at a $140B valuation in its first outside funding",
-      "sum": "Jeff Bezos' Blue Origin said on 7 Dec it raised more than $10B in an oversubscribed round co-led by Bezos and Coatue, with Amazon, Nvidia and OpenAI also investing. The money will speed up New Glenn launches and two satellite networks, including a 51,600-satellite orbital data centre plan.",
-      "why": "Fresh capital gives SpaceX's main US rival the means to compete harder for launch, broadband and space-based computing work.",
+      "new": true,
+      "h": "Airbus delivers 88 jets in November and needs a record 161 in December to hit its goal",
+      "sum": "Airbus handed over 88 aircraft to 54 customers in November, up 22% from a year earlier and above a Jefferies forecast of 86, taking deliveries to 709 this year. To reach its 870 target it must deliver 161 jets in December, beating its monthly record of 138 from December 2019. Net orders total 1,326.",
+      "why": "The year-end sprint will test whether supply chain bottlenecks have eased enough to meet strong airline demand.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation-5070315",
+          "Reuters via Euronext",
+          "https://live.euronext.com/en/financial-news/airbus-delivers-88-aircraft-november-facing-record-year-end-sprint",
           "7 Dec"
+        ],
+        [
+          "Demócrata",
+          "https://democrata.es/en/economy/airbus-brushes-against-a-historic-december-after-delivering-88-aircraft-in-november-on-its-way-to-its-2026-target",
+          "8 Dec"
         ]
       ]
     },
@@ -797,8 +767,34 @@
     },
     {
       "s": "property",
-      "tag": "Earnings",
+      "tag": "Markets",
       "lead": true,
+      "new": false,
+      "h": "Chinese developers extend their rally on hopes of more housing support",
+      "sum": "Hong Kong-listed developers rose again on 8 Dec after the Politburo pledged to stabilise the property market, with Greentown China up 6.35%, Shimao 5.41% and Longfor 4.56%. Top 100 developers sold 2.77T yuan of homes in January to November, with the annual decline narrowing slightly. CICC expects broad rate and reserve ratio cuts next year.",
+      "why": "Policy hopes are lifting battered developer shares, but a lasting recovery still depends on home sales and debt restructuring.",
+      "src": [
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/308052912",
+          "8 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/308023265",
+          "8 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/308018869",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Earnings",
+      "lead": false,
       "new": false,
       "h": "Toll Brothers sinks 9% late as orders fall 15% and it plans fewer homes in 2027",
       "sum": "Toll Brothers' signed contracts fell 15% to 2,217 homes in the quarter to 31 Oct, and earnings of $4.11 a share missed forecasts of $4.88. It expects 8,500 to 9,500 deliveries in fiscal 2027, down from 10,484, after a meaningful slowdown in demand as mortgage rates rose. Shares fell about 9% after hours on 7 Dec.",
@@ -817,65 +813,28 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "China's Politburo vows to stabilise housing; Vanke jumps 11% in Hong Kong",
-      "sum": "China's Politburo, chaired by Xi Jinping on 7 Dec, pledged a more proactive fiscal policy and a moderately loose monetary stance for 2027, plus steps to stabilise the property market under a new development model. Hong Kong-listed developers rallied, with Vanke up about 11% and Sunac 9% in afternoon trade. Property investment fell 21.6% in January to October.",
-      "why": "Signals of more support could ease pressure on cash-strapped developers whose sales and investment are still shrinking.",
-      "src": [
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/chinas-politburo-vows-more-proactive-fiscal-monetary-policies-for-2027-5070031",
-          "7 Dec"
-        ],
-        [
-          "BigGo Finance",
-          "https://finance.biggo.com/news/48bd849e-158e-45ff-a3c5-84bda86fb774",
-          "7 Dec"
-        ],
-        [
-          "Reuters via KELO",
-          "https://kelo.com/2026/12/07/china-vows-to-push-industrial-upgrading-as-exports-carry-its-economy/",
-          "7 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Vanke seeks a second delay on a 1.2B yuan bond, offering just 5% upfront",
-      "sum": "China Vanke proposed paying 5% of a roughly 1.2B yuan note due on 15 Dec and pushing the rest back three years to December 2029, Caixin reported on 5 Dec. Its first extension on the bond required 40% upfront. Bondholders meet on 8 Dec, with voting due to close on 10 Dec.",
-      "why": "Shrinking upfront payments show that even state-backed Chinese developers are struggling to meet their debts.",
-      "src": [
-        [
-          "Caixin Global",
-          "https://www.caixinglobal.com/2026-12-05/vanke-seeks-second-bond-extension-with-5-upfront-payment-102511933.html",
-          "5 Dec"
-        ],
-        [
-          "Caixin Global",
-          "https://www.caixinglobal.com/2026-11-27/vanke-seeks-second-extension-on-12-billion-yuan-bond-102509069.html",
-          "27 Nov"
-        ]
-      ]
-    },
-    {
       "s": "sgmy",
-      "tag": "Event",
+      "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Singapore and Malaysia say trade jumped 41% and set a February start for the RTS Link",
-      "sum": "At their 4 to 5 Dec retreat in Perak, Lawrence Wong and Anwar Ibrahim said bilateral trade rose 41.4% to US$98.87B in January to September. The Johor-Singapore RTS Link is expected to carry passengers from February 2027, and the Johor-Singapore economic zone has drawn RM88.83B of approved investment.",
-      "why": "Faster cross-border rail and the special economic zone could pull more manufacturing and services investment into Johor and Singapore.",
+      "new": true,
+      "h": "KLCI falls for a sixth straight day as plantation stocks slump",
+      "sum": "The FBM KLCI fell 1.15% to 1,547.30 on 8 Dec, its sixth consecutive loss, even as most Asian markets rose. The plantation index dropped 3.3% on lower palm oil prices and expectations of higher stockpiles, with KL Kepong and United Plantations each down more than 4%. Singapore's STI was nearly flat at 4,940.43.",
+      "why": "Persistent selling despite firmer regional markets signals weak confidence in Malaysian equities ahead of the Fed decision.",
       "src": [
         [
-          "Prime Minister's Office Singapore",
-          "https://www.pmo.gov.sg/newsroom/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato-seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders-retreat/",
-          "5 Dec"
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2026/12/08/weak-wall-st-sentiment-drags-bursa-malaysia-lower",
+          "8 Dec"
+        ],
+        [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/08/bursa-closes-lower-amid-wall-street-weakness",
+          "8 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/308064489",
+          "8 Dec"
         ]
       ]
     },
@@ -884,6 +843,22 @@
       "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "Malaysia and Thailand agree to tighten border security and deepen rail links",
+      "sum": "Anwar Ibrahim and Thai premier Anutin Charnvirakul agreed in Bangkok on 8 Dec to share more intelligence, step up joint patrols against smuggling and scams, and aim to settle border issues by year-end. Thailand has approved the Surat Thani to Padang Besar double-track railway, and bilateral trade rose 30% in January to September.",
+      "why": "Better rail freight links and calmer borders could lift trade and logistics in Malaysia's northern states.",
+      "src": [
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/08/pm-anwar-malaysia-and-thailand-agree-to-step-up-border-security-rail-links/246474",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Malaysia lifts data centre grid connection fee tenfold and sets a 30% green power rule",
       "sum": "New data centre projects now pay a load connection charge of RM89.64 per kW, up from RM8.50, and must use at least 30% renewable energy, the Digital Ministry said in a parliamentary reply on 3 Dec. Data centres already take about 7% of Peninsular Malaysia's power, and approved data centre and cloud investment reached RM95.8B in the first half.",
       "why": "Higher grid costs and green rules could slow Johor's data centre rush or steer projects toward cheaper sites.",
@@ -968,7 +943,7 @@
       "day": "9",
       "mon": "Dec",
       "ev": "Nvidia 10-Q extended deadline",
-      "note": "Last day to file the delayed quarterly report flagged for internal-control weaknesses",
+      "note": "Last day to file the delayed quarterly report; Semafor says the company expects to file that day",
       "key": true
     },
     {
@@ -1184,7 +1159,7 @@
       "day": "18",
       "mon": "Dec",
       "ev": "Bank of Japan decision",
-      "note": "Swap odds of a hike to 1.5% eased to about 75% after Ueda's comments",
+      "note": "Reuters sources expect a hike to 1.5%, the highest since 1995",
       "key": true
     },
     {
