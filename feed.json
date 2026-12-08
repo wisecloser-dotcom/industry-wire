@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-08T11:03:10Z"
+    "updated": "2026-12-08T15:00:03Z"
   },
   "tape": [
     {
@@ -283,8 +283,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Fed set to raise rates on Wednesday despite a surprise drop in November payrolls",
       "sum": "CME FedWatch put the odds of a quarter-point rise to 4% to 4.25% at 94.6% after payrolls fell by 6,000 in November against forecasts of an 86,000 gain, while unemployment dipped to 4.0%. Core PCE inflation hit a three-year high of 3.3% in October. The decision is due at 2pm ET on 9 Dec.",
@@ -457,8 +474,25 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Why the Collapse of COP31 Won’t Derail the Energy Transition",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "OilPrice",
+          "https://oilprice.com/Energy/Energy-General/Why-the-Collapse-of-COP31-Wont-Derail-the-Energy-Transition.html",
+          "8 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Oil falls for a fourth day as supply signs outweigh mine strikes on Hormuz tankers",
       "sum": "Brent slipped 0.3% to $89.63 a barrel early on 8 Dec, its lowest since 24 Nov. Iran's Revolutionary Guards said three tankers hit mines in unauthorised Hormuz channels on Monday, but traders focused on OPEC+ keeping quotas into 2027 and Saudi Aramco cutting January prices for Asia to their lowest in decades.",
