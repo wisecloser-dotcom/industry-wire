@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-09T00:01:36Z"
+    "updated": "2026-12-09T01:12:03Z"
   },
   "tape": [
     {
@@ -215,8 +215,25 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+          "9 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": true,
       "h": "Nvidia's filing deadline arrives as US charges a Megaspeed-linked executive",
       "sum": "Prosecutors on 8 Dec charged Chinese executive Shuwei Shao with helping Singapore-based Megaspeed divert servers with Nvidia chips to China, adding him to a case over at least $2.5B of Super Micro servers. Nvidia, which is not named in the indictment, says it is cooperating. Its delayed quarterly report is due on 9 Dec.",
@@ -283,8 +300,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+          "9 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Fed expected to raise rates today, with most forecasters seeing another hike by March",
       "sum": "All 29 respondents to CNBC's Fed survey expect a quarter-point rise to 4% to 4.25% at 2pm ET on 9 Dec, and two-thirds see another hike in January or March. High inflation is now their top risk, up from third, and they put recession odds at 26%. Futures priced a hike at about 95%.",
@@ -810,8 +844,25 @@
     },
     {
       "s": "sgmy",
-      "tag": "Data",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Ringgit Holds Steady, Investors Await Fed’s Next Move",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/12/09/ringgit-holds-steady-investors-await-feds-next-move/?utm_source=rss&utm_medium=rss&utm_campaign=ringgit-holds-steady-investors-await-feds-next-move",
+          "9 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Data",
+      "lead": false,
       "new": true,
       "h": "Malaysia has approved RM368B of data centre investment across 60 projects",
       "sum": "Malaysia approved RM368.39B of investment for 60 data centre projects in Peninsular Malaysia as of 1 Nov, the trade ministry said in a written parliamentary reply reported on 8 Dec. Four are operating, 13 are under construction and 43 are in planning, and the industry has created 8,435 jobs so far.",
