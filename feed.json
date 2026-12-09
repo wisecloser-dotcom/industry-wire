@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-09T10:59:10Z"
+    "updated": "2026-12-09T12:44:38Z"
   },
   "tape": [
     {
@@ -293,8 +293,42 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+          "9 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
+      "h": "Fed poised to unveil rate hike, updated policymaker projections",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-6653891",
+          "9 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Fed expected to hike today as Trump's team presses governors by email to cut",
       "sum": "The Fed is widely expected to lift its target range a quarter point to 4% to 4.25% at 2pm ET on 9 Dec, 3am Thursday in Singapore. Trump aide Natalie Harp emailed Fed governors over the weekend urging lower rates, CNBC and the New York Times reported, and Trump posted that rates should go down, not up.",
