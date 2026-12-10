@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-09T23:53:49Z"
+    "updated": "2026-12-10T03:42:09Z"
   },
   "tape": [
     {
@@ -278,8 +278,59 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Dollar firms after Fed's hawkish hike; weak yen spurs trader caution",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
+      "h": "Hong Kong Monetary Authority raises interest rate, tracking Fed move",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-6666611",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
+      "h": "Dollar Firms As Fed’s Hawkish Outlook Keeps Yen Under Pressure",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/12/10/dollar-firms-as-feds-hawkish-outlook-keeps-yen-under-pressure/?utm_source=rss&utm_medium=rss&utm_campaign=dollar-firms-as-feds-hawkish-outlook-keeps-yen-under-pressure",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": true,
       "h": "Fed raises rates to 4% to 4.25% and signals at least two more hikes in 2027",
       "sum": "The Fed lifted its target range a quarter point on 9 Dec in a unanimous vote, its second hike since September. Nine officials see two more increases next year and eight see three. Chair Kevin Warsh said inflation is too high, and projections show it not returning to the 2% goal until after 2028.",
