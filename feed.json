@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-10T10:51:54Z"
+    "updated": "2026-12-10T18:56:47Z"
   },
   "tape": [
     {
@@ -220,8 +220,25 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
       "new": true,
       "h": "Nscale pauses its $45B Anthropic data centre in West Virginia while it seeks financing",
       "sum": "Nscale said on 9 Dec it will pause construction of its Monarch Compute Campus in stages until project financing closes, expected in early 2027. Anthropic has committed to spend $45B with Nscale over six years. Talks with Nvidia on guarantees for a bridge loan have dragged, and Nscale has put off its IPO and dropped a $1.65B Anyscale purchase.",
@@ -288,8 +305,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Fed raises rates to 4% to 4.25% and signals at least two more hikes in 2027",
       "sum": "The Fed lifted its target range a quarter point on 9 Dec in a unanimous vote, its second hike since September. Nine officials see two more increases next year and eight see three. Chair Kevin Warsh said inflation is too high, and projections show it not returning to the 2% goal until after 2028.",
