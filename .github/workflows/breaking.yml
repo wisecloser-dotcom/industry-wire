@@ -26,9 +26,10 @@ jobs:
           key: breaking-state-${{ github.run_id }}
           restore-keys: breaking-state-
 
-      - name: Check news feeds and send alerts
-        env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      # Phone alerts are off. To turn them back on, add this to the step below:
+      #   env:
+      #     NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      - name: Check news feeds
         run: python3 scripts/breaking.py detect
 
       - name: Save memory of headlines seen
