@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-12T00:02:44Z"
+    "label": "Midday edition",
+    "updated": "2026-12-12T04:55:31Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$46,750",
+      "val": "~$47,160",
       "chg": "−0.3%",
       "dir": "down",
-      "asof": "Fri 11 Dec, US close"
+      "asof": "Sat 12 Dec, 9am SGT"
     },
     {
       "name": "USD/MYR",
@@ -54,25 +54,25 @@
       "asof": "Fri 11 Dec close"
     },
     {
-      "name": "Broadcom",
-      "val": "$350.80",
-      "chg": "+8.72%",
-      "dir": "up",
+      "name": "Straits Times Index",
+      "val": "4,777.29",
+      "chg": "−2.69%",
+      "dir": "down",
       "asof": "Fri 11 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Wall Street ends a rough week split",
-      "t": "as chipmakers rebound 4.2% but the S&P 500 still loses 3.2%, finishing 9.6% below its October record."
+      "b": "Russia and Ukraine back holiday truces",
+      "t": "after a Trump call, with pauses from 31 Dec and 6 Jan plus a 3,404-prisoner swap, as oil sits at a four-month low."
     },
     {
-      "b": "Oil slumps 6% to a four-month low",
-      "t": "with Brent at $84.77 on Iran de-escalation hopes, lifting airline shares by up to 15% and sinking energy majors."
+      "b": "Global stocks end a bruising week",
+      "t": "with the S&P 500 down 3.2% and 9.6% off its record, while Singapore's STI sank 2.7% as bank shares slid."
     },
     {
-      "b": "Fed officials talk up more rate rises",
-      "t": "as Goolsbee warns of a more aggressive path, US mortgage rates hold above 7% and the ringgit weakens to 4.17."
+      "b": "AI reshapes products and jobs",
+      "t": "as OpenAI launches GPT-6.3 Astra to win back users and Goldman weighs hiring at least 10% fewer junior bankers."
     }
   ],
   "sectors": [
@@ -154,7 +154,7 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Chipmakers rebound 4.2% on Friday, but the S&P 500 still ends the week down 3.2%",
       "sum": "The S&P 500 rose 0.28% to 7,066.17 on 11 Dec and the Nasdaq gained 1.09%, led by an 8.7% jump in Broadcom, while the Dow slipped 0.31% as energy shares fell. The S&P 500 lost 3.2% over the week and closed 9.6% below its 6 Oct record.",
       "why": "Markets are swinging between AI optimism and rate fears, leaving the S&P 500 just short of a 10% correction.",
@@ -181,18 +181,23 @@
       "tag": "Policy",
       "lead": false,
       "new": true,
-      "h": "Xi will attend the G20 in Miami next week after Trump vows to extend their trade truce",
-      "sum": "China's foreign ministry said on 11 Dec that Xi Jinping will be in Florida from 13 to 16 Dec for the G20 summit, at Trump's invitation, and will speak on the global economy. Trump said on 10 Dec that the trade truce expiring in January will be extended; Beijing has not confirmed that.",
-      "why": "An extension would delay a fight over tariffs and rare earth controls that would hit chipmakers, carmakers and farmers.",
+      "h": "Russia and Ukraine back two holiday ceasefires and a prisoner swap after a Trump call",
+      "sum": "Trump said on 11 Dec that Putin agreed to pauses from 31 Dec to 2 Jan and from 6 to 8 Jan, and Zelensky said Ukraine supports them. A swap of 1,702 prisoners each way is tentatively set for 15 to 16 Dec, while a 24 to 26 Dec pause is still under discussion.",
+      "why": "Even short truces could trim war risk premiums in energy and European assets, though earlier pauses quickly broke down.",
       "src": [
         [
-          "The Hill",
-          "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/",
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
           "11 Dec"
         ],
         [
-          "Deccan Herald",
-          "https://www.deccanherald.com/world/china/chinese-president-xi-jinping-to-attend-g20-meet-in-miami-4250486",
+          "The National",
+          "https://www.thenationalnews.com/news/us/2026/12/11/trump-says-putin-has-agreed-to-two-holiday-ceasefires-in-ukraine-war/",
+          "11 Dec"
+        ],
+        [
+          "ABC News",
+          "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
           "11 Dec"
         ]
       ]
@@ -202,23 +207,44 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "Senate moves to avert a shutdown after Rick Scott drops his daylight saving demand",
-      "sum": "The Senate voted 85-14 on 11 Dec to advance a House-passed bill funding most of the government at current levels until 19 Mar, with full-year money for veterans, military construction and Congress. Senator Rick Scott then dropped his push to attach a permanent daylight saving time vote, clearing the way for final passage before the midnight deadline.",
+      "h": "Senate passes stopgap 82-14, averting a shutdown and funding most agencies to 19 Mar",
+      "sum": "The Senate voted 82-14 late on 11 Dec to pass the House's stopgap bill hours before the midnight deadline, sending it to Trump, who has said he will sign it. Most agencies are funded until 19 Mar, with full-year money for veterans, military construction and Congress, after Rick Scott dropped his daylight saving demand.",
       "why": "Avoiding a holiday shutdown keeps federal data releases, contractor payments and agency work on schedule into 2027.",
       "src": [
+        [
+          "Federal News Network",
+          "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+          "11 Dec"
+        ],
+        [
+          "CP24",
+          "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+          "12 Dec"
+        ],
         [
           "ABC News",
           "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
           "11 Dec"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Product",
+      "lead": true,
+      "new": true,
+      "h": "OpenAI launches GPT-6.3 Astra a month after its previous model fell flat with users",
+      "sum": "OpenAI released GPT-6.3 Astra on 11 Dec in ChatGPT, Codex and its API. It is OpenAI's first model to take in audio and video directly and can work on one task for hours. Paid users get three times the usage of GPT-6.2 at the same price, and API rates stay at $8 and $40 per million tokens.",
+      "why": "OpenAI needs a stronger product to lift revenue ahead of an expected IPO, as rival models from Google and Anthropic win users.",
+      "src": [
         [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "Fortune",
+          "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
           "11 Dec"
         ],
         [
-          "Government Executive",
-          "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+          "StockAnalysis",
+          "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/",
           "11 Dec"
         ]
       ]
@@ -226,8 +252,8 @@
     {
       "s": "tech",
       "tag": "Setback",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "Dell sinks about 9% as Nvidia plans to own the AI systems it supplies to regional clouds",
       "sum": "Jensen Huang told House lawmakers on 10 Dec that Nvidia would supply complete Vera Rubin systems to regional cloud providers and keep ownership, requiring customer disclosure, export licences, chip location tracking and physical inspections. The model, aimed at stopping diversion to China, could bypass server makers, and Dell fell 8.9% on 11 Dec.",
       "why": "Server makers risk losing part of their AI hardware sales, while smaller clouds face tighter controls and harder financing.",
@@ -246,27 +272,6 @@
           "Motley Fool",
           "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
           "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Broadcom jumps 8.7% as its raised AI outlook revives battered chip stocks",
-      "sum": "Broadcom shares rose 8.7% to $350.80 on 11 Dec, leading a 4.2% rebound in the Philadelphia semiconductor index after a 4.7% drop the day before. The company reported a 245% jump in AI chip sales to $22.3B on 9 Dec and raised its fiscal 2027 AI revenue outlook to $125B from $115B.",
-      "why": "Custom AI chips are taking a growing share of data centre spending, giving buyers an alternative to Nvidia.",
-      "src": [
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-          "11 Dec"
-        ],
-        [
-          "Trend and Ticker",
-          "https://trendandticker.com/news/markets/semiconductors/2026-12-10/broadcom-avgo-q4-beat-ai-chips-63-percent-sales",
-          "10 Dec"
         ]
       ]
     },
@@ -300,7 +305,7 @@
       "s": "banking",
       "tag": "Rates",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Fed's Goolsbee says rate rises may need to get more aggressive as inflation sticks",
       "sum": "Chicago Fed President Austan Goolsbee said on 11 Dec that a \"borderline disturbing\" rise in services prices may warrant more aggressive hikes, after the Fed lifted rates to 4% to 4.25% on 9 Dec. Governors Waller and Cook said two or three more increases could be needed, with CPI inflation at 3.7% in November.",
       "why": "Higher-for-longer rates lift lending income but raise funding costs and credit risk, and keep pressure on bank shares.",
@@ -319,21 +324,21 @@
     },
     {
       "s": "banking",
-      "tag": "Setback",
+      "tag": "Jobs",
       "lead": false,
       "new": true,
-      "h": "Huntington shares sink 6.6% after hackers claim to have taken over a terabyte of data",
-      "sum": "Huntington Bancshares closed at a 52-week low of $12.64 on 11 Dec after a Cleveland TV station reported that hackers told executives they had taken loan and lease records, customer valuations and transaction histories. The bank is investigating with outside experts, knows of no impact on operations or accounts, and has not confirmed a breach.",
-      "why": "A confirmed breach would bring regulatory scrutiny and clean-up costs as cyberattacks on banks and retailers multiply.",
+      "h": "Goldman weighs hiring at least 10% fewer junior bankers as AI speeds up deal work",
+      "sum": "Goldman Sachs is considering cutting annual junior investment banking recruitment by at least 10%, Bloomberg reported on 11 Dec, through fewer hires from rivals and fewer places in its 2028 summer intern class. Talks centre on advisory and financing teams, not trading. A spokesperson said summer hiring plans have not changed substantially.",
+      "why": "Entry-level finance roles are among the first to shrink as banks use AI tools to build models and prepare deals.",
       "src": [
         [
-          "Unusual Whales",
-          "https://unusualwhales.com/news/huntington-bancshares-falls-on-heavy-volume-after-hackers-claim-data-breach-2026-12-11",
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/goldman-sachs-weighs-10-cut-to-junior-banker-hiring-93CH-5082087",
           "11 Dec"
         ],
         [
-          "Startup Fortune",
-          "https://startupfortune.com/huntington-bancshares-shares-fall-after-hackers-claim-a-tier-1-data-breach/",
+          "Yahoo Finance (NY Post)",
+          "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html",
           "11 Dec"
         ]
       ]
@@ -364,18 +369,18 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin dips to $45,620 before steadying near $46,750 as crypto fear stays extreme",
-      "sum": "Bitcoin briefly fell to about $45,620 on Bitstamp as US trading opened on 11 Dec, then pared losses as tech stocks rebounded, ending the US session near $46,750. Futures traders put a 73.5% chance on another Fed hike in January, and a crypto sentiment gauge sits at 5 out of 100.",
+      "h": "Bitcoin steadies near $47,000 into the weekend after Friday's dip to $45,620",
+      "sum": "Bitcoin traded around $47,160 early on 12 Dec, CoinGecko data showed, little changed over 24 hours after briefly falling to about $45,620 on Bitstamp as US trading opened on 11 Dec. Futures traders put a 73.5% chance on another Fed hike in January, and a crypto sentiment gauge sat at 5 out of 100 on Friday.",
       "why": "Rate-hike bets and AI stock swings are driving crypto, keeping pressure on exchanges, miners and bitcoin treasury firms.",
       "src": [
         [
-          "Cointelegraph",
-          "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-          "11 Dec"
+          "MarketAlleys",
+          "https://www.marketalleys.com/post/bitcoin-falls-0-32-over-24-hours-to-47-162-2026-12-12",
+          "12 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
+          "Cointelegraph",
+          "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
           "11 Dec"
         ],
         [
@@ -387,16 +392,21 @@
     },
     {
       "s": "fintech",
-      "tag": "Regulatory",
+      "tag": "Setback",
       "lead": false,
-      "new": false,
-      "h": "Washington judge rules Coinbase staking is not a security, ending a 3.5-year case",
-      "sum": "An administrative law judge granted Coinbase summary judgment on 10 Dec, finding its staking service is not an offer or sale of securities under Washington law. The ruling dismisses the state financial regulator's charges, including a $4M fine and a cease-and-desist request. Kentucky, Vermont and South Carolina have already dropped or settled similar cases.",
-      "why": "State rulings that align with federal guidance reduce legal risk for exchanges offering staking rewards to US customers.",
+      "new": true,
+      "h": "Ledger tells some Taproot bitcoin users to move funds after a key-exposure flaw",
+      "sum": "Ledger said on 11 Dec that sending bitcoin from Taproot addresses with Bitcoin app versions before 2.6.0 may expose the whole account, and urged affected users to move funds. Galaxy Research estimates about 1,211 BTC could be at risk and found 22 addresses drained of about 1.1 BTC from 1 to 10 Dec. Recovery phrases are not affected.",
+      "why": "A flaw at the biggest hardware wallet maker dents trust in self-custody, a core selling point for crypto during market stress.",
       "src": [
         [
           "The Block",
-          "https://theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+          "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+          "11 Dec"
+        ],
+        [
+          "Crypto Briefing",
+          "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/",
           "11 Dec"
         ]
       ]
@@ -421,7 +431,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "FDA approves Lilly's Foundayo pill for type 2 diabetes, widening its GLP-1 market",
       "sum": "The FDA approved orforglipron, sold as Foundayo, for blood sugar control in adults with type 2 diabetes on 11 Dec, adding to its April weight-loss approval. In the ACHIEVE-3 trial it cut A1C by up to 1.91 points versus 1.47 for oral semaglutide, though stomach side effects were more common. Two of the three biggest PBMs will cover it.",
       "why": "A once-daily pill with no fasting rules could take share from Novo Nordisk's injections and oral semaglutide in diabetes.",
@@ -440,21 +450,21 @@
     },
     {
       "s": "biotech",
-      "tag": "Event",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Gilead presents myeloma CAR-T data at ASH today, ahead of an FDA decision by 23 Dec",
-      "sum": "The American Society of Hematology meeting runs in New Orleans from 12 to 15 Dec, and Gilead presents updated iMMagine-1 data for its CAR-T therapy anito-cel on 12 Dec. An FDA decision in fourth-line multiple myeloma is due by 23 Dec; earlier data showed 58% of patients progression-free at 24 months.",
-      "why": "Safer cell therapies could widen CAR-T use in myeloma, a market Gilead paid $7.8B to enter by buying Arcellx.",
+      "new": true,
+      "h": "EU regulators back Moderna's mRNA flu vaccine for people aged 50 and over",
+      "sum": "The EMA's CHMP recommended approval of mFLUSIVA on 11 Dec, the first positive EU opinion for an mRNA seasonal flu vaccine; the European Commission makes the final call. In a trial of 40,805 adults it showed 26.6% relative efficacy against a standard-dose shot. The FDA approved it in August.",
+      "why": "An EU approval would open a second major market for Moderna's flu shot and test demand for mRNA vaccines beyond Covid.",
       "src": [
         [
-          "Gilead",
-          "https://www.gilead.com/news/news-details/2026/gilead-and-kite-advance-leadership-with-new-data-across-pipeline-and-portfolio-at-ash-2026",
-          "4 Nov"
+          "Moderna via FinancialContent",
+          "https://www.financialcontent.com/article/accwirecq-2026-12-11-european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine",
+          "11 Dec"
         ],
         [
-          "BioSpace",
-          "https://biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up",
+          "PR Newswire",
+          "https://prnewswire.com/news-releases/three-us-listed-drug-developers-win-positive-opinions-in-europe-on-the-same-friday-302964774.html",
           "11 Dec"
         ]
       ]
@@ -510,7 +520,7 @@
       "s": "energy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US urges shipowners to send more tankers through Hormuz as Iran claims mine strikes",
       "sum": "Energy Secretary Chris Wright said on 11 Dec that US officials asked shipowners and traders at a London meeting to route more tankers through the Strait of Hormuz, arguing that attacks mean more ships are needed. Iran's Revolutionary Guard claimed two tankers hit mines and caught fire, which no maritime authority has confirmed.",
       "why": "Whether Gulf exports keep flowing will decide how far oil prices fall, and attacks keep shippers wary of the route.",
@@ -552,7 +562,7 @@
       "s": "autos",
       "tag": "Jobs",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Nissan puts $1.4B into US plants for hybrids and V6 SUVs, with no new EVs",
       "sum": "Nissan said on 11 Dec it will invest $1.4B in its Tennessee and Mississippi plants, adding more than 1,500 jobs by 2030. Smyrna will build a new petrol Rogue from mid-2027 and a hybrid version in 2028, while Canton, once slated for EVs, becomes Nissan's global hub for body-on-frame trucks and SUVs.",
       "why": "Carmakers are localising US production and favouring hybrids, reshaping supplier orders and slowing EV investment.",
@@ -605,6 +615,27 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": true,
+      "new": true,
+      "h": "RH slumps about 14% as its CEO warns of a sharp and sudden housing downturn",
+      "sum": "RH's third-quarter revenue rose 2.9% to $909M, short of the $933M expected, and it posted an adjusted loss of $0.16 a share. It cut full-year revenue growth guidance to 2.7% to 3.2% from 5.5% to 7% and plans to cut 2027 capital spending to $100M to $120M. Shares fell about 14% in early trading on 11 Dec.",
+      "why": "Furniture sales track home buying, so mortgage rates above 7% are hurting big-ticket spending at home furnishing retailers.",
+      "src": [
+        [
+          "24/7 Wall St.",
+          "https://247wallst.com/investing/2026/12/11/rh-stock-plunges-12-as-gary-friedman-warns-of-a-sharp-and-sudden-downturn/",
+          "11 Dec"
+        ],
+        [
+          "Motley Fool",
+          "https://www.fool.com/investing/2026/12/11/why-rh-stock-tumbled-today/",
+          "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Earnings",
+      "lead": false,
       "new": false,
       "h": "Costco's comparable sales rise 11% as one-off tax and tariff gains lift profit",
       "sum": "Costco's fiscal first-quarter net sales rose 12.7% to $74.36B, and comparable sales grew 11%, or 7.7% excluding gasoline and currency effects. Earnings of $5.66 a share included $0.73 of tax benefits and tariff refunds; without them, $4.93 matched forecasts. Membership fees rose 6.2% to $1.41B and digital sales grew 19.6%.",
@@ -626,7 +657,7 @@
       "s": "retail",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Shopify jumps 10.3% as investors bet on strong holiday sales for online merchants",
       "sum": "Shopify shares rose 10.3% to $161.28 on 11 Dec on about 10 times normal volume, recovering a 5% drop the day before. Merchants on its platform sold $18.1B over the Black Friday weekend, up 24% from a year earlier, and the stock is up 21% since 25 Nov.",
       "why": "Strong platform sales suggest online shoppers are still spending this holiday, even as some store-based retailers cut forecasts.",
@@ -639,31 +670,10 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Woolworths reroutes trucks to restock shelves as online shopping stays offline",
-      "sum": "Woolworths made 1,500 deliveries to more than 1,000 stores in the 24 hours to 11 Dec by redirecting trucks while it restores supply chain systems hit by a cyberattack. Online shopping and Everyday Rewards remain down with no restoration date, and stolen data may cover up to 14 million customers.",
-      "why": "Lost online sales at the peak of Christmas shopping and rising security costs are hitting retailers' margins.",
-      "src": [
-        [
-          "Inside FMCG",
-          "https://insidefmcg.com.au/2026/12/11/woolworths-redirects-trucks-to-avert-stock-shortages-after-cyberattack/",
-          "11 Dec"
-        ],
-        [
-          "ABC News",
-          "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
       "s": "media",
       "tag": "Deal",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Netflix wins US rights to the 2030 and 2034 World Cups, outbidding Fox",
       "sum": "Netflix won US English and Spanish-language rights to the 2030 and 2034 men's World Cups with a bid valued at $3.75B to $4B, about $700M above rivals, AP reported on 11 Dec, citing three sources. Fox, which aired the past three tournaments, said FIFA told it it would not keep the rights. Netflix shares rose 3.2%.",
       "why": "Live sport is shifting from TV networks to streamers, raising rights costs and threatening broadcasters' biggest advertising events.",
@@ -682,17 +692,22 @@
     },
     {
       "s": "media",
-      "tag": "M&A watch",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Mediawan in merger talks with Lionsgate, the studio behind The Hunger Games",
-      "sum": "KKR-backed French producer Mediawan is in merger talks with Lionsgate, Reuters reported on 10 Dec, citing two sources. The plan would keep the combined group listed and include about $2B in cash from outside investors such as private equity or sovereign funds. Lionsgate is valued at about $4.05B, and no deal is guaranteed.",
-      "why": "Mid-sized studios are seeking scale to compete with merged giants such as Skydance and with deep-pocketed streamers.",
+      "new": true,
+      "h": "Lego's owner agrees to buy out Blackstone and take full control of Merlin",
+      "sum": "Lego Holding, owned by the Kirk Kristiansen family through Kirkbi, agreed on 11 Dec to buy the 52.5% of Merlin Entertainments it does not already own from Blackstone, CPP Investments and another holder. Merlin runs 11 Legoland resorts and draws over 60 million guests a year. Terms were not disclosed, and closing is expected in the first half of 2027.",
+      "why": "Private equity is exiting a struggling theme park group, leaving the Lego family to fund the attractions that showcase its toy brand.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/exclusivemediawan-in-talks-with-hunger-games-makerlionsgate-over-possible-merger-sources-say-5079901",
-          "10 Dec"
+          "Kirkbi",
+          "https://www.kirkbi.com/press-releases/2026/lego-brand-owner-announces-agreement-to-acquire-merlin-entertainments",
+          "11 Dec"
+        ],
+        [
+          "Skift",
+          "https://skift.com/2026/12/11/legos-owners-buy-merlin-taking-full-control-of-a-struggling-theme-park-empire/",
+          "11 Dec"
         ]
       ]
     },
@@ -700,15 +715,15 @@
       "s": "media",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Getty loses UK appeal as judges rule AI model weights are not copies of its photos",
-      "sum": "The Court of Appeal dismissed Getty Images' appeal against Stability AI on 10 Dec, ruling that Stable Diffusion's model weights cannot be an infringing copy of Getty's photos because they contain no copy of the works. Lord Justice Arnold gave the lead judgment, with Meade and Moylan agreeing. Getty's parallel US case against Stability continues.",
-      "why": "The ruling narrows UK copyright claims against AI developers, weakening media owners' leverage in talks over licensing training data.",
+      "new": true,
+      "h": "Appeals court bars Nexstar from merging Tegna's stations until a July 2027 trial",
+      "sum": "The 9th Circuit on 11 Dec upheld an injunction stopping Nexstar from combining operations with Tegna, which it bought for $6.2B after the DOJ and FCC approved the deal in March. Thirteen states and DirecTV argue the merger would cut competition in dozens of local TV markets, and a trial is set for July 2027.",
+      "why": "The freeze delays Nexstar's planned savings and shows state challenges can stall broadcast consolidation even after federal approval.",
       "src": [
         [
-          "World IP Review",
-          "https://www.worldipreview.com/copyright/breaking-court-of-appeal-dismisses-gettys-bid-to-revive-copyright-fight",
-          "10 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523",
+          "11 Dec"
         ]
       ]
     },
@@ -716,7 +731,7 @@
       "s": "aero",
       "tag": "Markets",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "US airline stocks surge as oil hits a four-month low, with United up 10.8%",
       "sum": "United Airlines closed 10.8% higher at $113.19 on 11 Dec and the JETS airline fund rose 7.2% as crude fell about 6%. JetBlue, Alaska Air, American and Southwest gained 9% to 15% during the session, while Exxon and Chevron each lost more than 5%.",
       "why": "Fuel is one of airlines' biggest costs, so a lasting oil slide would lift margins and support new aircraft orders.",
@@ -763,11 +778,21 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
-      "h": "Lockheed wins a $3.9B F-35 support contract covering upkeep through 2027",
-      "sum": "The Pentagon awarded Lockheed Martin a contract change worth more than $3.9B on 9 Dec for F-35 ground and depot maintenance, logistics, supply chain management and training through December 2027. It is the third straight annual award of its kind for a fleet of more than 1,400 jets; Lockheed shares slipped 1.3% the next day.",
-      "why": "Support work gives defense primes steady, recurring revenue that lasts decades beyond the original aircraft sale.",
+      "new": false,
+      "h": "Pentagon awards $15.3B in one day to Lockheed, L3Harris and General Dynamics",
+      "sum": "Lockheed Martin won a $3.9B F-35 support contract change on 9 Dec, covering maintenance, logistics and training through December 2027. The same day, L3Harris got $6B more for radios for foreign partners, raising that contract to $9.8B, and General Dynamics won a 10-year Abrams tank production deal worth up to $5.4B.",
+      "why": "Large multi-year support and production awards give defense primes steady revenue while new budget bills remain stalled in Congress.",
       "src": [
+        [
+          "AL.com via Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/3-main-defense-contractors-secured-171000413.html",
+          "10 Dec"
+        ],
+        [
+          "Army Recognition",
+          "https://www.armyrecognition.com/news/army-news/2026/u-s-army-awards-5-4-billion-contract-for-production-of-m1a2-sepv3-abrams-tanks",
+          "11 Dec"
+        ],
         [
           "Motley Fool",
           "https://fool.com/investing/2026/12/11/lockheed-martin-wins-new-4-billion-f-35-contract-modification",
@@ -795,7 +820,7 @@
       "s": "property",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US mortgage rates hold above 7% as home sales sink to their slowest pace since 2010",
       "sum": "Freddie Mac's 30-year fixed rate averaged 7.23% in the week to 10 Dec, up from 7.21% and a full point above a year earlier, in the week the Fed raised rates. Existing home sales fell 6.2% in November to a 3.49M annual rate, the lowest since July 2010, while the median price slipped 0.1% to $409,400.",
       "why": "Mortgage costs above 7% are freezing turnover, hurting brokers, builders and lenders while keeping prices flat.",
@@ -832,20 +857,25 @@
       "s": "sgmy",
       "tag": "Event",
       "lead": true,
-      "new": true,
-      "h": "Sarawak votes today, with GPS 13 seats short of a majority after 29 unopposed wins",
-      "sum": "About 1.39M voters choose 53 seats in Sarawak's 82-seat assembly on 12 Dec, with polls closing by 5:30pm and results expected from about 10pm. The ruling GPS coalition, which won 29 seats unopposed, is contesting all 53 and needs 13 more for a simple majority and 26 for two-thirds.",
+      "new": false,
+      "h": "Sarawak votes with turnout at 36% by noon, as GPS seeks 13 more seats for a majority",
+      "sum": "About 1.39M voters in 53 contested seats cast ballots on 12 Dec, and turnout reached 36.06% by noon, against 60.67% for the whole 2021 election. GPS, which won 29 of the 82 seats unopposed, needs 13 more for a simple majority and 26 for two-thirds. Results are expected from about 10pm.",
       "why": "GPS backs Anwar's federal government, so the result affects Malaysia's political stability and investor confidence.",
       "src": [
+        [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2026/12/12/36-06-voter-turnout-in-sarawak-polls-as-of-noon",
+          "12 Dec"
+        ],
+        [
+          "Borneo Post",
+          "https://www.theborneopost.com/2026/12/12/sarawak-polls-500568-voters-cast-ballots-by-midday-11-seats-pass-50-pct-turnout/",
+          "12 Dec"
+        ],
         [
           "Bernama",
           "https://www.bernama.com/en/politics/news.php?id=2647058",
           "12 Dec"
-        ],
-        [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/10/sarawak-polls-1308-polling-centre-to-open-dec-12-involving-28080-personnel-says-ec",
-          "10 Dec"
         ]
       ]
     },
@@ -853,24 +883,24 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Ringgit ends the week at 4.17 per dollar as the KLCI posts a ninth straight loss",
-      "sum": "The ringgit closed at 4.1700 per dollar on 11 Dec, weaker than 4.1440 a day earlier, as US rate-hike bets and a global sell-off pushed the dollar near a 21-month high. The FBM KLCI fell 0.3% to 1,531.84, its ninth straight loss, with Tenaga, Public Bank and IHH among the decliners.",
-      "why": "A weaker ringgit raises import costs for Malaysian businesses and households and can deter foreign investors.",
+      "new": true,
+      "h": "Singapore's STI sinks 2.7% as banks slide, and the KLCI logs a ninth straight loss",
+      "sum": "The Straits Times Index fell 2.69% to 4,777.29 on 11 Dec, its fifth straight close below 5,000, as OCBC lost 4.8%, DBS 4.19%, UOB 3.98% and SGX 4.82%. Malaysia's FBM KLCI fell for a ninth session, its longest losing run since February 2020, and is down 4.8% so far in December.",
+      "why": "Banks dominate Singapore's index, and worries over AI project lending and slower loan growth are weighing on regional lenders and tech stocks.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/11/ringgit-closes-lower-against-greenback-amid-us-fed-rate-hike-expectations/246877",
+          "Yahoo Finance Singapore",
+          "https://sg.finance.yahoo.com/news/singapore-shares-crash-ai-credit-093410541.html",
           "11 Dec"
         ],
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/11/bursa-malaysia-ends-lower-in-line-with-regional-peers/246874",
+          "KuCoin",
+          "https://www.kucoin.com/news/flash/sti-drops-2-69-to-4-777-29-as-banks-sell-off-dfi-retail-rises-4-1-sgx-falls-4-8",
           "11 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/11/ringgit-leads-asian-currency-losses-as-us-dollar-nears-21-month-high",
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/malaysian-stocks-on-longest-losing-streak-since-2020",
           "11 Dec"
         ]
       ]
@@ -879,7 +909,7 @@
       "s": "sgmy",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Changi Airport says passport data of about 1.7 million passengers was stolen",
       "sum": "Changi Airport Group said on 10 Dec that intruders accessed one of its cloud computing environments, detected on 6 Dec, and took passport details and other booking data of about 1.7 million passengers. No card or bank details were taken, critical airport systems were unaffected and flights are running normally.",
       "why": "The breach adds to a run of cyber incidents in Singapore's aviation and retail sectors, raising security and compliance costs.",
@@ -1048,6 +1078,14 @@
       "mon": "Dec",
       "ev": "Christmas Day",
       "note": "Markets closed in the US, Singapore and Malaysia",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "31",
+      "mon": "Dec",
+      "ev": "Ukraine holiday ceasefire begins",
+      "note": "Runs to 2 Jan; a second pause is set for 6 to 8 Jan",
       "key": false
     }
   ]
