@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-12T04:55:31Z"
+    "label": "Evening edition",
+    "updated": "2026-12-12T10:49:13Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,160",
-      "chg": "−0.3%",
-      "dir": "down",
-      "asof": "Sat 12 Dec, 9am SGT"
+      "val": "~$47,670",
+      "chg": "+1.8%",
+      "dir": "up",
+      "asof": "Sat 12 Dec, 6:40pm SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Russia and Ukraine back holiday truces",
-      "t": "after a Trump call, with pauses from 31 Dec and 6 Jan plus a 3,404-prisoner swap, as oil sits at a four-month low."
+      "b": "Truce talk dominates the weekend",
+      "t": "as Russia and Ukraine back holiday ceasefires and Trump says the US-China tariff truce, ending 10 Jan, will be extended."
     },
     {
-      "b": "Global stocks end a bruising week",
-      "t": "with the S&P 500 down 3.2% and 9.6% off its record, while Singapore's STI sank 2.7% as bank shares slid."
+      "b": "Markets head into a heavy week",
+      "t": "after the S&P 500 fell 3.2% and Brent lost 7.5%, with Britain, Europe and Japan setting rates next week."
     },
     {
-      "b": "AI reshapes products and jobs",
-      "t": "as OpenAI launches GPT-6.3 Astra to win back users and Goldman weighs hiring at least 10% fewer junior bankers."
+      "b": "Early Sarawak counts favour GPS",
+      "t": "which leads in 43 of 53 contested seats on top of 29 won unopposed, on a turnout of just 50.55%."
     }
   ],
   "sectors": [
@@ -180,11 +180,16 @@
       "s": "markets",
       "tag": "Policy",
       "lead": false,
-      "new": true,
-      "h": "Russia and Ukraine back two holiday ceasefires and a prisoner swap after a Trump call",
-      "sum": "Trump said on 11 Dec that Putin agreed to pauses from 31 Dec to 2 Jan and from 6 to 8 Jan, and Zelensky said Ukraine supports them. A swap of 1,702 prisoners each way is tentatively set for 15 to 16 Dec, while a 24 to 26 Dec pause is still under discussion.",
+      "new": false,
+      "h": "Russia and Ukraine back holiday ceasefires as bus strikes kill 25 in Zaporizhzhia",
+      "sum": "Putin proposed pauses from 31 Dec to 2 Jan and from 6 to 8 Jan, which Trump backed and Zelensky supported, along with a 3,404-prisoner swap tentatively set for 15 to 16 Dec. Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, and Putin vowed to press on in the east.",
       "why": "Even short truces could trim war risk premiums in energy and European assets, though earlier pauses quickly broke down.",
       "src": [
+        [
+          "Malay Mail (AFP)",
+          "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
+          "12 Dec"
+        ],
         [
           "Al Jazeera",
           "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
@@ -194,11 +199,6 @@
           "The National",
           "https://www.thenationalnews.com/news/us/2026/12/11/trump-says-putin-has-agreed-to-two-holiday-ceasefires-in-ukraine-war/",
           "11 Dec"
-        ],
-        [
-          "ABC News",
-          "https://abcnews.com/Politics/trump-putin-agreed-holiday-ceasefire-ukraine/story?id=138854291",
-          "11 Dec"
         ]
       ]
     },
@@ -206,24 +206,19 @@
       "s": "markets",
       "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Senate passes stopgap 82-14, averting a shutdown and funding most agencies to 19 Mar",
-      "sum": "The Senate voted 82-14 late on 11 Dec to pass the House's stopgap bill hours before the midnight deadline, sending it to Trump, who has said he will sign it. Most agencies are funded until 19 Mar, with full-year money for veterans, military construction and Congress, after Rick Scott dropped his daylight saving demand.",
-      "why": "Avoiding a holiday shutdown keeps federal data releases, contractor payments and agency work on schedule into 2027.",
+      "new": true,
+      "h": "Xi heads to Florida as Trump says the US-China tariff truce will be extended",
+      "sum": "Beijing confirmed Xi Jinping will be in Florida from 13 to 16 Dec for the G20 summit in Miami, at Trump's invitation. Trump said on 10 Dec the tariff truce expiring on 10 Jan would be extended, but China's foreign ministry did not confirm it, and disputes over chips and AI remain.",
+      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
       "src": [
         [
-          "Federal News Network",
-          "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+          "Yahoo Finance (IBT)",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html",
           "11 Dec"
         ],
         [
-          "CP24",
-          "https://www.cp24.com/news/world/2026/12/12/us-senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
-          "12 Dec"
-        ],
-        [
-          "ABC News",
-          "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "The Hill",
+          "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/",
           "11 Dec"
         ]
       ]
@@ -232,7 +227,7 @@
       "s": "tech",
       "tag": "Product",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "OpenAI launches GPT-6.3 Astra a month after its previous model fell flat with users",
       "sum": "OpenAI released GPT-6.3 Astra on 11 Dec in ChatGPT, Codex and its API. It is OpenAI's first model to take in audio and video directly and can work on one task for hours. Paid users get three times the usage of GPT-6.2 at the same price, and API rates stay at $8 and $40 per million tokens.",
       "why": "OpenAI needs a stronger product to lift revenue ahead of an expected IPO, as rival models from Google and Anthropic win users.",
@@ -277,26 +272,21 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "IPO",
       "lead": false,
-      "new": false,
-      "h": "Nscale pauses Anthropic's West Virginia data centre while it hunts for financing",
-      "sum": "Nscale is winding down work at its Monarch campus, where Anthropic committed up to $45B over six years, until financing closes, which it expects in the first quarter of 2027. Talks with Nvidia over guaranteeing a bridge loan have dragged on. Nscale also dropped its $1.65B all-stock purchase of Anyscale and pushed its IPO into next year.",
-      "why": "Financing gaps at neoclouds could delay computing capacity AI developers have contracted for, and slow chip orders.",
+      "new": true,
+      "h": "DeepSeek weighs a Shanghai IPO at about $250B, aiming to file by early February",
+      "sum": "China's DeepSeek is considering a STAR Market listing at a valuation of about $250B, Reuters reported on 10 Dec, citing people familiar with the plan. It aims to file before the Lunar New Year holiday starting 6 Feb and list around mid-2027. A funding round that closed in October valued it at about $90B.",
+      "why": "A listing that size would be among China's biggest debuts and a key test of investor appetite for AI model makers.",
       "src": [
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-          "10 Dec"
-        ],
-        [
           "The Next Web",
-          "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends",
+          "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
           "10 Dec"
         ],
         [
           "StockAnalysis",
-          "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+          "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/",
           "10 Dec"
         ]
       ]
@@ -326,7 +316,7 @@
       "s": "banking",
       "tag": "Jobs",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Goldman weighs hiring at least 10% fewer junior bankers as AI speeds up deal work",
       "sum": "Goldman Sachs is considering cutting annual junior investment banking recruitment by at least 10%, Bloomberg reported on 11 Dec, through fewer hires from rivals and fewer places in its 2028 summer intern class. Talks centre on advisory and financing teams, not trading. A spokesperson said summer hiring plans have not changed substantially.",
       "why": "Entry-level finance roles are among the first to shrink as banks use AI tools to build models and prepare deals.",
@@ -369,23 +359,23 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin steadies near $47,000 into the weekend after Friday's dip to $45,620",
-      "sum": "Bitcoin traded around $47,160 early on 12 Dec, CoinGecko data showed, little changed over 24 hours after briefly falling to about $45,620 on Bitstamp as US trading opened on 11 Dec. Futures traders put a 73.5% chance on another Fed hike in January, and a crypto sentiment gauge sat at 5 out of 100 on Friday.",
-      "why": "Rate-hike bets and AI stock swings are driving crypto, keeping pressure on exchanges, miners and bitcoin treasury firms.",
+      "h": "Bitcoin edges up to about $47,670 as TD Cowen cuts its 2027 forecast by a third",
+      "sum": "Bitcoin traded at $47,666 at 5:43am New York time on 12 Dec, up 1.8% over 24 hours, CoinDesk data showed, after dipping to about $45,620 on Friday. TD Cowen cut its end-2027 bitcoin forecast 34.6% to about $104,000 and its ether forecast 18.5% to $2,579.",
+      "why": "Lower broker forecasts and Fed hike bets keep pressure on exchanges, miners and bitcoin treasury firms.",
       "src": [
         [
-          "MarketAlleys",
-          "https://www.marketalleys.com/post/bitcoin-falls-0-32-over-24-hours-to-47-162-2026-12-12",
+          "CoinDesk",
+          "https://www.coindesk.com/price/bitcoin",
+          "12 Dec"
+        ],
+        [
+          "The Block",
+          "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
           "12 Dec"
         ],
         [
           "Cointelegraph",
           "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-          "11 Dec"
-        ],
-        [
-          "KuCoin",
-          "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-11-2026",
           "11 Dec"
         ]
       ]
@@ -394,7 +384,7 @@
       "s": "fintech",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Ledger tells some Taproot bitcoin users to move funds after a key-exposure flaw",
       "sum": "Ledger said on 11 Dec that sending bitcoin from Taproot addresses with Bitcoin app versions before 2.6.0 may expose the whole account, and urged affected users to move funds. Galaxy Research estimates about 1,211 BTC could be at risk and found 22 addresses drained of about 1.1 BTC from 1 to 10 Dec. Recovery phrases are not affected.",
       "why": "A flaw at the biggest hardware wallet maker dents trust in self-custody, a core selling point for crypto during market stress.",
@@ -415,15 +405,15 @@
       "s": "fintech",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "FDIC finalises rules letting state banks issue stablecoins through subsidiaries",
-      "sum": "The FDIC board approved its final GENIUS Act rule on 10 Dec, effective 18 Jan 2027. Issuers must hold at least $1 of reserves, such as cash, deposits or Treasuries maturing within 93 days, for every token and generally pay redemptions within two business days. Deposit insurance covers the reserve account, not individual holders.",
-      "why": "Final rules give banks a clear path into dollar stablecoins, putting them in closer competition with crypto-native issuers.",
+      "new": true,
+      "h": "Washington judge rules Coinbase staking is not a security, scrapping a $4M fine",
+      "sum": "Administrative Law Judge Terry Schuh ruled on 10 Dec that Coinbase's staking service is not an offer or sale of securities under Washington law, granting the exchange summary judgment. The decision throws out the state regulator's cease-and-desist request and $4M fine, ending a dispute of three and a half years.",
+      "why": "The ruling follows other states dropping staking cases, easing a legal cloud over yield products at US crypto exchanges.",
       "src": [
         [
-          "crypto.news",
-          "https://crypto.news/fdic-finalizes-genius-act-stablecoin-rules",
-          "10 Dec"
+          "The Block",
+          "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+          "11 Dec"
         ]
       ]
     },
@@ -452,7 +442,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "EU regulators back Moderna's mRNA flu vaccine for people aged 50 and over",
       "sum": "The EMA's CHMP recommended approval of mFLUSIVA on 11 Dec, the first positive EU opinion for an mRNA seasonal flu vaccine; the European Commission makes the final call. In a trial of 40,805 adults it showed 26.6% relative efficacy against a standard-dose shot. The FDA approved it in August.",
       "why": "An EU approval would open a second major market for Moderna's flu shot and test demand for mRNA vaccines beyond Covid.",
@@ -520,19 +510,24 @@
       "s": "energy",
       "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "US urges shipowners to send more tankers through Hormuz as Iran claims mine strikes",
-      "sum": "Energy Secretary Chris Wright said on 11 Dec that US officials asked shipowners and traders at a London meeting to route more tankers through the Strait of Hormuz, arguing that attacks mean more ships are needed. Iran's Revolutionary Guard claimed two tankers hit mines and caught fire, which no maritime authority has confirmed.",
-      "why": "Whether Gulf exports keep flowing will decide how far oil prices fall, and attacks keep shippers wary of the route.",
+      "new": true,
+      "h": "Tanker hit by a projectile in Hormuz as the US presses shipowners to keep sailing",
+      "sum": "An outbound tanker was struck on its port side by an unidentified projectile about 15 nautical miles northeast of Oman's Khasab, UKMTO said in a delayed report on 11 Dec; all crew were safe. The same day, Energy Secretary Chris Wright said US officials urged shipowners to route more tankers through the strait.",
+      "why": "Whether Gulf exports keep flowing will decide how far oil prices fall, and fresh attacks keep shippers and insurers wary.",
       "src": [
+        [
+          "Express Tribune (Anadolu)",
+          "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency",
+          "12 Dec"
+        ],
+        [
+          "Arab Times",
+          "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-omans-khasab-113427/",
+          "12 Dec"
+        ],
         [
           "TT News (Bloomberg)",
           "https://www.ttnews.com/articles/us-shipowners-more-tankers",
-          "11 Dec"
-        ],
-        [
-          "Straits Daily Brief",
-          "https://straits.live/briefs/2026-12-11",
           "11 Dec"
         ]
       ]
@@ -560,8 +555,29 @@
     },
     {
       "s": "autos",
-      "tag": "Jobs",
+      "tag": "Setback",
       "lead": true,
+      "new": true,
+      "h": "Volvo Cars' CEO tells staff the situation is critical, and shares drop up to 14%",
+      "sum": "Hakan Samuelsson wrote to employees that Volvo Cars' finances are deteriorating further and called a staff meeting for 14 Dec, Swedish media reported on 11 Dec. He cited weak October and November sales and a slow EX60 ramp-up; deliveries fell 17% in the three months to November. Shares fell as much as 14%.",
+      "why": "Weak EV demand, Chinese rivals and US tariffs are squeezing smaller carmakers, forcing deeper cost cuts across the industry.",
+      "src": [
+        [
+          "Jalopnik",
+          "https://www.jalopnik.com/2343761/volvo-faces-critical-situation-cutting-cost-turnaround-plan/",
+          "11 Dec"
+        ],
+        [
+          "MarketScreener",
+          "https://www.marketscreener.com/news/reports-volvo-cars-calls-crisis-meeting-monday-gp-update-ce7850d8d180f025",
+          "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Jobs",
+      "lead": false,
       "new": false,
       "h": "Nissan puts $1.4B into US plants for hybrids and V6 SUVs, with no new EVs",
       "sum": "Nissan said on 11 Dec it will invest $1.4B in its Tennessee and Mississippi plants, adding more than 1,500 jobs by 2030. Smyrna will build a new petrol Rogue from mid-2027 and a hybrid version in 2028, while Canton, once slated for EVs, becomes Nissan's global hub for body-on-frame trucks and SUVs.",
@@ -596,26 +612,10 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "China's vehicle exports top 10 million this year as home sales slump 24%",
-      "sum": "China's passenger vehicle exports jumped 42.8% to 891,000 in November, and total vehicle exports topped a record 10 million in January to November, CAAM data showed on 10 Dec. Domestic sales fell 24.3% to 1.8M, the 13th straight monthly drop for passenger cars, as the home market heads for its weakest year in over a decade.",
-      "why": "Chinese carmakers are pushing surplus output abroad, intensifying price competition for rivals in Europe, Southeast Asia and elsewhere.",
-      "src": [
-        [
-          "AP via Yahoo Finance",
-          "https://ca.finance.yahoo.com/news/china-passenger-car-exports-soar-072854969.html",
-          "10 Dec"
-        ]
-      ]
-    },
-    {
       "s": "retail",
       "tag": "Earnings",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "RH slumps about 14% as its CEO warns of a sharp and sudden housing downturn",
       "sum": "RH's third-quarter revenue rose 2.9% to $909M, short of the $933M expected, and it posted an adjusted loss of $0.16 a share. It cut full-year revenue growth guidance to 2.7% to 3.2% from 5.5% to 7% and plans to cut 2027 capital spending to $100M to $120M. Shares fell about 14% in early trading on 11 Dec.",
       "why": "Furniture sales track home buying, so mortgage rates above 7% are hurting big-ticket spending at home furnishing retailers.",
@@ -654,22 +654,6 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Shopify jumps 10.3% as investors bet on strong holiday sales for online merchants",
-      "sum": "Shopify shares rose 10.3% to $161.28 on 11 Dec on about 10 times normal volume, recovering a 5% drop the day before. Merchants on its platform sold $18.1B over the Black Friday weekend, up 24% from a year earlier, and the stock is up 21% since 25 Nov.",
-      "why": "Strong platform sales suggest online shoppers are still spending this holiday, even as some store-based retailers cut forecasts.",
-      "src": [
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
       "s": "media",
       "tag": "Deal",
       "lead": true,
@@ -694,7 +678,7 @@
       "s": "media",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Lego's owner agrees to buy out Blackstone and take full control of Merlin",
       "sum": "Lego Holding, owned by the Kirk Kristiansen family through Kirkbi, agreed on 11 Dec to buy the 52.5% of Merlin Entertainments it does not already own from Blackstone, CPP Investments and another holder. Merlin runs 11 Legoland resorts and draws over 60 million guests a year. Terms were not disclosed, and closing is expected in the first half of 2027.",
       "why": "Private equity is exiting a struggling theme park group, leaving the Lego family to fund the attractions that showcase its toy brand.",
@@ -715,7 +699,7 @@
       "s": "media",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Appeals court bars Nexstar from merging Tegna's stations until a July 2027 trial",
       "sum": "The 9th Circuit on 11 Dec upheld an injunction stopping Nexstar from combining operations with Tegna, which it bought for $6.2B after the DOJ and FCC approved the deal in March. Thirteen states and DirecTV argue the merger would cut competition in dozens of local TV markets, and a trial is set for July 2027.",
       "why": "The freeze delays Nexstar's planned savings and shows state challenges can stall broadcast consolidation even after federal approval.",
@@ -729,8 +713,34 @@
     },
     {
       "s": "aero",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "h": "Blast at Serbian explosives maker Prva Iskra injures at least 600 near Belgrade",
+      "sum": "A detonation at a facility for drying explosives at Prva Iskra's plant in Baric, about 30km southwest of Belgrade, struck at around 3:30am on 12 Dec, followed by further blasts and fires. Local authorities said at least 600 people were hurt, police warned some injuries may be fatal, and the town was evacuated.",
+      "why": "Prva Iskra makes high explosives for military and civilian use, and plant outages can tighten stretched munitions supply chains.",
+      "src": [
+        [
+          "The National (Reuters)",
+          "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
+          "12 Dec"
+        ],
+        [
+          "Yahoo News",
+          "https://www.yahoo.com/news/world/articles/least-600-injured-explosives-factory-083139229.html",
+          "12 Dec"
+        ],
+        [
+          "ABC News (AP)",
+          "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "US airline stocks surge as oil hits a four-month low, with United up 10.8%",
       "sum": "United Airlines closed 10.8% higher at $113.19 on 11 Dec and the JETS airline fund rose 7.2% as crude fell about 6%. JetBlue, Alaska Air, American and Southwest gained 9% to 15% during the session, while Exxon and Chevron each lost more than 5%.",
@@ -771,32 +781,6 @@
           "CBNC",
           "https://cbnc.com/house-blocks-defense-bill-ndaa-197-224-iran-fisa/",
           "10 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Pentagon awards $15.3B in one day to Lockheed, L3Harris and General Dynamics",
-      "sum": "Lockheed Martin won a $3.9B F-35 support contract change on 9 Dec, covering maintenance, logistics and training through December 2027. The same day, L3Harris got $6B more for radios for foreign partners, raising that contract to $9.8B, and General Dynamics won a 10-year Abrams tank production deal worth up to $5.4B.",
-      "why": "Large multi-year support and production awards give defense primes steady revenue while new budget bills remain stalled in Congress.",
-      "src": [
-        [
-          "AL.com via Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/3-main-defense-contractors-secured-171000413.html",
-          "10 Dec"
-        ],
-        [
-          "Army Recognition",
-          "https://www.armyrecognition.com/news/army-news/2026/u-s-army-awards-5-4-billion-contract-for-production-of-m1a2-sepv3-abrams-tanks",
-          "11 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://fool.com/investing/2026/12/11/lockheed-martin-wins-new-4-billion-f-35-contract-modification",
-          "11 Dec"
         ]
       ]
     },
@@ -858,23 +842,18 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Sarawak votes with turnout at 36% by noon, as GPS seeks 13 more seats for a majority",
-      "sum": "About 1.39M voters in 53 contested seats cast ballots on 12 Dec, and turnout reached 36.06% by noon, against 60.67% for the whole 2021 election. GPS, which won 29 of the 82 seats unopposed, needs 13 more for a simple majority and 26 for two-thirds. Results are expected from about 10pm.",
+      "h": "Early Sarawak counts put GPS ahead in 43 of 53 contested seats on 50.55% turnout",
+      "sum": "Unofficial tallies at 6:13pm on 12 Dec showed GPS leading in 43 contested seats, on top of 29 it won unopposed, against the 42 needed for a majority of the 82-seat assembly. Turnout was 50.55%, down from 60.67% in 2021. Official results were expected from about 10pm.",
       "why": "GPS backs Anwar's federal government, so the result affects Malaysia's political stability and investor confidence.",
       "src": [
         [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/nation/2026/12/12/36-06-voter-turnout-in-sarawak-polls-as-of-noon",
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/12/live-update-gps-extends-early-lead-to-43-of-53-contested-sarawak-seats-unofficial-counts-show/246982",
           "12 Dec"
         ],
         [
-          "Borneo Post",
-          "https://www.theborneopost.com/2026/12/12/sarawak-polls-500568-voters-cast-ballots-by-midday-11-seats-pass-50-pct-turnout/",
-          "12 Dec"
-        ],
-        [
-          "Bernama",
-          "https://www.bernama.com/en/politics/news.php?id=2647058",
+          "The Sun (Bernama)",
+          "https://thesun.my/news/sarawak-polls-polling-centres-close-voter-turnout-50-55",
           "12 Dec"
         ]
       ]
@@ -883,7 +862,7 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore's STI sinks 2.7% as banks slide, and the KLCI logs a ninth straight loss",
       "sum": "The Straits Times Index fell 2.69% to 4,777.29 on 11 Dec, its fifth straight close below 5,000, as OCBC lost 4.8%, DBS 4.19%, UOB 3.98% and SGX 4.82%. Malaysia's FBM KLCI fell for a ninth session, its longest losing run since February 2020, and is down 4.8% so far in December.",
       "why": "Banks dominate Singapore's index, and worries over AI project lending and slower loan growth are weighing on regional lenders and tech stocks.",
@@ -901,6 +880,27 @@
         [
           "Free Malaysia Today",
           "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/malaysian-stocks-on-longest-losing-streak-since-2020",
+          "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "Singapore to give working parents up to 12 days of state-funded childcare leave",
+      "sum": "From 1 Jan 2028, parents of Singaporean children aged 12 and under will get 8, 10 or 12 days of childcare leave a year depending on family size, up from six now, Minister Indranee Rajah said on 11 Dec. The government will fully reimburse employers, with the cap rising to S$600 a day; the public service starts in July 2027.",
+      "why": "Employers must plan for more staff absences, though full state funding limits the direct cost to businesses.",
+      "src": [
+        [
+          "AsiaOne",
+          "https://www.asiaone.com/singapore/working-parents-get-12-days-childcare-leave-year-2028",
+          "11 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/singapore/2026/12/11/four-times-the-leave-working-parents-in-singapore-to-get-up-to-12-days-of-childcare-leave-a-year-from-2028/246885",
           "11 Dec"
         ]
       ]
@@ -933,7 +933,7 @@
       "day": "12",
       "mon": "Dec",
       "ev": "Sarawak state election",
-      "note": "53 seats contested; results expected from about 10pm",
+      "note": "Official results expected from about 10pm",
       "key": false
     },
     {
@@ -942,6 +942,14 @@
       "mon": "Dec",
       "ev": "ASH annual meeting",
       "note": "Blood cancer data in New Orleans to 15 Dec",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "14",
+      "mon": "Dec",
+      "ev": "Bank of Japan Tankan survey",
+      "note": "Business mood read ahead of the 18 Dec rate decision",
       "key": false
     },
     {
