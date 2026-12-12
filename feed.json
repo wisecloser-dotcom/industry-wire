@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-12T10:49:13Z"
+    "label": "Morning edition",
+    "updated": "2026-12-12T23:55:45Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,670",
-      "chg": "+1.8%",
+      "val": "~$48,020",
+      "chg": "+2.7%",
       "dir": "up",
-      "asof": "Sat 12 Dec, 6:40pm SGT"
+      "asof": "Sun 13 Dec, 6:50am SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Truce talk dominates the weekend",
-      "t": "as Russia and Ukraine back holiday ceasefires and Trump says the US-China tariff truce, ending 10 Jan, will be extended."
+      "b": "Trump and Xi meet over dinner Tuesday",
+      "t": "at the close of the Miami G20, with the tariff truce that expires on 10 Jan expected to top the agenda."
     },
     {
-      "b": "Markets head into a heavy week",
-      "t": "after the S&P 500 fell 3.2% and Brent lost 7.5%, with Britain, Europe and Japan setting rates next week."
+      "b": "Gulf shipping threats return after oil's slide",
+      "t": "as Iran claims a supertanker hit a Hormuz mine and Houthis threaten Jeddah port, with Brent at a four-month low of $84.77."
     },
     {
-      "b": "Early Sarawak counts favour GPS",
-      "t": "which leads in 43 of 53 contested seats on top of 29 won unopposed, on a turnout of just 50.55%."
+      "b": "Three central banks decide this week",
+      "t": "with the ECB, Bank of England and Bank of Japan meeting after the Fed's hike, as US bank stocks slide into a bear market."
     }
   ],
   "sectors": [
@@ -181,6 +181,27 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
+      "h": "Trump will host Xi for dinner at Doral on Tuesday as the G20 summit closes",
+      "sum": "A White House official said on 12 Dec that Trump will hold a small dinner with Xi Jinping on Tuesday, 15 Dec, at the end of the G20 summit at Trump National Doral Miami. Extending the tariff truce that expires on 10 Jan and rare earth supplies are expected topics, though no announcements are planned.",
+      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
+          "12 Dec"
+        ],
+        [
+          "The Hill",
+          "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/",
+          "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Russia and Ukraine back holiday ceasefires as bus strikes kill 25 in Zaporizhzhia",
       "sum": "Putin proposed pauses from 31 Dec to 2 Jan and from 6 to 8 Jan, which Trump backed and Zelensky supported, along with a 3,404-prisoner swap tentatively set for 15 to 16 Dec. Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, and Putin vowed to press on in the east.",
       "why": "Even short truces could trim war risk premiums in energy and European assets, though earlier pauses quickly broke down.",
@@ -203,34 +224,13 @@
       ]
     },
     {
-      "s": "markets",
-      "tag": "Policy",
-      "lead": false,
-      "new": true,
-      "h": "Xi heads to Florida as Trump says the US-China tariff truce will be extended",
-      "sum": "Beijing confirmed Xi Jinping will be in Florida from 13 to 16 Dec for the G20 summit in Miami, at Trump's invitation. Trump said on 10 Dec the tariff truce expiring on 10 Jan would be extended, but China's foreign ministry did not confirm it, and disputes over chips and AI remain.",
-      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
-      "src": [
-        [
-          "Yahoo Finance (IBT)",
-          "https://finance.yahoo.com/economy/policy/articles/trump-says-america-china-extend-210434708.html",
-          "11 Dec"
-        ],
-        [
-          "The Hill",
-          "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
       "s": "tech",
       "tag": "Product",
       "lead": true,
       "new": false,
-      "h": "OpenAI launches GPT-6.3 Astra a month after its previous model fell flat with users",
-      "sum": "OpenAI released GPT-6.3 Astra on 11 Dec in ChatGPT, Codex and its API. It is OpenAI's first model to take in audio and video directly and can work on one task for hours. Paid users get three times the usage of GPT-6.2 at the same price, and API rates stay at $8 and $40 per million tokens.",
-      "why": "OpenAI needs a stronger product to lift revenue ahead of an expected IPO, as rival models from Google and Anthropic win users.",
+      "h": "OpenAI launches GPT-6.3 Astra as a report says it missed November revenue targets",
+      "sum": "OpenAI released GPT-6.3 Astra on 11 Dec, its first model to take in audio and video directly, giving paid users three times GPT-6.2's usage at the same price. The WSJ reported the same day that OpenAI missed November revenue targets in nearly every segment, with its business product 42% behind its quarterly goal.",
+      "why": "OpenAI needs a stronger product to lift revenue ahead of a possible 2027 IPO, as rival models from Google and Anthropic win users.",
       "src": [
         [
           "Fortune",
@@ -238,9 +238,30 @@
           "11 Dec"
         ],
         [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/openai-launches-gpt-6-3-astra/",
+          "WSJ via Investing.com",
+          "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961",
           "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "AI-driven attacks hit US unemployment systems, and Maryland declares a state of emergency",
+      "sum": "Maryland Governor Wes Moore declared an emergency on 11 Dec, the state's first over a cyber incident, after what he called a coordinated AI-driven attack forced its unemployment portal offline. At least 17 states were hit, and some saw claims filed in dead people's names and unusual changes to claimants' bank details.",
+      "why": "Attacks run by AI programs at scale raise pressure on governments and their vendors to tighten identity checks and spend more on cyber defence.",
+      "src": [
+        [
+          "Maryland Matters",
+          "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+          "11 Dec"
+        ],
+        [
+          "Fox 5 DC (AP)",
+          "https://www.fox5dc.com/news/cyberattacks-strike-least-17-states-unemployment-systems-several-taken-offline",
+          "9 Dec"
         ]
       ]
     },
@@ -271,27 +292,6 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "IPO",
-      "lead": false,
-      "new": true,
-      "h": "DeepSeek weighs a Shanghai IPO at about $250B, aiming to file by early February",
-      "sum": "China's DeepSeek is considering a STAR Market listing at a valuation of about $250B, Reuters reported on 10 Dec, citing people familiar with the plan. It aims to file before the Lunar New Year holiday starting 6 Feb and list around mid-2027. A funding round that closed in October valued it at about $90B.",
-      "why": "A listing that size would be among China's biggest debuts and a key test of investor appetite for AI model makers.",
-      "src": [
-        [
-          "The Next Web",
-          "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
-          "10 Dec"
-        ],
-        [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/deepseek-weighs-250b-ipo-valuation/",
-          "10 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
       "tag": "Rates",
       "lead": true,
@@ -314,22 +314,22 @@
     },
     {
       "s": "banking",
-      "tag": "Jobs",
+      "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Goldman weighs hiring at least 10% fewer junior bankers as AI speeds up deal work",
-      "sum": "Goldman Sachs is considering cutting annual junior investment banking recruitment by at least 10%, Bloomberg reported on 11 Dec, through fewer hires from rivals and fewer places in its 2028 summer intern class. Talks centre on advisory and financing teams, not trading. A spokesperson said summer hiring plans have not changed substantially.",
-      "why": "Entry-level finance roles are among the first to shrink as banks use AI tools to build models and prepare deals.",
+      "new": true,
+      "h": "US bank stocks slide into a bear market, more than 20% below their summer highs",
+      "sum": "The KBW Bank Index and KBW regional bank index have fallen more than 20% from records set over the summer, after the Fed's 9 Dec hike and signals of two more in 2027. Goldman Sachs is down 31% and Morgan Stanley 29% from July highs, and Principal Financial and Huntington fell on Friday after reporting breaches.",
+      "why": "Worries over AI-linked lending, weak mortgage activity and higher rates are eroding bank valuations despite lighter capital rules.",
       "src": [
         [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/goldman-sachs-weighs-10-cut-to-junior-banker-hiring-93CH-5082087",
-          "11 Dec"
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/plunging-bank-stocks-dangerous-sign-143000946.html",
+          "12 Dec"
         ],
         [
-          "Yahoo Finance (NY Post)",
-          "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html",
-          "11 Dec"
+          "Le Private Banker",
+          "https://leprivatebanker.com/2026/12/12/kbw-bank-index-falls-more-than-20-below-its-august-peak-as-fed-hikes-and-new-capital-rules-fail-to-stem-the-slide",
+          "12 Dec"
         ]
       ]
     },
@@ -359,24 +359,19 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin edges up to about $47,670 as TD Cowen cuts its 2027 forecast by a third",
-      "sum": "Bitcoin traded at $47,666 at 5:43am New York time on 12 Dec, up 1.8% over 24 hours, CoinDesk data showed, after dipping to about $45,620 on Friday. TD Cowen cut its end-2027 bitcoin forecast 34.6% to about $104,000 and its ether forecast 18.5% to $2,579.",
-      "why": "Lower broker forecasts and Fed hike bets keep pressure on exchanges, miners and bitcoin treasury firms.",
+      "h": "Bitcoin rebounds toward $48,000, close to snapping a nine-week losing streak",
+      "sum": "Bitcoin traded at about $48,016 late on 12 Dec, up 2.7% over 24 hours on Binance. A Sunday weekly close above $46,492 would end a nine-week slide of about 46%, CoinDesk said, while a lower close would be a record 10th straight weekly loss. US spot bitcoin ETFs had $197.2M of outflows on Friday.",
+      "why": "A weekly bounce would ease pressure on exchanges, miners and bitcoin treasury firms, but ETF outflows show investors still cutting exposure.",
       "src": [
         [
           "CoinDesk",
-          "https://www.coindesk.com/price/bitcoin",
+          "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
           "12 Dec"
         ],
         [
-          "The Block",
-          "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+          "Binance",
+          "https://www.binance.com/en/price/bitcoin",
           "12 Dec"
-        ],
-        [
-          "Cointelegraph",
-          "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-          "11 Dec"
         ]
       ]
     },
@@ -405,7 +400,7 @@
       "s": "fintech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Washington judge rules Coinbase staking is not a security, scrapping a $4M fine",
       "sum": "Administrative Law Judge Terry Schuh ruled on 10 Dec that Coinbase's staking service is not an offer or sale of securities under Washington law, granting the exchange summary judgment. The decision throws out the state regulator's cease-and-desist request and $4M fine, ending a dispute of three and a half years.",
       "why": "The ruling follows other states dropping staking cases, easing a legal cloud over yield products at US crypto exchanges.",
@@ -440,6 +435,22 @@
     },
     {
       "s": "biotech",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "J&J's trispecific antibody clears detectable myeloma in all 21 newly diagnosed patients",
+      "sum": "In a phase 2 arm presented at ASH on 12 Dec, ramantamig with daratumumab, lenalidomide and dexamethasone gave a 100% response rate, and all 21 patients tested MRD-negative after six cycles without a stem cell transplant. Cytokine release syndrome affected 81%, all grade 1 or 2, and two patients stopped over skin reactions.",
+      "why": "Results like these could let antibody regimens replace transplants in first-line myeloma, reshaping one of the largest blood cancer drug markets.",
+      "src": [
+        [
+          "AJMC",
+          "https://www.ajmc.com/view/first-trispecific-clears-detectable-disease-in-all-21-patients-with-myeloma",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
       "new": false,
@@ -456,27 +467,6 @@
           "PR Newswire",
           "https://prnewswire.com/news-releases/three-us-listed-drug-developers-win-positive-opinions-in-europe-on-the-same-friday-302964774.html",
           "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "FDA clears J&J's Tecvayli and Talvey for myeloma at first relapse, ahead of schedule",
-      "sum": "The FDA approved Tecvayli alone and Talvey with Darzalex Faspro, with or without pomalidomide, on 10 Dec for adults with multiple myeloma after at least one prior line of therapy. Tecvayli cut the risk of progression or death by 71% in MajesTEC-9, and the Talvey combinations cut it by 67% to 72% in MonumenTAL-3.",
-      "why": "Moving bispecific antibodies into earlier lines of treatment widens their market and raises pressure on rival myeloma drugmakers.",
-      "src": [
-        [
-          "AJMC",
-          "https://www.ajmc.com/view/fda-approves-talquetamab-combos-for-early-line-r-r-multiple-myeloma",
-          "11 Dec"
-        ],
-        [
-          "Pharmacy Times",
-          "https://www.pharmacytimes.com/view/fda-approves-teclistamab-monotherapy-for-earlier-line-relapsed-or-refractory-multiple-myeloma",
-          "10 Dec"
         ]
       ]
     },
@@ -508,27 +498,27 @@
     },
     {
       "s": "energy",
-      "tag": "Policy",
+      "tag": "Event",
       "lead": false,
       "new": true,
-      "h": "Tanker hit by a projectile in Hormuz as the US presses shipowners to keep sailing",
-      "sum": "An outbound tanker was struck on its port side by an unidentified projectile about 15 nautical miles northeast of Oman's Khasab, UKMTO said in a delayed report on 11 Dec; all crew were safe. The same day, Energy Secretary Chris Wright said US officials urged shipowners to route more tankers through the strait.",
-      "why": "Whether Gulf exports keep flowing will decide how far oil prices fall, and fresh attacks keep shippers and insurers wary.",
+      "h": "Iran says a supertanker hit a Hormuz mine as Houthis threaten Saudi Arabia's Jeddah port",
+      "sum": "The IRGC navy said on 12 Dec that a tanker carrying over 2M barrels of crude struck a mine on the strait's southern route and was abandoned; there was no independent confirmation. Houthi rebels called Jeddah port a legitimate target after Saudi strikes on Yemen, and Saudi defences downed two missiles fired at Riyadh.",
+      "why": "Fresh threats to Gulf shipping could revive the oil risk premium that drained out of prices last week.",
       "src": [
         [
-          "Express Tribune (Anadolu)",
-          "https://tribune.com.pk/story/2645200/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency",
+          "Middle East Eye",
+          "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine",
           "12 Dec"
         ],
         [
-          "Arab Times",
-          "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-omans-khasab-113427/",
+          "The Defense Post",
+          "https://thedefensepost.com/2026/12/12/houthis-tell-riyadh-financial-district-jeddah-port-to-evacuate/",
           "12 Dec"
         ],
         [
-          "TT News (Bloomberg)",
-          "https://www.ttnews.com/articles/us-shipowners-more-tankers",
-          "11 Dec"
+          "Gulf News",
+          "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-intercepts-two-missiles-fired-at-riyadh-1.500780238",
+          "12 Dec"
         ]
       ]
     },
@@ -557,7 +547,7 @@
       "s": "autos",
       "tag": "Setback",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Volvo Cars' CEO tells staff the situation is critical, and shares drop up to 14%",
       "sum": "Hakan Samuelsson wrote to employees that Volvo Cars' finances are deteriorating further and called a staff meeting for 14 Dec, Swedish media reported on 11 Dec. He cited weak October and November sales and a slow EX60 ramp-up; deliveries fell 17% in the three months to November. Shares fell as much as 14%.",
       "why": "Weak EV demand, Chinese rivals and US tariffs are squeezing smaller carmakers, forcing deeper cost cuts across the industry.",
@@ -654,6 +644,22 @@
       ]
     },
     {
+      "s": "retail",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "Birkenstock sinks as much as 23% to a record low on a flat US outlook for 2027",
+      "sum": "Birkenstock forecast fiscal 2027 revenue growth of 5% to 6% at constant currency, down from 15% in 2026, with Americas sales flat after 14% growth, and adjusted EPS of €2.15 to €2.30 against €2.46 expected. CEO Oliver Reichert said it had become too reliant on one clog style in the US.",
+      "why": "A sharp slowdown at a hot footwear brand points to cooling US demand for premium fashion and the risk of leaning on one trend.",
+      "src": [
+        [
+          "Reuters via Euronext",
+          "https://live.euronext.com/en/financial-news/birkenstock-clog-glut-slowdown-spur-us-strategy-revamp-shares-tumble",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
       "s": "media",
       "tag": "Deal",
       "lead": true,
@@ -713,47 +719,47 @@
     },
     {
       "s": "aero",
-      "tag": "Breaking",
+      "tag": "Setback",
       "lead": true,
-      "new": true,
-      "h": "Blast at Serbian explosives maker Prva Iskra injures at least 600 near Belgrade",
-      "sum": "A detonation at a facility for drying explosives at Prva Iskra's plant in Baric, about 30km southwest of Belgrade, struck at around 3:30am on 12 Dec, followed by further blasts and fires. Local authorities said at least 600 people were hurt, police warned some injuries may be fatal, and the town was evacuated.",
-      "why": "Prva Iskra makes high explosives for military and civilian use, and plant outages can tighten stretched munitions supply chains.",
+      "new": false,
+      "h": "Serbian explosives plant blast kills at least 11 and injures more than 1,700",
+      "sum": "More than 10 detonations ripped through Prva Iskra's plant in Baric, 29km from Belgrade, from about 3:40am on 12 Dec. Officials said at least 11 people died and put those seeking treatment at 1,642 to 1,772. Prosecutors are investigating, the defence minister did not rule out sabotage, and Serbia began three days of mourning on Sunday.",
+      "why": "Prva Iskra is one of a handful of makers of high explosives for military use, so a long outage could tighten stretched munitions supply.",
       "src": [
         [
-          "The National (Reuters)",
-          "https://www.thenationalnews.com/news/2026/12/12/powerful-blast-at-explosives-factory-injures-hundreds-in-serbia/",
+          "PBS NewsHour (AP)",
+          "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
           "12 Dec"
         ],
         [
-          "Yahoo News",
-          "https://www.yahoo.com/news/world/articles/least-600-injured-explosives-factory-083139229.html",
+          "Euronews",
+          "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
           "12 Dec"
         ],
         [
-          "ABC News (AP)",
-          "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+          "CBS News",
+          "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
           "12 Dec"
         ]
       ]
     },
     {
       "s": "aero",
-      "tag": "Markets",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "US airline stocks surge as oil hits a four-month low, with United up 10.8%",
-      "sum": "United Airlines closed 10.8% higher at $113.19 on 11 Dec and the JETS airline fund rose 7.2% as crude fell about 6%. JetBlue, Alaska Air, American and Southwest gained 9% to 15% during the session, while Exxon and Chevron each lost more than 5%.",
-      "why": "Fuel is one of airlines' biggest costs, so a lasting oil slide would lift margins and support new aircraft orders.",
+      "new": true,
+      "h": "BAE Systems wins a £3.85B, 10-year deal to keep the RAF's Typhoon fleet flying",
+      "sum": "Britain awarded BAE the TyTAN Next Generation support contract on 11 Dec, running to 2036 and securing about 1,200 UK jobs, including roughly 750 at RAF Coningsby and RAF Lossiemouth. BAE says the 2016 predecessor deal, worth £2.1B, cut Typhoon operating costs by £1.2B, or 38%.",
+      "why": "Long support deals give contractors steady revenue as European air forces keep current fighters flying while next-generation jets are developed.",
       "src": [
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
+          "FlightGlobal",
+          "https://www.flightglobal.com/defence/2026/12/bae-systems-lands-new-10-year-support-contract-for-raf-typhoon-fleet/",
           "11 Dec"
         ],
         [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/airlines-rally-energy-stocks-fall-oil-four-month-low/",
+          "UK Defence Journal",
+          "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/",
           "11 Dec"
         ]
       ]
@@ -802,6 +808,27 @@
     },
     {
       "s": "property",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "China pledges to rein in new housing supply and cut unsold stock in its 2027 plan",
+      "sum": "Leaders at the Central Economic Work Conference, which ended on 10 Dec, vowed to curb new home supply, reduce the glut of unsold homes and do more to support buyers in 2027. Property investment fell 21.6% in the first ten months of 2026, and clearing unsold new homes in 100 cities would take 26.4 months at current sales rates.",
+      "why": "Tighter supply and more buyer support aim to put a floor under prices, a key test for developers, lenders and building material makers.",
+      "src": [
+        [
+          "Caixin Global",
+          "https://www.caixinglobal.com/2026-12-11/analysis-china-targets-housing-glut-in-renewed-push-to-revive-property-market-102514248.html",
+          "11 Dec"
+        ],
+        [
+          "N Globe",
+          "https://nglobenews.com/en/article/china-central-economic-work-conference-2027-policy-2026-12-10",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
       "tag": "Data",
       "lead": false,
       "new": false,
@@ -822,38 +849,27 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Texas grid operator pushes back 18 AI data centre projects seeking 11.2GW of power",
-      "sum": "ERCOT removed 18 large projects, mostly AI data centres requesting about 11.2GW, from its first batch of grid-connection studies on 10 Dec after they failed an audit ordered by Governor Greg Abbott. They lacked proof such as land control, equipment orders or financial guarantees and may wait about a year to reapply. State regulators review the move on 17 Dec.",
-      "why": "Grid access is becoming the main bottleneck for data centre developers, separating funded projects from speculative ones.",
-      "src": [
-        [
-          "Startup Fortune",
-          "https://startupfortune.com/ercot-pushes-back-18-texas-ai-data-center-projects-after-abbotts-grid-audit/",
-          "10 Dec"
-        ]
-      ]
-    },
-    {
       "s": "sgmy",
-      "tag": "Event",
+      "tag": "Breaking",
       "lead": true,
       "new": false,
-      "h": "Early Sarawak counts put GPS ahead in 43 of 53 contested seats on 50.55% turnout",
-      "sum": "Unofficial tallies at 6:13pm on 12 Dec showed GPS leading in 43 contested seats, on top of 29 it won unopposed, against the 42 needed for a majority of the 82-seat assembly. Turnout was 50.55%, down from 60.67% in 2021. Official results were expected from about 10pm.",
-      "why": "GPS backs Anwar's federal government, so the result affects Malaysia's political stability and investor confidence.",
+      "h": "GPS keeps Sarawak with a two-thirds majority, winning at least 76 of 82 seats",
+      "sum": "The Election Commission confirmed 76 seats for GPS, including 29 won unopposed, with a 77th expected in Belaga, which would top its 2021 tally of 76. DAP took three seats, PBM one and an independent one. Turnout fell to 50.55% from 60.67% in 2021, and GPS fell short of its 80-seat target.",
+      "why": "GPS backs Anwar's federal government, so its firm hold on Sarawak supports political stability ahead of the next general election.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/12/live-update-gps-extends-early-lead-to-43-of-53-contested-sarawak-seats-unofficial-counts-show/246982",
+          "Bernama",
+          "https://www.bernama.com/en/politics/news.php?id=2647403",
           "12 Dec"
         ],
         [
-          "The Sun (Bernama)",
-          "https://thesun.my/news/sarawak-polls-polling-centres-close-voter-turnout-50-55",
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2026/12/13/abang-jo-s-popularity-helped-gps-maintain-status-quo-says-analyst",
+          "13 Dec"
+        ],
+        [
+          "Borneo Post",
+          "https://www.theborneopost.com/2026/12/12/abang-johari-says-gps-77-seat-victory-comes-with-greater-responsibility/",
           "12 Dec"
         ]
       ]
@@ -888,7 +904,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore to give working parents up to 12 days of state-funded childcare leave",
       "sum": "From 1 Jan 2028, parents of Singaporean children aged 12 and under will get 8, 10 or 12 days of childcare leave a year depending on family size, up from six now, Minister Indranee Rajah said on 11 Dec. The government will fully reimburse employers, with the cap rising to S$600 a day; the public service starts in July 2027.",
       "why": "Employers must plan for more staff absences, though full state funding limits the direct cost to businesses.",
@@ -904,46 +920,9 @@
           "11 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Changi Airport says passport data of about 1.7 million passengers was stolen",
-      "sum": "Changi Airport Group said on 10 Dec that intruders accessed one of its cloud computing environments, detected on 6 Dec, and took passport details and other booking data of about 1.7 million passengers. No card or bank details were taken, critical airport systems were unaffected and flights are running normally.",
-      "why": "The breach adds to a run of cyber incidents in Singapore's aviation and retail sectors, raising security and compliance costs.",
-      "src": [
-        [
-          "AsiaOne",
-          "https://www.asiaone.com/singapore/changi-airport-cybersecurity-incident-passenger-data",
-          "10 Dec"
-        ],
-        [
-          "Yahoo News Singapore",
-          "https://sg.news.yahoo.com/live/breach-exposes-passport-data-of-about-17-million-passengers-says-cag-about-20000-bto-flats-to-launch-in-2027-with-record-7400-two-room-flexi-units-singapore-live-news-020000850.html",
-          "11 Dec"
-        ]
-      ]
     }
   ],
   "week": [
-    {
-      "dow": "Sat",
-      "day": "12",
-      "mon": "Dec",
-      "ev": "Sarawak state election",
-      "note": "Official results expected from about 10pm",
-      "key": false
-    },
-    {
-      "dow": "Sat",
-      "day": "12",
-      "mon": "Dec",
-      "ev": "ASH annual meeting",
-      "note": "Blood cancer data in New Orleans to 15 Dec",
-      "key": false
-    },
     {
       "dow": "Mon",
       "day": "14",
@@ -969,11 +948,35 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "14",
+      "mon": "Dec",
+      "ev": "Volvo Cars staff meeting",
+      "note": "CEO briefs employees on the carmaker's worsening finances",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "15",
+      "mon": "Dec",
+      "ev": "Trump hosts Xi for dinner at Doral",
+      "note": "Tariff truce, which ends 10 Jan, and rare earths on the agenda",
+      "key": true
+    },
+    {
       "dow": "Tue",
       "day": "15",
       "mon": "Dec",
       "ev": "US November PPI",
       "note": "Plus the Empire State factory survey",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "15",
+      "mon": "Dec",
+      "ev": "China November activity data",
+      "note": "Retail sales, industrial output and investment",
       "key": false
     },
     {
@@ -1006,14 +1009,14 @@
       "mon": "Dec",
       "ev": "US November retail sales",
       "note": "Lennar and Jabil report after the close",
-      "key": true
+      "key": false
     },
     {
       "dow": "Thu",
       "day": "17",
       "mon": "Dec",
       "ev": "ECB and Bank of England decisions",
-      "note": "Most economists in a Reuters poll see a BoE hike to 4.25%",
+      "note": "ECB seen hiking its deposit rate to 2.75%; BoE split between a hike and a hold",
       "key": true
     },
     {
