@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-13T10:54:14Z"
+    "updated": "2026-12-13T22:48:26Z"
   },
   "tape": [
     {
@@ -875,8 +875,25 @@
     },
     {
       "s": "sgmy",
-      "tag": "Milestone",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "DBS, OCBC and UOB shares to face test with Fed rate hike, deposit competition",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/dbs-ocbc-and-uob-shares-face-test-with-fed-rate-hike-deposit-competition",
+          "13 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Milestone",
+      "lead": false,
       "new": true,
       "h": "Malaysia opens the first 523km of its RM75B China-built East Coast Rail Link",
       "sum": "Anwar Ibrahim launched the ECRL's first phase on 12 Dec, linking Gombak in Selangor to Kota Bharu via 16 stations in about four hours by express train. The project's cost was cut to RM74.96B from RM85.97B, with RM21.1B in contracts for local firms. The full 665km line is due by January 2028.",
