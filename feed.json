@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-13T04:54:13Z"
+    "label": "Evening edition",
+    "updated": "2026-12-13T10:54:14Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,980",
-      "chg": "+1.2%",
+      "val": "~$48,230",
+      "chg": "+1.3%",
       "dir": "up",
-      "asof": "Sun 13 Dec, 11:15am SGT"
+      "asof": "Sun 13 Dec, 5:52pm SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Houthis claim hits on Saudi oil routes",
-      "t": "including an East-West pipeline pump station and Jeddah port, unconfirmed by Riyadh, days after Brent slid to a four-month low."
+      "b": "Gulf attack claims test oil's slide",
+      "t": "as Houthis claim hits on Saudi export routes and Iran says three more tankers struck mines near Hormuz, none independently confirmed."
     },
     {
-      "b": "Trump hosts G20 leaders at Doral",
-      "t": "from Monday, with a Vietnam trade deal to sign and a Tuesday dinner with Xi as the 10 Jan tariff truce deadline nears."
+      "b": "Xi heads to Trump's G20 at Doral",
+      "t": "for a two-day summit from Monday and a Tuesday dinner, though the White House expects no announcements before the 10 Jan truce deadline."
     },
     {
-      "b": "Rate decisions and a Fed showdown ahead",
-      "t": "as the ECB, Bank of England and Bank of Japan meet, and a White House panel weighs firing Fed Governor Lisa Cook."
+      "b": "Rate hikes and a Fed showdown ahead",
+      "t": "as the ECB, Bank of England and Bank of Japan are expected to tighten, and a White House panel weighs firing Governor Lisa Cook."
     }
   ],
   "sectors": [
@@ -181,40 +181,24 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "Trump hosts the G20 at Doral, with a Xi dinner Tuesday and a Vietnam deal to sign",
-      "sum": "Trump hosts Xi Jinping for dinner on 15 Dec as the two-day G20 summit at his Doral resort ends, and says he expects to extend the truce capping tariffs at 20% before it lapses on 10 Jan. He will also sign a Vietnam trade deal, and officials see a good chance of an India deal.",
+      "h": "Xi flies to Trump's G20 at Doral, where the White House expects no big announcements",
+      "sum": "Xi Jinping left Beijing on 13 Dec with He Lifeng and Wang Yi for the two-day summit opening Monday, followed by a Trump dinner on Tuesday. Trump says he will extend the tariff truce that lapses on 10 Jan, which Beijing has not confirmed, and chip curbs remain unresolved. South Africa was excluded and Russia is sending Lavrov.",
       "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
       "src": [
         [
-          "Reuters via WTVB",
-          "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/",
-          "12 Dec"
+          "Khaama Press",
+          "https://www.khaama.com/xi-jinping-g20-summit-miami/",
+          "13 Dec"
+        ],
+        [
+          "The National",
+          "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/",
+          "13 Dec"
         ],
         [
           "Korea Times (AFP)",
           "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
           "13 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
-          "12 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Policy",
-      "lead": false,
-      "new": true,
-      "h": "US trade office rules Mexico's factory policies unreasonable, opening the way to tariffs",
-      "sum": "USTR Jamieson Greer found on 11 Dec that Mexican practices driving excess manufacturing capacity, including weak labour protections, export tax incentives and non-market inputs, burden US commerce under Section 301. No tariffs have been proposed yet; USTR said it will set out a response at a future date as trade talks with Mexico continue.",
-      "why": "Possible new duties add risk for companies that rely on Mexican factories to supply the US market.",
-      "src": [
-        [
-          "USTR",
-          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
-          "11 Dec"
         ]
       ]
     },
@@ -223,23 +207,13 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "Russia and Ukraine back holiday ceasefires as bus strikes kill 25 in Zaporizhzhia",
-      "sum": "Putin proposed pauses from 31 Dec to 2 Jan and from 6 to 8 Jan, which Trump backed and Zelensky supported, along with a 3,404-prisoner swap tentatively set for 15 to 16 Dec. Russian strikes on two buses in Zaporizhzhia killed at least 25 people on Friday, and Putin vowed to press on in the east.",
-      "why": "Even short truces could trim war risk premiums in energy and European assets, though earlier pauses quickly broke down.",
+      "h": "US trade office rules Mexico's factory policies unreasonable, opening the way to tariffs",
+      "sum": "USTR Jamieson Greer found on 11 Dec that Mexican practices driving excess manufacturing capacity, including weak labour protections, export tax incentives and non-market inputs, burden US commerce under Section 301. No tariffs have been proposed yet; USTR said it will set out a response at a future date as trade talks with Mexico continue.",
+      "why": "Possible new duties add risk for companies that rely on Mexican factories to supply the US market.",
       "src": [
         [
-          "Malay Mail (AFP)",
-          "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892",
-          "12 Dec"
-        ],
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire",
-          "11 Dec"
-        ],
-        [
-          "The National",
-          "https://www.thenationalnews.com/news/us/2026/12/11/trump-says-putin-has-agreed-to-two-holiday-ceasefires-in-ukraine-war/",
+          "USTR",
+          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
           "11 Dec"
         ]
       ]
@@ -293,22 +267,22 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Event",
       "lead": false,
       "new": true,
-      "h": "Nscale pauses its 8GW West Virginia AI campus for Anthropic while it seeks financing",
-      "sum": "Nscale began a managed ramp-down of construction at its Monarch campus on 10 Dec and expects project financing to close in the first quarter of 2027; Bloomberg reports it needs at least $30B. It also ended talks on a $1.65B all-stock purchase of Anyscale and has pushed its IPO into 2027.",
-      "why": "Stalled funding at a flagship site shows how hard AI data centres are to finance as investors question returns.",
+      "h": "OpenAI posts AI-written papers claiming proofs of the Riemann hypothesis and abc",
+      "sum": "OpenAI added 12 manuscripts to its public math repository on 12 Dec, including a 145-page claimed proof of the extended Riemann hypothesis and an 82-page abc conjecture paper, produced by an unnamed internal model. OpenAI calls them raw research data; Lean checks cover about 42% of top-line results, and no outside expert had publicly checked them.",
+      "why": "Labs are racing to show AI can do frontier research; confirmed proofs would bolster their pitch, while errors, as in October's withdrawals, hurt credibility.",
       "src": [
         [
-          "DCD",
-          "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
-          "10 Dec"
+          "OfficeChai",
+          "https://officechai.com/ai/openai-releases-its-own-proofs-of-the-riemann-hypothesis-and-abc-conjecture-days-after-claude-assisted-claims/",
+          "13 Dec"
         ],
         [
-          "Quartz",
-          "https://qz.com/nscale-from-crypto-miner-spin-out-to-pausing-monarch",
-          "10 Dec"
+          "Let's Data Science",
+          "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
+          "12 Dec"
         ]
       ]
     },
@@ -337,7 +311,7 @@
       "s": "banking",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "White House panel meets Monday on firing Fed Governor Cook, who says she won't attend",
       "sum": "A three-member White House committee including Kevin Hassett holds a hearing on 14 Dec on whether to remove Lisa Cook over mortgage fraud claims she denies. Her lawyer called it an \"ambush\" that could set up a prosecution, since it includes a Justice Department presentation. The Supreme Court ruled in June that governors can be fired only for cause.",
       "why": "Ousting a sitting governor would test the Fed's independence just as it raises rates, shaping how markets price future policy.",
@@ -380,19 +354,45 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin holds near $48,000 ahead of a weekly close that could end a nine-week slide",
-      "sum": "Bitcoin traded near $47,975 late on Sunday morning Singapore time, up 1.2% over 24 hours on Binance. A weekly close above $46,492 would end a nine-week slide of about 46%, CoinDesk said, while a lower close would set a record 10th straight weekly loss. US spot bitcoin ETFs had $197.2M of outflows on Friday.",
-      "why": "A weekly bounce would ease pressure on exchanges, miners and bitcoin treasury firms, but ETF outflows show investors still cutting exposure.",
+      "h": "Bitcoin trades above $48,000 ahead of a weekly close that could end its nine-week slide",
+      "sum": "Bitcoin was near $48,230 on Binance at 5:52pm Singapore time on 13 Dec, up 1.3% in 24 hours. A weekly close above $46,492, due at 8am Monday Singapore time, would end a nine-week slide of about 46%. US spot bitcoin ETFs took in a net $571.3M in the week to 11 Dec, despite Friday outflows of $197.2M.",
+      "why": "A weekly gain would ease pressure on exchanges, miners and bitcoin treasury firms, and the return of ETF inflows hints at steadier demand.",
       "src": [
-        [
-          "CoinDesk",
-          "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-          "12 Dec"
-        ],
         [
           "Binance",
           "https://www.binance.com/en/price/bitcoin",
           "13 Dec"
+        ],
+        [
+          "TokenPost",
+          "https://www.tokenpost.com/news/investing/74102",
+          "13 Dec"
+        ],
+        [
+          "CoinDesk",
+          "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "FDIC finalises rules letting banks issue stablecoins through subsidiaries from 18 Jan",
+      "sum": "The FDIC board approved its GENIUS Act rule on 10 Dec for state non-member banks issuing payment stablecoins via subsidiaries. Issuers need reserves at least equal to tokens outstanding, $5M minimum capital and redemption within two business days, and holders get no pass-through deposit insurance. It takes effect on 18 Jan; the Fed's rules are not yet final.",
+      "why": "Clear rules open the way for more banks to launch dollar tokens, competing with crypto-native issuers for payments business.",
+      "src": [
+        [
+          "FDIC",
+          "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
+          "10 Dec"
+        ],
+        [
+          "Disruption Banking",
+          "https://www.disruptionbanking.com/2026/12/10/fdic-finalizes-genius-act-stablecoin-rule-for-bank-subsidiaries/",
+          "10 Dec"
         ]
       ]
     },
@@ -413,22 +413,6 @@
         [
           "Crypto Briefing",
           "https://cryptobriefing.com/ledger-one-bitcoin-taproot-exploit/",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Washington judge rules Coinbase staking is not a security, scrapping a $4M fine",
-      "sum": "Administrative Law Judge Terry Schuh ruled on 10 Dec that Coinbase's staking service is not an offer or sale of securities under Washington law, granting the exchange summary judgment. The decision throws out the state regulator's cease-and-desist request and $4M fine, ending a dispute of three and a half years.",
-      "why": "The ruling follows other states dropping staking cases, easing a legal cloud over yield products at US crypto exchanges.",
-      "src": [
-        [
-          "The Block",
-          "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
           "11 Dec"
         ]
       ]
@@ -458,7 +442,7 @@
       "s": "biotech",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "BeOne's Brukinsa combination cuts progression risk 43% in untreated mantle cell lymphoma",
       "sum": "In the 510-patient phase 3 MANGROVE trial, chosen for the ASH plenary and published in NEJM, zanubrutinib plus rituximab cut the risk of progression or death by 43% versus bendamustine and rituximab. Median PFS was not reached against 39.2 months, and serious side effects were less common. The FDA has granted priority review.",
       "why": "A chemotherapy-free first-line regimen could widen Brukinsa's use in transplant-ineligible patients and sharpen competition among BTK inhibitor makers.",
@@ -488,11 +472,11 @@
     },
     {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Event",
       "lead": true,
-      "new": true,
-      "h": "Houthis claim strikes on a Saudi oil pipeline station, Jeddah port and a Riyadh gas plant",
-      "sum": "Houthi spokesman Yahya Saree claimed five operations on 12 Dec, including a direct hit on Pumping Station No. 9 of the East-West pipeline, damage at Jeddah port and a strike on a GASCO plant supplying Riyadh. Saudi Arabia has not commented or confirmed any damage. The pipeline carries crude to the Red Sea port of Yanbu, bypassing Hormuz.",
+      "new": false,
+      "h": "Houthis claim strikes on a Saudi pipeline station and Jeddah port; Riyadh stays silent",
+      "sum": "Houthi spokesman Yahya Saree claimed five operations on 12 Dec, including a direct hit on Pumping Station No. 9 of the East-West pipeline, damage at Jeddah port and a strike on a gas plant supplying Riyadh. Saudi Arabia had not commented or confirmed damage as of Sunday. The pipeline carries crude to Yanbu on the Red Sea, bypassing Hormuz.",
       "why": "Attacks on Saudi Arabia's main route around Hormuz could revive the oil risk premium that drained out of prices last week.",
       "src": [
         [
@@ -501,14 +485,40 @@
           "12 Dec"
         ],
         [
-          "Daily Pakistan",
-          "https://en.dailypakistan.com.pk/13-Dec-2026/jeddah-port-king-abdullah-financial-district-among-saudi-facilities-targeted-in-houthi-attack-claims",
+          "Gulf News",
+          "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
           "13 Dec"
         ],
         [
-          "Israel National News",
-          "https://www.israelnationalnews.com/news/438485",
+          "Daily Pakistan",
+          "https://en.dailypakistan.com.pk/13-Dec-2026/jeddah-port-king-abdullah-financial-district-among-saudi-facilities-targeted-in-houthi-attack-claims",
           "13 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "h": "Iran says three more tankers hit mines near Hormuz despite US escorts; no confirmation",
+      "sum": "The IRGC said on 13 Dec that three tankers struck naval mines and caught fire since Saturday night, one in the eastern strait and two north of Oman's Ganem Island, while using routes it calls unauthorised under US air cover. It had also claimed a supertanker mine strike on 12 Dec. No maritime authority has confirmed the incidents.",
+      "why": "Even unverified mine claims raise war-risk insurance and freight costs, keeping Gulf exports scarce with the strait effectively shut since February.",
+      "src": [
+        [
+          "Al Arabiya",
+          "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+          "13 Dec"
+        ],
+        [
+          "Turkiye Today",
+          "https://www.turkiyetoday.com/region/iran-says-3-oil-tankers-hit-naval-mines-catch-fire-near-strait-of-hormuz-3234435",
+          "13 Dec"
+        ],
+        [
+          "Middle East Eye",
+          "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine",
+          "12 Dec"
         ]
       ]
     },
@@ -539,27 +549,6 @@
       ]
     },
     {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Iran says a supertanker carrying over 2M barrels hit a mine south of Hormuz",
-      "sum": "The IRGC navy said on 12 Dec that a tanker carrying more than 2M barrels of crude struck a mine on the strait's southern route, caught fire and was abandoned. There was no independent confirmation of the vessel's identity or damage.",
-      "why": "A mined shipping lane would raise insurance and freight costs for Gulf exports even as crude prices fall.",
-      "src": [
-        [
-          "Middle East Eye",
-          "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-navy-says-supertanker-exploded-after-hitting-hormuz-mine",
-          "12 Dec"
-        ],
-        [
-          "Tasnim",
-          "https://www.tasnimnews.ir/en/news/2026/12/12/3770838/supertanker-hits-sea-mine-south-of-strait-of-hormuz",
-          "12 Dec"
-        ]
-      ]
-    },
-    {
       "s": "autos",
       "tag": "Setback",
       "lead": true,
@@ -582,6 +571,32 @@
     },
     {
       "s": "autos",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "China summons GM and other US carmakers over a House bill banning Chinese cars",
+      "sum": "China's commerce ministry said on 12 Dec it had summoned GM and other US carmakers over the Connected Vehicle Security Act, which the House passed on 9 Dec, warning firms not to harm trade ties and vowing measures if needed. Senator Rand Paul blocked a fast-track Senate vote, and it is unclear whether Trump would sign it.",
+      "why": "GM and other US carmakers with big China businesses risk retaliation if the ban, backed by Detroit, becomes law.",
+      "src": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/12/china-summons-gm-other-us-automakers/",
+          "12 Dec"
+        ],
+        [
+          "Global Times",
+          "https://www.globaltimes.cn/page/202612/1376111.shtml",
+          "12 Dec"
+        ],
+        [
+          "TIME",
+          "https://time.com/article/2026/12/10/us-house-china-chinese-electric-vehicle-cars-manufacturing-trade",
+          "10 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
       "tag": "Jobs",
       "lead": false,
       "new": false,
@@ -598,22 +613,6 @@
           "Electrek",
           "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
           "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "US House votes to ban sales of Chinese-made and Chinese-owned cars for 15 years",
-      "sum": "The House passed the Connected Vehicle Security Act by voice vote on 9 Dec. It would bar sales of vehicles made in China, or by carmakers more than 20% Chinese-owned, for at least 15 years, with the threshold falling to 15% in 2030 and exemptions possible. Ford, GM and Stellantis backed it, and the bill now goes to the Senate.",
-      "why": "The ban would keep Chinese EV makers out of the US market and block any move to build factories there.",
-      "src": [
-        [
-          "TIME",
-          "https://time.com/article/2026/12/10/us-house-china-chinese-electric-vehicle-cars-manufacturing-trade",
-          "10 Dec"
         ]
       ]
     },
@@ -655,22 +654,6 @@
         [
           "StockAnalysis",
           "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
-          "10 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Outlook",
-      "lead": false,
-      "new": false,
-      "h": "Birkenstock sinks as much as 23% to a record low on a flat US outlook for 2027",
-      "sum": "Birkenstock forecast fiscal 2027 revenue growth of 5% to 6% at constant currency, down from 15% in 2026, with Americas sales flat after 14% growth, and adjusted EPS of €2.15 to €2.30 against €2.46 expected. CEO Oliver Reichert said it had become too reliant on one clog style in the US.",
-      "why": "A sharp slowdown at a hot footwear brand points to cooling US demand for premium fashion and the risk of leaning on one trend.",
-      "src": [
-        [
-          "Reuters via Euronext",
-          "https://live.euronext.com/en/financial-news/birkenstock-clog-glut-slowdown-spur-us-strategy-revamp-shares-tumble",
           "10 Dec"
         ]
       ]
@@ -719,22 +702,22 @@
     },
     {
       "s": "media",
-      "tag": "M&A watch",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Mediawan holds merger talks with Hunger Games studio Lionsgate, Reuters reports",
-      "sum": "KKR-backed French producer Mediawan is in talks to merge with Lionsgate Studios, with about $2B in cash funded by outside investors such as private equity or sovereign funds, Reuters reported on 10 Dec. The combined group would stay listed. Lionsgate, valued at about $4B, rose about 2%, and Legendary made a takeover offer in October.",
-      "why": "Mid-sized studios are seeking scale as streaming budgets tighten, putting film and TV libraries in play.",
+      "h": "Zero A.D. ends the Hunger Games prequel's run at No. 1 in a quiet pre-Avengers weekend",
+      "sum": "Angel Studios' Zero A.D.: The Birth of Christ took about $6.3M on Friday and was tracking toward roughly $15M for the weekend, the studio's first No. 1 opening, per Saturday estimates. Sunrise on the Reaping fell 41% to about $13M, with nearly $600M worldwide. Studios cleared the calendar before Avengers: Doomsday and Dune: Part Three open on 18 Dec.",
+      "why": "Cinema chains need next weekend's two blockbusters, tipped for a record opening, after this weekend's takings ran about 10% below last year.",
       "src": [
         [
-          "Reuters via Lufkin Daily News",
-          "https://lufkindailynews.com/news_reuters/business/exclusive-mediawan-in-talks-with-hunger-games-maker-lionsgate-over-possible-merger-sources-say/article_7ef907a1-ddf4-531a-b3d3-002aecb4d1f4.html",
-          "10 Dec"
+          "Yahoo Entertainment",
+          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/zero-d-lands-no-1-162304051.html",
+          "12 Dec"
         ],
         [
-          "TheWrap",
-          "https://www.thewrap.com/industry-news/deals-ma/lionsgate-mediawan-merger-talks/",
-          "10 Dec"
+          "Inquisitr",
+          "https://www.inquisitr.com/zero-ad-hunger-games-box-office/",
+          "12 Dec"
         ]
       ]
     },
@@ -743,24 +726,24 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Serbian explosives plant blast kills at least 11 and injures more than 1,700",
-      "sum": "More than 10 detonations ripped through Prva Iskra's plant in Baric, 29km from Belgrade, from about 3:40am on 12 Dec. Officials said at least 11 people died and put those seeking treatment at 1,642 to 1,772. Prosecutors are investigating, the defence minister did not rule out sabotage, and Serbia began three days of mourning on Sunday.",
-      "why": "Prva Iskra is one of a handful of makers of high explosives for military use, so a long outage could tighten stretched munitions supply.",
+      "h": "Serbian explosives plant blast kills 13 and injures over 1,700; sabotage not ruled out",
+      "sum": "Rescuers found two more bodies on 13 Dec, raising the toll from the 12 Dec explosions at Prva Iskra's plant in Baric, near Belgrade, to 13, with more than 1,700 hurt and about 6,000 evacuated. Organised crime prosecutors are leading the probe, and the defence minister has not ruled out sabotage.",
+      "why": "Prva Iskra supplies TNT, RDX and other high explosives to Serbia's arms makers, so a long outage could tighten stretched munitions supply.",
       "src": [
         [
-          "PBS NewsHour (AP)",
-          "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
-          "12 Dec"
+          "AP via KSAT",
+          "https://www.ksat.com/news/world/2026/12/13/serbian-rescue-teams-find-2-more-bodies-after-explosives-factory-blast-raising-death-toll-to-13/",
+          "13 Dec"
+        ],
+        [
+          "ABC News (Australia)",
+          "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+          "13 Dec"
         ],
         [
           "Euronews",
-          "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-          "12 Dec"
-        ],
-        [
-          "CBS News",
-          "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-          "12 Dec"
+          "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+          "13 Dec"
         ]
       ]
     },
@@ -850,6 +833,27 @@
     },
     {
       "s": "property",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Vanke bondholders reject a three-year delay but grant a 30-working-day grace period",
+      "sum": "Holders of Vanke's onshore bond with 1.2B yuan outstanding, due 15 Dec, voted down a plan to repay 5% and extend the rest by three years, but approved a 30-working-day grace period, Reuters reported on 11 Dec. Vanke, with more than $50B of debt, is seeking the same terms on another note due 28 Dec.",
+      "why": "A Vanke default would hit homebuyer confidence just as Beijing pledges to stabilise housing in 2027.",
+      "src": [
+        [
+          "Reuters via GuruTrade",
+          "https://www.gurutrade.com/news/vanke-bondholders-reject-3-year-delay-approve-grace-period-1797010221.html",
+          "11 Dec"
+        ],
+        [
+          "MarketScreener",
+          "https://www.marketscreener.com/news/china-vanke-reportedly-seeks-second-extension-of-yuan-note-due-dec-28-ce7850d8de88ff24",
+          "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
       "tag": "Data",
       "lead": false,
       "new": false,
@@ -871,8 +875,34 @@
     },
     {
       "s": "sgmy",
-      "tag": "Breaking",
+      "tag": "Milestone",
       "lead": true,
+      "new": true,
+      "h": "Malaysia opens the first 523km of its RM75B China-built East Coast Rail Link",
+      "sum": "Anwar Ibrahim launched the ECRL's first phase on 12 Dec, linking Gombak in Selangor to Kota Bharu via 16 stations in about four hours by express train. The project's cost was cut to RM74.96B from RM85.97B, with RM21.1B in contracts for local firms. The full 665km line is due by January 2028.",
+      "why": "Faster passenger and freight links could draw investment to Malaysia's less developed east coast and deepen trade ties with China.",
+      "src": [
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/12/as-ecrl-opens-anwar-eyes-new-economic-opportunities-for-rural-east-coast-communities/246961",
+          "12 Dec"
+        ],
+        [
+          "Malaysiakini",
+          "https://www.malaysiakini.com/news/916369-anwar-launches-ecrl-says-rm2545b-in-contracts-allocated-to-local-firms-bumiputera",
+          "12 Dec"
+        ],
+        [
+          "AP via ClickOnDetroit",
+          "https://www.clickondetroit.com/business/2026/12/12/anwar-hails-chinas-fairer-trade-as-malaysia-opens-a-major-beijing-backed-rail-link/",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Breaking",
+      "lead": false,
       "new": false,
       "h": "Abang Johari sworn in for a new term as GPS wins 77 of Sarawak's 82 seats",
       "sum": "GPS took Belaga after a delayed count, lifting its tally to 77 seats, one more than in 2021, including 29 won unopposed; DAP won three, PBM one and an independent one. Abang Johari took his oath as Premier at 10.44am on 13 Dec, pledging to defend Sarawak's MA63 rights and keep good ties with Putrajaya.",
@@ -917,27 +947,6 @@
         [
           "Free Malaysia Today",
           "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/malaysian-stocks-on-longest-losing-streak-since-2020",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Singapore to give working parents up to 12 days of state-funded childcare leave",
-      "sum": "From 1 Jan 2028, parents of Singaporean children aged 12 and under will get 8, 10 or 12 days of childcare leave a year depending on family size, up from six now, Minister Indranee Rajah said on 11 Dec. The government will fully reimburse employers, with the cap rising to S$600 a day; the public service starts in July 2027.",
-      "why": "Employers must plan for more staff absences, though full state funding limits the direct cost to businesses.",
-      "src": [
-        [
-          "AsiaOne",
-          "https://www.asiaone.com/singapore/working-parents-get-12-days-childcare-leave-year-2028",
-          "11 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/singapore/2026/12/11/four-times-the-leave-working-parents-in-singapore-to-get-up-to-12-days-of-childcare-leave-a-year-from-2028/246885",
           "11 Dec"
         ]
       ]
@@ -1045,7 +1054,7 @@
       "day": "17",
       "mon": "Dec",
       "ev": "ECB and Bank of England decisions",
-      "note": "ECB seen hiking its deposit rate to 2.75%; BoE split between a hike and a hold",
+      "note": "ECB seen lifting its deposit rate to 2.75%; 30 of 47 economists expect a BoE hike",
       "key": true
     },
     {
