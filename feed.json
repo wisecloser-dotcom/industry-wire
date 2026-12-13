@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-12T23:55:45Z"
+    "label": "Midday edition",
+    "updated": "2026-12-13T04:54:13Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,020",
-      "chg": "+2.7%",
+      "val": "~$47,980",
+      "chg": "+1.2%",
       "dir": "up",
-      "asof": "Sun 13 Dec, 6:50am SGT"
+      "asof": "Sun 13 Dec, 11:15am SGT"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Trump and Xi meet over dinner Tuesday",
-      "t": "at the close of the Miami G20, with the tariff truce that expires on 10 Jan expected to top the agenda."
+      "b": "Houthis claim hits on Saudi oil routes",
+      "t": "including an East-West pipeline pump station and Jeddah port, unconfirmed by Riyadh, days after Brent slid to a four-month low."
     },
     {
-      "b": "Gulf shipping threats return after oil's slide",
-      "t": "as Iran claims a supertanker hit a Hormuz mine and Houthis threaten Jeddah port, with Brent at a four-month low of $84.77."
+      "b": "Trump hosts G20 leaders at Doral",
+      "t": "from Monday, with a Vietnam trade deal to sign and a Tuesday dinner with Xi as the 10 Jan tariff truce deadline nears."
     },
     {
-      "b": "Three central banks decide this week",
-      "t": "with the ECB, Bank of England and Bank of Japan meeting after the Fed's hike, as US bank stocks slide into a bear market."
+      "b": "Rate decisions and a Fed showdown ahead",
+      "t": "as the ECB, Bank of England and Bank of Japan meet, and a White House panel weighs firing Fed Governor Lisa Cook."
     }
   ],
   "sectors": [
@@ -181,18 +181,39 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "Trump will host Xi for dinner at Doral on Tuesday as the G20 summit closes",
-      "sum": "A White House official said on 12 Dec that Trump will hold a small dinner with Xi Jinping on Tuesday, 15 Dec, at the end of the G20 summit at Trump National Doral Miami. Extending the tariff truce that expires on 10 Jan and rare earth supplies are expected topics, though no announcements are planned.",
+      "h": "Trump hosts the G20 at Doral, with a Xi dinner Tuesday and a Vietnam deal to sign",
+      "sum": "Trump hosts Xi Jinping for dinner on 15 Dec as the two-day G20 summit at his Doral resort ends, and says he expects to extend the truce capping tariffs at 20% before it lapses on 10 Jan. He will also sign a Vietnam trade deal, and officials see a good chance of an India deal.",
       "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
       "src": [
+        [
+          "Reuters via WTVB",
+          "https://wtvbam.com/2026/12/12/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says/",
+          "12 Dec"
+        ],
+        [
+          "Korea Times (AFP)",
+          "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
+          "13 Dec"
+        ],
         [
           "Reuters via Investing.com",
           "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
           "12 Dec"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "US trade office rules Mexico's factory policies unreasonable, opening the way to tariffs",
+      "sum": "USTR Jamieson Greer found on 11 Dec that Mexican practices driving excess manufacturing capacity, including weak labour protections, export tax incentives and non-market inputs, burden US commerce under Section 301. No tariffs have been proposed yet; USTR said it will set out a response at a future date as trade talks with Mexico continue.",
+      "why": "Possible new duties add risk for companies that rely on Mexican factories to supply the US market.",
+      "src": [
         [
-          "The Hill",
-          "https://thehill.com/policy/international/6273970-xi-jinping-to-attend-g20-summit-florida-trump/amp/",
+          "USTR",
+          "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
           "11 Dec"
         ]
       ]
@@ -248,27 +269,6 @@
       "s": "tech",
       "tag": "Setback",
       "lead": false,
-      "new": true,
-      "h": "AI-driven attacks hit US unemployment systems, and Maryland declares a state of emergency",
-      "sum": "Maryland Governor Wes Moore declared an emergency on 11 Dec, the state's first over a cyber incident, after what he called a coordinated AI-driven attack forced its unemployment portal offline. At least 17 states were hit, and some saw claims filed in dead people's names and unusual changes to claimants' bank details.",
-      "why": "Attacks run by AI programs at scale raise pressure on governments and their vendors to tighten identity checks and spend more on cyber defence.",
-      "src": [
-        [
-          "Maryland Matters",
-          "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
-          "11 Dec"
-        ],
-        [
-          "Fox 5 DC (AP)",
-          "https://www.fox5dc.com/news/cyberattacks-strike-least-17-states-unemployment-systems-several-taken-offline",
-          "9 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Setback",
-      "lead": false,
       "new": false,
       "h": "Dell sinks about 9% as Nvidia plans to own the AI systems it supplies to regional clouds",
       "sum": "Jensen Huang told House lawmakers on 10 Dec that Nvidia would supply complete Vera Rubin systems to regional cloud providers and keep ownership, requiring customer disclosure, export licences, chip location tracking and physical inspections. The model, aimed at stopping diversion to China, could bypass server makers, and Dell fell 8.9% on 11 Dec.",
@@ -288,6 +288,27 @@
           "Motley Fool",
           "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
           "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Nscale pauses its 8GW West Virginia AI campus for Anthropic while it seeks financing",
+      "sum": "Nscale began a managed ramp-down of construction at its Monarch campus on 10 Dec and expects project financing to close in the first quarter of 2027; Bloomberg reports it needs at least $30B. It also ended talks on a $1.65B all-stock purchase of Anyscale and has pushed its IPO into 2027.",
+      "why": "Stalled funding at a flagship site shows how hard AI data centres are to finance as investors question returns.",
+      "src": [
+        [
+          "DCD",
+          "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
+          "10 Dec"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/nscale-from-crypto-miner-spin-out-to-pausing-monarch",
+          "10 Dec"
         ]
       ]
     },
@@ -314,9 +335,30 @@
     },
     {
       "s": "banking",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "White House panel meets Monday on firing Fed Governor Cook, who says she won't attend",
+      "sum": "A three-member White House committee including Kevin Hassett holds a hearing on 14 Dec on whether to remove Lisa Cook over mortgage fraud claims she denies. Her lawyer called it an \"ambush\" that could set up a prosecution, since it includes a Justice Department presentation. The Supreme Court ruled in June that governors can be fired only for cause.",
+      "why": "Ousting a sitting governor would test the Fed's independence just as it raises rates, shaping how markets price future policy.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/white-house-to-proceed-with-hearing-for-feds-cook-despite-lawyers-objections-5082516",
+          "11 Dec"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/lisa-cook-skips-white-house-hearing-december-14-fed-removal-2026",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
       "h": "US bank stocks slide into a bear market, more than 20% below their summer highs",
       "sum": "The KBW Bank Index and KBW regional bank index have fallen more than 20% from records set over the summer, after the Fed's 9 Dec hike and signals of two more in 2027. Goldman Sachs is down 31% and Morgan Stanley 29% from July highs, and Principal Financial and Huntington fell on Friday after reporting breaches.",
       "why": "Worries over AI-linked lending, weak mortgage activity and higher rates are eroding bank valuations despite lighter capital rules.",
@@ -334,33 +376,12 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Fed votes 4-3 to cut capital requirements for big US banks from 2028",
-      "sum": "The Fed board voted 4-3 on 10 Dec to finalise Basel III and big-bank surcharge rules, which the FDIC and OCC also approved. Core capital requirements fall 4.1% for the largest banks, 5.2% for other large banks and up to 7.9% for smaller ones from 1 Jan 2028. Governors Barr, Jefferson and Cook dissented.",
-      "why": "Lower capital needs give banks more room for buybacks, dividends and lending, while critics warn of thinner buffers.",
-      "src": [
-        [
-          "Banking Dive",
-          "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/",
-          "10 Dec"
-        ],
-        [
-          "Longbridge",
-          "https://longbridge.com/en/news/308395524",
-          "10 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin rebounds toward $48,000, close to snapping a nine-week losing streak",
-      "sum": "Bitcoin traded at about $48,016 late on 12 Dec, up 2.7% over 24 hours on Binance. A Sunday weekly close above $46,492 would end a nine-week slide of about 46%, CoinDesk said, while a lower close would be a record 10th straight weekly loss. US spot bitcoin ETFs had $197.2M of outflows on Friday.",
+      "h": "Bitcoin holds near $48,000 ahead of a weekly close that could end a nine-week slide",
+      "sum": "Bitcoin traded near $47,975 late on Sunday morning Singapore time, up 1.2% over 24 hours on Binance. A weekly close above $46,492 would end a nine-week slide of about 46%, CoinDesk said, while a lower close would set a record 10th straight weekly loss. US spot bitcoin ETFs had $197.2M of outflows on Friday.",
       "why": "A weekly bounce would ease pressure on exchanges, miners and bitcoin treasury firms, but ETF outflows show investors still cutting exposure.",
       "src": [
         [
@@ -371,7 +392,7 @@
         [
           "Binance",
           "https://www.binance.com/en/price/bitcoin",
-          "12 Dec"
+          "13 Dec"
         ]
       ]
     },
@@ -438,6 +459,22 @@
       "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "BeOne's Brukinsa combination cuts progression risk 43% in untreated mantle cell lymphoma",
+      "sum": "In the 510-patient phase 3 MANGROVE trial, chosen for the ASH plenary and published in NEJM, zanubrutinib plus rituximab cut the risk of progression or death by 43% versus bendamustine and rituximab. Median PFS was not reached against 39.2 months, and serious side effects were less common. The FDA has granted priority review.",
+      "why": "A chemotherapy-free first-line regimen could widen Brukinsa's use in transplant-ineligible patients and sharpen competition among BTK inhibitor makers.",
+      "src": [
+        [
+          "BeOne via FinancialContent",
+          "https://www.financialcontent.com/article/bizwire-2026-12-12-beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-nave-mantle-cell-lymphoma",
+          "12 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "J&J's trispecific antibody clears detectable myeloma in all 21 newly diagnosed patients",
       "sum": "In a phase 2 arm presented at ASH on 12 Dec, ramantamig with daratumumab, lenalidomide and dexamethasone gave a 100% response rate, and all 21 patients tested MRD-negative after six cycles without a stem cell transplant. Cytokine release syndrome affected 81%, all grade 1 or 2, and two patients stopped over skin reactions.",
       "why": "Results like these could let antibody regimens replace transplants in first-line myeloma, reshaping one of the largest blood cancer drug markets.",
@@ -450,30 +487,35 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "EU regulators back Moderna's mRNA flu vaccine for people aged 50 and over",
-      "sum": "The EMA's CHMP recommended approval of mFLUSIVA on 11 Dec, the first positive EU opinion for an mRNA seasonal flu vaccine; the European Commission makes the final call. In a trial of 40,805 adults it showed 26.6% relative efficacy against a standard-dose shot. The FDA approved it in August.",
-      "why": "An EU approval would open a second major market for Moderna's flu shot and test demand for mRNA vaccines beyond Covid.",
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": true,
+      "new": true,
+      "h": "Houthis claim strikes on a Saudi oil pipeline station, Jeddah port and a Riyadh gas plant",
+      "sum": "Houthi spokesman Yahya Saree claimed five operations on 12 Dec, including a direct hit on Pumping Station No. 9 of the East-West pipeline, damage at Jeddah port and a strike on a GASCO plant supplying Riyadh. Saudi Arabia has not commented or confirmed any damage. The pipeline carries crude to the Red Sea port of Yanbu, bypassing Hormuz.",
+      "why": "Attacks on Saudi Arabia's main route around Hormuz could revive the oil risk premium that drained out of prices last week.",
       "src": [
         [
-          "Moderna via FinancialContent",
-          "https://www.financialcontent.com/article/accwirecq-2026-12-11-european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine",
-          "11 Dec"
+          "Reuters via SRN News",
+          "https://srnnews.com/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline/",
+          "12 Dec"
         ],
         [
-          "PR Newswire",
-          "https://prnewswire.com/news-releases/three-us-listed-drug-developers-win-positive-opinions-in-europe-on-the-same-friday-302964774.html",
-          "11 Dec"
+          "Daily Pakistan",
+          "https://en.dailypakistan.com.pk/13-Dec-2026/jeddah-port-king-abdullah-financial-district-among-saudi-facilities-targeted-in-houthi-attack-claims",
+          "13 Dec"
+        ],
+        [
+          "Israel National News",
+          "https://www.israelnationalnews.com/news/438485",
+          "13 Dec"
         ]
       ]
     },
     {
       "s": "energy",
       "tag": "Markets",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Oil settles 6% lower at a four-month low as Brent loses 7.5% for the week",
       "sum": "Brent settled at $84.77 a barrel on 11 Dec, down $5.41 or 6%, and US crude fell 5.75% to $77.20, both the lowest since August. Brent lost 7.5% over the week as Israel's change of leader and a House vote to curb the Iran war eased supply fears, while US crude and petrol stocks rose.",
@@ -500,10 +542,10 @@
       "s": "energy",
       "tag": "Event",
       "lead": false,
-      "new": true,
-      "h": "Iran says a supertanker hit a Hormuz mine as Houthis threaten Saudi Arabia's Jeddah port",
-      "sum": "The IRGC navy said on 12 Dec that a tanker carrying over 2M barrels of crude struck a mine on the strait's southern route and was abandoned; there was no independent confirmation. Houthi rebels called Jeddah port a legitimate target after Saudi strikes on Yemen, and Saudi defences downed two missiles fired at Riyadh.",
-      "why": "Fresh threats to Gulf shipping could revive the oil risk premium that drained out of prices last week.",
+      "new": false,
+      "h": "Iran says a supertanker carrying over 2M barrels hit a mine south of Hormuz",
+      "sum": "The IRGC navy said on 12 Dec that a tanker carrying more than 2M barrels of crude struck a mine on the strait's southern route, caught fire and was abandoned. There was no independent confirmation of the vessel's identity or damage.",
+      "why": "A mined shipping lane would raise insurance and freight costs for Gulf exports even as crude prices fall.",
       "src": [
         [
           "Middle East Eye",
@@ -511,35 +553,9 @@
           "12 Dec"
         ],
         [
-          "The Defense Post",
-          "https://thedefensepost.com/2026/12/12/houthis-tell-riyadh-financial-district-jeddah-port-to-evacuate/",
+          "Tasnim",
+          "https://www.tasnimnews.ir/en/news/2026/12/12/3770838/supertanker-hits-sea-mine-south-of-strait-of-hormuz",
           "12 Dec"
-        ],
-        [
-          "Gulf News",
-          "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-intercepts-two-missiles-fired-at-riyadh-1.500780238",
-          "12 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Forecast",
-      "lead": false,
-      "new": false,
-      "h": "IEA cuts its 2027 oil supply forecast by 1.3M barrels a day as Gulf exports lag",
-      "sum": "The IEA's December report, out on 11 Dec, trimmed 2027 supply growth to 5.6M barrels a day, putting output at 106.9M. Global supply fell 2.3M barrels a day in November, Russian crude output dropped 760,000 and Gulf exports sat 28% below pre-war levels. It still expects a surplus this quarter and next year.",
-      "why": "A smaller glut, with restocking and new emergency reserves absorbing much of it, could limit how far oil prices fall next year.",
-      "src": [
-        [
-          "Edge Consultancy",
-          "https://edgeconsultancykw.com/iea-omr-december-2026/",
-          "11 Dec"
-        ],
-        [
-          "MLQ.ai",
-          "https://mlq.ai/news/iea-says-russian-crude-output-fell-760000-barrels-a-day-in-november/",
-          "11 Dec"
         ]
       ]
     },
@@ -647,7 +663,7 @@
       "s": "retail",
       "tag": "Outlook",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Birkenstock sinks as much as 23% to a record low on a flat US outlook for 2027",
       "sum": "Birkenstock forecast fiscal 2027 revenue growth of 5% to 6% at constant currency, down from 15% in 2026, with Americas sales flat after 14% growth, and adjusted EPS of €2.15 to €2.30 against €2.46 expected. CEO Oliver Reichert said it had become too reliant on one clog style in the US.",
       "why": "A sharp slowdown at a hot footwear brand points to cooling US demand for premium fashion and the risk of leaning on one trend.",
@@ -703,17 +719,22 @@
     },
     {
       "s": "media",
-      "tag": "Regulatory",
+      "tag": "M&A watch",
       "lead": false,
-      "new": false,
-      "h": "Appeals court bars Nexstar from merging Tegna's stations until a July 2027 trial",
-      "sum": "The 9th Circuit on 11 Dec upheld an injunction stopping Nexstar from combining operations with Tegna, which it bought for $6.2B after the DOJ and FCC approved the deal in March. Thirteen states and DirecTV argue the merger would cut competition in dozens of local TV markets, and a trial is set for July 2027.",
-      "why": "The freeze delays Nexstar's planned savings and shows state challenges can stall broadcast consolidation even after federal approval.",
+      "new": true,
+      "h": "Mediawan holds merger talks with Hunger Games studio Lionsgate, Reuters reports",
+      "sum": "KKR-backed French producer Mediawan is in talks to merge with Lionsgate Studios, with about $2B in cash funded by outside investors such as private equity or sovereign funds, Reuters reported on 10 Dec. The combined group would stay listed. Lionsgate, valued at about $4B, rose about 2%, and Legendary made a takeover offer in October.",
+      "why": "Mid-sized studios are seeking scale as streaming budgets tighten, putting film and TV libraries in play.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/us-appeals-court-upholds-freeze-on-nexstar-tegna-merger-5082523",
-          "11 Dec"
+          "Reuters via Lufkin Daily News",
+          "https://lufkindailynews.com/news_reuters/business/exclusive-mediawan-in-talks-with-hunger-games-maker-lionsgate-over-possible-merger-sources-say/article_7ef907a1-ddf4-531a-b3d3-002aecb4d1f4.html",
+          "10 Dec"
+        ],
+        [
+          "TheWrap",
+          "https://www.thewrap.com/industry-news/deals-ma/lionsgate-mediawan-merger-talks/",
+          "10 Dec"
         ]
       ]
     },
@@ -747,7 +768,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "BAE Systems wins a £3.85B, 10-year deal to keep the RAF's Typhoon fleet flying",
       "sum": "Britain awarded BAE the TyTAN Next Generation support contract on 11 Dec, running to 2036 and securing about 1,200 UK jobs, including roughly 750 at RAF Coningsby and RAF Lossiemouth. BAE says the 2016 predecessor deal, worth £2.1B, cut Typhoon operating costs by £1.2B, or 38%.",
       "why": "Long support deals give contractors steady revenue as European air forces keep current fighters flying while next-generation jets are developed.",
@@ -769,24 +790,24 @@
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "House leaders plan a second try next week on the stalled $1.15T defense bill",
-      "sum": "After a rule vote on the fiscal 2027 defense authorization and a FISA Section 702 renewal failed 197-224 on 10 Dec, House leaders said they will return next week to try again. Conservatives want a warrant requirement for surveillance searches, while Democrats seek limits on the Iran war. The bill has passed for 65 straight years.",
+      "h": "Defense bill misses the year-end funding deal as House leaders plan a second vote",
+      "sum": "A rule vote on the $1.15T fiscal 2027 defense authorization and a FISA renewal failed 197-224 on 10 Dec, and leaders plan another try this week. Senate Republicans also failed to attach the bill to the stopgap Trump signed on 12 Dec, which funds most agencies to 19 Mar, as Democrats sought limits on the Iran war.",
       "why": "Delay holds up a troop pay rise and new weapons and munitions programmes that defense contractors are counting on.",
       "src": [
-        [
-          "Axios",
-          "https://axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
-          "11 Dec"
-        ],
         [
           "Defense Daily",
           "https://www.defensedaily.com/house-progress-on-fy-27-ndaa-stalls-out-after-procedural-vote-on-defense-bill-fisa-fails/congress/",
           "10 Dec"
         ],
         [
-          "CBNC",
-          "https://cbnc.com/house-blocks-defense-bill-ndaa-197-224-iran-fisa/",
-          "10 Dec"
+          "PBS NewsHour (AP)",
+          "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown",
+          "12 Dec"
+        ],
+        [
+          "Axios",
+          "https://axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline",
+          "11 Dec"
         ]
       ]
     },
@@ -810,7 +831,7 @@
       "s": "property",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China pledges to rein in new housing supply and cut unsold stock in its 2027 plan",
       "sum": "Leaders at the Central Economic Work Conference, which ended on 10 Dec, vowed to curb new home supply, reduce the glut of unsold homes and do more to support buyers in 2027. Property investment fell 21.6% in the first ten months of 2026, and clearing unsold new homes in 100 cities would take 26.4 months at current sales rates.",
       "why": "Tighter supply and more buyer support aim to put a floor under prices, a key test for developers, lenders and building material makers.",
@@ -853,23 +874,23 @@
       "tag": "Breaking",
       "lead": true,
       "new": false,
-      "h": "GPS keeps Sarawak with a two-thirds majority, winning at least 76 of 82 seats",
-      "sum": "The Election Commission confirmed 76 seats for GPS, including 29 won unopposed, with a 77th expected in Belaga, which would top its 2021 tally of 76. DAP took three seats, PBM one and an independent one. Turnout fell to 50.55% from 60.67% in 2021, and GPS fell short of its 80-seat target.",
+      "h": "Abang Johari sworn in for a new term as GPS wins 77 of Sarawak's 82 seats",
+      "sum": "GPS took Belaga after a delayed count, lifting its tally to 77 seats, one more than in 2021, including 29 won unopposed; DAP won three, PBM one and an independent one. Abang Johari took his oath as Premier at 10.44am on 13 Dec, pledging to defend Sarawak's MA63 rights and keep good ties with Putrajaya.",
       "why": "GPS backs Anwar's federal government, so its firm hold on Sarawak supports political stability ahead of the next general election.",
       "src": [
         [
-          "Bernama",
-          "https://www.bernama.com/en/politics/news.php?id=2647403",
-          "12 Dec"
-        ],
-        [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/nation/2026/12/13/abang-jo-s-popularity-helped-gps-maintain-status-quo-says-analyst",
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/13/abang-johari-sworn-in-as-sarawak-premier-again-after-gps-landslide/247038",
           "13 Dec"
         ],
         [
-          "Borneo Post",
-          "https://www.theborneopost.com/2026/12/12/abang-johari-says-gps-77-seat-victory-comes-with-greater-responsibility/",
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/13/last-seat-counted-belaga-goes-to-gps-raising-its-tally-to-77-of-82-state-seats/247043",
+          "13 Dec"
+        ],
+        [
+          "Bernama",
+          "https://www.bernama.com/en/politics/news.php?id=2647403",
           "12 Dec"
         ]
       ]
@@ -936,7 +957,7 @@
       "day": "14",
       "mon": "Dec",
       "ev": "G20 leaders' summit in Miami",
-      "note": "Runs to 15 Dec; Xi Jinping in Florida 13 to 16 Dec",
+      "note": "Runs to 15 Dec at Doral; Saudi crown prince stays home",
       "key": false
     },
     {
@@ -945,6 +966,14 @@
       "mon": "Dec",
       "ev": "Oracle earnings",
       "note": "Fiscal second-quarter results after the US close",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "14",
+      "mon": "Dec",
+      "ev": "White House hearing on Fed Governor Cook",
+      "note": "Panel weighs her removal; Cook says she will not attend",
       "key": false
     },
     {
