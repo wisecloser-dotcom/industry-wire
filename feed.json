@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-13T23:59:25Z"
+    "label": "Midday edition",
+    "updated": "2026-12-14T04:54:13Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$84.77/bbl",
-      "chg": "−6.00%",
-      "dir": "down",
-      "asof": "Fri 11 Dec settle"
+      "val": "$85.42/bbl",
+      "chg": "+0.8%",
+      "dir": "up",
+      "asof": "Mon 14 Dec, 9:10am SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,790",
-      "chg": "−0.6%",
-      "dir": "down",
-      "asof": "Mon 14 Dec, 6:37am SGT"
+      "val": "$47,587",
+      "chg": "+2.5%",
+      "dir": "up",
+      "asof": "Weekly close, Mon 14 Dec 8am SGT"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1700",
-      "chg": "+0.63%",
-      "dir": "up",
-      "asof": "Fri 11 Dec close"
+      "val": "4.1705",
+      "chg": "flat",
+      "dir": "flat",
+      "asof": "Mon 14 Dec, 8am SGT"
     },
     {
-      "name": "Straits Times Index",
-      "val": "4,777.29",
-      "chg": "−2.69%",
-      "dir": "down",
-      "asof": "Fri 11 Dec close"
+      "name": "Nikkei 225",
+      "val": "58,771.65",
+      "chg": "+2.10%",
+      "dir": "up",
+      "asof": "Mon 14 Dec, morning session"
     }
   ],
   "bigpic": [
     {
-      "b": "Hormuz mine claims meet a US denial",
-      "t": "as Iran says five tankers hit mines and US Central Command calls it false, while Houthi claims on Saudi oil sites stay unconfirmed."
+      "b": "Asia bounces as chip stocks recover",
+      "t": "with the Nikkei up 2.1% on an upbeat Tankan, SoftBank up nearly 10% and US futures firm ahead of Oracle's results."
     },
     {
-      "b": "G20 opens with a Vietnam trade deal",
-      "t": "as Trump and To Lam sign a pact cutting tariffs on US goods, Vietnamese carriers line up Boeing jets and Xi dines on Tuesday."
+      "b": "A tanker burns after leaving Hormuz",
+      "t": "as an unknown projectile hits it off Oman, Kuwait intercepts drones and Brent edges up from a four-month low."
     },
     {
-      "b": "Three central banks set to hike",
-      "t": "this week: the ECB, Bank of England and Bank of Japan are expected to tighten as US futures edge up after a 3.2% weekly drop."
+      "b": "A central bank week with a G20 backdrop",
+      "t": "as the BOJ, ECB and Bank of England are expected to hike while Xi, now in Miami, dines with Trump on Tuesday."
     }
   ],
   "sectors": [
@@ -155,24 +155,24 @@
       "tag": "Markets",
       "lead": true,
       "new": true,
-      "h": "US stock futures edge up after a 3.2% weekly drop left the S&P 500 near a correction",
-      "sum": "S&P 500 futures rose 0.5% and Dow futures gained 156 points late on 13 Dec US time. The S&P 500 lost 3.2% last week to close at 7,066.17, 9.6% below its 6 Oct record, and the Dow fell 3.5%, despite Friday's chip rally. Oracle reports on Monday and Micron on Thursday.",
-      "why": "With the index near a 10% correction, results from AI-exposed Oracle and Micron could set the tone for tech into year-end.",
+      "h": "Asian stocks rebound as chipmakers recover, with Japan's Nikkei up 2.1%",
+      "sum": "The Nikkei 225 rose 2.1% to 58,771.65 in Monday's morning session and the Kospi gained about 2%, as SK Hynix climbed 4.4% and TSMC 2%. SoftBank jumped nearly 10% in early trade. S&P 500 futures rose about 0.5% after the index lost 3.2% last week.",
+      "why": "A chip-led bounce tests whether last week's AI sell-off has run its course before Oracle and Micron report.",
       "src": [
         [
-          "Khanlist",
-          "https://khanlist.com/story/stock-futures-rise-following-a-losing-week-for-traders-live-17c4b7a1",
-          "13 Dec"
+          "AP via WSLS",
+          "https://www.wsls.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
+          "14 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-          "11 Dec"
+          "Investing.com",
+          "https://investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249",
+          "14 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
-          "11 Dec"
+          "HK MoneyClub",
+          "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-open-higher-kospi-nikkei-225-rise-over-2-softbank-jumps-nearly-10/",
+          "14 Dec"
         ]
       ]
     },
@@ -180,7 +180,33 @@
       "s": "markets",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
+      "h": "Xi lands in Miami for the G20 ahead of a Tuesday dinner with Trump on the tariff truce",
+      "sum": "Xi Jinping arrived on 13 Dec with He Lifeng, Wang Yi and Cai Qi and stays until Wednesday; Trump did not greet him on arrival. Tuesday's dinner is their fourth meeting this year. Trump says he will extend the truce that lapses on 10 Jan, which Beijing has not confirmed.",
+      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
+      "src": [
+        [
+          "SCMP",
+          "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+          "14 Dec"
+        ],
+        [
+          "Khaama Press",
+          "https://www.khaama.com/xi-jinping-g20-summit-miami/",
+          "13 Dec"
+        ],
+        [
+          "Korea Times (AFP)",
+          "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
+          "13 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Trump to sign a Vietnam trade deal at the G20 as Hanoi pledges zero tariffs on US goods",
       "sum": "Trump and Vietnam's President To Lam are due to sign a trade agreement on 14 Dec at the G20 summit at Doral. USTR Jamieson Greer said on 13 Dec that Vietnam will scrap tariffs on all US industrial goods and nearly all US farm goods. AFP reports a 20% US tariff on most Vietnamese goods stays.",
       "why": "Vietnam is a major factory base for footwear, apparel and electronics, so tariff certainty matters for brands such as Nike that source there.",
@@ -203,36 +229,10 @@
       ]
     },
     {
-      "s": "markets",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Xi heads to Trump's G20 at Doral, where the White House expects no trade announcement",
-      "sum": "Xi Jinping left Beijing on 13 Dec with He Lifeng and Wang Yi for the two-day summit opening Monday and a Tuesday dinner with Trump, their fourth meeting this year. Trump says he will extend the tariff truce that lapses on 10 Jan, which Beijing has not confirmed, and officials do not expect Nvidia chips to come up.",
-      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
-      "src": [
-        [
-          "Khaama Press",
-          "https://www.khaama.com/xi-jinping-g20-summit-miami/",
-          "13 Dec"
-        ],
-        [
-          "ASEAN NOW",
-          "https://aseannow.com/worldnews/trump-to-sign-vietnam-trade-deal-at-g20-as-leaders-gather-r3026",
-          "13 Dec"
-        ],
-        [
-          "Korea Times (AFP)",
-          "https://www.koreatimes.co.kr/world/20261213/trump-to-host-g20-xi-dinner-at-his-golf-club",
-          "13 Dec"
-        ]
-      ]
-    },
-    {
       "s": "tech",
       "tag": "Outlook",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Oracle reports on Monday with a $664B backlog and up to $95B of capex under scrutiny",
       "sum": "Analysts expect fiscal second-quarter revenue to rise 32% to about $21.3B and adjusted EPS of $1.89, down from $2.26 a year earlier. About half of Oracle's roughly $664B backlog is tied to OpenAI, and it plans $90B to $95B of capex this fiscal year with about $135B of debt. Shares are down over 50% this year.",
       "why": "Oracle is a bellwether for debt-funded AI data centres, and a weak report could deepen doubts over financing the build-out.",
@@ -246,6 +246,32 @@
           "TipRanks",
           "https://www.tipranks.com/news/oracle-stock-price-forecast-what-to-expect-from-orcls-q2-earnings-on-december-14",
           "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "SoftBank jumps nearly 10% after reports it dropped a data centre startup over probe links",
+      "sum": "SoftBank Group rose 9.95% to 3,648 yen in early Tokyo trade on 14 Dec, its first session since the WSJ reported it had sold SkyVault months after buying it. The worry was SkyVault's links to Alice Huang, a former executive at Megaspeed, which the US blacklisted in November. SoftBank said on 5 Dec it had sold its whole stake.",
+      "why": "Links to the Megaspeed chip-diversion probe, which also involves Nvidia, have become a key risk for AI infrastructure investors.",
+      "src": [
+        [
+          "HK MoneyClub",
+          "https://www.hkmoneyclub.com/en/2026/12/14/japan-south-korea-stocks-open-higher-kospi-nikkei-225-rise-over-2-softbank-jumps-nearly-10/",
+          "14 Dec"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/softbank-bought-then-sold-data-center-startup-skyvault-over-alice-huang-link/",
+          "12 Dec"
+        ],
+        [
+          "Finimize",
+          "https://finimize.com/content/softbank-walked-away-from-skyvault-after-red-flag-links",
+          "14 Dec"
         ]
       ]
     },
@@ -266,32 +292,6 @@
         [
           "WSJ via Investing.com",
           "https://www.investing.com/news/company-news/openai-misses-revenue-targets-as-new-ai-model-disappoints--wsj-5082961",
-          "11 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Dell sinks about 9% as Nvidia plans to own the AI systems it supplies to regional clouds",
-      "sum": "Jensen Huang told House lawmakers on 10 Dec that Nvidia would supply complete Vera Rubin systems to regional cloud providers and keep ownership, requiring customer disclosure, export licences, chip location tracking and physical inspections. The model, aimed at stopping diversion to China, could bypass server makers, and Dell fell 8.9% on 11 Dec.",
-      "why": "Server makers risk losing part of their AI hardware sales, while smaller clouds face tighter controls and harder financing.",
-      "src": [
-        [
-          "TechTarget",
-          "https://www.techtarget.com/news/nvidia-to-retain-ownership-of-ai-systems-sold-to-regional-cloud-providers/877117/",
-          "11 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
-          "11 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
           "11 Dec"
         ]
       ]
@@ -319,22 +319,22 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "Fed's Goolsbee says rate rises may need to get more aggressive as inflation sticks",
-      "sum": "Chicago Fed President Austan Goolsbee said on 11 Dec that a \"borderline disturbing\" rise in services prices may warrant more aggressive hikes, after the Fed lifted rates to 4% to 4.25% on 9 Dec. Governors Waller and Cook said two or three more increases could be needed, with CPI inflation at 3.7% in November.",
-      "why": "Higher-for-longer rates lift lending income but raise funding costs and credit risk, and keep pressure on bank shares.",
+      "new": true,
+      "h": "Japan's big manufacturers grow more upbeat in the Tankan ahead of an expected BOJ hike",
+      "sum": "The Bank of Japan's December Tankan, released on 14 Dec, showed large manufacturers' sentiment rising to 27 from 24 and large non-manufacturers' to 36 from 35. Both groups expect conditions to soften, to 23 and 31. Big firms still plan 11.4% more capital spending this fiscal year, and Japanese government bonds fell after the release.",
+      "why": "Firm business sentiment gives the BOJ cover to raise rates on Friday, lifting yields and lending margins for Japanese banks.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://investing.com/news/economy-news/fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbeesays-5082447",
-          "11 Dec"
+          "Bank of Japan",
+          "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+          "14 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
-          "11 Dec"
+          "Saxo",
+          "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+          "14 Dec"
         ]
       ]
     },
@@ -363,20 +363,20 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Bitcoin holds near $47,800 into a weekly close that could end its nine-week slide",
-      "sum": "Bitcoin was at about $47,794 on Binance at 6:37am Singapore time on 14 Dec, down 0.6% in 24 hours, after touching $48,750 on Sunday. A weekly close above about $46,500, due at 8am Singapore time, would avoid a record tenth straight weekly loss. US spot bitcoin ETFs took in a net $571M in the week to 11 Dec.",
-      "why": "A weekly gain would ease pressure on exchanges, miners and bitcoin treasury firms, and returning ETF inflows hint at steadier demand.",
+      "new": true,
+      "h": "Bitcoin snaps a nine-week losing streak with a 2.5% weekly gain",
+      "sum": "Bitcoin closed the week at $47,587, up from a $46,409 open, ending nine straight weekly losses that cut its price by about 46%. It was the first weekly gain since early October. US spot bitcoin ETFs had record net outflows of $6.2B in November but took in a net $571M in the week to 11 Dec.",
+      "why": "A pause in the slide eases pressure on miners, exchanges and bitcoin treasury firms, though one weekly gain does not confirm a bottom.",
       "src": [
         [
-          "Binance",
-          "https://www.binance.com/en/price/Bitcoin",
+          "NexVani Media",
+          "https://nexvanimedia.com/news/bitcoin-price-losing-streak",
           "14 Dec"
         ],
         [
-          "crypto.news",
-          "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/",
-          "13 Dec"
+          "PANews",
+          "https://panews.io/articles/01a271e2-433d-7346-bf60-430019c2809e",
+          "14 Dec"
         ],
         [
           "Motley Fool",
@@ -429,8 +429,29 @@
     },
     {
       "s": "biotech",
-      "tag": "Regulatory",
+      "tag": "Data",
       "lead": true,
+      "new": true,
+      "h": "J&J's Talvey and Tecvayli combination cuts myeloma progression risk by 89% in phase 3",
+      "sum": "At ASH, the MonumenTAL-6 trial showed talquetamab plus teclistamab cut the risk of progression or death by 89%, and of death by 62%, versus standard regimens in relapsed myeloma after one to four prior lines. One-year progression-free survival was 88.6% against 30.4%. Grade 3 or 4 infections affected 31.7%. J&J filed in the EU in August.",
+      "why": "Strong survival data could move J&J's bispecific antibodies into earlier treatment lines, challenging CAR-T therapies and older drug combinations.",
+      "src": [
+        [
+          "J&J via GlobeNewswire",
+          "https://www.globenewswire.com/news-release/2026/12/12/3420299/0/en/johnson-johnson-reports-unprecedented-89-progression-free-survival-and-91-overall-survival-benefit-at-one-year-with-talvey-talquetamab-plus-teclistamab-versus-standard-of-care.html",
+          "12 Dec"
+        ],
+        [
+          "GuruFocus",
+          "https://www.gurufocus.com/news/9254237/jnj-myeloma-phase-3-monumental6-data-shows-survival-gains-at-ash-2026",
+          "13 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "FDA approves Lilly's Foundayo pill for type 2 diabetes, widening its GLP-1 market",
       "sum": "The FDA approved orforglipron, sold as Foundayo, for blood sugar control in adults with type 2 diabetes on 11 Dec, adding to its April weight-loss approval. In the ACHIEVE-3 trial it cut A1C by up to 1.91 points versus 1.47 for oral semaglutide, though stomach side effects were more common. Two of the three biggest PBMs will cover it.",
@@ -452,31 +473,15 @@
       "s": "biotech",
       "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "BeOne's Brukinsa combination cuts progression risk 43% in untreated mantle cell lymphoma",
-      "sum": "In the 510-patient phase 3 MANGROVE trial, chosen for the ASH plenary and published in NEJM, zanubrutinib plus rituximab cut the risk of progression or death by 43% versus bendamustine and rituximab. Median PFS was not reached against 39.2 months, and serious side effects were less common. The FDA has granted priority review.",
-      "why": "A chemotherapy-free first-line regimen could widen Brukinsa's use in transplant-ineligible patients and sharpen competition among BTK inhibitor makers.",
+      "new": true,
+      "h": "Novartis eyes a US filing for pelabresib after three-year myelofibrosis data",
+      "sum": "After 144 weeks in the phase 3 Manifest-2 trial, leukaemic transformation occurred in 5.6% of patients on pelabresib plus Jakafi versus 4.2% on placebo plus Jakafi, and deaths were 17.3% versus 20.4%. Spleen volume fell at least 35% in 36.9% against 24.1%. Novartis has filed in the EU and is discussing a US submission.",
+      "why": "Approval would give Novartis a return on its $2.9B MorphoSys purchase and a new add-on to Jakafi in myelofibrosis.",
       "src": [
         [
-          "BeOne via FinancialContent",
-          "https://www.financialcontent.com/article/bizwire-2026-12-12-beone-brukinsa-phase-3-mangrove-data-at-ash-show-unprecedented-progression-free-survival-in-treatment-nave-mantle-cell-lymphoma",
-          "12 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "biotech",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "J&J's trispecific antibody clears detectable myeloma in all 21 newly diagnosed patients",
-      "sum": "In a phase 2 arm presented at ASH on 12 Dec, ramantamig with daratumumab, lenalidomide and dexamethasone gave a 100% response rate, and all 21 patients tested MRD-negative after six cycles without a stem cell transplant. Cytokine release syndrome affected 81%, all grade 1 or 2, and two patients stopped over skin reactions.",
-      "why": "Results like these could let antibody regimens replace transplants in first-line myeloma, reshaping one of the largest blood cancer drug markets.",
-      "src": [
-        [
-          "AJMC",
-          "https://www.ajmc.com/view/first-trispecific-clears-detectable-disease-in-all-21-patients-with-myeloma",
-          "12 Dec"
+          "Fierce Biotech",
+          "https://fiercebiotech.com/biotech/novartis-long-term-bet-inhibitor-data-banish-toxicity-concerns-ahead-approval-push",
+          "13 Dec"
         ]
       ]
     },
@@ -484,46 +489,25 @@
       "s": "energy",
       "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Iran says five tankers hit mines near Hormuz; US Central Command calls the claim false",
-      "sum": "The IRGC navy said five tankers struck mines and caught fire on 13 Dec, including ships north of Oman's Ghannam Island and Iran's Qeshm Island, some on routes Tehran calls unauthorised. CENTCOM said no ship has ever hit a mine in the recognised traffic lanes, which US forces cleared earlier this year, though that leaves routes outside them unaddressed.",
-      "why": "Conflicting claims keep war-risk insurance and freight costs high while Gulf tanker traffic still relies on US naval escorts.",
+      "new": true,
+      "h": "Tanker hit by an unknown projectile leaving Hormuz as Kuwait intercepts drones",
+      "sum": "UKMTO said an outbound tanker was struck on its starboard side about 11 nautical miles north-east of Oman's Limah at 00:05 GMT on 14 Dec and caught fire, with no casualties. Kuwait's army said it was intercepting hostile drones, and the IRGC claimed a strike on Ali Al Salem air base. Iran's claim that mines hit five tankers remains unconfirmed.",
+      "why": "Fresh attacks after last week's price slide could revive war-risk premiums for Gulf shipping and keep tanker freight costs high.",
       "src": [
         [
-          "Al Arabiya",
-          "https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz",
+          "Anadolu",
+          "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-near-omans-coast-causing-fire-maritime-watchdog/4157756",
           "14 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/",
-          "13 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Houthis claim strikes on a Saudi pipeline station and Jeddah port; Riyadh stays silent",
-      "sum": "Houthi spokesman Yahya Saree claimed five operations on 12 Dec, including a direct hit on Pumping Station No. 9 of the East-West pipeline, damage at Jeddah port and a strike on a gas plant supplying Riyadh. Saudi Arabia had not commented or confirmed damage as of Sunday. The pipeline carries crude to Yanbu on the Red Sea, bypassing Hormuz.",
-      "why": "Attacks on Saudi Arabia's main route around Hormuz could revive the oil risk premium that drained out of prices last week.",
-      "src": [
-        [
-          "Reuters via SRN News",
-          "https://srnnews.com/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline/",
-          "12 Dec"
+          "Gulf News",
+          "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "14 Dec"
         ],
         [
           "Gulf News",
-          "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
-          "13 Dec"
-        ],
-        [
-          "Daily Pakistan",
-          "https://en.dailypakistan.com.pk/13-Dec-2026/jeddah-port-king-abdullah-financial-district-among-saudi-facilities-targeted-in-houthi-attack-claims",
-          "13 Dec"
+          "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480",
+          "14 Dec"
         ]
       ]
     },
@@ -531,25 +515,41 @@
       "s": "energy",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Oil settles 6% lower at a four-month low as Brent loses 7.5% for the week",
-      "sum": "Brent settled at $84.77 a barrel on 11 Dec, down $5.41 or 6%, and US crude fell 5.75% to $77.20, both the lowest since August. Brent lost 7.5% over the week as Israel's change of leader and a House vote to curb the Iran war eased supply fears, while US crude and petrol stocks rose.",
-      "why": "Cheaper crude cuts costs for airlines and Asian importers but squeezes producers, and US energy shares fell nearly 5%.",
+      "new": true,
+      "h": "Oil edges up from a four-month low as Houthi attack claims on Saudi sites linger",
+      "sum": "Brent rose 65 cents, or 0.8%, to $85.42 a barrel by 01:10 GMT on 14 Dec, and US crude gained 0.7% to $77.71, after both fell about 6% on Friday to their lowest since August. The Houthis claimed hits on a Saudi East-West pipeline pumping station and Jeddah port; Riyadh has not commented.",
+      "why": "Gulf supply is back near pre-war levels, so traders are weighing fresh attacks against a large surplus expected next year.",
       "src": [
         [
-          "EnergyNow",
-          "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
-          "11 Dec"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40453501/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+          "14 Dec"
         ],
         [
-          "The Library",
-          "https://thelibraryestate.com/futures-options-market-report-oil-settles-about-6-lower-lowest-since-august-as-iran-war-vote-and-israel-leadership-change-strip-out-the-risk-premium-dec-11-2026/",
-          "11 Dec"
+          "HDFC Sky",
+          "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns",
+          "14 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026",
-          "11 Dec"
+          "Bloomingbit (Bloomberg)",
+          "https://en.bloomingbit.io/feed/news/126507",
+          "14 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Expro to buy Baker Hughes' subsea and flexible pipe businesses for $3.5B",
+      "sum": "Expro will pay $1.7B in cash, about 98.9 million new shares and $350M of preferred stock, leaving Baker Hughes with about 47% of the combined company. The group would have about $4.4B of 2026 revenue, a $5.8B backlog and $150M of targeted annual cost savings. Closing is expected in the second half of 2027.",
+      "why": "The deal creates a larger independent offshore and subsea specialist, while Baker Hughes keeps exposure through a near-half stake.",
+      "src": [
+        [
+          "Expro via Yahoo Finance",
+          "https://finance.yahoo.com/energy/articles/expro-acquire-baker-hughes-subsea-003000944.html",
+          "14 Dec"
         ]
       ]
     },
@@ -607,21 +607,21 @@
     },
     {
       "s": "autos",
-      "tag": "Jobs",
+      "tag": "Restructuring",
       "lead": false,
-      "new": false,
-      "h": "Nissan puts $1.4B into US plants for hybrids and V6 SUVs, with no new EVs",
-      "sum": "Nissan said on 11 Dec it will invest $1.4B in its Tennessee and Mississippi plants, adding more than 1,500 jobs by 2030. Smyrna will build a new petrol Rogue from mid-2027 and a hybrid version in 2028, while Canton, once slated for EVs, becomes Nissan's global hub for body-on-frame trucks and SUVs.",
-      "why": "Carmakers are localising US production and favouring hybrids, reshaping supplier orders and slowing EV investment.",
+      "new": true,
+      "h": "Honda names 49-year-old Mahito Shikama CEO after a costly retreat from EVs",
+      "sum": "Shikama, Honda's chief transformation officer and a software and self-driving specialist, will succeed Toshihiro Mibe in April 2027, with Mibe becoming chairman. Honda posted a 414.3B yen operating loss last fiscal year, its first since listing, after EV write-downs, and now plans 15 new hybrid models by March 2030.",
+      "why": "Japanese carmakers are shifting from costly EV bets toward hybrids and software, reshaping supplier orders and battery plans.",
       "src": [
         [
-          "Forbes",
-          "https://www.forbes.com/sites/edgarsten/2026/12/11/nissan-14-billion-investment-in-us-factories-reduces-imports-adds-jobs/",
-          "11 Dec"
+          "Electrive",
+          "https://www.electrive.com/2026/12/10/honda-appoints-youngest-ceo-in-over-50-years/",
+          "10 Dec"
         ],
         [
-          "Electrek",
-          "https://electrek.co/2026/12/11/nissan-1-4-billion-us-manufacturing-investment-no-evs/",
+          "CBT News",
+          "https://cbtnews.com/hondas-new-ceo",
           "11 Dec"
         ]
       ]
@@ -644,6 +644,32 @@
           "Motley Fool",
           "https://www.fool.com/investing/2026/12/11/why-rh-stock-tumbled-today/",
           "11 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "Nike reports on Thursday as Vietnam, its main shoe base, readies a US trade deal",
+      "sum": "Analysts expect fiscal second-quarter EPS of $0.39, down from $0.53, on revenue of about $11.15B versus $12.4B a year earlier, with results due on 17 Dec. Vietnam made about 52% of Nike-brand footwear in fiscal 2026, and a 20% US tariff on most Vietnamese goods is set to stay. Shares are down over 44% this year.",
+      "why": "Nike's results will show how tariffs and a slow turnaround are hitting sportswear margins in the holiday quarter.",
+      "src": [
+        [
+          "TipRanks",
+          "https://www.tipranks.com/news/nike-nke-price-forecast-what-financial-analysts-expect-ahead-of-q2-earnings-next-week",
+          "10 Dec"
+        ],
+        [
+          "TIKR via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/absolutely-not-lutnick-says-zero-184849246.html",
+          "30 Nov"
+        ],
+        [
+          "ASEAN NOW",
+          "https://aseannow.com/worldnews/trump-to-sign-vietnam-trade-deal-at-g20-as-leaders-gather-r3026",
+          "13 Dec"
         ]
       ]
     },
@@ -691,6 +717,22 @@
     },
     {
       "s": "media",
+      "tag": "Forecast",
+      "lead": false,
+      "new": true,
+      "h": "Avengers: Doomsday and Dune: Part Three track toward a $1B global opening weekend",
+      "sum": "Deadline projections put the films' combined worldwide opening from 18 Dec at about $1.07B: roughly $876M for Disney's Avengers: Doomsday and $195M for Warner Bros.' Dune: Part Three. Doomsday sold 1.25 million tickets in South Korea in five days of presales, while Dune: Part Three opens in China only on 31 Dec.",
+      "why": "A record weekend would give cinema chains and both studios a strong year-end, and test whether two tentpoles can share a date.",
+      "src": [
+        [
+          "ScreenRant",
+          "https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/",
+          "13 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "media",
       "tag": "Deal",
       "lead": false,
       "new": false,
@@ -711,25 +753,30 @@
       ]
     },
     {
-      "s": "media",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Zero A.D. opens at $14M to end the Hunger Games prequel's run at No. 1",
-      "sum": "Angel Studios' Zero A.D.: The Birth of Christ took an estimated $14M in North America over the weekend, edging Sunrise on the Reaping's $13.2M, per Sunday studio estimates. The Hunger Games prequel has $289.9M domestic and $554.8M worldwide. Universal became the first studio to pass $2B domestic this year, and Disney is expected to follow with Avengers: Doomsday.",
-      "why": "Cinema chains are counting on Avengers: Doomsday and Dune: Part Three, opening together on 18 Dec, for a huge year-end weekend.",
+      "s": "aero",
+      "tag": "Setback",
+      "lead": true,
+      "new": true,
+      "h": "GE's first fix for a 777X engine seal flaw falls short, clouding Boeing's certification",
+      "sum": "GE Aerospace told Boeing and the FAA that its first fix for a GE9X mid-seal durability problem did not perform as expected and it will switch to an alternative design, The Air Current reported on 13 Dec. Boeing says flight testing continues with recurring engine inspections. The jet is seven years late, with first delivery to Lufthansa targeted for 2027.",
+      "why": "Another slip would push back deliveries on more than 620 ordered 777X jets, straining Boeing's cash flow and airlines' fleet plans.",
       "src": [
         [
-          "Yahoo Finance (AP)",
-          "https://ca.finance.yahoo.com/news/cusp-dunesday-zero-d-ends-175757941.html",
+          "The Air Current",
+          "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/",
           "13 Dec"
+        ],
+        [
+          "Bolt Flight",
+          "https://boltflight.com/ge-aerospace-says-ge9x-mid-seal-fix-should-not-delay-boeing-777x-beyond-2027/",
+          "18 Sep"
         ]
       ]
     },
     {
       "s": "aero",
       "tag": "Setback",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Serbian explosives plant blast kills 14 and injures over 1,700; sabotage not ruled out",
       "sum": "The toll from the 12 Dec explosions at Prva Iskra's plant in Baric, near Belgrade, rose to 14 on 13 Dec, with 1,727 injured and about 6,000 residents evacuated. Military security chief Nenad Nesovic said an accident, sabotage or a technical failure were all possible. Fires were still burning on Sunday, and no arrests have been reported.",
@@ -756,7 +803,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Vietnamese carriers line up Boeing deals, including up to 20 777X jets worth $19.5B",
       "sum": "Sun PhuQuoc Airways agreed to buy up to 20 Boeing 777X jets valued at $19.5B, Bloomberg reported on 13 Dec, as To Lam visited Florida for the G20. Vietnam Airlines signed leases for 19 737 MAX 8s worth about $3.3B and will buy 114 CFM engines for about $2.8B. Boeing has not confirmed the order.",
       "why": "Big widebody orders tied to trade talks bolster Boeing's 777X backlog ahead of first deliveries planned for 2027.",
@@ -770,27 +817,6 @@
           "The Company Chronicle",
           "https://thecompanychronicle.com/story/boeing-777x-sun-phuquoc-vietnam-19-5-billion-december-13-2026",
           "13 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "BAE Systems wins a £3.85B, 10-year deal to keep the RAF's Typhoon fleet flying",
-      "sum": "Britain awarded BAE the TyTAN Next Generation support contract on 11 Dec, running to 2036 and securing about 1,200 UK jobs, including roughly 750 at RAF Coningsby and RAF Lossiemouth. BAE says the 2016 predecessor deal, worth £2.1B, cut Typhoon operating costs by £1.2B, or 38%.",
-      "why": "Long support deals give contractors steady revenue as European air forces keep current fighters flying while next-generation jets are developed.",
-      "src": [
-        [
-          "FlightGlobal",
-          "https://www.flightglobal.com/defence/2026/12/bae-systems-lands-new-10-year-support-contract-for-raf-typhoon-fleet/",
-          "11 Dec"
-        ],
-        [
-          "UK Defence Journal",
-          "https://ukdefencejournal.org.uk/typhoon-support-deal-to-keep-raf-jets-flying-for-a-decade/",
-          "11 Dec"
         ]
       ]
     },
@@ -856,20 +882,41 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Singapore's big three banks lose 7% to 9% in a week as they pay up for deposits",
-      "sum": "DBS fell 7.11% to S$62.12, OCBC 9.08% to S$24.80 and UOB 7.10% to S$33.80 in the week to 11 Dec, leaving all three over 20% below their 52-week highs, and the STI closed at 4,777.29. Banks have raised savings and fixed deposit rates to fund loan demand, which RHB says will squeeze margins in the near term.",
-      "why": "Banks dominate the STI, so a margin squeeze from pricier deposits, on top of AI credit worries, weighs on Singapore's whole market.",
+      "new": true,
+      "h": "Singapore stocks rebound about 1% while the KLCI struggles to end a nine-day slide",
+      "sum": "The Straits Times Index rose 1.1% to 4,829.70 by mid-morning on 14 Dec, recovering part of last week's drop that left DBS, OCBC and UOB over 20% below their highs. The FBM KLCI was at 1,530.34 at 9.10am, down 1.5 points, after nine straight losing sessions. Rakuten Trade sees a 1,525 to 1,540 range today.",
+      "why": "Bank-heavy Singapore and foreign-sensitive Malaysia are tracking the AI and rates mood ahead of this week's central bank decisions.",
       "src": [
         [
-          "Longbridge via KuCoin",
-          "https://www.kucoin.com/news/flash/singapore-s-major-banks-face-pressure-amid-fed-rate-hike-and-deposit-competition",
-          "13 Dec"
+          "Edge Consultancy",
+          "https://edgeconsultancykw.com/asia-market-wrap-14-december-2026/",
+          "14 Dec"
         ],
         [
-          "IntelliNews",
-          "https://intellinews.com/singapores-banks-pay-up-for-deposits-as-their-shares-slide",
-          "12 Dec"
+          "Bernama",
+          "https://www.bernama.com/en/market/news.php?id=2647753",
+          "14 Dec"
+        ],
+        [
+          "Investing.com",
+          "https://investing.com/news/stock-market-news/asia-stocks-rise-as-chipmakers-rebound-ai-concerns-remain-5084249",
+          "14 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Rates",
+      "lead": false,
+      "new": true,
+      "h": "Malaysia's three-month KLIBOR hits 3.78%, its highest since 2016, as liquidity tightens",
+      "sum": "The three-month Kuala Lumpur interbank offered rate climbed to 3.78%, the highest since February 2016, Bloomberg reported on 14 Dec. Loans grew 5.3% in the first ten months, against 4.8% in 2025. CIMB's Michelle Chia expects deposit competition, a high loan-to-deposit ratio and bigger bond redemptions to keep funding costs elevated into 2027.",
+      "why": "Pricier interbank funding raises costs for Malaysian banks and corporate borrowers, echoing the deposit war squeezing Singapore lenders.",
+      "src": [
+        [
+          "FMT (Bloomberg)",
+          "https://www.freemalaysiatoday.com/category/highlight/2026/12/14/interbank-rate-hits-decade-high-as-liquidity-tightens",
+          "14 Dec"
         ]
       ]
     },
@@ -896,58 +943,6 @@
           "AP via ClickOnDetroit",
           "https://www.clickondetroit.com/business/2026/12/12/anwar-hails-chinas-fairer-trade-as-malaysia-opens-a-major-beijing-backed-rail-link/",
           "12 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Abang Johari sworn in for a new term as GPS wins 77 of Sarawak's 82 seats",
-      "sum": "GPS took Belaga after a delayed count, lifting its tally to 77 seats, one more than in 2021, including 29 won unopposed; DAP won three, PBM one and an independent one. Abang Johari took his oath as Premier at 10.44am on 13 Dec, pledging to defend Sarawak's MA63 rights and keep good ties with Putrajaya.",
-      "why": "GPS backs Anwar's federal government, so its firm hold on Sarawak supports political stability ahead of the next general election.",
-      "src": [
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/13/abang-johari-sworn-in-as-sarawak-premier-again-after-gps-landslide/247038",
-          "13 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/13/last-seat-counted-belaga-goes-to-gps-raising-its-tally-to-77-of-82-state-seats/247043",
-          "13 Dec"
-        ],
-        [
-          "Bernama",
-          "https://www.bernama.com/en/politics/news.php?id=2647403",
-          "12 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Outlook",
-      "lead": false,
-      "new": false,
-      "h": "KLCI sheds 3.2% in a week, and brokers see a choppy 1,520 to 1,550 range ahead",
-      "sum": "The FBM KLCI ended 11 Dec at 1,531.84, down 50.57 points on the week after nine straight losses, its longest losing run since February 2020. Rakuten Trade expects a range of 1,520 to 1,550 this week, while Bank Muamalat sees the ringgit softer at 4.15 to 4.19 per dollar after it closed at 4.1700.",
-      "why": "Foreign-sensitive Malaysian stocks and the ringgit hinge on this week's central bank decisions and US tech results.",
-      "src": [
-        [
-          "Bernama",
-          "https://www.bernama.com/en/market/news.php?id=2647077",
-          "12 Dec"
-        ],
-        [
-          "Media Selangor (Bernama)",
-          "https://mediaselangor.com/en/2026/12/412355",
-          "12 Dec"
-        ],
-        [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/highlight/2026/12/11/malaysian-stocks-on-longest-losing-streak-since-2020",
-          "11 Dec"
         ]
       ]
     }
