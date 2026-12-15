@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-15T04:55:00Z"
+    "label": "Evening edition",
+    "updated": "2026-12-15T10:54:00Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$84.48/bbl",
-      "chg": "−0.4%",
+      "val": "$84.52/bbl",
+      "chg": "−0.3%",
       "dir": "down",
-      "asof": "Tue 15 Dec, 10:30am SGT"
+      "asof": "Tue 15 Dec, 6pm SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$45,600",
-      "chg": "−3.8%",
+      "val": "~$45,300",
+      "chg": "−3.4%",
       "dir": "down",
-      "asof": "Tue 15 Dec, 9:50am SGT, 24h"
+      "asof": "Tue 15 Dec, 6:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1725",
-      "chg": "+0.01%",
+      "val": "4.1755",
+      "chg": "+0.08%",
       "dir": "up",
-      "asof": "Tue 15 Dec, 8am MYT open"
+      "asof": "Tue 15 Dec, 6pm MYT close"
     },
     {
       "name": "Kospi",
-      "val": "4,966.26",
-      "chg": "−3.3%",
+      "val": "5,010.04",
+      "chg": "−2.36%",
       "dir": "down",
-      "asof": "Tue 15 Dec, 10:30am SGT"
+      "asof": "Tue 15 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "AI jitters hit Asia's chip giants",
-      "t": "as the Kospi drops over 3% below 5,000 and SK Hynix, Samsung and TSMC fall despite Oracle's earnings beat."
+      "b": "AI chip worries keep hitting Asia",
+      "t": "as Nvidia pauses some China sales and the Kospi closes 2.4% lower, though US stock futures gain about 0.6%."
     },
     {
-      "b": "China's economy loses steam into year-end",
-      "t": "as November factory output, retail sales and investment all miss forecasts and new home prices keep falling outside the biggest cities."
+      "b": "Dealmaking defies the market slump",
+      "t": "as AstraZeneca buys Rhythm for up to $11.2B, BP sells North Sea fields and Anthropic signs a 15-year Sydney lease."
     },
     {
-      "b": "Rate-hike week builds behind the Fed",
-      "t": "as Japan's tankan hits its best since 1991 before Friday's BOJ decision, with ECB and Bank of England hikes expected Thursday."
+      "b": "Central banks face a heavy hiking week",
+      "t": "as UK unemployment rises to 4.7% before Thursday's expected ECB and BoE hikes and a likely BOJ move on Friday."
     }
   ],
   "sectors": [
@@ -154,24 +154,24 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Asian stocks slide as Kospi breaks below 5,000 and China data disappoints",
-      "sum": "MSCI's Asia-Pacific index outside Japan fell 1.4% to its lowest since 25 Nov on Tuesday, with the Kospi down 3.3% to 4,966.26, the Nikkei 0.7% lower and the Hang Seng off 1.1%. Weak Chinese data added to AI worries after Wall Street's 1.2% fall, though S&P 500 futures rose 0.3%.",
-      "why": "Foreign selling of Asia's chip-heavy markets is deepening into year-end, with central bank decisions in Europe and Japan still ahead this week.",
+      "new": false,
+      "h": "Asia closes lower on AI worries, but US futures gain about 0.6% after Oracle",
+      "sum": "The Kospi closed down 2.36% at 5,010.04 on 15 Dec after briefly slipping below 5,000, the Nikkei lost 0.83% and Singapore's STI fell 1.08%. The STOXX 600 eased 0.3% in early trade as chip and bank shares fell, while S&P 500 and Nasdaq futures rose about 0.6% ahead of US producer price data.",
+      "why": "Foreign selling of chip-heavy Asian markets is deepening into year-end, with US inflation data and three central bank decisions still ahead.",
       "src": [
         [
-          "AFP via Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/15/asian-stocks-track-wall-street-losses-on-persistent-ai-worries/247231",
+          "TradingKey",
+          "https://www.tradingkey.com/analysis/stocks/more/262349212-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
           "15 Dec"
         ],
         [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40453692/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html",
           "15 Dec"
         ],
         [
-          "Investing.com",
-          "https://za.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-4628111",
+          "Reuters via KFGO",
+          "https://kfgo.com/2026/12/15/european-shares-open-lower-as-tech-banks-weigh/",
           "15 Dec"
         ]
       ]
@@ -180,7 +180,7 @@
       "s": "markets",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's factory output, retail sales and investment all miss November forecasts",
       "sum": "Industrial output grew 4.6% from a year earlier in November, slowing from 4.8% and below the 5% expected, while retail sales rose just 0.5% against forecasts of 0.7%. Fixed-asset investment fell 8.9% in January to November, a deeper drop than the 8.1% decline through October, official data showed.",
       "why": "Weak Chinese demand hurts commodity exporters and consumer brands, and adds pressure on Beijing to deliver the extra spending it has pledged for next year.",
@@ -206,45 +206,66 @@
       "s": "markets",
       "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Xi warns on protectionism as Trump seeks a tariff truce extension at Tuesday's dinner",
-      "sum": "Xi told the G20's opening session on 14 Dec that protectionism cannot create new industries, jobs or competitiveness. Trump says the US-China tariff truce, which lapses on 10 Jan, will be extended, but terms have not been announced and Beijing has not echoed him. The two leaders meet for dinner on Tuesday, US time.",
-      "why": "An extension keeps lower tariffs and rare earth supplies in place; a lapse would hit exporters, chipmakers and farm trade.",
+      "new": true,
+      "h": "US signs interim trade deals with Vietnam and India before Trump's dinner with Xi",
+      "sum": "At the G20 in Doral on 14 Dec, Vietnam agreed to drop tariffs on most US goods and signed $19.2B of purchase deals, including 20 Boeing jets, while India signed an interim pact. Trump and Xi dine on Tuesday, US time, to discuss extending a truce capping tariffs on Chinese goods at 20%, which lapses on 10 Jan.",
+      "why": "The deals reshape tariff gaps among Asian exporters, while the China truce decision sets costs for chipmakers, retailers and farm trade.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/article/xi-calls-out-protectionism-while-seated-next-to-trump-as-us-china-tensions-surface-at-g20-182808574.html",
-          "14 Dec"
+          "Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/us-signs-trade-deals-vietnam-040803105.html",
+          "15 Dec"
         ],
         [
-          "RFA",
-          "https://www.rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
+          "Korea Times",
+          "https://www.koreatimes.co.kr/world/20261215/xi-trump-split-on-tariffs-ahead-of-trade-talks-at-g20-summit",
           "15 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Earnings",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Oracle beats forecasts as cloud sales jump 80%, but its backlog slips to $638B",
-      "sum": "Fiscal second-quarter revenue rose 38% to $22.1B and adjusted EPS was $2.04, above estimates of about $21.3B and $1.89, as infrastructure cloud revenue rose 146%. Remaining performance obligations fell to $638B from $664B in August, below forecasts. Free cash flow was negative $24.4B on $30.8B of capex. Shares rose about 3% after hours.",
-      "why": "Oracle is a bellwether for debt-funded AI data centres, and a shrinking backlog raises questions over how firm AI labs' commitments are.",
+      "new": true,
+      "h": "Nvidia pauses some China AI chip sales even though they meet US export rules",
+      "sum": "Nvidia told Chinese customers its L20, RTX Pro 5000 and RTX Pro 6000D chips will no longer be available and called off December shipments of the RTX Pro 5500, Reuters reported on 15 Dec. ByteDance, Alibaba and Tencent had ordered over 3 million RTX Pro 5500 cards. The reason and length of the pause are unclear.",
+      "why": "Revenue from China and Hong Kong customers hit $11.05B last quarter, so a halt dents Nvidia's outlook and leaves room for local rivals.",
       "src": [
         [
-          "Oracle",
-          "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
-          "14 Dec"
+          "Reuters via StockAnalysis",
+          "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/",
+          "15 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion/",
-          "14 Dec"
+          "Benzinga",
+          "https://www.benzinga.com/markets/tech/26/12/64150250/nvidia-halts-china-shipments-of-us-export-compliant-ai-chips-in-sharp-policy-reversal-suspends-rtx-pro-5500-trial-deliveries-report",
+          "15 Dec"
         ],
         [
-          "HK MoneyClub",
-          "https://www.hkmoneyclub.com/en/2026/12/15/oracle-shares-surge-as-much-as-6-post-market-as-q2-cloud-revenue-grows-80-free-cash-flow-at-negative-24-4-billion/",
+          "Invezz",
+          "https://invezz.com/news/2026/12/15/nvidia-stock-china-chip-sales-concentration-risk/",
+          "15 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Anthropic signs a 15-year Sydney data centre lease; Macquarie Technology soars 40%",
+      "sum": "Anthropic will be sole tenant of Macquarie Technology's 55MW IC3 SuperWest site in Sydney under a lease worth more than A$3B, announced on 15 Dec. The facility costs about A$1.1B and should be fully running by the end of FY2028. Macquarie expects about A$230M a year in EBITDA, and its shares closed 40% higher at A$70.",
+      "why": "Long-term leases from AI labs are funding a data centre build-out across Asia-Pacific, even as investors question returns on AI spending.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095",
+          "15 Dec"
+        ],
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
           "15 Dec"
         ]
       ]
@@ -254,39 +275,23 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Chip selloff spreads to Asia as SK Hynix, Samsung and TSMC fall",
-      "sum": "After the PHLX chip index fell 3.07% on 14 Dec and Nvidia lost 3.1% on concerns over possible export rule breaches, SK Hynix dropped 4.5%, Samsung Electronics 3% and TSMC 2.3% on Tuesday. Foreign investors have pulled about $151B from South Korean stocks and $112B from Taiwanese stocks this year, Reuters reported.",
+      "h": "Asia's chipmakers fall again as SK Hynix weighs its first plant in Japan",
+      "sum": "SK Hynix closed down 3.02% and Samsung Electronics 2.17% in Seoul on 15 Dec, while TSMC and Advantest fell more than 2%, as foreign investors sold Korean stocks for an eighth session. SK Hynix said it is reviewing options including new production sites after Nikkei reported plans for a Japan plant costing several hundred billion yen.",
       "why": "Asia's memory and foundry giants depend on AI spending holding up, and Micron's results on Thursday will test that demand.",
       "src": [
         [
-          "Investing.com",
-          "https://za.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-4628111",
+          "TradingKey",
+          "https://www.tradingkey.com/analysis/stocks/more/262349212-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
           "15 Dec"
         ],
         [
-          "Bloomingbit",
-          "https://en.bloomingbit.io/feed/news/126596",
+          "MLQ.ai",
+          "https://mlq.ai/news/kospi-falls-24-and-nikkei-08-as-ai-worries-and-weak-china-data-hit-asia/",
           "15 Dec"
         ],
         [
-          "CEO Economy",
-          "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
-          "14 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Setback",
-      "lead": false,
-      "new": true,
-      "h": "Apple shelves Watch AI listening features indefinitely over privacy concerns",
-      "sum": "Apple held back Siri Recap and Live Rewind, which summarise or transcribe nearby conversations, from the watchOS 27.3 update released on 14 Dec, Bloomberg reported. The features, the main additions for the Apple Watch Series 12 and Ultra 4, drew privacy criticism and could test eavesdropping laws. They stay in beta with no new date.",
-      "why": "The delay shows the legal and trust hurdles facing always-listening AI gadgets, a fast-growing category for wearables makers.",
-      "src": [
-        [
-          "Bloomberg via Business Standard",
-          "https://www.business-standard.com/technology/tech-news/apple-delays-watch-ai-listening-features-indefinitely-amid-privacy-concerns-126121500160_1.html",
+          "Reuters via KFGO",
+          "https://kfgo.com/2026/12/14/sk-hynix-to-build-semiconductor-facility-in-japan-nikkei-reports/",
           "15 Dec"
         ]
       ]
@@ -296,6 +301,27 @@
       "tag": "Data",
       "lead": true,
       "new": true,
+      "h": "UK unemployment unexpectedly rises to 4.7% as pay growth cools before the BoE vote",
+      "sum": "Unemployment rose to 4.7% in the three months to October from 4.6%, the ONS said on 15 Dec, while private-sector regular pay growth eased to 3.0% from 3.1%. Markets priced about a 75% chance that the Bank of England lifts Bank Rate to 4.25% on Thursday, down from 80% on Monday.",
+      "why": "A weakening jobs market complicates the case for further hikes, shaping mortgage pricing and lending margins at UK banks.",
+      "src": [
+        [
+          "Reuters via Kuwait Times",
+          "https://kuwaittimes.com/article/55587/world/uk-unemployment-unexpectedly-rises-ahead-of-bank-of-england-rate-decision/",
+          "15 Dec"
+        ],
+        [
+          "IUX24",
+          "https://www.iux24.com/news/uk-unemployment-rises-to-4-7-percent-as-wage-growth-cools-ahead-of-bank-of-england-decision-20261215/",
+          "15 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "Japan's big manufacturers are most upbeat since 1991, backing a BOJ hike on Friday",
       "sum": "The BOJ's tankan index for large manufacturers rose to +27 in December from +24, a seventh straight gain and the highest since May 1991, while big non-manufacturers reached +36. Firms expect conditions to soften by March. The BOJ is expected to lift its rate to 1.5% from 1.25% on Friday, with the yen near 162 per dollar.",
       "why": "A hike to a three-decade high would lift Japanese bank margins and could unwind yen carry trades that fund Asian assets.",
@@ -319,30 +345,9 @@
     },
     {
       "s": "banking",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "White House panel weighs firing Fed's Cook after she skips hearing; no DOJ probe active",
-      "sum": "Kevin Hassett, Keith Sonderling and Andrea Lucas held a closed-door hearing on 14 Dec into mortgage fraud claims that Lisa Cook denies. Cook stayed away after her requests were rejected. The panel had told her there is no active DOJ criminal investigation. It will now advise Trump in writing on whether there is cause to remove her.",
-      "why": "Removing a sitting governor would test the Fed's independence as it raises rates, and any firing is likely to be challenged in court.",
-      "src": [
-        [
-          "AP via PBS",
-          "https://www.pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook",
-          "14 Dec"
-        ],
-        [
-          "AP via WEIS",
-          "https://weisradio.com/2026/12/14/white-house-holds-hearing-on-fed-governor-lisa-cook-as-trump-seeks-to-fire-her/",
-          "14 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Fed's Bowman tells senators the overhaul of big-bank capital rules is complete",
       "sum": "In testimony prepared for the Senate Banking Committee on 15 Dec, Vice Chair for Supervision Michelle Bowman said the Fed has finalised changes to stress tests, the leverage ratio, risk-based capital and the GSIB surcharge. Stress capital buffers will average two years of results. She also cited a supervision reorganisation and two stablecoin proposals.",
       "why": "Lighter, steadier capital requirements free up balance sheets at big US banks, though their shares remain weighed by rate and credit worries.",
@@ -359,65 +364,81 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin hovers near $45,600 as rate fears push a sentiment gauge to extreme fear",
-      "sum": "Bitcoin traded near $45,600 early on 15 Dec, down 3.8% in 24 hours after dipping to about $44,500, while ether fell 4.9% to about $1,391. A crypto fear and greed gauge read 7. Spot bitcoin ETFs drew $571M of net inflows last week, ending six weeks of outflows, and Strategy bought 500 more bitcoin.",
-      "why": "Prolonged weakness strains miners, exchanges and bitcoin treasury firms whose average purchase prices sit far above the market.",
+      "h": "Bitcoin briefly sinks to about $43,650 as the tech selloff and a strong dollar bite",
+      "sum": "Bitcoin fell below $45,000 on 15 Dec, touching about $43,650 before recovering to around $45,300 by Singapore evening, down about 3.4% in 24 hours. About $145M of crypto positions were liquidated in five minutes. The dollar hit a 21-month high after last week's Fed hike to 4%-4.25%, adding to pressure.",
+      "why": "Prolonged weakness squeezes miners, exchanges and bitcoin treasury companies that bought far above current prices.",
       "src": [
         [
-          "CoinGabbar",
-          "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+          "Cointelegraph",
+          "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
           "15 Dec"
         ],
         [
-          "Around Prague",
-          "https://aroundprague.cz/en/news/us/why-is-bitcoin-down-today-bitcoin-falls-5-4-to-44-693-as-fed-rate-fears-hit",
+          "Bitcoin.com",
+          "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/",
           "15 Dec"
         ],
         [
-          "FinanceFeeds",
-          "https://financefeeds.com/bitcoin-etfs-lose-197-million-on-friday-but-end-six-week-outflow-streak-with-571-million-in-weekly-inflows/",
-          "14 Dec"
+          "FXStreet",
+          "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-falls-below-45k-as-tech-sell-off-spreads-to-asia-202612150819",
+          "15 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Regulatory",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "OCC opens stablecoin licence window five weeks before the GENIUS Act takes effect",
-      "sum": "The Office of the Comptroller of the Currency began accepting stablecoin issuer applications and waiver requests on 14 Dec and released a licensing manual, urging issuers to file quickly. The GENIUS Act takes effect on 18 Jan. Issuers with $10B or less outstanding may choose state oversight where rules are substantially similar.",
-      "why": "The tight timetable pressures issuers to secure licences or waivers before January, favouring firms with reserves and compliance already in place.",
+      "new": true,
+      "h": "Monzo raises nearly $500M at a $9.4B valuation, with Singapore's GIC among backers",
+      "sum": "The UK digital bank said on 14 Dec the round, led by D. E. Shaw Ventures with Amex Ventures, ICONIQ and GIC, mixes new and secondary shares and should complete in early 2027. The valuation is more than 60% above October 2024's. Monzo has over 17 million customers and is expanding in Europe after launches in Ireland and Spain.",
+      "why": "A higher valuation in a weak market shows investors still back profitable neobanks as they push beyond their home markets.",
+      "src": [
+        [
+          "TNGlobal",
+          "https://technode.global/2026/12/15/singapores-gic-backs-monzo-in-500m-funding-round-at-9-4b-valuation",
+          "15 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Product",
+      "lead": false,
+      "new": true,
+      "h": "Circle sets a March 2027 deadline to make USDC's key systems quantum-safe",
+      "sum": "Circle said on 14 Dec it aims to move sensitive keys for minting, custody and administration across USDC, EURC and its other products to quantum-resistant cryptography by 31 Mar 2027, and asked wallets, custodians and exchanges to be ready by then. Quantum security fears have weighed on bitcoin this month.",
+      "why": "Quantum-proofing is becoming a security priority for stablecoin issuers and custodians, adding costs and deadlines across crypto infrastructure.",
       "src": [
         [
           "The Block",
-          "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
-          "14 Dec"
+          "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+          "15 Dec"
         ],
         [
-          "FDIC",
-          "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act",
-          "10 Dec"
+          "Crypto Times",
+          "https://www.cryptotimes.io/2026/12/15/bitcoin-price-today-btc-slides-toward-44300-amid-extreme-fear-and-bearish-territory/",
+          "15 Dec"
         ]
       ]
     },
     {
-      "s": "fintech",
-      "tag": "Milestone",
-      "lead": false,
+      "s": "biotech",
+      "tag": "Deal",
+      "lead": true,
       "new": true,
-      "h": "Ethereum's Glamsterdam upgrade activates on its final test network today",
-      "sum": "Glamsterdam is scheduled to go live on the Hoodi testnet at 2:12pm ET on 15 Dec, the last test network before Ethereum's mainnet, CoinDesk's weekly calendar shows. No mainnet date has been set. Separately, Vitalik Buterin proposed a 160-bit security target for Ethereum, which he estimated could raise some data and computing loads by 25% to 50%.",
-      "why": "A smooth test run would clear the way for Ethereum's next network upgrade, which exchanges, staking providers and app developers must prepare for.",
+      "h": "AstraZeneca agrees to buy rare obesity drugmaker Rhythm for up to $11.2B",
+      "sum": "AstraZeneca will pay $128 a share in cash, about $10.1B, plus a contingent right worth up to $14 a share tied to regulatory milestones, it said on 15 Dec. The upfront price is 48% above Rhythm's close before deal reports emerged in early November. Funded with new debt, the deal should close in the first half of 2027.",
+      "why": "It gives AstraZeneca a marketed obesity drug in rare genetic disease, a niche apart from the GLP-1 race led by Lilly and Novo.",
       "src": [
         [
-          "CoinDesk",
-          "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-          "14 Dec"
+          "AstraZeneca",
+          "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+          "15 Dec"
         ],
         [
-          "CoinGabbar",
-          "https://www.coingabbar.com/en/crypto-news-dec-15-market-dip-security-and-regulation-updates",
+          "City AM",
+          "https://cityam.com/astrazeneca-picks-up-rare-disease-biotech-rhythm-for-up-to-11-2bn",
           "15 Dec"
         ]
       ]
@@ -425,7 +446,28 @@
     {
       "s": "biotech",
       "tag": "Setback",
-      "lead": true,
+      "lead": false,
+      "new": false,
+      "h": "Cabaletta halts autoimmune CAR-T trials after a patient death; shares sink about 58%",
+      "sum": "A patient with antisynthetase syndrome died after worsening neurotoxicity that began nine days after receiving rese-cel, Cabaletta Bio said on 14 Dec. It paused its whole Reset programme, including trials in myositis, systemic sclerosis and lupus, which had targeted an FDA filing in early 2028. Shares fell about 58% to 38 cents premarket.",
+      "why": "A death in autoimmune patients could slow the push of CAR-T cell therapies beyond cancer, one of biotech's biggest growth bets.",
+      "src": [
+        [
+          "Fierce Biotech",
+          "https://www.fiercebiotech.com/biotech/cabalettas-stock-sinks-autoimmune-car-t-program-paused-after-patient-death",
+          "14 Dec"
+        ],
+        [
+          "STAT",
+          "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/",
+          "14 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Setback",
+      "lead": false,
       "new": false,
       "h": "Bristol Myers sinks about 8% as its blood thinner milvexian fails a stroke trial",
       "sum": "Milvexian, developed with J&J, missed its main goal of preventing repeat strokes in the phase 3 Librexia Stroke trial, showing only a numerical reduction versus placebo, though major bleeding did not rise. Bristol Myers shares fell about 8% on 14 Dec and J&J also slipped. A readout in atrial fibrillation is due in the first quarter of 2027.",
@@ -449,96 +491,54 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Setback",
-      "lead": false,
-      "new": true,
-      "h": "Cabaletta halts autoimmune CAR-T trials after a patient death; shares sink about 58%",
-      "sum": "A patient with antisynthetase syndrome died after worsening neurotoxicity that began nine days after receiving rese-cel, Cabaletta Bio said on 14 Dec. It paused its whole Reset programme, including trials in myositis, systemic sclerosis and lupus, which had targeted an FDA filing in early 2028. Shares fell about 58% to 38 cents premarket.",
-      "why": "A death in autoimmune patients could slow the push of CAR-T cell therapies beyond cancer, one of biotech's biggest growth bets.",
-      "src": [
-        [
-          "Fierce Biotech",
-          "https://www.fiercebiotech.com/biotech/cabalettas-stock-sinks-autoimmune-car-t-program-paused-after-patient-death",
-          "14 Dec"
-        ],
-        [
-          "STAT",
-          "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/",
-          "14 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "biotech",
-      "tag": "M&A watch",
-      "lead": false,
-      "new": false,
-      "h": "AstraZeneca nears a deal worth over $10B for rare obesity drugmaker Rhythm",
-      "sum": "AstraZeneca is close to buying Rhythm Pharmaceuticals for more than $10.5B, the Wall Street Journal reported on 14 Dec, after the FT said a deal was near. Its non-binding October proposal was $124 a share in cash plus up to $10 in milestones. Rhythm sells Imcivree for rare genetic obesity, which William Blair sees reaching $4.3B in peak sales.",
-      "why": "A deal would give AstraZeneca a marketed obesity drug in rare disease, a niche apart from the crowded GLP-1 race.",
-      "src": [
-        [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/asian-tech-stocks-may-get-support-from-oracle-beat:-markets-wrap/92541958",
-          "14 Dec"
-        ],
-        [
-          "PharmExec",
-          "https://www.pharmexec.com/view/astrazeneca-talks-acquire-rhythm-10-billion-report",
-          "14 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/healthcare/articles/astrazeneca-reportedly-nears-10b-deal-074555793.html",
-          "13 Dec"
-        ]
-      ]
-    },
-    {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Setback",
       "lead": true,
       "new": true,
-      "h": "Brent dips to about $84.50 as surplus worries outweigh Iran's tanker mine claims",
-      "sum": "Brent fell 0.4% to $84.48 a barrel and WTI 0.2% to $77.35 by mid-morning in Asia on 15 Dec, near four-month lows. Iran's military claims eight tankers hit mines in the Strait of Hormuz over the past day, while the US says the waterway is safe. Traders expect a supply surplus in 2027.",
-      "why": "A shrinking risk premium despite Gulf attacks shows traders expect ample supply next year, squeezing producers' revenue and drilling budgets.",
+      "h": "Another Qatari LNG tanker is hit near Hormuz, but Brent holds near $84.50",
+      "sum": "Nakilat's LNG carrier Al Kharsaah was struck west of Khasab, Oman, on 14 Dec, starting an engine room fire, with all crew safe. Iran's Revolutionary Guards said two more tankers hit mines. At 10:03 GMT Brent was $84.52 a barrel and Dutch TTF gas €71.19/MWh, as traders weigh an expected 2027 oil surplus.",
+      "why": "Repeated strikes on Qatari carriers threaten LNG supply to Asia and Europe, where gas storage was well below normal earlier this month.",
       "src": [
         [
-          "AFP via Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/15/asian-stocks-track-wall-street-losses-on-persistent-ai-worries/247231",
+          "Reuters via FMT",
+          "https://www.freemalaysiatoday.com/category/world/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-2-tankers-struck-naval-mines",
           "15 Dec"
         ],
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+          "Newsquawk",
+          "https://www.newsquawk.com/headlines/market-analysis-crude-gives-back-overnight-gains-despite-further-hormuz-incidents-ttf-underpinned-after-lng-tanker-strike-gold-back-above-usd-3700oz",
           "15 Dec"
         ],
         [
-          "HDFC Sky",
-          "https://hdfcsky.com/news/brent-crude-oil-price-today-december-15-2026-brent-slips-0-4percent-ato-84-4-as-2027-supply-glut-concerns-outweigh-saudi-output-cuts",
-          "15 Dec"
+          "Energy News Beat",
+          "https://energynewsbeat.co/crude-oil/a-qatari-lng-carrier-was-hit-in-hormuz-and-oil-barely-moved-europes-gas-gap-is-the-bigger-risk/",
+          "8 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Policy",
+      "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "Trump pitches US crude for Chinese refineries after a 19-month halt in shipments",
-      "sum": "At the G20's opening session on 14 Dec, Trump said he hoped for a deal to send US oil to China for refining, without giving volumes or terms. EIA data show no US crude exports to China from March 2025 through September 2026, against 216,000 barrels a day in 2024. Xi did not address the idea publicly.",
-      "why": "Renewed Chinese buying would give US shale producers and Gulf Coast exporters back a major outlet lost during the trade war.",
+      "h": "BP sells its UK North Sea fields to Serica for up to $3.6B before its strategy day",
+      "sum": "BP will get about $2.45B upfront and up to $1.15B more tied to production and project milestones for Clair, Clair Ridge, Glen Lyon and ETAP, about 80,000 boe/d of its 2026 output. Serica takes on roughly $1.3B of decommissioning provisions. CEO Meg O'Neill sets out BP's strategy in New York on 15 Dec.",
+      "why": "Majors are handing mature North Sea fields to smaller specialists, freeing capital and shedding clean-up liabilities.",
       "src": [
         [
-          "RFA",
-          "https://www.rfa.org/english/china/2026/12/15/g20-trump-china-us-oil-exports/",
-          "15 Dec"
+          "BP",
+          "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+          "13 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/g20-trump-china-oil-refining-us-crude-exports-december-14-2026",
+          "Quartz",
+          "https://qz.com/bp-serica-north-sea-sale-oil-assets-121426",
           "14 Dec"
+        ],
+        [
+          "BP investors",
+          "https://www.bp.com/en-GB/investors/results-reporting-and-presentations/strategy-and-outlook-update-2026",
+          "15 Dec"
         ]
       ]
     },
@@ -565,27 +565,27 @@
     },
     {
       "s": "autos",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "EU committee may vote today on Tesla's driver-assist system after shares jump 4%",
-      "sum": "An EU technical committee meets on 15 Dec with a possible vote on EU-wide approval for Tesla Assisted Driving, its supervised FSD system. Approval needs at least 15 states representing 65% of the EU population, and France says it will vote yes. Tesla rose about 4% on 14 Dec as its FSD v15 update began rolling out.",
-      "why": "EU approval would open Europe's largest car markets to Tesla's driver-assist software, which is central to its pitch to investors.",
+      "new": true,
+      "h": "EU states approve Tesla's driver-assist system; rollout awaits the Commission",
+      "sum": "EU countries voted on 15 Dec to approve Tesla Assisted Driving, its supervised FSD system, across the bloc, Tesla said. The European Commission must still publish the approval before rollout, and Tesla says the software is ready. Approval needed at least 15 states with 65% of the EU population. Tesla rose over 2% premarket after a 3.8% gain on Monday.",
+      "why": "EU-wide approval opens Europe's largest car markets to Tesla's driver-assist software, a central part of its pitch to investors.",
       "src": [
         [
-          "explainx.ai",
-          "https://explainx.ai/blog/tesla-assisted-driving-eu-vote-december-15-tcmv-france-germany-13-of-15-states-2026",
-          "14 Dec"
+          "EV",
+          "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission",
+          "15 Dec"
         ],
         [
-          "Invezz",
-          "https://invezz.com/news/2026/12/14/why-tesla-shares-are-up-5-on-monday/",
-          "14 Dec"
+          "Crypto Briefing",
+          "https://cryptobriefing.com/eu-approves-tesla-assisted-driving-system/",
+          "15 Dec"
         ],
         [
-          "CEO Economy",
-          "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
-          "14 Dec"
+          "ChainCatcher",
+          "https://www.chaincatcher.com/en/article/2313109",
+          "15 Dec"
         ]
       ]
     },
@@ -593,7 +593,7 @@
       "s": "autos",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's car retail sales sink 23% in November as new-energy share hits a record 72.6%",
       "sum": "Passenger car retail sales fell 22.9% from a year earlier to 1.717 million in November, CPCA data show, as petrol and diesel car sales roughly halved. New-energy vehicles took a record 72.6% share, while passenger car exports jumped 46.8% to 882,000. BYD sold 273,821 new-energy cars at retail, about twice Geely's tally.",
       "why": "Shrinking home demand is pushing Chinese carmakers to export harder, intensifying price competition for rivals in Europe and Southeast Asia.",
@@ -635,13 +635,18 @@
       "s": "retail",
       "tag": "Setback",
       "lead": true,
-      "new": true,
-      "h": "Woolworths shares drop 4.7% as its cyberattack costs about A$180M in lost sales",
-      "sum": "Australia's biggest supermarket chain said online shopping remains shut with no restoration date, and distribution and store operations in Australia and New Zealand are disrupted, after an incident first reported on 4 Dec. Australian food sales fell by about A$140M between 8 and 13 Dec. Hackers have advertised rewards programme data on the dark web.",
-      "why": "The prolonged outage shows how cyberattacks can halt e-commerce and supply chains, raising security costs across grocery retail.",
+      "new": false,
+      "h": "Woolworths shelves run short as its hack exposes 14 million customers' records",
+      "sum": "Australia's biggest grocer said fruit, vegetables, milk and meat are the items most likely to be missing in stores, with online shopping still halted and no restart date. Attacks on 4 and 8 Dec exposed names, addresses and birth dates of about 14 million customers. Woolworths has flagged a A$180M hit, and supplier Inghams withdrew its profit outlook.",
+      "why": "The outage shows how one cyberattack can freeze e-commerce and supply chains, pushing grocers and suppliers to spend more on security.",
       "src": [
         [
-          "ABC News",
+          "AP via ABC News",
+          "https://abcnews.com/Technology/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931971",
+          "15 Dec"
+        ],
+        [
+          "ABC News (Australia)",
           "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
           "14 Dec"
         ]
@@ -712,6 +717,27 @@
     },
     {
       "s": "media",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Netflix drops 4% as analysts weigh the cost of its World Cup rights win",
+      "sum": "Netflix closed down 4.01% at $59.41 on 14 Dec after Jefferies cut its price target to $80 from $85 while keeping a buy rating. Reports put the cost of its US rights to the 2030 and 2034 men's World Cups at $3.5B to $4B. Piper Sandler had downgraded the stock to neutral the week before.",
+      "why": "Streamers are paying up for live sport to hold subscribers, but the upfront costs weigh on margins and cash flow.",
+      "src": [
+        [
+          "Motley Fool",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-netflix-falls-on-analyst-price-target-cut-and-heavy-sports-rights-spending/",
+          "14 Dec"
+        ],
+        [
+          "Invezz",
+          "https://invezz.com/news/2026/12/14/netflix-stock-falls-4-as-jefferies-cuts-target-amid-streaming-concerns/",
+          "14 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "media",
       "tag": "Forecast",
       "lead": false,
       "new": false,
@@ -723,27 +749,6 @@
           "ScreenRant",
           "https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/",
           "13 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "media",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Netflix wins US rights to the 2030 and 2034 World Cups, outbidding Fox",
-      "sum": "Netflix won US English and Spanish-language rights to the 2030 and 2034 men's World Cups with a bid valued at $3.75B to $4B, about $700M above rivals, AP reported on 11 Dec, citing three sources. Fox, which aired the past three tournaments, said FIFA told it it would not keep the rights. Netflix shares rose 3.2%.",
-      "why": "Live sport is shifting from TV networks to streamers, raising rights costs and threatening broadcasters' biggest advertising events.",
-      "src": [
-        [
-          "ESPN (AP)",
-          "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-          "11 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights/",
-          "11 Dec"
         ]
       ]
     },
@@ -819,7 +824,7 @@
       "s": "property",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "China's new home prices fall again, but top-tier cities post a yearly gain",
       "sum": "New home prices fell 0.1% in November from October and 2.2% from a year earlier, the smallest annual drop since October 2025, according to Reuters calculations from official data. Tier-one cities rose 0.4% on the year, led by Shanghai's 3.1%, while Beijing fell 2.3% and second-tier cities 1.8%.",
       "why": "Steadier big-city prices offer developers some relief, but falls in smaller cities keep pressure on sales and land purchases.",
@@ -882,7 +887,7 @@
       "s": "sgmy",
       "tag": "Forecast",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Economists lift Singapore's 2026 growth forecast to 6% in the MAS survey",
       "sum": "Economists in the MAS Survey of Professional Forecasters, released on 15 Dec, raised their 2026 GDP forecast to 6% from 5% and expect 3.8% growth in 2027. They cut 2026 headline and core inflation forecasts to 1.9% and 1.7%. Most expect no change to monetary policy at the January and April reviews.",
       "why": "Faster growth and subdued inflation point to steady Singapore policy settings, even as the Fed, ECB and BOJ tighten.",
@@ -903,40 +908,45 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
-      "h": "KLCI tries to end a 10-day losing run as Singapore shares slip about 1%",
-      "sum": "The FBM KLCI rose 1.62 points to 1,525.29 in early trade on 15 Dec after ten straight losses, as SD Guthrie and MISC gained while Maybank and CIMB slipped. Singapore's Straits Times Index fell about 0.9% as regional markets dropped. The ringgit opened slightly weaker at 4.1725 per dollar.",
-      "why": "Foreign outflows and the KLCI's expansion to 50 stocks on 21 Dec keep Malaysian trading volatile into year-end.",
+      "new": false,
+      "h": "KLCI slips for an 11th straight day as Singapore's STI falls 1.1%",
+      "sum": "The FBM KLCI gave up early gains to close down 1.07 points at 1,522.60 on 15 Dec, with losers beating gainers 477 to 407. Singapore's Straits Times Index fell 1.08% to 4,769.79, and the ringgit closed slightly weaker at 4.1755 per dollar from 4.1720.",
+      "why": "Foreign outflows and chip-export worries keep Malaysian trading volatile ahead of the KLCI's expansion to 50 stocks on 21 Dec.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/15/bursa-malaysia-opens-higher-on-bargain-hunting-despite-ai-chip-export-worries/247228",
+          "FMT",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/15/bursa-ends-flat-despite-higher-trading-volume",
           "15 Dec"
         ],
         [
-          "Investing.com",
-          "https://za.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-4628111",
+          "Business Upturn",
+          "https://businessupturn.com/asia/southeast-asia/singapore/singapore-stocks-fall-as-straits-times-index-drops-1-08/",
           "15 Dec"
         ],
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/15/ringgit-opens-lower-against-us-dollar-amid-outlook-for-prolonged-fed-tightening/247226",
+          "FMT",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/15/ringgit-mostly-higher-against-major-currencies-marginally-down-vs-greenback",
           "15 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
-      "tag": "Deal",
+      "tag": "IPO",
       "lead": false,
-      "new": false,
-      "h": "Singapore sets aside a proposed 100MW of new data centre capacity for AWS",
-      "sum": "Amazon Web Services and the Economic Development Board signed an MOU on 14 Dec for a proposed 100MW of extra data centre capacity in Singapore and are finalising the allocation's terms. Amazon invested S$11.5B in local cloud infrastructure through 2023 and plans S$12B more from 2024 to 2028. AWS sites in Singapore had an average PUE of 1.3 in 2025.",
-      "why": "New capacity in power-constrained Singapore is scarce, so the award shores up its role as an AI hub as rivals expand in Johor.",
+      "new": true,
+      "h": "Temasek's Mapletree files for a Singapore IPO that could raise up to S$1.5B",
+      "sum": "Mapletree Investments has confidentially filed draft listing documents with MAS and SGX, Bloomberg reported on 11 Dec, targeting S$1B to S$1.5B in proceeds and a listing by end-March 2027. The Temasek-owned firm manages S$76.2B of assets in 13 markets, including three Singapore-listed REITs. Mapletree declined to comment.",
+      "why": "A listing of this size would test investor appetite for Asian property managers and could lift activity on the Singapore Exchange.",
       "src": [
         [
-          "EDB",
-          "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+          "Bloomberg",
+          "https://www.bloomberg.com/news/articles/2026-12-11/temasek-s-mapletree-is-said-to-have-filed-for-singapore-ipo",
+          "11 Dec"
+        ],
+        [
+          "Mingtiandi",
+          "https://www.mingtiandi.com/real-estate/finance/mapletree-files-confidentially-for-singapore-ipo-eyes-raising-up-to-1-2b-in-q1/",
           "14 Dec"
         ]
       ]
@@ -963,16 +973,8 @@
       "dow": "Tue",
       "day": "15",
       "mon": "Dec",
-      "ev": "EU committee meets on Tesla FSD",
-      "note": "Possible vote on EU-wide approval",
-      "key": false
-    },
-    {
-      "dow": "Tue",
-      "day": "15",
-      "mon": "Dec",
-      "ev": "Pfizer 2027 guidance",
-      "note": "Webcast with analysts",
+      "ev": "Pfizer 2027 guidance and BP strategy day",
+      "note": "Pfizer webcasts with analysts; BP presents in New York from 9am ET",
       "key": false
     },
     {
@@ -1020,7 +1022,7 @@
       "day": "18",
       "mon": "Dec",
       "ev": "Bank of Japan decision",
-      "note": "A hike to 1.5% would be the highest rate since 1995",
+      "note": "A hike to 1.5% would be the highest since 1995; November CPI also due",
       "key": true
     },
     {
