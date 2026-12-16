@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-16T10:52:00Z"
+    "updated": "2026-12-16T22:21:12Z"
   },
   "tape": [
     {
@@ -220,8 +220,25 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+          "16 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
       "new": true,
       "h": "Nvidia's Huang told lawmakers of more foreign affairs, the New York Times reports",
       "sum": "The NYT reported that Jensen Huang told a classified House Intelligence session last week of sex with a woman in Taiwan and at least one other foreign woman, beyond Alice Huang, a former executive at chip-smuggling suspect Megaspeed. A spokesperson said his testimony is accurate. Nvidia shares closed at a 19-month low of $119.22 on 15 Dec.",
