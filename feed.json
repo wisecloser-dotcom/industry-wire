@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-17T15:28:56Z"
+    "updated": "2026-12-17T19:53:27Z"
   },
   "tape": [
     {
@@ -474,8 +474,25 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Brent holds near $88 after at least nine ships are hit around Hormuz in four days",
       "sum": "Brent rose about 2.2% to $88.04 a barrel in Asian trade on 17 Dec, after Wednesday's 3.6% jump to $86.18. At least nine vessels were attacked in and around the Strait of Hormuz from 13 to 16 Dec, the FT reported, and drones hit two tankers loading near Iraq's Basra port.",
