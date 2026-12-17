@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-17T00:29:44Z"
+    "updated": "2026-12-17T02:37:10Z"
   },
   "tape": [
     {
@@ -206,6 +206,23 @@
       "s": "tech",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Samsung to spend up to US$133 billion to expand US chipmaking operations",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/samsung-to-spend-up-to-us133-billion-to-expand-us-chipmaking-operations",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "h": "Samsung lifts its Texas chip investment to $133B with three more fabs in Taylor",
       "sum": "Samsung will add $96B to its Texas plans, taking the total to $133B, the company and the US Commerce Department said. About $75B goes to three new fabs in Taylor for 2-nanometer and smaller logic chips, including base dies for high-bandwidth memory, giving the site five fabs. The first Taylor fab targets mass production in 2027.",
