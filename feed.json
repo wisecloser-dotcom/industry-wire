@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-17T10:50:41Z"
+    "updated": "2026-12-17T15:28:56Z"
   },
   "tape": [
     {
@@ -278,8 +278,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "ECB and Bank of England set to raise rates tonight, with the BOJ expected on Friday",
       "sum": "The Bank of England decides at 8pm SGT, with a rise in Bank Rate to 4.25% favoured though the vote may be close. The ECB follows at 9:15pm, and all 73 economists in a Reuters poll expect a 2.75% deposit rate. Japan's 10-year yield rose to about 2.66% before a BOJ decision seen lifting rates to 1.5%.",
