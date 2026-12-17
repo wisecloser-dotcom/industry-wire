@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-17T19:53:27Z"
+    "updated": "2026-12-17T23:15:20Z"
   },
   "tape": [
     {
@@ -152,8 +152,25 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": true,
       "h": "Europe snaps a five-day slide and US futures climb before central bank decisions",
       "sum": "The Stoxx 600 rose about 0.7% in early trade on 17 Dec, on course to end a five-session slide that erased more than 4%, with Germany's DAX up 1.3%. S&P 500 futures gained about 0.9% and Nasdaq 100 futures 1.4% ahead of the Bank of England and ECB decisions and Micron's results.",
@@ -280,6 +297,23 @@
       "s": "banking",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Bank of Japan to raise rates to 31-year high, signal more hikes",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "auto": true,
       "h": "European Central Bank follows Fed with rate hike after surprise UK hold",
