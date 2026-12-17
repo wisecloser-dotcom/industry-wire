@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-17T08:51:48Z"
+    "label": "Evening edition",
+    "updated": "2026-12-17T10:50:41Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$87.99/bbl",
-      "chg": "+2.1%",
+      "val": "$88.04/bbl",
+      "chg": "+2.2%",
       "dir": "up",
-      "asof": "Thu 17 Dec, 11:39am SGT"
+      "asof": "Thu 17 Dec, 1:13pm SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$45,080",
-      "chg": "+0.4%",
+      "val": "~$44,880",
+      "chg": "+2.7%",
       "dir": "up",
-      "asof": "Thu 17 Dec, 12:45pm SGT, 24h"
+      "asof": "Thu 17 Dec, 5:23pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1800",
-      "chg": "flat",
-      "dir": "flat",
-      "asof": "Thu 17 Dec, 8am MYT open"
+      "val": "4.1805",
+      "chg": "+0.02%",
+      "dir": "up",
+      "asof": "Thu 17 Dec, 6pm MYT"
     },
     {
-      "name": "Kospi",
-      "val": "5,148.20",
-      "chg": "+2.15%",
+      "name": "Nikkei 225",
+      "val": "59,765.96",
+      "chg": "+2.99%",
       "dir": "up",
-      "asof": "Thu 17 Dec, 11:20am KST"
+      "asof": "Thu 17 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Chip rally spreads to Asian markets",
-      "t": "as the Nikkei gains 2.7% and the Kospi over 2%, lifted by Samsung's $133B US plan before Micron reports tonight."
+      "b": "Asia joins the global rate-hike wave",
+      "t": "as Taiwan and the Philippines raise rates, with the Bank of England and ECB deciding tonight and the BOJ on Friday."
     },
     {
-      "b": "Oil climbs toward $88 on Gulf attacks",
-      "t": "after Iran claimed four tanker fires in Hormuz and drones struck tankers near Basra, adding 2% to Brent."
+      "b": "Chip stocks lift Asia, banks sink Singapore",
+      "t": "as the Nikkei closes up 3% and Taiwan 3.8%, while DBS drops below S$60 and the STI nears a one-year low."
     },
     {
-      "b": "Central banks keep tightening",
-      "t": "as Bank Indonesia hikes to 6.25%, the ECB and Bank of England are expected to raise rates tonight and the BOJ on Friday."
+      "b": "Gulf tanker attacks keep oil near $88",
+      "t": "after at least nine ships were hit around Hormuz in four days, reviving supply fears that forecasts of a 2027 glut had calmed."
     }
   ],
   "sectors": [
@@ -152,17 +152,21 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "Imperial Brands rejects latest $37 billion takeover bid",
-      "sum": "",
-      "why": "",
+      "h": "Europe snaps a five-day slide and US futures climb before central bank decisions",
+      "sum": "The Stoxx 600 rose about 0.7% in early trade on 17 Dec, on course to end a five-session slide that erased more than 4%, with Germany's DAX up 1.3%. S&P 500 futures gained about 0.9% and Nasdaq 100 futures 1.4% ahead of the Bank of England and ECB decisions and Micron's results.",
+      "why": "A second day of gains would ease year-end selling, but rate hikes and doubts over AI spending still cap risk appetite.",
       "src": [
         [
-          "CNA",
-          "https://www.channelnewsasia.com/business/imperial-brands-rejects-latest-37-billion-takeover-bid-6722671",
+          "Reuters via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/european-shares-jump-snap-5-084302734.html",
+          "17 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
           "17 Dec"
         ]
       ]
@@ -171,24 +175,19 @@
       "s": "markets",
       "tag": "Markets",
       "lead": false,
-      "new": true,
-      "h": "Chip rally spreads to Asia as the Nikkei gains 2.7% and the Kospi tops 2%",
-      "sum": "Japan's Nikkei rose 2.7% to about 59,600 and South Korea's Kospi 2.15% to 5,148 by late morning on 17 Dec, with SK Hynix up 4.25% and Samsung 2.47%. The Hang Seng slipped 0.3%. S&P 500 futures added 0.5% and Nasdaq 100 futures 0.8%, while the US 10-year yield edged up to 4.93%.",
-      "why": "Investors are returning to AI-linked stocks before Micron's results, though foreign selling trimmed Korea's early 3% jump.",
+      "new": false,
+      "h": "Nikkei closes up 3% and Taiwan stocks jump 3.8% as the chip rally sweeps Asia",
+      "sum": "Japan's Nikkei closed 2.99% higher at 59,765.96 on 17 Dec and South Korea's Kospi 2.25% higher at 5,153.09, while Taiwan's market jumped 3.8%. SoftBank rose 9.9% and memory maker Kioxia 11.3%, helped by Apple's $8.5B supply deal with Micron. Hong Kong's Hang Seng lagged, trading lower through the afternoon.",
+      "why": "Investors are buying back into AI-linked stocks before Micron's results, though one analyst called it premature to declare a lasting recovery.",
       "src": [
         [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/asian-stocks-climb-on-wave-of-ai-deals,-bonds-drop:-markets-wrap/92556389",
+          "TokenPost",
+          "https://www.tokenpost.com/news/investing/77127",
           "17 Dec"
         ],
         [
-          "The Korea Times",
-          "https://www.koreatimes.co.kr/economy/20261217/seoul-stocks-up-late-thursday-morning-on-ai-trade-optimism",
-          "17 Dec"
-        ],
-        [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+          "Al Jazeera",
+          "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
           "17 Dec"
         ]
       ]
@@ -210,11 +209,6 @@
         [
           "CEO Economy",
           "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
-          "16 Dec"
-        ],
-        [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/asian-stocks-set-for-gains-as-us-tech-firms-rally:-markets-wrap/92556389",
           "16 Dec"
         ]
       ]
@@ -249,7 +243,7 @@
       "s": "tech",
       "tag": "Earnings",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Micron reports tonight after guiding revenue of $61.5B, over four times a year earlier",
       "sum": "Micron reports fiscal first-quarter results after the US close on 17 Dec, early Friday in Singapore. It guided revenue of $61.5B, plus or minus $1.5B, and adjusted EPS of $38.15, against consensus of $61.83B and $38.29. Its gross margin guide of about 86.25% is below the prior quarter's 87%.",
       "why": "The results will test whether AI-driven memory demand and pricing can keep lifting chip stocks after this month's swings.",
@@ -268,47 +262,16 @@
     },
     {
       "s": "tech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Lutnick faces senators on Nvidia chip exports after Beijing says Trump offered more",
-      "sum": "Commerce Secretary Howard Lutnick appears before the Senate Banking Committee at 10pm SGT on 17 Dec over how Nvidia chips reached China. It follows Beijing's claim that Trump told Xi on 15 Dec the US is willing to export more computing chips; the White House did not immediately comment. Nvidia rose 3.4% to $123.28 on 16 Dec.",
-      "why": "Looser exports could reopen China to US chipmakers, but lawmakers' security concerns make any easing politically contested.",
+      "new": true,
+      "h": "Google agrees to a record $1B FTC settlement over children's use of Gemini",
+      "sum": "Google will pay $1B to settle FTC claims that it opened its Gemini chatbot to under-13 users without parental consent, the largest children's privacy settlement on record. Parents and schools will be able to switch students to a search mode without AI Overviews or AI Mode, and parents can turn Gemini off.",
+      "why": "The record penalty raises the stakes for AI companies offering chatbots to children as regulators and states step up scrutiny.",
       "src": [
         [
-          "AP via PBS",
-          "https://www.pbs.org/newshour/world/chinas-xi-jinping-says-trump-told-him-the-u-s-could-export-more-computing-chips-to-china",
-          "16 Dec"
-        ],
-        [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/",
-          "16 Dec"
-        ],
-        [
-          "investingLive",
-          "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Anthropic in talks to raise about $17B of financing to buy Nvidia chips",
-      "sum": "Anthropic is working with Goldman Sachs, Apollo and Blackstone to raise about $17B for Nvidia chips, Bloomberg and Reuters reported on 16 Dec, with a deal likely in the new year. It would be the first under Nvidia's plan to draw over $500B of outside capital into AI infrastructure, under which Nvidia can backstop up to 25% of deals.",
-      "why": "Debt-funded chip buying shows AI labs leaning on credit markets, reviving investor worries about circular financing between suppliers and customers.",
-      "src": [
-        [
-          "Reuters via MarketScreener",
-          "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126",
-          "16 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
+          "Fortune",
+          "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
           "16 Dec"
         ]
       ]
@@ -328,6 +291,11 @@
           "9 Dec"
         ],
         [
+          "Nacionale",
+          "https://www.nacionale.com/en/articles/will-bank-of-england-cut-interest-rates-thursday-what-time-december-17-2026",
+          "16 Dec"
+        ],
+        [
           "investingLive",
           "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
           "17 Dec"
@@ -339,19 +307,24 @@
       "tag": "Rates",
       "lead": false,
       "new": true,
-      "h": "Bank Indonesia hikes for a fifth time this year to 6.25% to defend a record-low rupiah",
-      "sum": "Bank Indonesia raised its BI-Rate by 25 basis points to 6.25% on 16 Dec, lifting its deposit facility to 5.50% and lending facility to 7.00%. The rupiah hit a record low of 18,440 per dollar on 15 Dec and has lost about 10% this year. November inflation was 3.01%, inside the 1.5%-3.5% target.",
-      "why": "Regional central banks are being forced to tighten as Fed hikes pull money out of Southeast Asian currencies and bonds.",
+      "h": "Taiwan and the Philippines raise interest rates as inflation lingers across Asia",
+      "sum": "Taiwan's central bank lifted its discount rate 12.5 basis points to 2.125% on 17 Dec, the highest in 18 years, after November inflation hit 2.53%. The Philippine central bank raised its key rate 25 basis points to 5.75%, its fifth straight hike and 150 basis points of tightening since April, with core inflation at 5.4%.",
+      "why": "Higher Asian rates help defend currencies against a hawkish Fed but raise borrowing costs for regional companies and households.",
       "src": [
         [
-          "EBC Financial Group",
-          "https://www.ebc.com/forex/bank-indonesia-rate-hike-december-2026",
-          "16 Dec"
+          "Focus Taiwan",
+          "https://focustaiwan.tw/business/202612170019",
+          "17 Dec"
         ],
         [
-          "Indonesia Investments",
-          "https://www.indonesia-investments.com/news/todays-headlines/bank-indonesia-raises-bi-rate-to-6.25-amid-rupiah-pressure-and-fed-tightening/item10056",
-          "16 Dec"
+          "Philstar",
+          "https://www.philstar.com/business/2026/12/17/2577470/bangko-sentral-ends-year-25-point-rate-hike-575",
+          "17 Dec"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/taiwan-and-the-philippines-raise-interest-rates-as-inflation-lingers/",
+          "17 Dec"
         ]
       ]
     },
@@ -360,24 +333,19 @@
       "tag": "Rates",
       "lead": false,
       "new": false,
-      "h": "Fed's Bowman backs last week's hike as the 10-year Treasury yield climbs to 4.90%",
-      "sum": "Fed Governor Michelle Bowman said on 16 Dec that inflation remains too high but policy should move gradually. The Fed lifted its range to 4.00%-4.25% on 9 Dec, and money markets price about an 80% chance of another hike in January. The 10-year yield rose seven basis points to 4.90%, then reached 4.93% in Asia on 17 Dec.",
-      "why": "Higher-for-longer US rates keep pressure on bond portfolios, mortgage lending and emerging-market currencies such as the ringgit.",
+      "h": "Bank Indonesia hikes to 6.25%, but the rupiah still slides to a fresh record low",
+      "sum": "Bank Indonesia raised its BI-Rate by 25 basis points to 6.25% on 16 Dec, its fifth hike this year, lifting its deposit facility to 5.50% and lending facility to 7.00%. The rupiah still fell to a record low of 18,450 per dollar on 17 Dec and has lost about 10% this year.",
+      "why": "Regional central banks are being forced to tighten as Fed hikes pull money out of Southeast Asian currencies and bonds.",
       "src": [
         [
-          "Investing.com",
-          "https://ca.investing.com/news/economy-news/feds-bowman-backs-last-rate-hike-wont-commit-to-future-cuts-5017039",
+          "EBC Financial Group",
+          "https://www.ebc.com/forex/bank-indonesia-rate-hike-december-2026",
           "16 Dec"
         ],
         [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/asian-stocks-climb-on-wave-of-ai-deals,-bonds-drop:-markets-wrap/92556389",
+          "Entrepreneur APAC",
+          "https://apac.entrepreneur.com/business-news/banks-drag-singapore-stocks-to-near-1-year-low-rupiah-hits-record-trough",
           "17 Dec"
-        ],
-        [
-          "FinScans",
-          "https://finscans.com/news/2026/12/16/fed-hawkishness-drives-dollar-gains-as-markets-price-80",
-          "16 Dec"
         ]
       ]
     },
@@ -386,19 +354,14 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin climbs back to about $45,000, but ETF outflows top $1.3B in December",
-      "sum": "Bitcoin traded near $45,000 at midday in Singapore on 17 Dec, recovering from a dip to about $42,500 in the past 24 hours, but remains nearly two-thirds below its October 2025 record. US spot bitcoin ETFs have had about $1.34B of net outflows this month, and a widely watched crypto fear and greed index sits at 8, signalling extreme fear.",
+      "h": "Bitcoin climbs back toward $45,000, but ETF outflows stretch to five sessions",
+      "sum": "Bitcoin traded at $44,882 at 5:23pm SGT on 17 Dec, up 2.7% in 24 hours but about 31% lower than a month ago. US spot bitcoin ETFs have had five straight sessions of net outflows, including $281.6M on 16 Dec, and a widely watched crypto fear and greed index stands at 8, signalling extreme fear.",
       "why": "Steady ETF withdrawals remove a key source of demand, deepening losses at crypto exchanges and bitcoin-holding companies.",
       "src": [
         [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/asian-stocks-climb-on-wave-of-ai-deals,-bonds-drop:-markets-wrap/92556389",
+          "TechBullion",
+          "https://techbullion.com/crypto-markets-today-bitcoin-45000-etf-outflows-17-december-2026/",
           "17 Dec"
-        ],
-        [
-          "The Block",
-          "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-          "16 Dec"
         ],
         [
           "KuCoin",
@@ -409,9 +372,25 @@
     },
     {
       "s": "fintech",
-      "tag": "Product",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
+      "h": "Robinhood applies for a national trust bank charter to hold customers' crypto",
+      "sum": "Robinhood has asked the OCC to charter Robinhood National Trust Bank in New York to provide crypto custody for its customers, seven years after dropping an earlier bank bid. The regulator logged the filing on 9 Dec, with comments open until 7 Jan. OKX, MoonPay and Galaxy have filed similar applications since October.",
+      "why": "Federal trust charters let crypto firms hold assets under bank supervision, blurring the line between brokers, exchanges and banks.",
+      "src": [
+        [
+          "crypto.news",
+          "https://crypto.news/robinhood-occ-trust-bank-charter-crypto-custody/",
+          "16 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Product",
+      "lead": false,
+      "new": false,
       "h": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs for users outside the US",
       "sum": "Coinbase began offering 11 tokens on its Base network that track BlackRock iShares funds, including the IBIT bitcoin ETF, IVV, SOXX and IAU, on 16 Dec. Each token is backed by an ETF share in regulated custody and trades around the clock, but US persons are excluded. Its tokenised stocks have passed $11B of trading volume on Base since August.",
       "why": "Tokenised funds move mainstream assets onto crypto rails, giving exchanges new revenue as coin trading slumps.",
@@ -419,27 +398,6 @@
         [
           "The Block",
           "https://theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-          "16 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "US bank regulator opens stablecoin licence applications ahead of the GENIUS Act",
-      "sum": "The Office of the Comptroller of the Currency began taking applications and waiver requests from stablecoin issuers on 14 Dec, five weeks before the GENIUS Act takes effect on 18 Jan. It expects to grant waivers to firms already issuing in the US, letting them operate while applications are reviewed. The FDIC finalised its own GENIUS rules on 10 Dec.",
-      "why": "Licensing decides who can legally issue dollar stablecoins in the US, a market that banks, fintechs and crypto firms all want.",
-      "src": [
-        [
-          "Unchained via Yahoo Finance",
-          "https://finance.yahoo.com/markets/crypto/articles/occ-opens-genius-act-license-104500436.html",
-          "15 Dec"
-        ],
-        [
-          "CoinGeek",
-          "https://coingeek.com/us-opens-stablecoin-applications-as-states-pick-fights-with-cftc/",
           "16 Dec"
         ]
       ]
@@ -462,21 +420,16 @@
     },
     {
       "s": "biotech",
-      "tag": "Deal",
+      "tag": "Setback",
       "lead": false,
-      "new": false,
-      "h": "GSK buys COPD and asthma biotech Clement in a deal worth up to $1.4B",
-      "sum": "GSK agreed on 16 Dec to acquire Clement Therapeutics, whose only drug, CMT-133, is a phase 1 antibody that blocks both TSLP and IL-33 for COPD, asthma and other airway diseases. The upfront payment was not disclosed, with further payments tied to development and sales milestones. It is GSK's fourth acquisition this year.",
-      "why": "Respiratory immunology is a crowded field, and dual-target antibodies are drugmakers' bet on beating existing biologics.",
+      "new": true,
+      "h": "FDA rejects Praxis's epilepsy drug relutrigine, faulting the trial behind it",
+      "sum": "The FDA issued a complete response letter for relutrigine in two rare epilepsies, SCN2A and SCN8A DEEs, saying the phase 2 Embold study could not serve as an adequate and well-controlled trial. Praxis disclosed it on 15 Dec and its shares fell about 15% before the next open. A phase 3 readout due in early 2027 could support resubmission.",
+      "why": "The rejection shows the FDA still demands robust controlled evidence for rare-disease drugs, even those with breakthrough therapy status.",
       "src": [
         [
-          "BioPharma Dive",
-          "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
-          "16 Dec"
-        ],
-        [
-          "Endpoints News",
-          "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+          "Fierce Biotech",
+          "https://www.fiercebiotech.com/biotech/praxis-deeply-disappointed-fda-rejects-epilepsy-drug-over-trial-design",
           "16 Dec"
         ]
       ]
@@ -499,11 +452,6 @@
           "STAT",
           "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
           "15 Dec"
-        ],
-        [
-          "Reuters via StockAnalysis",
-          "https://stockanalysis.com/news/fda-approves-grail-galleri-cancer-blood-test/",
-          "15 Dec"
         ]
       ]
     },
@@ -512,24 +460,24 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Brent extends gains toward $88 after Iran's tanker claims and drone strikes near Basra",
-      "sum": "Brent rose $1.81, or 2.1%, to $87.99 a barrel by 11:39am SGT on 17 Dec, after Wednesday's 3.6% jump, and US crude gained 2% to $79.90. Iran's Revolutionary Guards said four tankers were burning in Hormuz, which Reuters could not verify, and drones hit two tankers loading near Iraq's Basra port.",
+      "h": "Brent holds near $88 after at least nine ships are hit around Hormuz in four days",
+      "sum": "Brent rose about 2.2% to $88.04 a barrel in Asian trade on 17 Dec, after Wednesday's 3.6% jump to $86.18. At least nine vessels were attacked in and around the Strait of Hormuz from 13 to 16 Dec, the FT reported, and drones hit two tankers loading near Iraq's Basra port.",
       "why": "Renewed attacks on Gulf shipping revive supply risk just as forecasts of a 2027 glut had pushed prices to four-month lows.",
       "src": [
+        [
+          "uCapital",
+          "https://ucapital.com/en/news/macro/brent-rises-tanker-attacks-middle-east-supply-fears-6b23636b422ffeeb5cdbe8a5",
+          "17 Dec"
+        ],
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in",
+          "17 Dec"
+        ],
         [
           "Reuters via Business Recorder",
           "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
           "17 Dec"
-        ],
-        [
-          "MarineLink",
-          "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143",
-          "16 Dec"
-        ],
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options",
-          "16 Dec"
         ]
       ]
     },
@@ -537,7 +485,7 @@
       "s": "energy",
       "tag": "Milestone",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Exxon, Santos and partners approve the $13.85B Papua LNG project, targeting gas in 2031",
       "sum": "ExxonMobil, Santos, TotalEnergies, ENEOS Xplora and Papua New Guinea's government took a final investment decision on 17 Dec on the 6 million tonne-a-year project, which will develop the Elk and Antelope gas fields. Santos's share of costs is about $2.9B, and the partners aim to fund at least 60% of the total with project debt.",
       "why": "New LNG supply outside the Gulf should appeal to Asian buyers trying to reduce their reliance on shipments through Hormuz.",
@@ -580,8 +528,24 @@
       "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "US Senate passes bill to bar Chinese-linked software and hardware from US cars",
+      "sum": "The Senate passed an amended Connected Vehicle Security Act by unanimous consent on 16 Dec, restricting vehicle software tied to China, Russia, North Korea and Iran from model year 2027 and hardware from 2030. It raises the foreign stake that counts as control of a carmaker to over 25% through 2029. The House must still approve the changes.",
+      "why": "The law would keep Chinese carmakers out of the US market and force automakers to vet connected-car supply chains.",
+      "src": [
+        [
+          "CarNewsChina",
+          "https://carnewschina.com/2026/12/17/us-senate-passes-amended-chinese-car-ban-bill-raising-ownership-limits-to-25-house-vote-next",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "EU lawmakers vote to soften the 2035 car CO2 goal to an 87.5% cut",
-      "sum": "The European Parliament voted 363 to 189 on 15 Dec to require an 87.5% cut in new-car CO2 emissions by 2035 from 2021 levels, instead of 100%, effectively letting combustion-engine sales continue. Carmakers would earn extra credits for building EVs in Europe and using European low-carbon steel. EU ambassadors are due to endorse the deal on 17 Dec.",
+      "sum": "The European Parliament voted 363 to 189 on 15 Dec to require an 87.5% cut in new-car CO2 emissions by 2035 from 2021 levels, instead of 100%, effectively letting combustion-engine sales continue. Carmakers would earn extra credits for building EVs in Europe and using European low-carbon steel. EU ambassadors were due to endorse the deal on 17 Dec.",
       "why": "Looser rules let carmakers keep selling combustion and hybrid models for longer, easing pressure on costly EV plans.",
       "src": [
         [
@@ -592,25 +556,30 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Jobs",
-      "lead": false,
+      "s": "retail",
+      "tag": "M&A watch",
+      "lead": true,
       "new": false,
-      "h": "Volkswagen pay talks fail, raising the risk of German strikes from January",
-      "sum": "Talks between Volkswagen and IG Metall broke down on 15 Dec. VW wants a pay freeze for 2027 and 2028 and more flexible hours, while the union seeks a 5% rise and guarantees for plants such as Emden, Zwickau and Hanover. More than 120,000 workers are covered. A no-strike period ends on 31 Dec, and talks resume on 7 Jan.",
-      "why": "Strikes would add to cost pressure as European carmakers contend with weak demand and cheaper Chinese rivals.",
+      "h": "Imperial Brands rejects a third, £28.8B bid from Altria and Japan Tobacco",
+      "sum": "Imperial's board rejected a £38-a-share cash proposal worth about £28.8B ($36.7B) on 17 Dec, saying it significantly undervalues the company, after rebuffing two lower bids. The price is a 25.4% premium to the 25 Nov close. Japan Tobacco would take Imperial's US business and Altria the rest. Shares were 0.4% higher in early trade.",
+      "why": "A deal would be London's biggest takeover in nearly a decade, and investors had expected an offer above £40 a share.",
       "src": [
         [
-          "Bloomberg via Transport Topics",
-          "https://www.ttnews.com/articles/vw-pay-talks-fail-risk-strike",
-          "16 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
+          "17 Dec"
+        ],
+        [
+          "City AM",
+          "https://www.cityam.com/imperial-brands-rejects-29bn-takeover-bid-from-marlboro-maker/",
+          "17 Dec"
         ]
       ]
     },
     {
       "s": "retail",
       "tag": "Data",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "US retail sales flat in November as cheaper petrol masks firmer core spending",
       "sum": "Retail sales were unchanged at $748.7B in November, matching forecasts, as gas station receipts fell 5.3%. Excluding autos and gasoline, sales rose 0.7%, and the control group beat the 0.4% forecast. Online sales gained 0.9% and restaurant sales 0.8%, while total sales were 6.2% higher than a year earlier.",
@@ -619,11 +588,6 @@
         [
           "Edge Consultancy, Census data",
           "https://edgeconsultancykw.com/us-retail-sales-november-2026-flat-gasoline-stations-fall/",
-          "16 Dec"
-        ],
-        [
-          "Breitbart",
-          "https://www.breitbart.com/economy/2026/12/16/retail-sales-november-2026/",
           "16 Dec"
         ],
         [
@@ -651,32 +615,6 @@
           "Newsquawk",
           "https://www.newsquawk.com/headlines/daily-us-earnings-estimates---17th-december-2026-acn-mu-nke",
           "16 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Woolworths says online shopping won't return until 2027 after its cyberattack",
-      "sum": "Australia's biggest grocer said on 16 Dec that online shopping and other systems will not be restored before 2027 and will return in stages. Attacks on 4 and 8 Dec exposed data on about 14 million customers. J.P. Morgan estimates at least A$890M of lost sales, with about A$424M shifting to Coles, whose shares rose 0.6%.",
-      "why": "The outage shows how one cyberattack can freeze e-commerce and supply chains, pushing grocers and suppliers to spend more on security.",
-      "src": [
-        [
-          "ABC News (Australia)",
-          "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176",
-          "16 Dec"
-        ],
-        [
-          "AP via ABC News",
-          "https://abcnews.com/Technology/wireStory/cyberattack-leaves-shelves-empty-halts-online-shopping-australias-138931971",
-          "15 Dec"
-        ],
-        [
-          "Woolworths Group",
-          "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
-          "15 Dec"
         ]
       ]
     },
@@ -729,22 +667,27 @@
     },
     {
       "s": "aero",
-      "tag": "Policy",
+      "tag": "Setback",
       "lead": true,
-      "new": false,
-      "h": "Defense bill risks missing its year-end deadline as Thune sees no deal on Iran limits",
-      "sum": "Senate Majority Leader John Thune said on 16 Dec there appeared to be no path to bipartisan language restricting the Iran war, which Democrats demand in the $1.15T defense policy bill. The House rejected a procedural vote 212-216 on 15 Dec. Missing the year-end deadline would be a first since 1961.",
-      "why": "Delay leaves contractors waiting on authorisations for ships, aircraft and munitions, and stalls China chip export curbs attached to the bill.",
+      "new": true,
+      "h": "House rejects the $1.15T defense bill a third time, putting a 65-year streak at risk",
+      "sum": "The House voted 205-216 late on 16 Dec on the defense policy bill under rules needing a two-thirds majority, with 15 Republicans opposed and four Democrats in favour. Democrats want limits on the Iran war, for which Senate leader John Thune sees no bipartisan path. Hopes now rest on the Senate or a new attempt in January.",
+      "why": "Delay holds up authorisations for Golden Dome missile defence, new ships and munitions, plus troop pay rises and chip export curbs.",
       "src": [
+        [
+          "Stars and Stripes",
+          "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+          "17 Dec"
+        ],
+        [
+          "Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/house-rejects-1-15-trillion-034109966.html",
+          "17 Dec"
+        ],
         [
           "Reuters via Yahoo",
           "https://www.yahoo.com/news/politics/articles/top-us-senate-republican-sees-190558030.html",
           "16 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html",
-          "15 Dec"
         ]
       ]
     },
@@ -752,7 +695,7 @@
       "s": "aero",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Trump says Turkey will get F-35s, seven years after it was removed from the programme",
       "sum": "After G20 talks with Erdogan on 14 and 15 Dec, Trump told him \"You fully qualify\" and claimed Turkey had given up its Russian S-400 missiles, which Ankara has not confirmed. No jet count, price or timeline was given. US law requires officials to certify that Turkey no longer has the S-400s before any transfer.",
       "why": "A return would revive a large potential F-35 customer and parts supplier for Lockheed, though Congress, Israel and Greece may push back.",
@@ -808,9 +751,30 @@
     },
     {
       "s": "property",
-      "tag": "Data",
+      "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "Taiwan scraps its loan cap on second-home mortgages as it eases housing curbs",
+      "sum": "Taiwan's central bank removed the 70% loan-to-value cap on individuals' second-home loans from 18 Dec, and raised the cap for third homes, company purchases and luxury homes to 40% from 30%. It said speculation has cooled, with property loans down to 33.73% of bank lending in October, the lowest share since 2006.",
+      "why": "Easier credit could revive sales for Taiwan's developers even as the central bank raises rates to curb inflation.",
+      "src": [
+        [
+          "Storm Media",
+          "https://world.storm.mg/articles/1192000",
+          "17 Dec"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/taiwan-and-the-philippines-raise-interest-rates-as-inflation-lingers/",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "Singapore property deals hit a record S$55B in 2026 as tycoons buy prime towers and malls",
       "sum": "Property investment deals in Singapore have more than doubled to S$55B (US$42B) so far this year, the most since Savills began tracking in 2008. The biggest include CapitaLand's S$3.9B purchase of Paragon mall and IOI Properties' S$2.5B deal for Asia Square Tower 2, and IOI and CapitaLand Investment are in talks to buy One Raffles Place.",
       "why": "Record deal flow shows family-backed groups and REITs treating Singapore as a haven for commercial property despite higher rates.",
@@ -823,26 +787,36 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "China home prices slip again in November, though top-tier cities rise year on year",
-      "sum": "New home prices in 70 Chinese cities fell 0.16% in November from October and 2.5% from a year earlier, official data showed on 15 Dec, with only 21 cities stable or rising. First-tier cities rose 0.4% year on year, ending 35 months of annual declines, helped by a 3.1% gain in Shanghai.",
-      "why": "Steadier big-city prices offer developers some relief, but broad declines keep pressure on China's property sector and local governments.",
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": true,
+      "new": true,
+      "h": "DBS falls below S$60 as bank selling drags the STI toward a one-year low",
+      "sum": "DBS fell as much as 3.1% to S$58.90 on 17 Dec, its first time below S$60 since May, as UOB and OCBC lost up to 2.8%. The STI dropped as much as 1.7% to 4,674 in a third day of losses, nearly 20% below its September record. Citi cut DBS to neutral, citing slower wealth management and weaker loan demand.",
+      "why": "The three banks dominate the STI, so worries over funding costs and margins now weigh on the whole Singapore market.",
       "src": [
         [
-          "Mingtiandi",
-          "https://www.mingtiandi.com/real-estate/research-policy/china-home-prices-fall-again-in-november-as-top-cities-post-first-annual-rise-since-2023/",
-          "16 Dec"
+          "The Business Times via Longbridge",
+          "https://longbridge.com/en/news/308997455",
+          "17 Dec"
+        ],
+        [
+          "The Straits Times via Head Topics",
+          "https://sg.headtopics.com/news/market-watch-dbs-falls-under-60-per-share-all-three-90811939",
+          "17 Dec"
+        ],
+        [
+          "Entrepreneur APAC",
+          "https://apac.entrepreneur.com/business-news/banks-drag-singapore-stocks-to-near-1-year-low-rupiah-hits-record-trough",
+          "17 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
       "tag": "Data",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "Singapore's non-oil export growth slows to 28.3% as pharmaceutical shipments drop",
       "sum": "Non-oil domestic exports rose 28.3% from a year earlier in November, down from 79.8% in October, Enterprise Singapore said on 17 Dec. Electronics jumped 149.2% on AI demand, led by disk media and PCs, while non-electronics fell 10.2% as pharmaceuticals dropped S$3.2B from a high base. Exports grew 33% in the first 11 months.",
       "why": "AI hardware now drives Singapore's trade, leaving exporters more exposed if technology spending cools in 2027.",
@@ -855,6 +829,27 @@
         [
           "CNA via Kiosk News",
           "https://kiosknews.app/article/7e48bedfc5735b4e",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
+      "h": "Bursa Malaysia slips for a 13th session before the KLCI expands to 50 stocks",
+      "sum": "The FBM KLCI ended 1.04 points lower at 1,511.64 on 17 Dec after opening higher, as thin year-end trading and foreign selling capped gains. Turnover fell to RM1.84B from RM2.21B. The ringgit was at 4.1805 per dollar at 6pm, little changed, after strong US retail sales data supported expectations of tight Fed policy.",
+      "why": "Institutions are repositioning before Monday's expansion to 50 stocks, which analysts say could bring bouts of volatility to Bursa.",
+      "src": [
+        [
+          "Bernama via Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/17/bursa-malaysia-ends-lower-as-weak-participation-offsets-late-buying/247576",
+          "17 Dec"
+        ],
+        [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/17/ringgit-weakens-against-us-dollar-amid-hawkish-fed-outlook",
           "17 Dec"
         ]
       ]
@@ -879,32 +874,6 @@
           "15 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Bursa Malaysia opens higher after 12 straight losses; ringgit eases to 4.18 per dollar",
-      "sum": "The FBM KLCI opened 2.31 points higher at 1,514.99 on 17 Dec, after 12 straight losses left it at a year-to-date low of 1,512.68. Analysts expect foreign selling and caution before the Bank of England and ECB decisions to cap gains. The ringgit eased to 4.1800 per dollar at the open as higher oil prices lifted the greenback.",
-      "why": "Persistent foreign selling weighs on bank and utility heavyweights before the KLCI expands to 50 stocks on Monday.",
-      "src": [
-        [
-          "Bernama",
-          "https://www.bernama.com/en/market/news.php?id=2649046",
-          "17 Dec"
-        ],
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/17/bursa-malaysia-may-find-support-after-wall-st-bounce",
-          "17 Dec"
-        ],
-        [
-          "Bernama via Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/17/ringgit-opens-lower-against-us-dollar-as-oil-spike-and-hawkish-fed-signals-lift-greenback/247476",
-          "17 Dec"
-        ]
-      ]
     }
   ],
   "week": [
@@ -912,8 +881,8 @@
       "dow": "Thu",
       "day": "17",
       "mon": "Dec",
-      "ev": "ECB and Bank of England decisions",
-      "note": "ECB deposit rate seen rising to 2.75% and Bank Rate to 4.25%",
+      "ev": "Bank of England and ECB decisions",
+      "note": "8pm and 9:15pm SGT; Bank Rate seen at 4.25% and ECB deposit rate at 2.75%",
       "key": true
     },
     {
@@ -921,23 +890,15 @@
       "day": "17",
       "mon": "Dec",
       "ev": "Micron and Nike results",
-      "note": "After the US close; Accenture and General Mills report before the open",
+      "note": "After the US close, early Friday in Singapore",
       "key": false
     },
     {
       "dow": "Thu",
       "day": "17",
       "mon": "Dec",
-      "ev": "Lutnick testifies on chip exports",
+      "ev": "Lutnick testifies on Nvidia chip exports",
       "note": "Senate Banking Committee, 10pm SGT",
-      "key": false
-    },
-    {
-      "dow": "Thu",
-      "day": "17",
-      "mon": "Dec",
-      "ev": "EU envoys to endorse car CO2 deal",
-      "note": "Follows Parliament's vote for an 87.5% cut by 2035",
       "key": false
     },
     {
