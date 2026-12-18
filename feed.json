@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-18T02:21:29Z"
+    "label": "Midday edition",
+    "updated": "2026-12-18T05:01:22Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$89.66/bbl",
-      "chg": "+4.04%",
-      "dir": "up",
-      "asof": "Thu 17 Dec settle"
+      "val": "$89.54/bbl",
+      "chg": "−0.13%",
+      "dir": "down",
+      "asof": "Fri 18 Dec, 9:45am SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$45,960",
-      "chg": "+4.5%",
-      "dir": "up",
-      "asof": "Fri 18 Dec, 6:44am SGT, 24h"
+      "val": "~$44,600",
+      "chg": "−0.9%",
+      "dir": "down",
+      "asof": "Fri 18 Dec, 12:55pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1805",
-      "chg": "+0.02%",
-      "dir": "up",
-      "asof": "Thu 17 Dec, 6pm MYT"
+      "val": "4.1800",
+      "chg": "−0.01%",
+      "dir": "down",
+      "asof": "Fri 18 Dec, 8am MYT open"
     },
     {
-      "name": "STI",
-      "val": "4,687.85",
-      "chg": "−1.40%",
-      "dir": "down",
-      "asof": "Thu 17 Dec close"
+      "name": "Nikkei 225",
+      "val": "60,352.19",
+      "chg": "+0.98%",
+      "dir": "up",
+      "asof": "Fri 18 Dec, midday break"
     }
   ],
   "bigpic": [
     {
-      "b": "Chip rebound sends Wall Street soaring",
-      "t": "as the Nasdaq jumps 4.1% and Nvidia nearly 12%, though Micron slipped after hours despite record results and a higher forecast."
+      "b": "Japan lifts rates to a 31-year high",
+      "t": "as the BOJ hikes to 1.5% and signals more to come, while Asian shares extend their chip rally and the yen steadies near 161."
     },
     {
-      "b": "Central banks split on rates",
-      "t": "as the ECB hikes to 2.75% and the Bank of England holds at 4%, with Japan expected to lift rates to 1.5% today."
+      "b": "AI hardware drives record Malaysian exports",
+      "t": "with November shipments up 75.4% on chip demand, even as Micron's cautious outlook pulls Nasdaq futures lower in Asian trade."
     },
     {
-      "b": "Iran's tanker strikes push oil up 4%",
-      "t": "with Brent settling near $90 after at least eight tankers were hit in one day, the most since the war began in February."
+      "b": "Tanker strikes set oil up for weekly gain",
+      "t": "with Brent near $90 and up about 5% this week after Iran hit eight tankers, while the US defense bill stalls over war limits."
     }
   ],
   "sectors": [
@@ -155,23 +155,32 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "sum": "",
-      "why": "",
+      "h": "Asian shares climb after the BOJ hike as Nasdaq futures slip on Micron's outlook",
+      "sum": "Japan's Nikkei rose 0.98% to 60,352.19 by the midday break on 18 Dec and Hong Kong's Hang Seng gained 0.83% to 22,054, extending Wall Street's chip rally. Nasdaq futures fell about 0.8% in Asian trade after Micron's guidance disappointed some investors. The yen firmed slightly to about 161 per dollar after the BOJ decision.",
+      "why": "Asia took Japan's highest rates in 31 years in its stride, but weaker US tech futures show the AI rally remains fragile.",
       "src": [
         [
-          "CNA",
-          "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
+          "MLQ.ai",
+          "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+          "18 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/finance/article/351727/Hang-Seng-regains-22000-point-level-by-noon-on-Friday",
+          "18 Dec"
+        ],
+        [
+          "Bloomberg via Swissinfo",
+          "https://www.swissinfo.ch/eng/asian-stocks-gain-on-ai-trade-bounce,-bonds-drop:-markets-wrap/92564074",
           "18 Dec"
         ]
       ]
     },
     {
       "s": "markets",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Wall Street surges as the Nasdaq jumps 4.1% and chip stocks extend their rebound",
       "sum": "The S&P 500 rose 3.19% to 7,196.60 on 17 Dec, its second-biggest daily gain this year, and the Dow added 1,057 points to 48,973.79. The Nasdaq climbed 4.14% as the Philadelphia chip index gained over 8%, about 15% across two sessions. The 10-year Treasury yield rose 9 basis points to 4.99%.",
       "why": "The rally eases fears of an AI-led year-end slump, though rising bond yields and expected Fed hikes still cap valuations.",
@@ -198,40 +207,14 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "European shares close higher after the ECB hikes and the Bank of England holds",
-      "sum": "Italy's FTSE MIB gained 2.04% and Germany's DAX 1.40% to 25,170.91 on 17 Dec. The Euro Stoxx 50 rose 0.98% to 6,052.50 and London's FTSE 100 0.95% to 10,596.24, while sterling fell after the Bank of England's surprise decision to keep rates on hold.",
-      "why": "The gains follow a five-day slide that erased more than 4% from European stocks, easing year-end pressure on funds.",
+      "h": "Dollar heads for an eighth straight weekly gain, its longest winning run since 2023",
+      "sum": "The dollar index eased 0.1% to 105.96 on 18 Dec but remained on course for an eighth weekly rise, the longest streak since July 2023. The yen traded near 161.07 per dollar after touching 161.70 this week, its weakest in over four months. The Singapore dollar was at 1.3006 and the won at 1,343.80.",
+      "why": "A persistently strong dollar raises costs for Asian importers and dollar borrowers and pushes regional central banks to defend their currencies.",
       "src": [
         [
-          "investingLive",
-          "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
-          "17 Dec"
-        ],
-        [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/economy/policy/articles/european-shares-jump-snap-5-084302734.html",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Nikkei closes up 3% and Taiwan stocks jump 3.8% as the chip rally sweeps Asia",
-      "sum": "Japan's Nikkei closed 2.99% higher at 59,765.96 on 17 Dec and South Korea's Kospi 2.25% higher at 5,153.09, while Taiwan's market jumped 3.8%. SoftBank rose 9.9% and memory maker Kioxia 11.3%, helped by Apple's $8.5B supply deal with Micron. Hong Kong's Hang Seng lagged, trading lower through the afternoon.",
-      "why": "Asian chip stocks now face a test after Micron's shares slipped after hours despite record results.",
-      "src": [
-        [
-          "TokenPost",
-          "https://www.tokenpost.com/news/investing/77127",
-          "17 Dec"
-        ],
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
-          "17 Dec"
+          "Investing.com",
+          "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+          "18 Dec"
         ]
       ]
     },
@@ -239,7 +222,7 @@
       "s": "tech",
       "tag": "Earnings",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Micron posts a record $63.6B quarter and guides higher, but shares slip after hours",
       "sum": "Micron's fiscal first-quarter revenue rose to $63.61B from $13.64B a year earlier, with adjusted EPS of $39.93 against $38.38 expected. It guided next-quarter revenue to $68B, plus or minus $1.5B, above the $67.3B consensus but short of some forecasts over $70B. Shares fell about 5% after hours following a 7.2% daily gain.",
       "why": "Micron is a bellwether for AI memory demand, and the muted reaction shows investors questioning how long record chip prices can last.",
@@ -260,7 +243,7 @@
       "s": "tech",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Nvidia jumps nearly 12% on reports Anthropic is seeking $17B to buy its chips",
       "sum": "Nvidia shares rose 11.8% on 17 Dec, their biggest gain since Jensen Huang returned as CEO in November, after reports that Anthropic is in early talks with lenders on about $17B of financing for Nvidia chips. Goldman Sachs, Apollo and Blackstone are discussing the structure, which could change. AMD rose nearly 12% and Broadcom 8%.",
       "why": "Debt-funded chip purchases could sustain AI hardware demand, but they also raise questions over how AI labs pay for computing power.",
@@ -279,16 +262,16 @@
     },
     {
       "s": "tech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
-      "h": "Lutnick backs Nvidia's Huang at a Senate hearing but says he should be investigated",
-      "sum": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 Dec he knew of no way Jensen Huang had put national security at risk, but said Huang should be investigated over banned Nvidia chips allegedly reaching Chinese data centres. He expects a Megaspeed executive and an associate to be indicted soon; the firm is accused of smuggling chips.",
-      "why": "The scrutiny raises the risk of tighter export enforcement and compliance costs for US chipmakers selling into Asia.",
+      "h": "EU fines TikTok a record €1.91B over addictive design and orders app changes",
+      "sum": "The European Commission fined TikTok €1.91B (about $2B) on 17 Dec, the largest penalty yet under the Digital Services Act, over features such as infinite scroll, autoplay and highly personalised feeds. TikTok must curb those features, add screen-time breaks and keep minors off the app at night, with a compliance plan due by end-May 2027. TikTok plans to appeal.",
+      "why": "The ruling sets a benchmark for how EU regulators may police engagement-driven design at other social media and video platforms.",
       "src": [
         [
-          "TechCrunch",
-          "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "The Next Web",
+          "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
           "17 Dec"
         ]
       ]
@@ -297,7 +280,7 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Four US states sue OpenAI, Anthropic, Google and others over alleged AI dangers",
       "sum": "Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit on 16 Dec against Anthropic, Google, OpenAI, Meta and SpaceX, plus Chinese developers including Alibaba and DeepSeek. They seek independent audits before release, a halt to high-risk models until safety is verified, and court-approved safety monitors paid for by the companies.",
       "why": "A win for the states would impose the first binding pre-release safety checks on frontier AI developers in the US.",
@@ -314,6 +297,32 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
+      "h": "Bank of Japan lifts rates to 1.5%, a 31-year high, and signals further increases",
+      "sum": "The BOJ raised its policy rate 25 basis points to about 1.5% on 18 Dec in a 7-2 vote, its third hike this year, effective 21 Dec. Board members Toichiro Asada and Ayano Sato wanted to hold. The bank said it will keep raising rates, after core inflation quickened to 2.6% in November as energy subsidies ended.",
+      "why": "Higher Japanese yields could pull capital home from overseas markets and raise costs for borrowers in yen across Asia.",
+      "src": [
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+          "18 Dec"
+        ],
+        [
+          "Reuters via AOL",
+          "https://www.aol.com/articles/investors-react-bojs-decision-raise-031000000.html",
+          "18 Dec"
+        ],
+        [
+          "Xinhua",
+          "https://english.news.cn/20261218/11c27ea5154c4979aefb1e229dc5f4de/c.html",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
+      "new": false,
       "h": "ECB raises rates to 2.75% while the Bank of England holds at 4% in a 5-4 vote",
       "sum": "The ECB lifted all three key rates by 25 basis points on 17 Dec, taking the deposit rate to 2.75%, and Lagarde said inflation may rise again before slowing through 2027. The Bank of England unexpectedly held Bank Rate at 4.00%, with four of nine members voting for 4.25%. Sterling fell and two-year gilt yields dipped.",
       "why": "Diverging paths in Europe follow the Fed's hike on 9 Dec, keeping funding costs high for banks and borrowers into 2027.",
@@ -326,27 +335,6 @@
         [
           "Quartz",
           "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": true,
-      "h": "Bank of Japan expected to lift rates to 1.5% today, the highest level since 1995",
-      "sum": "The BOJ is widely expected to raise its policy rate by 25 basis points to 1.5% when its two-day meeting ends on 18 Dec, with decisions usually landing between 10:30am and 11:30am SGT. A Reuters poll sees 1.75% by end-March. Two dovish board members could dissent, and Governor Ueda briefs reporters at 2:30pm SGT.",
-      "why": "Higher Japanese rates could draw money home from overseas markets and lift funding costs for borrowers in yen.",
-      "src": [
-        [
-          "Reuters via AOL",
-          "https://www.aol.com/articles/bank-japan-raise-rates-31-210103000.html",
-          "17 Dec"
-        ],
-        [
-          "investingLive",
-          "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/",
           "17 Dec"
         ]
       ]
@@ -381,19 +369,19 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Bitcoin rebounds toward $46,000 and ether jumps 10% after SEC staff DeFi guidance",
-      "sum": "Bitcoin traded near $45,960 late on 17 Dec in New York, up about 4.5% in a day, while ether rose 9.6% to $1,489. SEC staff said on 16 Dec that certain permissionless lending pools for non-security crypto assets are not securities offerings, though the view has no legal force and excludes pools whose admins can change key terms.",
-      "why": "Clearer US treatment of onchain lending could draw institutions back to DeFi, though continuing spot ETF outflows show demand remains fragile.",
+      "new": false,
+      "h": "Bitcoin slips back below $45,000 after its rebound as ETF outflows continue",
+      "sum": "Bitcoin traded near $44,600 at midday in Singapore on 18 Dec, down about 1% over 24 hours, after briefly topping $46,000. Ether had jumped nearly 10% on 17 Dec after SEC staff said some permissionless lending pools are not securities offerings. US spot bitcoin ETFs lost $281.6M on 16 Dec, a fifth straight day of outflows.",
+      "why": "Steady fund withdrawals show institutional demand remains weak despite clearer US treatment of onchain lending.",
       "src": [
+        [
+          "Eurasia Business News",
+          "https://eurasiabusinessnews.com/2026/12/18/crypto-market-today-december-18-2026-bitcoin-holds-above-44500-as-ethereum-leads-the-rebound/",
+          "18 Dec"
+        ],
         [
           "Motley Fool",
           "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
-          "17 Dec"
-        ],
-        [
-          "Unchained via Yahoo Finance",
-          "https://finance.yahoo.com/markets/crypto/articles/sec-staff-ties-defi-lending-110048905.html",
           "17 Dec"
         ]
       ]
@@ -402,15 +390,20 @@
       "s": "fintech",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Robinhood applies for a national trust bank charter to hold customers' crypto",
-      "sum": "Robinhood has asked the OCC to charter Robinhood National Trust Bank in New York to provide crypto custody for its customers, seven years after dropping an earlier bank bid. The regulator logged the filing on 9 Dec, with comments open until 7 Jan. OKX, MoonPay and Galaxy have filed similar applications since October.",
-      "why": "Federal trust charters let crypto firms hold assets under bank supervision, blurring the line between brokers, exchanges and banks.",
+      "new": true,
+      "h": "Japan's three megabanks near approval to trade and hold stablecoins",
+      "sum": "Japan's Financial Services Agency is inclined to approve applications from Mizuho, SMBC and MUFG to trade and hold stablecoins, which would make them the first banks registered for the business. The lenders plan to start trading a jointly issued, deposit-backed yen stablecoin through a trust structure before the fiscal year ends on 31 Mar 2027.",
+      "why": "Bank-issued yen stablecoins would bring regulated lenders into a market so far served in Japan only by crypto exchanges.",
       "src": [
         [
-          "crypto.news",
-          "https://crypto.news/robinhood-occ-trust-bank-charter-crypto-custody/",
-          "16 Dec"
+          "TokenPost",
+          "https://www.tokenpost.com/news/business/77275",
+          "17 Dec"
+        ],
+        [
+          "KuCoin",
+          "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026",
+          "18 Dec"
         ]
       ]
     },
@@ -418,7 +411,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "FDA approves Novo's Glemway, the first combined GLP-1 and amylin weight-loss shot",
       "sum": "The FDA approved Glemway, Novo Nordisk's once-weekly combination of semaglutide and cagrilintide, on 17 Dec. In its main trial, patients lost 22.7% of body weight on average after 68 weeks, against 2.3% on placebo. Cash prices start at $149 for lower doses and $299 for all doses, with the US launch starting in late December.",
       "why": "The approval gives Novo a stronger rival to Lilly's Zepbound as both race to lead the next generation of obesity drugs.",
@@ -431,6 +424,22 @@
         [
           "ABC News",
           "https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Moderna soars 25% after its cancer vaccine clears an interim review in bladder cancer",
+      "sum": "Moderna and Merck said on 17 Dec that a 210-patient mid-stage trial of their personalised vaccine intismeran autogene, given with Keytruda in muscle-invasive bladder cancer, met the criteria to expand at an interim analysis. No data were released. Moderna shares rose about 25% in morning trading and Merck about 2.7%. The trial is due to finish in April 2027.",
+      "why": "Success beyond melanoma would strengthen the case for mRNA cancer vaccines, Moderna's main growth bet as Covid revenue fades.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
           "17 Dec"
         ]
       ]
@@ -452,39 +461,18 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "FDA approves Grail's Galleri as the first blood test to screen for many cancers",
-      "sum": "The FDA approved Galleri on 15 Dec for adults aged 50 and older, earlier than Grail had guided, making it the first multi-cancer screening blood test cleared in the US. Grail cut the self-pay price to $799 from $949 and now expects 2026 screening revenue growth of at least 15%, below its earlier range. Shares fell about 9%.",
-      "why": "Approval opens a new screening market for cancer blood tests, with Medicare coverage for such tests due from 2029.",
-      "src": [
-        [
-          "Grail 8-K",
-          "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm",
-          "15 Dec"
-        ],
-        [
-          "STAT",
-          "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
-          "15 Dec"
-        ]
-      ]
-    },
-    {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Oil settles 4% higher as Iran hits at least eight tankers in a single day",
-      "sum": "Brent settled up $3.48, or 4%, at $89.66 a barrel on 17 Dec, its biggest daily percentage gain since early October, and WTI rose 4.1% to $81.51. Maritime security sources said Iran struck at least eight tankers in 24 hours, six of them carrying crude, the most in one day since the war began in February.",
-      "why": "The attacks threaten Gulf export routes just as forecasts of a 2027 supply glut had pushed prices to four-month lows.",
+      "new": false,
+      "h": "Oil heads for a 5% weekly gain after Iran's tanker strikes revive the risk premium",
+      "sum": "Brent eased 12 cents to $89.54 a barrel in early Asian trade on 18 Dec and WTI slipped to $81.37, after both jumped about 4% on 17 Dec when Iran hit at least eight tankers. Both benchmarks are on track for weekly gains of about 5%. Russian refinery runs remain near post-Soviet lows after Ukrainian drone strikes.",
+      "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
       "src": [
         [
-          "Reuters via LSE",
-          "https://www.lse.co.uk/news/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns-41mhueztv60r4nn.html",
-          "17 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+          "18 Dec"
         ],
         [
           "Rigzone",
@@ -518,7 +506,7 @@
       "s": "autos",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Congress clears a ban on Chinese-linked cars and software, sending the bill to Trump",
       "sum": "The House voted 405-7 on 17 Dec to accept Senate changes to the Connected Vehicle Security Act, a day after the Senate passed it unanimously. The bill bars vehicles and connected-car software and hardware tied to China, Russia, Iran and North Korea for at least 15 years. Lawmakers expect President Trump to sign it.",
       "why": "The law would keep Chinese carmakers out of the US market and force automakers to vet connected-car supply chains.",
@@ -539,7 +527,7 @@
       "s": "autos",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Stellantis denies plans to raise capital after its shares slump to a record low",
       "sum": "Stellantis said on 17 Dec it is not considering a capital increase and called talks on payment terms with individual suppliers normal practice, after reports that year-end payments had been pushed into 2027. Its shares fell 9% to a record low of €2.582 in Milan on 16 Dec and are down over 70% this year.",
       "why": "Investors are watching for signs of cash strain at a carmaker whose production cuts already weigh on European suppliers.",
@@ -560,7 +548,7 @@
       "s": "autos",
       "tag": "Earnings",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "CarMax shares jump 14% as used-car sales growth far exceeds profit forecasts",
       "sum": "CarMax earned an adjusted 76 cents a share in its fiscal third quarter, against 44 cents expected, as revenue rose 15% to $6.68B. Comparable used retail unit sales grew 13.5%, and its chief executive described consumers as resilient. The shares closed 13.9% higher on 17 Dec.",
       "why": "The rebound at the largest US used-car retailer points to steady vehicle demand even as high borrowing costs weigh on car loans.",
@@ -581,7 +569,7 @@
       "s": "retail",
       "tag": "Earnings",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Nike misses forecasts as sales drop 11% and Greater China revenue falls 29%",
       "sum": "Nike's fiscal second-quarter revenue fell 11% to $11.02B, below the $11.10B expected, and EPS dropped to 37 cents from 53 cents. Greater China sales slid 29% to $1.01B and all four regions declined. Nike kept its full-year guidance for a high single-digit sales fall, and its shares fell 2.2% after hours.",
       "why": "Nike's China slump and reliance on discounts point to weak global demand for discretionary goods heading into 2027.",
@@ -595,16 +583,16 @@
     },
     {
       "s": "retail",
-      "tag": "Earnings",
+      "tag": "Restructuring",
       "lead": false,
       "new": true,
-      "h": "General Mills beats profit forecasts but sees results at the low end of its outlook",
-      "sum": "General Mills said fiscal second-quarter net sales fell 4% to $4.7B, while adjusted EPS of $1.06 beat estimates. The Cheerios maker reaffirmed its full-year guidance but now expects profit toward the lower end of its ranges.",
-      "why": "Shrinking sales at one of the biggest US packaged-food makers show how price-sensitive grocery shoppers remain.",
+      "h": "Elliott steps up pressure on PepsiCo and sounds out potential board candidates",
+      "sum": "Elliott Management, which disclosed a roughly $4B PepsiCo stake last year, is approaching possible director candidates and seeking input on improving performance, the Wall Street Journal reported on 17 Dec. The activist wants PepsiCo to revive its soda business and lift its share price. PepsiCo stock is down 5% this year, while Coca-Cola's is up 33%.",
+      "why": "A proxy fight would raise pressure on big food and drinks makers to sell brands or cut costs as sales volumes stall.",
       "src": [
         [
-          "Quartz",
-          "https://qz.com/general-mills-earnings-beat-sales-decline-121726",
+          "Reuters via WHTC",
+          "https://whtc.com/2026/12/17/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports/",
           "17 Dec"
         ]
       ]
@@ -634,7 +622,7 @@
       "s": "media",
       "tag": "Milestone",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Avengers: Doomsday takes $101.3M overseas on day one, setting a UK record",
       "sum": "Marvel's film grossed $101.3M across 28 markets on its 16 Dec international opening, including $39.1M in China and $15.4M in the UK, the biggest opening day there on record. Latin American previews added $34.6M not yet in the total. It opens in North America on 18 Dec alongside Dune: Part Three.",
       "why": "A strong start supports Disney's studio profits and cinema chains' year-end takings after mixed reviews dented Disney shares.",
@@ -648,9 +636,25 @@
     },
     {
       "s": "media",
-      "tag": "Policy",
+      "tag": "Deal",
       "lead": false,
       "new": true,
+      "h": "FIFA confirms Netflix as the US home of the 2030 and 2034 men's World Cups",
+      "sum": "FIFA confirmed on 17 Dec that Netflix won US rights to the 2030 and 2034 men's World Cups, reportedly in both English and Spanish. Its bid was reported at $3.75B to $4B, nearly $700M above rival offers. Fox carried the last three men's tournaments, and Netflix already holds US and Canadian rights to the 2027 and 2031 Women's World Cups.",
+      "why": "Winning sport's biggest event marks streaming's deepest push yet into live rights long held by traditional broadcasters.",
+      "src": [
+        [
+          "Fox Sports",
+          "https://www.foxsports.com/articles/other/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "media",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "UK to replace the BBC licence fee with a £150 charge on every household from 2028",
       "sum": "Culture secretary Lisa Nandy set out plans on 16 Dec for a £150 annual National Media Licence paid by all households, replacing the £180 TV licence whether or not people watch BBC services. A £100 discounted licence is planned, the £5 rise due in April is scrapped and non-payment would become a civil matter.",
       "why": "A universal levy would secure BBC funding as viewing shifts to streaming, shaping competition with UK commercial broadcasters and streamers.",
@@ -663,34 +667,23 @@
       ]
     },
     {
-      "s": "media",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
-      "h": "US box office closes in on $10B for 2026, on track for its best post-pandemic year",
-      "sum": "US and Canadian ticket sales reached $9.44B through 13 Dec, according to Rentrak data, about one weekend's takings short of $10B, which would make 2026 the best year since the pandemic. The year also saw Paramount Skydance agree its $110B purchase of Warner Bros Discovery.",
-      "why": "A recovering box office gives studios reason to keep investing in theatrical releases as the industry consolidates.",
-      "src": [
-        [
-          "Reuters via BNN Bloomberg",
-          "https://bnnbloomberg.ca/business/economics/2026/12/17/us-canadian-box-office-roared-back-in-2026-as-media-underwent-transformation",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
       "s": "aero",
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Senate weighs its own defense bill after the House rejects the $1.15T NDAA again",
-      "sum": "After the House voted 216-205 against the $1.15T defense policy bill, Senate leaders may vote in the coming days on a largely similar version, though Democrats want limits on the Iran war first. Fallbacks include a slimmed-down bill covering troop pay, or a new attempt in January, when Democrats will hold large majorities.",
-      "why": "Delay holds up authorisations for Golden Dome missile defence, new ships and munitions, plus troop pay rises.",
+      "h": "Senate tries to rescue the $1.15T defense bill after a third House defeat",
+      "sum": "The House voted 205-216 on 17 Dec on a fast-track attempt to pass the fiscal 2027 NDAA, far short of the two-thirds needed and its third failure this month. Senators were told to prepare to stay through the weekend, but Majority Leader John Thune said passage would need significant changes. Democrats want limits on the Iran war, which Trump opposes.",
+      "why": "Failure would let more than 30 types of military bonuses lapse at year-end and stall authorisations for Golden Dome missile defence.",
       "src": [
         [
-          "Defense News",
-          "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+          "The Defense Post",
+          "https://thedefensepost.com/2026/12/17/us-fails-pass-defense-bill/",
           "17 Dec"
+        ],
+        [
+          "The Washington Sun",
+          "https://www.washingtonsun.com/congress/the-ndaa-isnt-dead-yet",
+          "16 Dec"
         ],
         [
           "Stars and Stripes",
@@ -703,7 +696,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "UPS orders 20 Boeing 777 freighters as Boeing plans 835 layoffs in Washington",
       "sum": "UPS placed firm orders for 12 777-8 Freighters and eight 777 Freighters on 17 Dec, with options for eight more 777-8Fs, its first order for the 777 family. Separately, Boeing plans to permanently lay off about 835 employees at its Washington state sites.",
       "why": "The order strengthens the backlog for Boeing's 777-8 Freighter as cargo airlines replace older widebody jets.",
@@ -724,7 +717,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Cerberus completes its purchase of Airbus's US satellite unit, renamed Republic Space",
       "sum": "Cerberus Capital Management closed its acquisition of the space systems business of Airbus U.S. Space & Defense on 17 Dec. The unit builds satellite platforms for national security and commercial missions at a plant next to Kennedy Space Center and says it has supported more than 700 satellite launches. No price was disclosed.",
       "why": "The deal adds another privately backed US satellite maker competing for national-security and commercial contracts.",
@@ -740,7 +733,7 @@
       "s": "property",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "US housing starts drop 7.1% as single-family building falls to a six-year low",
       "sum": "Housing starts fell 7.1% in November to an annual rate of 1.19M, below the 1.255M forecast, with single-family starts down 6.5% to 786,000. Permits dropped 8.2% to 1.19M, and single-family permits were 18.2% lower than a year earlier.",
       "why": "Fewer starts shrink the pipeline for homebuilders and suppliers while mortgage rates above 7% keep buyers away.",
@@ -764,22 +757,17 @@
     },
     {
       "s": "property",
-      "tag": "Earnings",
+      "tag": "Rates",
       "lead": false,
-      "new": false,
-      "h": "Lennar's profit falls 97% and shares sink 9% after hours as US housing weakens",
-      "sum": "Lennar earned $14M in its fiscal fourth quarter, or $0.79 a share excluding charges against $1.43 expected, on revenue of $7.6B. Deliveries fell 16% and orders 20%, and gross margin dropped to 12.2% after $163M of impairments. It guided first-quarter margin to about 11% and average prices to $350,000. Shares fell 9.2% after hours.",
-      "why": "Lennar's price cuts and shrinking margins signal a tougher 2027 for US homebuilders while mortgage rates stay above 7%.",
+      "new": true,
+      "h": "US 30-year mortgage rate falls to 7.15%, its lowest level in more than a month",
+      "sum": "The average 30-year fixed mortgage rate fell to 7.15% in the week to 17 Dec from 7.23% a week earlier, Freddie Mac said, but remains well above 6.21% a year ago. The average 15-year rate rose to 6.55% from 6.51%.",
+      "why": "The small dip offers little relief to buyers and homebuilders while 10-year Treasury yields hover near 5%.",
       "src": [
         [
-          "Lennar",
-          "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html",
-          "16 Dec"
-        ],
-        [
-          "Investing.com",
-          "https://www.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5091123",
-          "16 Dec"
+          "Freddie Mac",
+          "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
+          "17 Dec"
         ]
       ]
     },
@@ -787,7 +775,7 @@
       "s": "property",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore REITs slide 17% this year as rising interest rates lift funding costs",
       "sum": "The FTSE ST All-Share REIT Index is down 17% this year, according to OCBC. The SORA benchmark rate hit 1.96% in November, up from 0.76% in May, and Macquarie sees it near 2% by mid-2027. REITs now yield about 6.5% on average, roughly 430 basis points above 10-year Singapore government bonds.",
       "why": "Higher borrowing costs squeeze REIT payouts and valuations in one of Singapore's largest listed sectors.",
@@ -801,59 +789,64 @@
     },
     {
       "s": "sgmy",
-      "tag": "Markets",
+      "tag": "Data",
       "lead": true,
+      "new": true,
+      "h": "Malaysia's exports jump a record 75.4% in November on chip and AI demand",
+      "sum": "Exports rose 75.4% from a year earlier to RM236.9B, the fastest pace on record and above the 67.6% median in a Bloomberg survey, official data showed on 18 Dec. Electrical and electronic goods added RM63.9B, and shipments to the US rose 108%. Imports climbed 51.3%, leaving a RM42.0B surplus, the 79th monthly surplus in a row.",
+      "why": "The AI hardware boom is powering Malaysia's trade and growth, though new US curbs on advanced chip sales pose a risk.",
+      "src": [
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/18/rm42b-trade-surplus-754pc-export-growth-malaysia-posts-blockbuster-nov-figures/247665",
+          "18 Dec"
+        ],
+        [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/18/exports-grow-at-record-pace-in-november-on-tech-boom",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
-      "h": "STI ends 1.4% lower at 4,687.85 as all three Singapore banks drop over 2%",
-      "sum": "The Straits Times Index closed down 66.95 points at 4,687.85 on 17 Dec. DBS fell 2% to S$59.56, OCBC 2.3% to S$24.18 and UOB 2.2% to S$33.25, as investors fretted over higher deposit costs. Hongkong Land led gainers with a 2% rise, while Seatrium was the worst performer, down 3%.",
+      "h": "STI hits its lowest close since January, about 20% below its record, as banks slide",
+      "sum": "The Straits Times Index fell 1.41% to 4,687.85 on 17 Dec, its lowest close since early January and roughly 20% below its 5,828.5 record. DBS fell 2% to S$59.56 after Citi cut it to neutral and lowered its target to S$63 from S$78, while OCBC and UOB each lost over 2% on worries about deposit costs.",
       "why": "The three banks dominate the STI, so worries over funding costs and margins now weigh on the whole Singapore market.",
       "src": [
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/309113689",
+          "18 Dec"
+        ],
         [
           "The Business Times via Longbridge",
           "https://longbridge.com/en/news/309041122",
           "17 Dec"
-        ],
-        [
-          "Entrepreneur APAC",
-          "https://apac.entrepreneur.com/business-news/banks-drag-singapore-stocks-to-near-1-year-low-rupiah-hits-record-trough",
-          "17 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
-      "tag": "Rates",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Malaysia's three-month Klibor climbs to 3.78%, its highest level since 2016",
-      "sum": "The three-month Kuala Lumpur interbank offered rate rose to 3.78%, its highest since February 2016, as bank loans grew 5.3% in the first 10 months against 4.8% in 2025. Analysts also cite liquidity rules and uneven funding among banks, and CIMB expects longer-term funding costs to stay high into 2027.",
-      "why": "Rising interbank rates push up borrowing costs for Malaysian companies and households and raise banks' funding bills.",
+      "h": "Malaysia's inflation holds at 1.9% in November as transport costs ease",
+      "sum": "Consumer prices rose 1.9% from a year earlier in November, unchanged from October and just below the roughly 2% consensus, official data showed on 18 Dec. Prices dipped 0.1% from October as transport costs fell 1.2%. Inflation for housing, water, electricity and gas rose to 2.4% from 1.9%, while transport slowed to 3.0% from 4.2%.",
+      "why": "Steady inflation gives Bank Negara room to take its time on any rate rise even as interbank funding costs climb.",
       "src": [
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/14/malaysia-interbank-rate-hits-decade-high-as-liquidity-tightens",
-          "14 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Bursa Malaysia slips for a 13th session before the KLCI expands to 50 stocks",
-      "sum": "The FBM KLCI ended 1.04 points lower at 1,511.64 on 17 Dec after opening higher, as thin year-end trading and foreign selling capped gains. Turnover fell to RM1.84B from RM2.21B. The ringgit was at 4.1805 per dollar at 6pm, little changed, after strong US retail sales data supported expectations of tight Fed policy.",
-      "why": "Institutions are repositioning before Monday's expansion to 50 stocks, which analysts say could bring bouts of volatility to Bursa.",
-      "src": [
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/17/bursa-malaysia-ends-lower-amid-weak-participation-late-buying-supports-broader-market",
-          "17 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/18/dosm-malaysias-nov-inflation-holds-at-19pc-consumer-prices-ease-slightly-month-on-month/247664",
+          "18 Dec"
         ],
         [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/business/2026/12/17/ringgit-weakens-against-us-dollar-amid-hawkish-fed-outlook",
-          "17 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/18/a-softer-us-dollar-gives-ringgit-a-modest-lift-ahead-of-malaysias-inflation-data/247600",
+          "18 Dec"
         ]
       ]
     },
@@ -880,14 +873,6 @@
     }
   ],
   "week": [
-    {
-      "dow": "Fri",
-      "day": "18",
-      "mon": "Dec",
-      "ev": "Bank of Japan decision",
-      "note": "Hike to 1.5% expected late morning SGT; Ueda briefing at 2:30pm SGT",
-      "key": true
-    },
     {
       "dow": "Fri",
       "day": "18",
@@ -934,6 +919,14 @@
       "mon": "Dec",
       "ev": "FDA decision on Gilead's anito-cel",
       "note": "CAR-T therapy for fourth-line multiple myeloma",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "24",
+      "mon": "Dec",
+      "ev": "US stock markets close early",
+      "note": "Trading ends at 1pm ET on Christmas Eve",
       "key": false
     },
     {
