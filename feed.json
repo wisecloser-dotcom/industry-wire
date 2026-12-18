@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-17T23:56:56Z"
+    "updated": "2026-12-18T02:21:29Z"
   },
   "tape": [
     {
@@ -154,6 +154,23 @@
       "s": "markets",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "h": "Wall Street surges as the Nasdaq jumps 4.1% and chip stocks extend their rebound",
       "sum": "The S&P 500 rose 3.19% to 7,196.60 on 17 Dec, its second-biggest daily gain this year, and the Dow added 1,057 points to 48,973.79. The Nasdaq climbed 4.14% as the Philadelphia chip index gained over 8%, about 15% across two sessions. The 10-year Treasury yield rose 9 basis points to 4.99%.",
