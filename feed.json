@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-18T10:52:29Z"
+    "updated": "2026-12-18T15:19:19Z"
   },
   "tape": [
     {
@@ -288,8 +288,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Bank of Japan lifts rates to 1.5%, a 31-year high, and signals further increases",
       "sum": "The BOJ raised its policy rate 25 basis points to about 1.5% on 18 Dec in a 7-2 vote, its third hike this year, effective 21 Dec, and said it will keep raising rates after core inflation quickened to 2.6% in November. Japan's 10-year yield rose 4 basis points to 2.695% and the yen firmed to about 160.9 per dollar.",
