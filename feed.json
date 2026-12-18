@@ -1,78 +1,78 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-18T23:13:49Z"
+    "label": "Morning edition",
+    "updated": "2026-12-18T23:51:00Z"
   },
   "tape": [
     {
       "name": "S&P 500",
-      "val": "7,196.60",
-      "chg": "+3.19%",
+      "val": "7,301.33",
+      "chg": "+1.46%",
       "dir": "up",
-      "asof": "Thu 17 Dec close"
+      "asof": "Fri 18 Dec close"
     },
     {
       "name": "Nasdaq Comp.",
-      "val": "24,420.18",
-      "chg": "+4.14%",
+      "val": "24,888.18",
+      "chg": "+1.92%",
       "dir": "up",
-      "asof": "Thu 17 Dec close"
+      "asof": "Fri 18 Dec close"
     },
     {
       "name": "Dow Jones",
-      "val": "48,973.79",
-      "chg": "+2.21%",
+      "val": "49,574.63",
+      "chg": "+1.23%",
       "dir": "up",
-      "asof": "Thu 17 Dec close"
+      "asof": "Fri 18 Dec close"
     },
     {
       "name": "VIX",
-      "val": "20.38",
-      "chg": "−3.39 pts",
+      "val": "17.39",
+      "chg": "−2.99 pts",
       "dir": "down",
-      "asof": "Thu 17 Dec close"
+      "asof": "Fri 18 Dec close"
     },
     {
       "name": "Brent crude",
-      "val": "~$88.5/bbl",
-      "chg": "−1.2%",
-      "dir": "down",
-      "asof": "Fri 18 Dec, 6pm SGT"
+      "val": "$90.01/bbl",
+      "chg": "+0.39%",
+      "dir": "up",
+      "asof": "Fri 18 Dec settle"
     },
     {
       "name": "Bitcoin",
-      "val": "~$44,400",
-      "chg": "−2.2%",
-      "dir": "down",
-      "asof": "Fri 18 Dec, 6:50pm SGT, 24h"
+      "val": "~$45,800",
+      "chg": "+2.3%",
+      "dir": "up",
+      "asof": "Sat 19 Dec, 7:50am SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1800",
-      "chg": "−0.01%",
-      "dir": "down",
-      "asof": "Fri 18 Dec, 8am MYT open"
+      "val": "4.1820",
+      "chg": "+0.04%",
+      "dir": "up",
+      "asof": "Fri 18 Dec, 6pm MYT close"
     },
     {
-      "name": "Nikkei 225",
-      "val": "60,482.35",
-      "chg": "+1.20%",
+      "name": "Anthropic",
+      "val": "$155.07",
+      "chg": "+12.8%",
       "dir": "up",
       "asof": "Fri 18 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Micron's outlook cools the AI chip rally",
-      "t": "with Micron down about 5% premarket and Nasdaq futures lower, a day after the Nasdaq's 4.1% jump on Nvidia's surge."
+      "b": "Anthropic crosses $2 trillion as stocks rally",
+      "t": "with the S&P 500 up 1.46% on Friday and 3.3% on the week, ahead of Anthropic's Nasdaq 100 entry on Monday."
     },
     {
-      "b": "Asia takes Japan's rate hike in stride",
-      "t": "as the Nikkei closes 1.2% higher at 60,482 after the BOJ lifts rates to 1.5%, and Malaysia's KLCI ends a 13-day slide."
+      "b": "Fed's Williams points to more rate hikes",
+      "t": "saying AI-driven demand will keep inflation elevated, as futures price an 85% chance of a January rise before Wednesday's PCE data."
     },
     {
-      "b": "Oil cools but tanker attacks keep risk high",
-      "t": "with Brent near $88.50, down about 1.2% on Friday but still set for a weekly gain above 5% after Iran hit eight tankers."
+      "b": "Oil ends a volatile week above $90",
+      "t": "as Brent settles at $90.01, up 6.2% on the week, after renewed attacks on tankers in the Middle East."
     }
   ],
   "sectors": [
@@ -152,68 +152,42 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": true,
-      "h": "US futures slip on Micron as Asia ends the week higher after the BOJ hike",
-      "sum": "Nasdaq-100 futures fell 0.52% and S&P 500 futures 0.28% by 5:30am ET on 18 Dec as Micron and Nvidia slipped premarket. Japan's Nikkei closed 1.20% higher at 60,482.35, while Malaysia's KLCI ended a 13-session losing streak, rising 4.84 points to 1,516.48 on late buying in heavyweights.",
-      "why": "Asia shrugged off Japan's highest rates since 1995, but softer US tech futures show the AI rally still hinges on chip earnings.",
+      "h": "Wall Street rises for a third day as the S&P 500 notches a 3.3% weekly gain",
+      "sum": "The S&P 500 rose 1.46% to 7,301.33 on 18 Dec, the Nasdaq gained 1.92% and the Dow added 601 points to 49,574.63. For the week the S&P climbed 3.33% and the Nasdaq 5.51%, while the VIX fell to 17.39. Micron slid 6.2%, and cybersecurity stocks such as CrowdStrike rose almost 6%.",
+      "why": "The rebound has erased most of December's losses, though a 10-year Treasury yield near 4.98% still caps stock valuations.",
       "src": [
         [
-          "TipRanks",
-          "https://www.tipranks.com/news/stock-market-today-dec-18-micron-mu-slides-despite-q1-earnings-beat-weighing-on-futures-after-tech-rally",
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
           "18 Dec"
         ],
         [
-          "IBTimes",
-          "https://www.ibtimes.com.au/japan-nikkei-rebounds-above-60000-boj-rate-rise-1880898",
-          "18 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-with-late-surge-on-heavyweight-buying/247736",
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
           "18 Dec"
         ]
       ]
     },
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Outlook",
       "lead": false,
-      "new": false,
-      "h": "Wall Street surges as the Nasdaq jumps 4.1% and chip stocks extend their rebound",
-      "sum": "The S&P 500 rose 3.19% to 7,196.60 on 17 Dec, its second-biggest daily gain this year, and the Dow added 1,057 points to 48,973.79. The Nasdaq climbed 4.14% as the Philadelphia chip index gained over 8%, about 15% across two sessions. The 10-year Treasury yield rose 9 basis points to 4.99%.",
-      "why": "The rally eases fears of an AI-led year-end slump, though rising bond yields and expected Fed hikes still cap valuations.",
+      "new": true,
+      "h": "Stocks still risk a fourth monthly drop as PCE inflation data tops a short week",
+      "sum": "The S&P 500 remains down for December despite this week's rebound, leaving it at risk of a fourth straight monthly fall, which would be the first such year-end run since 1941, Reuters reported. November PCE inflation is due on 23 Dec, with economists polled by Reuters expecting core prices up 3.3% from a year earlier.",
+      "why": "Hot inflation data could cement bets on a January Fed hike and cut short the hoped-for Santa Claus rally.",
       "src": [
         [
-          "AP via Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html",
-          "17 Dec"
-        ],
-        [
-          "Oninvest",
-          "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia",
-          "17 Dec"
-        ],
-        [
-          "Edaily",
-          "https://en.edaily.co.kr/news/eda202612185063/",
+          "Reuters via Kitco",
+          "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
           "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Dollar heads for an eighth straight weekly gain, its longest winning run since 2023",
-      "sum": "The dollar index eased 0.1% to 105.96 on 18 Dec but remained on course for an eighth weekly rise, the longest streak since July 2023. The yen traded near 161.07 per dollar after touching 161.70 this week, its weakest in over four months. The Singapore dollar was at 1.3006 and the won at 1,343.80.",
-      "why": "A persistently strong dollar raises costs for Asian importers and dollar borrowers and pushes regional central banks to defend their currencies.",
-      "src": [
+        ],
         [
-          "Investing.com",
-          "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+          "FinancialJuice",
+          "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/",
           "18 Dec"
         ]
       ]
@@ -223,14 +197,23 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "sum": "",
-      "why": "",
+      "h": "Anthropic closes above $2 trillion for the first time ahead of its Nasdaq 100 debut",
+      "sum": "Anthropic shares jumped 12.8% to a record $155.07 on 18 Dec, a sixth straight gain, valuing the AI developer at about $2.07T on shares outstanding. The stock, which listed at $83 in November, joins the Nasdaq 100 before Monday's open, and JPMorgan estimates about $12.7B of index fund buying.",
+      "why": "A $2T valuation puts Anthropic among the world's largest companies and shows investors still paying up for leading AI model makers.",
       "src": [
         [
           "CNBC",
           "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+          "18 Dec"
+        ],
+        [
+          "StockAnalysis",
+          "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+          "18 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
           "18 Dec"
         ]
       ]
@@ -240,9 +223,9 @@
       "tag": "Earnings",
       "lead": false,
       "new": false,
-      "h": "Micron slides about 5% premarket despite a record $63.6B quarter and higher guidance",
-      "sum": "Micron's fiscal first-quarter revenue rose to $63.61B from $13.64B a year earlier, with adjusted EPS of $39.93 against about $38.30 expected. Its $68B revenue guide for next quarter fell short of some forecasts above $70B, and the shares were down 5.47% in premarket trade on 18 Dec after a 7.2% gain on 17 Dec.",
-      "why": "Micron is a bellwether for AI memory demand, and the muted reaction shows investors questioning how long record chip prices can last.",
+      "h": "Micron falls 6.2% as its revenue outlook disappoints despite a record quarter",
+      "sum": "Micron closed down 6.2% at $806.37 on 18 Dec after guiding to about $68B of revenue next quarter, short of some analysts' hopes, even though first-quarter revenue jumped to $63.61B from $13.64B. Separately, Apple agreed an $8.5B deal for custom Micron memory chips to be made in Virginia from 2028.",
+      "why": "Micron is a bellwether for AI memory demand, and the selloff shows investors questioning how long record chip prices can last.",
       "src": [
         [
           "Micron",
@@ -250,14 +233,14 @@
           "17 Dec"
         ],
         [
-          "Benzinga",
-          "https://www.benzinga.com/markets/equities/26/12/64283064/stock-market-today-dow-sp-500-futures-mixed-after-howard-lutnick-faces-scrutiny-at-nvidia-hearing-mu-ske-nvo-in-focus",
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
           "18 Dec"
         ],
         [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/us-futures-drop-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074",
-          "18 Dec"
+          "Tom's Hardware",
+          "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal",
+          "16 Dec"
         ]
       ]
     },
@@ -266,40 +249,19 @@
       "tag": "Regulatory",
       "lead": false,
       "new": true,
-      "h": "Lutnick expects Megaspeed indictments as senators seek Nvidia board testimony",
-      "sum": "At a Senate Banking hearing on 17 Dec, Commerce Secretary Howard Lutnick said he expects Megaspeed's Alice Huang and an associate to be indicted soon over alleged diversion of Nvidia chips to China. Committee leaders asked Nvidia board members and its general counsel to testify. Separately, Foxconn unit Ingrasys fired staff over stolen B200 chips worth over T$20M.",
-      "why": "Tighter scrutiny of chip exports could slow Nvidia sales to Asian data centres and raise compliance costs across the AI supply chain.",
+      "h": "Nvidia's board says it spoke to Bessent before reinstating Huang, NYT reports",
+      "sum": "In a letter to Senator Cory Booker reported by the New York Times, Nvidia's board said it reinstated Jensen Huang because it had no clear successor, and that it spoke with Treasury Secretary Scott Bessent from 12 Nov, a day after Huang quit. Booker said the reply fell short. Nvidia shares rose 2.5% on 18 Dec.",
+      "why": "Political scrutiny of Nvidia's leadership adds governance risk for the chipmaker at the centre of AI spending.",
       "src": [
         [
-          "NPR via KPBS",
-          "https://www.kpbs.org/news/politics/2026/12/17/in-combative-senate-banking-committee-hearing-lutnick-defends-his-approach-to-nvidia",
-          "17 Dec"
-        ],
-        [
-          "TechSpot",
-          "https://www.techspot.com/news/115027-foxconn-subsidiary-fires-workers-over-theft-600000-nvidia.html",
+          "The Next Web",
+          "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
           "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Nvidia jumps nearly 12% on reports Anthropic is seeking $17B to buy its chips",
-      "sum": "Nvidia shares rose 11.8% on 17 Dec, their biggest gain since Jensen Huang returned as CEO in November, after reports that Anthropic is in early talks with lenders on about $17B of financing for Nvidia chips. Goldman Sachs, Apollo and Blackstone are discussing the structure, which could change. AMD rose nearly 12% and Broadcom 8%.",
-      "why": "Debt-funded chip purchases could sustain AI hardware demand, but they also raise questions over how AI labs pay for computing power.",
-      "src": [
-        [
-          "Quartz",
-          "https://qz.com/nvidia-stock-anthropic-chip-talks-huang-gain-121726",
-          "17 Dec"
         ],
         [
-          "Oninvest",
-          "https://en.oninvest.com/article/u-s-stocks-posted-their-strongest-gain-in-nearly-a-month-since-huang-returned-to-nvidia",
-          "17 Dec"
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "18 Dec"
         ]
       ]
     },
@@ -308,14 +270,34 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "sum": "",
-      "why": "",
+      "h": "Fed's Williams says AI-driven demand will likely require somewhat higher rates",
+      "sum": "New York Fed President John Williams told CNBC on 18 Dec that AI investment is a persistent demand shock that will add to inflation for a couple of years, implying somewhat higher rates. The Fed lifted its target range to 4.00%-4.25% on 9 Dec, and futures showed an 85% chance of another rise at the meeting ending 27 Jan.",
+      "why": "Williams votes on every rate decision, so his view strengthens the case for a January hike and higher funding costs.",
       "src": [
         [
           "CNBC",
           "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "18 Dec"
+        ],
+        [
+          "StockAnalysis",
+          "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "JPMorgan targets July for quantum-safe encryption as AI code-breaking fears grow",
+      "sum": "Jamie Dimon told fellow bank chiefs that JPMorgan aims to move parts of its systems to quantum-resistant encryption by 1 Jul, Reuters reported on 18 Dec. Banks had worked to timelines stretching to 2030 or later before an NSA warning this month that AI could put current encryption at risk sooner, and the global bill could reach $25B.",
+      "why": "Faster upgrades will divert bank technology budgets from new products and push vendors to harden their own systems.",
+      "src": [
+        [
+          "PYMNTS",
+          "https://www.pymnts.com/cybersecurity/2026/jpmorgan-targets-july-for-post-quantum-encryption-as-banks-race-to-respond/",
           "18 Dec"
         ]
       ]
@@ -347,64 +329,48 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "JPMorgan and BofA join Japan's JBIC to finance $21B GlobalFoundries chip plants",
-      "sum": "Japan Bank for International Cooperation said JPMorgan Chase and Bank of America will help fund two GlobalFoundries chip plants in New York worth up to $21B. JBIC provides a third of a first $412M round, with the US banks' shares guaranteed by Nippon Export and Investment Insurance. The project is part of Japan's $550B US investment pledge.",
-      "why": "US lenders are filling a funding gap, as Japan's megabanks have been reluctant to make costly long-term dollar loans for the pledge.",
-      "src": [
-        [
-          "Reuters via The Standard",
-          "https://www.thestandard.com.hk/finance/article/351730/JPMorgan-BofA-to-help-finance-US21-billion-Japan-backed-US-chip-project",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
+      "s": "fintech",
+      "tag": "Markets",
+      "lead": true,
       "new": false,
-      "h": "ECB raises rates to 2.75% while the Bank of England holds at 4% in a 5-4 vote",
-      "sum": "The ECB lifted all three key rates by 25 basis points on 17 Dec, taking the deposit rate to 2.75%, and Lagarde said inflation may rise again before slowing through 2027. The Bank of England unexpectedly held Bank Rate at 4.00%, with four of nine members voting for 4.25%. Sterling fell and two-year gilt yields dipped.",
-      "why": "Diverging paths in Europe follow the Fed's hike on 9 Dec, keeping funding costs high for banks and borrowers into 2027.",
+      "h": "Bitcoin holds near $45,000 as ETF outflows run to a sixth day and ether gains",
+      "sum": "Bitcoin traded around $44,800 on 18 Dec and later hovered above $45,000, while US spot bitcoin ETFs logged a sixth straight session of withdrawals. Ether rose about 2% to near $1,465, helped by SEC staff saying this week that some permissionless DeFi lending pools do not involve securities offerings.",
+      "why": "Clearer US rules on onchain lending are lifting ether even as weak fund demand keeps a lid on bitcoin.",
       "src": [
         [
-          "investingLive",
-          "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+          "CapitalStreetFX",
+          "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-18-dec-2026/",
+          "18 Dec"
+        ],
+        [
+          "Cointelegraph",
+          "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
           "17 Dec"
         ],
         [
-          "Quartz",
-          "https://qz.com/bank-england-holds-rate-ecb-raises-121726",
-          "17 Dec"
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "18 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Markets",
-      "lead": true,
-      "new": false,
-      "h": "Bitcoin slides toward $44,000 as spot ETF outflows top $1.15B in six days",
-      "sum": "Bitcoin traded near $44,400 on 18 Dec, down about 2% over 24 hours, after briefly topping $46,400 on 17 Dec. US spot bitcoin ETFs lost a net $89.4M on 17 Dec, taking six straight days of outflows to about $1.15B, while ether ETFs took in $49.2M, almost all of it into BlackRock's ETHA.",
-      "why": "Persistent fund withdrawals show institutional demand remains weak, even as clearer US rules on onchain lending lift interest in ether.",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Ramp raises $3B at a $78B valuation as business spending software booms",
+      "sum": "Corporate card and spending software firm Ramp raised $3B at a $78B valuation in a round led by Coatue, with Thrive Capital, Founders Fund and TPG as co-leads, it said on 16 Dec. Ramp expects to end 2026 with annualised revenue above $2.5B, more than double a year earlier, and serves 100,000 businesses.",
+      "why": "The mega-round shows investors backing fintechs that sell AI-driven finance tools to businesses rather than consumers.",
       "src": [
         [
-          "The Crypto Basic",
-          "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/",
-          "18 Dec"
+          "Ramp via PR Newswire",
+          "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+          "16 Dec"
         ],
         [
-          "CryptoTicker",
-          "https://cryptoticker.io/en/crypto-market-december-18-2026/",
-          "18 Dec"
-        ],
-        [
-          "Benzinga",
-          "https://www.benzinga.com/markets/equities/26/12/64283064/stock-market-today-dow-sp-500-futures-mixed-after-howard-lutnick-faces-scrutiny-at-nvidia-hearing-mu-ske-nvo-in-focus",
+          "FinTech Global",
+          "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week",
           "18 Dec"
         ]
       ]
@@ -453,33 +419,33 @@
     },
     {
       "s": "biotech",
-      "tag": "Data",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Moderna soars 25% after its cancer vaccine clears an interim review in bladder cancer",
-      "sum": "Moderna and Merck said on 17 Dec that a 210-patient mid-stage trial of their personalised vaccine intismeran autogene, given with Keytruda in muscle-invasive bladder cancer, met the criteria to expand at an interim analysis. No data were released. Moderna shares rose about 25% in morning trading and Merck about 2.7%. The trial is due to finish in April 2027.",
-      "why": "Success beyond melanoma would strengthen the case for mRNA cancer vaccines, Moderna's main growth bet as Covid revenue fades.",
+      "new": true,
+      "h": "AstraZeneca agrees to buy rare obesity drugmaker Rhythm for up to $11.2B",
+      "sum": "AstraZeneca agreed on 15 Dec to buy Rhythm Pharmaceuticals for $128 a share in cash plus rights worth up to $14, valuing the deal at up to $11.2B. Rhythm sells Imcivree for rare genetic forms of obesity, with peak sales estimated near $5B. It is AstraZeneca's biggest deal since Alexion in 2021 and should close by mid-2027.",
+      "why": "Big drugmakers are paying up for obesity assets beyond mass-market GLP-1 shots as patent expiries approach.",
       "src": [
         [
           "Reuters via Investing.com",
-          "https://investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
-          "17 Dec"
+          "https://www.investing.com/news/stock-market-news/astrazeneca-agrees-to-acquire-obesity-drugmaker-rhythm-for-112-billion-5086581",
+          "15 Dec"
         ]
       ]
     },
     {
       "s": "biotech",
-      "tag": "Data",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
-      "h": "Alkermes jumps 23% as its sleep drug alixorexton succeeds in a mid-stage trial",
-      "sum": "Alkermes said on 16 Dec that alixorexton reduced daytime sleepiness in a 141-patient, eight-week phase 2 trial in idiopathic hypersomnia, with a split 24mg daily dose beating placebo by 5.3 points on the Epworth scale. Two of the four dose arms missed significance. Shares rose 23.3% to $65.84 by midday, and a phase 3 study is planned for 2027.",
-      "why": "Positive data strengthen the case for orexin-targeting pills, an emerging drug class for sleep disorders beyond narcolepsy.",
+      "h": "EU approves Lilly's Foundayo obesity pill, with launches planned in up to 30 countries",
+      "sum": "Eli Lilly said the European Commission approved Foundayo, its once-daily obesity pill, and that launches could reach up to 30 countries starting this month. In a 72-week trial, patients on the top dose who stayed on treatment lost 12.4kg on average, against 1.0kg on placebo.",
+      "why": "A needle-free option could widen access to obesity treatment in Europe as drugmakers compete on price and convenience.",
       "src": [
         [
-          "GuruFocus",
-          "https://www.gurufocus.com/news/9259935/alkermes-stocks-surge-233-after-sleep-drug-succeeds-in-midstage-hypersomnia-study",
-          "16 Dec"
+          "Quartz",
+          "https://qz.com/lilly-foundayo-europe-launch-30-countries-obesity-pill-121826",
+          "18 Dec"
         ]
       ]
     },
@@ -488,18 +454,13 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Oil eases after a two-day surge but heads for a weekly gain of more than 5%",
-      "sum": "Brent fell about 1.2% to near $88.50 a barrel by mid-morning in Europe on 18 Dec, after gains of about 3% and 4% in the previous two sessions, leaving it on track for a weekly rise above 5%. Iran hit at least eight tankers on 17 Dec, a daily record for the war, and six were carrying crude.",
+      "h": "Brent settles at $90 for a 6% weekly gain after renewed attacks on tankers",
+      "sum": "Brent rose 0.39% to settle at $90.01 a barrel on 18 Dec, up 6.18% for the week, while US crude slipped 0.32% to $81.25 but gained 5.25% on the week. Both benchmarks rose about 3% on Wednesday and 4% on Thursday as attacks on Middle East tankers revived supply fears. Thin pre-holiday trading could exaggerate moves.",
       "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
       "src": [
         [
-          "Benzinga",
-          "https://www.benzinga.com/markets/equities/26/12/64283064/stock-market-today-dow-sp-500-futures-mixed-after-howard-lutnick-faces-scrutiny-at-nvidia-hearing-mu-ske-nvo-in-focus",
-          "18 Dec"
-        ],
-        [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html",
+          "EnergyNow",
+          "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
           "18 Dec"
         ]
       ]
@@ -509,14 +470,14 @@
       "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "South Korea approves $7.6B more for a $22.3B Texas gas plant to power data centres",
-      "sum": "South Korea approved a second $7.6B tranche for Project Star, a 6.47GW gas-fired power plant in Encinal, Texas, costing $22.3B in total, with NextEra Energy among its developers. At full scale it would supply a 5GW data centre campus planned next door. The money flows through an investment vehicle set up under the US-Korea trade deal.",
-      "why": "AI data centres are becoming a major new source of gas demand, drawing foreign capital into US power generation.",
+      "h": "Exxon and Chevron sign preliminary deals to return to Iraq's giant oilfields",
+      "sum": "Iraq's government said it signed preliminary development agreements with ExxonMobil for the Majnoon field, targeting capacity of 970,000 barrels a day, and with Chevron for West Qurna-2, targeting 800,000 barrels a day. Chevron also signed a term sheet for the Nasiriyah field. Exxon left Iraq's upstream sector in 2024 and Chevron in 2025.",
+      "why": "A return of US majors would bring capital to Iraq's ageing fields and add large, low-cost reserves to their portfolios.",
       "src": [
         [
-          "OilPrice.com",
-          "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
-          "18 Dec"
+          "Bloomberg via Rigzone",
+          "https://rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article",
+          "16 Dec"
         ]
       ]
     },
@@ -564,37 +525,79 @@
     },
     {
       "s": "autos",
-      "tag": "Setback",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Stellantis denies plans to raise capital after its shares slump to a record low",
-      "sum": "Stellantis said on 17 Dec it is not considering a capital increase and called talks on payment terms with individual suppliers normal practice, after reports that year-end payments had been pushed into 2027. Its shares fell 9% to a record low of €2.582 in Milan on 16 Dec and are down over 70% this year.",
-      "why": "Investors are watching for signs of cash strain at a carmaker whose production cuts already weigh on European suppliers.",
+      "new": true,
+      "h": "European Parliament votes to soften the 2035 ban on new petrol and diesel cars",
+      "sum": "MEPs voted 363-189, with 102 abstentions, on 15 Dec to cut the 2035 CO2 target for new cars to 87.5% below 2021 levels, rising to 95% with credits for low-carbon EU steel, instead of 100%. Vans would face an 80% cut. Talks with member states follow, and the 100% rule stays in force until a deal is enacted.",
+      "why": "A softer target would let carmakers keep selling some combustion and hybrid models after 2035, easing pressure on costly EV plans.",
       "src": [
         [
-          "Stellantis",
-          "https://www.globenewswire.com/news-release/2026/12/17/3423839/0/en/stellantis-comments-on-market-rumors.html",
-          "17 Dec"
-        ],
-        [
-          "Euronews",
-          "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
-          "16 Dec"
+          "Brussels Signal",
+          "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/",
+          "15 Dec"
         ]
       ]
     },
     {
       "s": "autos",
-      "tag": "Regulatory",
+      "tag": "Setback",
       "lead": false,
       "new": true,
-      "h": "Jaguar Land Rover asks an Australian court to block BYD's Defender-like Ti 7",
-      "sum": "JLR sought an injunction in Australia's Federal Court on 18 Dec to keep BYD's Ti 7 plug-in hybrid SUV out of showrooms, alleging it resembles the Defender and misleads buyers. BYD, which plans an Australian launch in the first half of 2027, rejected the claims. A Dutch court issued a provisional EU-wide injunction against the Ti 7 in November.",
-      "why": "Design disputes are becoming a new hurdle for Chinese carmakers expanding into markets where Western brands hold strong intellectual property.",
+      "h": "Tesla pauses driverless rides in two Texas cities after an empty Cybercab crash",
+      "sum": "Tesla suspended robotaxi rides in Round Rock and Pflugerville, Texas, after an empty Cybercab hit a barrier on a 45mph road, and restricted service on faster roads. No one was hurt, and NHTSA has contacted Tesla without opening a formal probe. California is reviewing Tesla's driverless testing permit application. Tesla shares rose 4.23% on 18 Dec.",
+      "why": "Safety incidents could slow approvals for Tesla's robotaxi expansion, a key part of the case for its valuation.",
       "src": [
         [
-          "CarNewsChina",
-          "https://carnewschina.com/2026/12/18/jaguar-land-rover-takes-byd-to-court-in-australia-to-block-ti-7-launch",
+          "Benzinga",
+          "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash",
+          "18 Dec"
+        ],
+        [
+          "TradingKey",
+          "https://www.tradingkey.com/news/market-movers/262354697-market-movers-tsla-20261218",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Data",
+      "lead": true,
+      "new": true,
+      "h": "US consumer sentiment climbs to a 10-month high as inflation worries ease",
+      "sum": "The University of Michigan's consumer sentiment index rose to 56.4 in December from 51.5 in November, its highest in 10 months, and long-run inflation expectations eased to 3.2% from 3.3%. The NRF expects a record 173.8 million Americans to shop on Super Saturday, 19 Dec, and holiday spending to rise 4.2% to $1.013T.",
+      "why": "Improving confidence during the final shopping stretch bodes well for retailers' holiday sales.",
+      "src": [
+        [
+          "CFO Dive",
+          "https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/",
+          "18 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/media-advertising/articles/super-saturday-sales-outpace-last-165457418.html",
+          "14 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Darden jumps 6% as Olive Garden signs an exclusive Uber Eats delivery deal",
+      "sum": "Darden shares rose 6% to $245.37 on 18 Dec, near a record, after it made Uber Eats the exclusive third-party delivery marketplace for participating US brands, starting with Olive Garden in early 2027. Quarterly sales rose 6% to $3.29B and Olive Garden same-store sales grew 3.7%, though EPS of $2.21 was about 5 cents short of forecasts.",
+      "why": "Exclusive deals with large chains could reshape competition among delivery apps for restaurant orders.",
+      "src": [
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/dri-stock-jumps-exclusive-uber-174000955.html",
+          "18 Dec"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
           "18 Dec"
         ]
       ]
@@ -602,7 +605,7 @@
     {
       "s": "retail",
       "tag": "Earnings",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Nike shares slide after an 11% sales drop and a 29% fall in Greater China revenue",
       "sum": "Nike's fiscal second-quarter revenue fell 11% to $11.02B, below forecasts, and EPS dropped to 37 cents from 53 cents. Greater China sales slid 29% to $1.01B and all four regions declined. Nike kept its guidance for a high single-digit full-year sales fall, and its shares were down 2.4% in premarket trade on 18 Dec.",
@@ -621,59 +624,43 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
-      "h": "UK retail sales rise 0.3% in November as Black Friday deals lift online spending",
-      "sum": "Retail sales in Great Britain rose 0.3% in November from October, the ONS said on 18 Dec, after a revised 0.6% gain, and were 2.7% higher than a year earlier. Non-store retailers grew 0.6% on Black Friday promotions and department stores 1.6%, while food store sales fell 1.1%.",
-      "why": "Discount-led gains point to price-sensitive shoppers, leaving UK retailers reliant on promotions through the Christmas quarter.",
-      "src": [
-        [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/uk-retail-sales-november-2026/",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Restructuring",
-      "lead": false,
+      "s": "media",
+      "tag": "Milestone",
+      "lead": true,
       "new": false,
-      "h": "Elliott steps up pressure on PepsiCo and sounds out potential board candidates",
-      "sum": "Elliott Management, which disclosed a roughly $4B PepsiCo stake last year, is approaching possible director candidates and seeking input on improving performance, the Wall Street Journal reported on 17 Dec. The activist wants PepsiCo to revive its soda business and lift its share price. PepsiCo stock is down 5% this year, while Coca-Cola's is up 33%.",
-      "why": "A proxy fight would raise pressure on big food and drinks makers to sell brands or cut costs as sales volumes stall.",
+      "h": "Avengers: Doomsday sets a $75M preview record and eyes the biggest US opening ever",
+      "sum": "Marvel's Avengers: Doomsday took a record $75M from Thursday previews in the US, beating the $72M set by Spider-Man: Brand New Day, and Deadline projects a $360M-$380M opening weekend against the $360M record. Dune: Part Three made $20M from previews, with its weekend forecast trimmed to $85M-$92M.",
+      "why": "A record weekend would lift Disney's studio earnings and cinema chains' year-end takings at a crucial time for theatres.",
       "src": [
         [
-          "Reuters via WHTC",
-          "https://whtc.com/2026/12/17/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports/",
-          "17 Dec"
+          "Just Jared",
+          "https://www.justjared.com/2026/12/18/avengers-doomsday-sets-box-office-record-for-thursday-previews-on-track-for-record-opening-weekend-too/",
+          "18 Dec"
+        ],
+        [
+          "Box Office Watch",
+          "https://boxofficewatch.com/analysis/week-51",
+          "18 Dec"
         ]
       ]
     },
     {
       "s": "media",
-      "tag": "Milestone",
-      "lead": true,
+      "tag": "Data",
+      "lead": false,
       "new": true,
-      "h": "Avengers: Doomsday sets a US preview record of $72M-plus as Dune 3 adds $19M",
-      "sum": "Marvel's Avengers: Doomsday took more than $72M from Thursday previews in the US, an all-time record by early estimates, while Dune: Part Three made over $19M. Doomsday had already grossed $101.3M overseas on its 16 Dec opening day. Analysts expect the two films to challenge the $437.4M North American weekend record set in July.",
-      "why": "A record weekend would boost Disney's studio earnings and cinema chains' year-end takings despite mixed reviews for Doomsday.",
+      "h": "Skydance overtakes YouTube as the biggest US TV distributor in Nielsen's ranking",
+      "sum": "Skydance, which combined Paramount and Warner Bros. Discovery in a $110B deal that closed in October, took 14.4% of US TV viewing that month, ahead of YouTube's 13.5%, in Nielsen's Media Distributor Gauge. YouTube had led from February to September and still leads in streaming, where Skydance has 3.2%.",
+      "why": "Scale gives Skydance more leverage with advertisers and pay-TV distributors, though it still trails rivals in streaming.",
       "src": [
         [
-          "IBTimes Singapore",
-          "https://www.ibtimes.sg/avengers-doomsday-shatters-box-office-preview-record-72m-dune-3-surges-past-19m-97675",
-          "18 Dec"
+          "Cynopsis",
+          "https://cynopsis.com/cynopsis-12-16-2026-youtube-finally-cedes-its-tv-dominance-to-skydance",
+          "16 Dec"
         ],
         [
-          "Reuters via NewsBreak",
-          "https://www.newsbreak.com/reuters-555486/5076694420809-dunesday-draws-crowds-to-cinemas-for-epic-box-office-battle",
-          "17 Dec"
-        ],
-        [
-          "Cosmic Book News",
-          "https://cosmicbook.news/doomsday-101-million",
+          "Ministry of Sport",
+          "https://ministryofsport.com/skydance-claims-14-4-tv-viewing-share-in-october-2026-after-110-billion-acquisition-of-warner-bros-discovery-and-paramount/",
           "17 Dec"
         ]
       ]
@@ -699,19 +686,35 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Senate tries to rescue the $1.15T defense bill after a third House defeat",
-      "sum": "The House voted 205-216 on 17 Dec on a fast-track attempt to pass the fiscal 2027 NDAA, its third failure this month. No Senate vote had been scheduled by Thursday evening, though Senator Roger Wicker said he would press for one. Some Democrats want to cut off funds for offensive Iran operations, limits Trump has threatened to veto.",
-      "why": "Failure would let more than 30 types of military bonuses lapse at year-end and stall authorisations for Golden Dome missile defence.",
+      "h": "Wicker warns bonuses and pay rises will lapse unless Congress passes the defense bill",
+      "sum": "Senate Armed Services chairman Roger Wicker urged passage of the fiscal 2027 NDAA in a floor speech on 18 Dec, after three House defeats. Without it, enlistment bonuses lapse, lower ranks' 6% pay rise falls to 3.6% and $14B of construction in 40 states stalls. He said Iran funding limits belong in a spending bill. Congress ends on 3 Jan.",
+      "why": "Failure would end a 65-year run of annual defense bills and hold up 38 multi-year purchase authorities that contractors rely on.",
       "src": [
+        [
+          "Sen. Roger Wicker",
+          "https://www.wicker.senate.gov/2026/12/18/chairman-wicker-warns-of-expiring-authorities-significant-bipartisan-legislation/",
+          "18 Dec"
+        ],
         [
           "The Defense Post",
           "https://thedefensepost.com/2026/12/17/us-fails-pass-defense-bill/",
           "17 Dec"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Anduril in talks to raise money at a valuation above $105B, Business Insider reports",
+      "sum": "Defense tech startup Anduril is in talks to raise funds at a valuation of $105B to $120B, Business Insider reported on 17 Dec, up from $61B in a $5B round in May. Anduril, which called the report speculation, forecasts 2026 revenue of $4.3B, up from $2.2B in 2025, with an operating loss of about $1.2B.",
+      "why": "Soaring private valuations show investors betting that software-led startups will win a bigger share of defense budgets.",
+      "src": [
         [
-          "Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/senate-scrambles-save-ndaa-house-222949594.html",
-          "17 Dec"
+          "24/7 Wall St.",
+          "https://247wallst.com/investing/2026/12/18/defense-startup-anduril-is-raising-at-over-105-billion/",
+          "18 Dec"
         ]
       ]
     },
@@ -732,22 +735,6 @@
         [
           "KOMO News",
           "https://komonews.com/news/local/ups-to-buy-20-boeing-everett-factory-freighters-to-expand-long-range-cargo-capacity-and-global-reach-layoffs-freighter-planes-cargo-delivery-777x-777f-7778f",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Cerberus completes its purchase of Airbus's US satellite unit, renamed Republic Space",
-      "sum": "Cerberus Capital Management closed its acquisition of the space systems business of Airbus U.S. Space & Defense on 17 Dec. The unit builds satellite platforms for national security and commercial missions at a plant next to Kennedy Space Center and says it has supported more than 700 satellite launches. No price was disclosed.",
-      "why": "The deal adds another privately backed US satellite maker competing for national-security and commercial contracts.",
-      "src": [
-        [
-          "Cerberus via PR Newswire",
-          "https://prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html",
           "17 Dec"
         ]
       ]
@@ -780,38 +767,33 @@
     },
     {
       "s": "property",
-      "tag": "Earnings",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Lennar shares drop 8% after a profit miss and a forecast for fewer, cheaper homes",
-      "sum": "Lennar earned an adjusted 79 cents a share in its fiscal fourth quarter, against $1.43 expected, as revenue fell 14% to $7.65B. Incentives reached 12.9% of revenue and home sales margins slid to 12.2% from 17.0%. It expects about 70,000 deliveries in fiscal 2027, roughly 10% fewer, and shares fell about 8% on 17 Dec.",
-      "why": "Heavy discounting at one of the largest US homebuilders signals shrinking margins across the sector as high mortgage rates deter buyers.",
+      "h": "US pending home sales slip 0.6% in November and are down 18.8% from a year ago",
+      "sum": "The National Association of Realtors' pending home sales index fell 0.6% in November to 62.7 and was 18.8% lower than a year earlier, it said on 17 Dec. Contract signings rose in the Northeast and West but fell 2.0% in the South and 1.1% in the Midwest. Chief economist Lawrence Yun called affordability historically low.",
+      "why": "Falling contract signings point to weak home closings into early 2027, squeezing brokers, mortgage lenders and homebuilders.",
       "src": [
         [
-          "Lennar",
-          "https://newsroom.lennar.com/2026-12-16-Lennar-Reports-Fourth-Quarter-and-Fiscal-2026-Results",
-          "16 Dec"
-        ],
-        [
-          "Pomegra",
-          "https://pomegra.io/news/lennar-len-q4-2026-shares-fall-8-on-earnings-miss",
+          "NAR",
+          "https://www.nar.realtor/newsroom/pending-home-sales-decreased-0-6-percent-in-november-2026",
           "17 Dec"
         ]
       ]
     },
     {
       "s": "property",
-      "tag": "Rates",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "US 30-year mortgage rate falls to 7.15%, its lowest level in more than a month",
-      "sum": "The average 30-year fixed mortgage rate fell to 7.15% in the week to 17 Dec from 7.23% a week earlier, Freddie Mac said, but remains well above 6.21% a year ago. The average 15-year rate rose to 6.55% from 6.51%.",
-      "why": "The small dip offers little relief to buyers and homebuilders while 10-year Treasury yields hover near 5%.",
+      "new": true,
+      "h": "China's new home prices fall again in November, though the biggest cities post gains",
+      "sum": "New home prices in China fell 0.1% in November from October and 2.2% from a year earlier, Reuters calculated from official data released on 15 Dec, the slowest annual decline since October last year. Prices rose in the largest cities, but smaller cities showed no sign of bottoming. Capital Economics does not expect a national bottom before 2028.",
+      "why": "A prolonged slide keeps pressure on Chinese developers and on demand for steel, cement and other building materials across Asia.",
       "src": [
         [
-          "Freddie Mac",
-          "https://www.globenewswire.com/news-release/2026/12/17/3423926/0/en/mortgage-rates-fall-to-7-15.html",
-          "17 Dec"
+          "Reuters via KFGO",
+          "https://kfgo.com/2026/12/14/chinas-new-home-prices-fall-again-in-november/",
+          "15 Dec"
         ]
       ]
     },
@@ -838,9 +820,25 @@
     },
     {
       "s": "sgmy",
-      "tag": "Markets",
+      "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "Singapore's non-oil export growth slows to 28.3% even as AI electronics surge 149%",
+      "sum": "Singapore's non-oil domestic exports rose 28.3% from a year earlier in November, down from 79.8% in October, Enterprise Singapore said on 17 Dec. Electronics shipments jumped 149.2% on AI-related demand, while non-electronics fell 10.2%, with pharmaceuticals the main drag.",
+      "why": "AI hardware is carrying Singapore's trade, leaving exports exposed to any slowdown in data centre spending or new chip curbs.",
+      "src": [
+        [
+          "AsiaOne",
+          "https://www.asiaone.com/money/singapore-non-oil-exports-2026-november",
+          "17 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
       "h": "Singapore's three big banks shed about $44B in value on AI lending worries",
       "sum": "DBS, OCBC and UOB have lost about $44B in market value since the US tightened AI chip export rules in mid-November, Bloomberg reported on 18 Dec. The banks led regional data centre lending, though such loans are under 2% of total loans at DBS and UOB and about 3% at OCBC. DBS shares are down about 23% since 1 Oct.",
       "why": "New US licensing rules for AI chips in Singapore and Malaysia threaten the data centre boom that had lifted bank lending and valuations.",
@@ -872,33 +870,9 @@
           "18 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "Nestle Malaysia sells its ice cream business for RM1.8B and plans a special dividend",
-      "sum": "Nestle Malaysia agreed on 17 Dec to sell its ice cream unit to Froneri, a joint venture of Nestle SA and PAI Partners, for a base cash price of RM1.8B, above PwC Capital's RM1.01B to RM1.17B valuation. About RM1.18B of the roughly RM1.58B net proceeds will fund a special dividend, with the rest used to cut debt.",
-      "why": "The deal mirrors Nestle's global exit from ice cream as it focuses on coffee, pet care, nutrition and snacks.",
-      "src": [
-        [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/18/nestle-malaysia-exits-ice-cream-business",
-          "18 Dec"
-        ]
-      ]
     }
   ],
   "week": [
-    {
-      "dow": "Fri",
-      "day": "18",
-      "mon": "Dec",
-      "ev": "Quarterly options expiry",
-      "note": "Nasdaq-100 rebalancing trades also hit the close",
-      "key": false
-    },
     {
       "dow": "Sat",
       "day": "19",
@@ -916,11 +890,19 @@
       "key": false
     },
     {
+      "dow": "Tue",
+      "day": "22",
+      "mon": "Dec",
+      "ev": "US consumer confidence",
+      "note": "Conference Board December reading, 10am ET",
+      "key": false
+    },
+    {
       "dow": "Wed",
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "Plus third-quarter GDP; Singapore November CPI also due",
+      "note": "Core seen at 3.3%; Q3 GDP and Singapore November CPI also due",
       "key": true
     },
     {
@@ -948,11 +930,11 @@
       "key": false
     },
     {
-      "dow": "Thu",
-      "day": "31",
+      "dow": "Wed",
+      "day": "30",
       "mon": "Dec",
-      "ev": "OPEC+ output levels expire",
-      "note": "No production quotas have been set for 2027",
+      "ev": "Fed minutes from the December meeting",
+      "note": "Record of the 9 Dec rate hike, 2pm ET",
       "key": false
     },
     {
