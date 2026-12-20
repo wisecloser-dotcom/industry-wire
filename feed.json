@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-20T00:02:55Z"
+    "label": "Midday edition",
+    "updated": "2026-12-20T04:49:41Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,100",
-      "chg": "+2.8%",
-      "dir": "up",
-      "asof": "Sun 20 Dec, 8am SGT, 24h"
+      "val": "~$46,400",
+      "chg": "−1.3%",
+      "dir": "down",
+      "asof": "Sun 20 Dec, 12:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Iran presses its Hormuz mine campaign",
-      "t": "claiming two more tankers ablaze on Saturday, while Trump says Iran will have no oil within two weeks as the US blockade tightens."
+      "b": "Iran claims four tanker hits in a day",
+      "t": "near Hormuz and halts shipping overnight for storms, keeping a risk premium in oil before Monday's open."
+    },
+    {
+      "b": "Avengers heads for an all-time box office weekend",
+      "t": "after a record $180M first day, with The Numbers projecting a $388M debut and $533M worldwide through Friday."
     },
     {
       "b": "Stocks head into Christmas week on a rally",
-      "t": "after a 3.3% weekly gain, with Anthropic joining the Nasdaq 100 on Monday and PCE inflation data due Wednesday."
-    },
-    {
-      "b": "Hollywood heads for its biggest weekend ever",
-      "t": "as Avengers: Doomsday takes $180M on day one and tracks toward a $370M opening, which would beat July's all-time high."
+      "t": "with Anthropic joining the Nasdaq 100 on Monday and PCE inflation data due Wednesday as January hike bets stay high."
     }
   ],
   "sectors": [
@@ -198,27 +198,6 @@
       ]
     },
     {
-      "s": "markets",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "SEC scraps its two-decade-old order protection rule for US stock trading",
-      "sum": "The SEC rescinded Rule 611 of Regulation NMS on 18 Dec, ending a 2005 requirement that trades not execute at prices worse than the best quote shown on another venue, along with limits on locked and crossed quotes. The change takes effect 180 days after publication in the Federal Register.",
-      "why": "Exchanges and brokers gain more freedom in routing orders, which the SEC expects to improve execution for large institutional trades.",
-      "src": [
-        [
-          "SEC",
-          "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-          "18 Dec"
-        ],
-        [
-          "MLQ.ai",
-          "https://mlq.ai/news/sec-rescinds-2005-reg-nms-trade-through-rule-611-and-locked-market-rule-610e/",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
       "s": "tech",
       "tag": "Milestone",
       "lead": true,
@@ -241,6 +220,22 @@
           "Yahoo Finance",
           "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
           "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "US plans to require location checks on AI chips within weeks, Lutnick says",
+      "sum": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 Dec that a rule requiring chipmakers to build location-verification software into AI chips would come within weeks, and that remote-access curbs would extend to US data centres. He said 127,000 Nvidia H200 chips had gone to China under licences carrying a 25% government cut.",
+      "why": "Tracking requirements would add compliance costs for chipmakers and tighten scrutiny of AI chip buyers in Southeast Asia.",
+      "src": [
+        [
+          "Fortune",
+          "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+          "17 Dec"
         ]
       ]
     },
@@ -271,32 +266,6 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "Earnings",
-      "lead": false,
-      "new": false,
-      "h": "Micron falls 6% as export licensing clouds its outlook despite record sales",
-      "sum": "Micron's fiscal first-quarter revenue jumped 366% to $63.61B with an 87% adjusted gross margin, but its forecast of about $68B for the current quarter points to slower growth. CEO Sanjay Mehrotra said export licensing, data centre rules and financing, and weak consumer markets had hit demand. Shares fell 6.2% on 18 Dec.",
-      "why": "Micron's caution suggests US chip controls are starting to dent AI hardware demand even as memory supply stays tight.",
-      "src": [
-        [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-          "17 Dec"
-        ],
-        [
-          "Financial Markets",
-          "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
-          "19 Dec"
-        ],
-        [
-          "Miltonberg Edge",
-          "https://miltonbergedge.com/daily/2026-12-18",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
       "tag": "Rates",
       "lead": true,
@@ -321,7 +290,7 @@
       "s": "banking",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US bank stocks end a record 12-day slide but stay in a bear market",
       "sum": "The SPDR S&P Bank ETF ended its longest losing streak on record on 16 Dec after 12 straight declines, leaving the KBW Bank Index about 24% below its 14 Aug peak. Analysts cite a flatter yield curve as the Fed signals more hikes in 2027, plus cyberattacks on financial firms.",
       "why": "Tighter lending margins and cyber risks threaten bank earnings into 2027, though some analysts argue the sell-off has gone too far.",
@@ -369,19 +338,14 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin holds above $47,000 into the weekend after an ether-led rebound",
-      "sum": "Bitcoin traded near $47,100 early on 20 Dec Singapore time, up about 3% in 24 hours and roughly 11% above its 16 Dec low of $42,507. Ether held near $1,560 after jumping almost 10% on 19 Dec. The Crypto Fear and Greed Index still read 12, signalling extreme fear.",
-      "why": "The bounce eases pressure on exchanges and crypto lenders, but extreme fear readings and thin volume leave its durability in doubt.",
+      "h": "Bitcoin slips back toward $46,000 as Friday's rebound fades",
+      "sum": "Bitcoin traded near $46,400 at midday on 20 Dec Singapore time, down about 1.3% over 24 hours on Gemini exchange data, after a 7% jump on 19 Dec had lifted it above $47,000. Ether was near $1,547. The Crypto Fear and Greed Index read 12 on 19 Dec, signalling extreme fear.",
+      "why": "The fading bounce and extreme fear readings suggest thin weekend trading, not fresh institutional demand, drove the recovery.",
       "src": [
         [
           "The Company Chronicle",
           "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
           "19 Dec"
-        ],
-        [
-          "Bloomingbit",
-          "https://en.bloomingbit.io/feed/news/126932",
-          "18 Dec"
         ]
       ]
     },
@@ -405,7 +369,7 @@
       "s": "fintech",
       "tag": "Product",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Binance to launch round-the-clock futures on gold, silver, SanDisk and a chip ETF",
       "sum": "Binance said it will list USDC-settled perpetual futures on gold, silver, SanDisk shares and the SOXL leveraged chip ETF, with trading starting on 21 Dec. The gold and silver contracts allow leverage of up to 100 times, and all four markets trade around the clock.",
       "why": "Crypto exchanges are moving into 24-hour trading of traditional assets, competing directly with brokers and futures exchanges.",
@@ -475,19 +439,19 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Iran says two more tankers hit mines near Hormuz as Trump vows to cut off its oil",
-      "sum": "Iran's Revolutionary Guards said two tankers struck mines and caught fire on 19 Dec, one north of Oman's Ghanam Island; there was no independent confirmation. UKMTO logged six tanker strikes on 17-18 Dec. Trump said on 18 Dec that Iran would have no oil within two weeks, as the US blockade and new sanctions tighten.",
-      "why": "Repeated strikes keep a risk premium in oil before Monday's open, after Brent gained 6.2% last week.",
+      "h": "Iran claims four tankers hit in a day as storms halt Hormuz shipping overnight",
+      "sum": "Iran's Revolutionary Guards said four tankers caught fire after explosions on 19 Dec during ship-to-ship crude transfers in the eastern Strait of Hormuz; none were named and there was no independent confirmation. Iran also barred Hormuz traffic from Saturday evening to Sunday morning, citing storms. Trump said on 18 Dec that Iran would have no oil within two weeks.",
+      "why": "Repeated attack claims keep a risk premium in oil before Monday's open, though Julius Baer sees no meaningful supply disruption yet.",
       "src": [
         [
-          "Press TV (Iranian state media)",
-          "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames",
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
           "19 Dec"
         ],
         [
-          "Euronews",
-          "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-          "18 Dec"
+          "TASS",
+          "https://tass.com/world/2238365",
+          "19 Dec"
         ],
         [
           "Udayavani",
@@ -501,10 +465,15 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Brent settles at $90 for a 6.2% weekly gain after renewed attacks on tankers",
-      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, up 6.2% for the week, while US crude slipped 0.32% to $81.25 but gained 5.2% on the week. Attacks on tankers in and around the Gulf revived supply fears, and thin pre-holiday trading could exaggerate moves.",
+      "h": "Brent settles at $90, up more than 5% on the week, after renewed tanker attacks",
+      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, its first close above $90 since 8 Dec, and gained more than 5% on the week, while US crude slipped 0.32% to $81.25. Iran reportedly hit at least eight tankers across the region within 24 hours on 17 Dec, the most since the war began in February.",
       "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
       "src": [
+        [
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
+          "19 Dec"
+        ],
         [
           "Nation Thailand",
           "https://nationthailand.com/news/world/40074805",
@@ -516,7 +485,7 @@
       "s": "energy",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "TotalEnergies takes 25% of NextDecade's next Texas LNG expansion and signs 20-year deal",
       "sum": "TotalEnergies agreed on 17 Dec to take 25% stakes in the joint ventures for NextDecade's Train 6 and RG2 projects at Rio Grande LNG in Texas, and to buy about 1.5 million tonnes a year for 20 years. It will also buy about $121M of NextDecade shares. A Train 6 investment decision is targeted for late 2027.",
       "why": "Backing from a European major helps finance new US LNG export capacity while Gulf shipping remains disrupted.",
@@ -553,7 +522,7 @@
       "s": "autos",
       "tag": "Restructuring",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Volvo Cars sells its Chengdu plant and 75% of its Ghent factory to Geely companies",
       "sum": "Volvo Cars will sell its Chengdu plant to a Geely Auto unit for 1.43B yuan and 75% of its Ghent, Belgium, factory to a Geely joint venture at a preliminary equity value of 343M euros, CnEVPost reported on 18 Dec. Volvo will keep building cars at both sites under contract, after a third-quarter operating loss of SEK 5.6B.",
       "why": "Sharing plants with its Chinese parent cuts Volvo's fixed costs as China sales fall and its cash reserves shrink.",
@@ -614,22 +583,6 @@
     },
     {
       "s": "retail",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US consumer sentiment climbs to a 10-month high as inflation worries ease",
-      "sum": "The University of Michigan's consumer sentiment index rose to 56.4 in December from 51.5 in November, its highest in 10 months, and long-run inflation expectations eased to 3.2% from 3.3%.",
-      "why": "Improving confidence during the final shopping stretch bodes well for retailers' holiday sales.",
-      "src": [
-        [
-          "CFO Dive",
-          "https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
       "tag": "Earnings",
       "lead": false,
       "new": false,
@@ -655,17 +608,33 @@
       ]
     },
     {
+      "s": "retail",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
+      "h": "US consumer sentiment climbs to a 10-month high as inflation worries ease",
+      "sum": "The University of Michigan's consumer sentiment index rose to 56.4 in December from 51.5 in November, its highest in 10 months, and long-run inflation expectations eased to 3.2% from 3.3%.",
+      "why": "Improving confidence during the final shopping stretch bodes well for retailers' holiday sales.",
+      "src": [
+        [
+          "CFO Dive",
+          "https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
       "s": "media",
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "Avengers: Doomsday sets a $180M opening-day record and tracks for a $370M debut",
-      "sum": "Marvel's Avengers: Doomsday took about $180M in the US from Thursday previews and Friday, a record, and Deadline projects a $370M three-day opening, ahead of Spider-Man: Brand New Day's $360.1M record from July. Dune: Part Three took $40M on its first day, and the weekend market is tracking an all-time high near $477M.",
+      "h": "Avengers: Doomsday heads for a record $388M debut after a $180M first day",
+      "sum": "Avengers: Doomsday took $180M in North America from Thursday previews and Friday, the biggest single day on record, and The Numbers projects a $388M three-day opening, beating July's $360M record. It added $353M from 52 overseas markets through Friday. Dune: Part Three is tracking $83.7M, putting the weekend near an all-time high of $488M.",
       "why": "A record frame lifts Disney and cinema chains, capping a year in which the box office bounced back.",
       "src": [
         [
-          "TV Insider via Yahoo",
-          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-headed-time-record-173929738.html",
+          "The Numbers",
+          "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus",
           "19 Dec"
         ],
         [
@@ -745,26 +714,47 @@
     },
     {
       "s": "aero",
-      "tag": "Policy",
+      "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "Trump presses South Korea on troop costs as both sides pledge warship cooperation",
-      "sum": "At a two-hour Mar-a-Lago summit on 18 Dec, Trump pressed President Lee Jae Myung over the cost of stationing about 28,500 US troops in South Korea and the US trade deficit. The leaders agreed to speed up shipbuilding cooperation, including naval vessels, and Lee sought faster progress on nuclear-powered submarines.",
-      "why": "Closer warship cooperation could open US naval work to Korean shipyards, while troop-cost demands add strain to the alliance.",
+      "h": "US clears about $6B of bomb sales to Israel over Democratic objections",
+      "sum": "The Trump administration notified Congress on 18 Dec of about $6B in weapons sales to Israel, including large and small-diameter bombs, The Washington Post reported. Senator Jeanne Shaheen said the end-of-session timing sidestepped holds she had placed. The State Department said it had notified 13 sales to four countries worth $7.75B in total.",
+      "why": "The orders add to munitions demand for US weapons makers as Middle East wars drain stockpiles.",
       "src": [
         [
-          "Aju Press",
-          "https://www.ajupress.com/view/20261219135527286",
+          "AFP via Dawn",
+          "https://www.dawn.com/news/2052328",
           "19 Dec"
         ],
         [
-          "South China Morning Post",
-          "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "IANS via Social News XYZ",
+          "https://www.socialnews.xyz/2026/12/19/us-clears-6-billion-arms-sale-to-israel/",
+          "19 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "Singapore unveils its first F-35B stealth fighter at Lockheed's Texas plant",
+      "sum": "The Republic of Singapore Air Force rolled out its first F-35B at Lockheed Martin's Fort Worth facility on 19 Dec. Singapore has ordered 20 F-35s, 12 B models and eight A models, with eight more F-35Bs due in 2028 and the F-35As around 2030. Aircrew training starts in 2027 at Ebbing Air National Guard Base in Arkansas.",
+      "why": "The jets, costed at about $4.06B with equipment, extend Lockheed's Asian export base as F-35 deliveries top 1,420.",
+      "src": [
+        [
+          "MINDEF Singapore",
+          "https://www.mindef.gov.sg/news-and-events/latest-releases/19dec26-nr/",
           "19 Dec"
         ],
         [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/politics/2026/12/19/korea-us-leaders-reaffirm-shipbuilding-cooperation",
+          "The Star",
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/singapores-first-f-35b-jet-unveiled-at-ceremony-in-texas-will-be-based-in-arkansas",
+          "19 Dec"
+        ],
+        [
+          "Defence Industry Europe",
+          "https://defence-industry.eu/singapore-rolls-out-first-f-35b-stealth-fighter-as-lockheed-martins-global-f-35-deliveries-pass-1400-jets/",
           "19 Dec"
         ]
       ]
@@ -774,19 +764,19 @@
       "tag": "Event",
       "lead": false,
       "new": false,
-      "h": "SpaceX targets Sunday for its second try at catching both Starship stages",
-      "sum": "SpaceX has FAA clearance for Starship Flight 16, with a 75-minute window opening at 4pm ET on 20 Dec and backups on 21 and 22 Dec. It will try to catch both the Super Heavy booster and the ship with the launch tower, after Flight 15's booster ran short of fuel in November.",
+      "h": "SpaceX eyes Sunday for its Starship double-catch attempt, with Monday as backup",
+      "sum": "SpaceX is targeting 4pm ET on 20 Dec, 5am Monday in Singapore, for Starship Flight 16, with 21 Dec as backup; Elon Musk said there was \"some chance\" of flying Sunday if weather improves. It will try to catch both the booster and the ship with the launch tower, after Flight 15's booster ran short of fuel.",
       "why": "Catching both stages would move SpaceX closer to fully reusable launches that could sharply cut costs for satellites and space missions.",
       "src": [
+        [
+          "KRGV",
+          "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
+          "19 Dec"
+        ],
         [
           "Gizmodo",
           "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162",
           "18 Dec"
-        ],
-        [
-          "TipRanks",
-          "https://www.tipranks.com/news/spacex-targets-starship-flight-16-for-sunday-can-it-achieve-a-first-ever-double-catch",
-          "15 Dec"
         ]
       ]
     },
@@ -843,6 +833,32 @@
       ]
     },
     {
+      "s": "property",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "US builder sentiment sinks to its lowest since 2012 even as mortgage rates ease",
+      "sum": "The NAHB/Wells Fargo builder confidence index fell 1 point to 24 in December, its weakest since April 2012, and 42% of builders cut prices, by an average 7%, the most since December 2022. Freddie Mac's 30-year mortgage rate eased to 7.15% on 17 Dec from 7.23% a week earlier, against 6.21% a year ago.",
+      "why": "Deeper price cuts squeeze builder margins heading into 2027, with buyer traffic stuck near 15-year lows.",
+      "src": [
+        [
+          "NAHB",
+          "https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
+          "16 Dec"
+        ],
+        [
+          "Mortgage Daily",
+          "https://www.mortgagedaily.com/rates/mortgage-rates-weekly-recap-2026-12-19/",
+          "19 Dec"
+        ],
+        [
+          "BigGo Finance",
+          "https://finance.biggo.com/news/d3b2c75c-9046-424c-b821-a4970d462518",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
       "s": "sgmy",
       "tag": "Regulatory",
       "lead": true,
@@ -873,18 +889,18 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Bursa Malaysia ends a 13-day losing streak ahead of the KLCI's widening to 50 stocks",
-      "sum": "The FBM KLCI rose 4.84 points to 1,516.48 on 18 Dec, ending 13 straight losing sessions, as late buying in heavyweights such as Petronas Chemicals and Press Metal lifted the index. Turnover nearly doubled to RM3.38B. Rakuten Trade's Thong Pak Leng linked part of the buying to repositioning before the index widens to 50 stocks on Monday.",
-      "why": "A 50-stock benchmark reshuffles index fund holdings, while foreign selling and US chip curbs have weighed on Malaysian stocks this month.",
+      "h": "FBM KLCI widens to 50 stocks on Monday after Bursa ends a 13-day slide",
+      "sum": "The FBM KLCI expands from 30 to 50 constituents from 21 Dec, adding names such as Alliance Bank, Inari Amertron, Top Glove, Westports and ViTrox, and its coverage of Main Market value rises to about 70.5% from 58.8%. New entrants start at half weight. The index rose 4.84 points to 1,516.48 on 18 Dec, ending 13 straight losses.",
+      "why": "A broader benchmark reshuffles index fund holdings while foreign selling and US chip curbs weigh on Malaysian stocks.",
       "src": [
         [
           "The Star",
-          "https://www.thestar.com.my/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-as-late-buying-lifts-fbm-klci",
-          "18 Dec"
+          "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut",
+          "3 Dec"
         ],
         [
-          "Business Today",
-          "https://www.businesstoday.com.my/2026/12/18/bursa-malaysia-starts-lower-as-foreign-selling-weighs-on-sentiment/",
+          "The Star",
+          "https://www.thestar.com.my/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-as-late-buying-lifts-fbm-klci",
           "18 Dec"
         ]
       ]
@@ -938,7 +954,7 @@
       "day": "20",
       "mon": "Dec",
       "ev": "SpaceX Starship Flight 16",
-      "note": "Double-catch attempt; window opens 4pm ET, 5am SGT Monday",
+      "note": "Double-catch try; window opens 4pm ET, 5am SGT Monday; 21 Dec backup",
       "key": false
     },
     {
@@ -962,7 +978,7 @@
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "October core was 3.3%; Q3 GDP and Singapore November CPI also due",
+      "note": "October core was 3.3%; Q3 GDP, new home sales and Singapore November CPI also due",
       "key": true
     },
     {
