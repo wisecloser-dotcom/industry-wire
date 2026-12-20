@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-20T04:49:41Z"
+    "label": "Evening edition",
+    "updated": "2026-12-20T10:56:25Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$46,400",
-      "chg": "−1.3%",
+      "val": "~$46,330",
+      "chg": "−1.4%",
       "dir": "down",
-      "asof": "Sun 20 Dec, 12:45pm SGT, 24h"
+      "asof": "Sun 20 Dec, 6:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Iran claims four tanker hits in a day",
-      "t": "near Hormuz and halts shipping overnight for storms, keeping a risk premium in oil before Monday's open."
+      "b": "Rubio says Hormuz flows are back to 80%",
+      "t": "but nightly Iranian attacks and fresh tanker-fire claims keep Brent near $90 heading into Monday's open."
     },
     {
       "b": "Avengers heads for an all-time box office weekend",
-      "t": "after a record $180M first day, with The Numbers projecting a $388M debut and $533M worldwide through Friday."
+      "t": "with Saturday estimates pointing to a $388M North American debut and a near-record frame alongside Dune: Part Three."
     },
     {
-      "b": "Stocks head into Christmas week on a rally",
-      "t": "with Anthropic joining the Nasdaq 100 on Monday and PCE inflation data due Wednesday as January hike bets stay high."
+      "b": "Anthropic joins the Nasdaq 100 on Monday",
+      "t": "opening a short Christmas week in which Wednesday's PCE inflation data will test bets on a January Fed hike."
     }
   ],
   "sectors": [
@@ -225,9 +225,46 @@
     },
     {
       "s": "tech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
+      "h": "Nvidia board tells Congress it consulted Trump officials before reinstating Huang",
+      "sum": "In a 16 Dec letter to Senator Cory Booker, Nvidia's board said it saw no obvious replacement for Jensen Huang and spoke with National Intelligence Director Jay Clayton and Treasury Secretary Scott Bessent after he resigned on 12 Nov. A Vance adviser told the board on 22 Nov that reinstating him posed no security risk. Booker wants fuller answers.",
+      "why": "Congressional scrutiny of the CEO's return adds governance and political risk at the world's dominant AI chip supplier.",
+      "src": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+          "18 Dec"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/nvidia-board-letter-congress-jensen-huang-reinstated-121826",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Product",
+      "lead": false,
+      "new": true,
+      "h": "Google launches Gemini Helium, cutting coding costs as AI model prices tumble",
+      "sum": "Google released Gemini Helium on 18 Dec, saying it answers coding requests up to twice as fast as last month's Gemini 4 Hydrogen and trims the cost of coding tasks by 20% to 30% at unchanged per-token rates. It is rolling out in the Gemini app, Search's AI Mode, Workspace and the Gemini API.",
+      "why": "Rapid releases at flat or falling prices squeeze AI labs' margins while cutting costs for businesses building on their models.",
+      "src": [
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "US plans to require location checks on AI chips within weeks, Lutnick says",
       "sum": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 Dec that a rule requiring chipmakers to build location-verification software into AI chips would come within weeks, and that remote-access curbs would extend to US data centres. He said 127,000 Nvidia H200 chips had gone to China under licences carrying a 25% government cut.",
       "why": "Tracking requirements would add compliance costs for chipmakers and tighten scrutiny of AI chip buyers in Southeast Asia.",
@@ -240,38 +277,12 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Anthropic will block Claude from AI pretraining work and delays its next training run",
-      "sum": "Anthropic said on 18 Dec that, starting with its next Opus model, Claude will refuse work on LLM pretraining, including training data, tokenizers, model architectures, optimizers and scaling. It also pushed back its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models for its own research.",
-      "why": "A leading lab voluntarily slowing AI-assisted AI research adds pressure on rivals and regulators to weigh similar binding rules.",
-      "src": [
-        [
-          "Anthropic",
-          "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "18 Dec"
-        ],
-        [
-          "Reuters via Global Banking & Finance Review",
-          "https://www.globalbankingandfinance.com/anthropic-expands-claude-safeguards-block-pretraining/",
-          "18 Dec"
-        ],
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/anthropic-blocks-pretraining-research-claude-safeguards-december-19-2026",
-          "19 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
       "tag": "Rates",
       "lead": true,
       "new": false,
       "h": "Fed's Williams says AI-driven demand will likely require somewhat higher rates",
-      "sum": "New York Fed President John Williams told CNBC on 18 Dec that AI investment is a persistent demand shock that will add to inflation for a couple of years, implying somewhat higher rates. The Fed lifted its target range to 4.00%-4.25% on 9 Dec, and futures showed an 85% chance of another rise at the meeting ending 27 Jan.",
+      "sum": "New York Fed President John Williams told CNBC on 18 Dec that AI investment is a persistent demand shock that will lift inflation for a couple of years, implying somewhat higher rates. The Fed raised its range to 4.00%-4.25% on 9 Dec, and Goldman Sachs now expects the cycle's last hike in January rather than March.",
       "why": "Williams votes on every rate decision, so his view strengthens the case for a January hike and higher funding costs.",
       "src": [
         [
@@ -280,9 +291,9 @@
           "18 Dec"
         ],
         [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/fed-williams-ai-demand-higher-rates/",
-          "18 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
+          "16 Dec"
         ]
       ]
     },
@@ -338,9 +349,9 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin slips back toward $46,000 as Friday's rebound fades",
-      "sum": "Bitcoin traded near $46,400 at midday on 20 Dec Singapore time, down about 1.3% over 24 hours on Gemini exchange data, after a 7% jump on 19 Dec had lifted it above $47,000. Ether was near $1,547. The Crypto Fear and Greed Index read 12 on 19 Dec, signalling extreme fear.",
-      "why": "The fading bounce and extreme fear readings suggest thin weekend trading, not fresh institutional demand, drove the recovery.",
+      "h": "Bitcoin drifts lower near $46,300 as thin weekend trading erodes Friday's bounce",
+      "sum": "Bitcoin traded near $46,330 at 6:45pm Singapore time on 20 Dec, down about 1.4% over 24 hours on Gemini exchange data, after touching $47,424 earlier in the day. Ether slipped about 1% to near $1,548. The Crypto Fear and Greed Index read 12 on 19 Dec, signalling extreme fear.",
+      "why": "Sliding prices and extreme fear readings show buyers remain scarce heading into the year-end holiday lull.",
       "src": [
         [
           "The Company Chronicle",
@@ -438,6 +449,22 @@
       "s": "energy",
       "tag": "Event",
       "lead": true,
+      "new": true,
+      "h": "Rubio says Hormuz energy flows are back to 80%, with only Iranian oil shut in",
+      "sum": "Secretary of State Marco Rubio told Fox News that energy shipments through the Strait of Hormuz have recovered to 80% of pre-war levels, with 20 to 30 vessels crossing each night, and that Iranian crude is the only oil unable to leave the Middle East. He said Iranian forces still fire on ships every night or two.",
+      "why": "A largely reopened Gulf route limits supply losses, but nightly attacks mean the war premium in oil has not gone away.",
+      "src": [
+        [
+          "Business Today",
+          "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
       "new": false,
       "h": "Iran claims four tankers hit in a day as storms halt Hormuz shipping overnight",
       "sum": "Iran's Revolutionary Guards said four tankers caught fire after explosions on 19 Dec during ship-to-ship crude transfers in the eastern Strait of Hormuz; none were named and there was no independent confirmation. Iran also barred Hormuz traffic from Saturday evening to Sunday morning, citing storms. Trump said on 18 Dec that Iran would have no oil within two weeks.",
@@ -478,22 +505,6 @@
           "Nation Thailand",
           "https://nationthailand.com/news/world/40074805",
           "19 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "TotalEnergies takes 25% of NextDecade's next Texas LNG expansion and signs 20-year deal",
-      "sum": "TotalEnergies agreed on 17 Dec to take 25% stakes in the joint ventures for NextDecade's Train 6 and RG2 projects at Rio Grande LNG in Texas, and to buy about 1.5 million tonnes a year for 20 years. It will also buy about $121M of NextDecade shares. A Train 6 investment decision is targeted for late 2027.",
-      "why": "Backing from a European major helps finance new US LNG export capacity while Gulf shipping remains disrupted.",
-      "src": [
-        [
-          "NextDecade via Business Wire",
-          "https://finviz.com/news/435028/nextdecade-and-totalenergies-announce-strategic-train-6-and-rg2-framework-agreement-and-train-6-spa",
-          "17 Dec"
         ]
       ]
     },
@@ -628,8 +639,8 @@
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "Avengers: Doomsday heads for a record $388M debut after a $180M first day",
-      "sum": "Avengers: Doomsday took $180M in North America from Thursday previews and Friday, the biggest single day on record, and The Numbers projects a $388M three-day opening, beating July's $360M record. It added $353M from 52 overseas markets through Friday. Dune: Part Three is tracking $83.7M, putting the weekend near an all-time high of $488M.",
+      "h": "Avengers: Doomsday on track for a record $388M debut after a $180M first day",
+      "sum": "Avengers: Doomsday took $180M in North America from Thursday previews and Friday, the biggest single day on record, and The Numbers' Saturday estimates point to a $388.1M three-day opening, above July's $360M record. Disney put its worldwide total at $533M through Friday. With Dune: Part Three near $83.7M, the weekend is close to an all-time high of $488M.",
       "why": "A record frame lifts Disney and cinema chains, capping a year in which the box office bounced back.",
       "src": [
         [
@@ -714,22 +725,22 @@
     },
     {
       "s": "aero",
-      "tag": "Deal",
+      "tag": "Event",
       "lead": false,
-      "new": true,
-      "h": "US clears about $6B of bomb sales to Israel over Democratic objections",
-      "sum": "The Trump administration notified Congress on 18 Dec of about $6B in weapons sales to Israel, including large and small-diameter bombs, The Washington Post reported. Senator Jeanne Shaheen said the end-of-session timing sidestepped holds she had placed. The State Department said it had notified 13 sales to four countries worth $7.75B in total.",
-      "why": "The orders add to munitions demand for US weapons makers as Middle East wars drain stockpiles.",
+      "new": false,
+      "h": "SpaceX readies Starship for a Sunday double-catch attempt, with Monday as backup",
+      "sum": "SpaceX is targeting 4pm ET on 20 Dec, 5am Monday in Singapore, for Starship Flight 16, with 21 Dec as backup; Elon Musk said there was \"some chance\" of flying Sunday if weather improves. It will try to catch both the booster and the ship with the launch tower, after Flight 15's booster ran short of fuel.",
+      "why": "Catching both stages would move SpaceX closer to fully reusable launches that could sharply cut costs for satellites and space missions.",
       "src": [
         [
-          "AFP via Dawn",
-          "https://www.dawn.com/news/2052328",
+          "KRGV",
+          "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
           "19 Dec"
         ],
         [
-          "IANS via Social News XYZ",
-          "https://www.socialnews.xyz/2026/12/19/us-clears-6-billion-arms-sale-to-israel/",
-          "19 Dec"
+          "Gizmodo",
+          "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162",
+          "18 Dec"
         ]
       ]
     },
@@ -737,7 +748,7 @@
       "s": "aero",
       "tag": "Milestone",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore unveils its first F-35B stealth fighter at Lockheed's Texas plant",
       "sum": "The Republic of Singapore Air Force rolled out its first F-35B at Lockheed Martin's Fort Worth facility on 19 Dec. Singapore has ordered 20 F-35s, 12 B models and eight A models, with eight more F-35Bs due in 2028 and the F-35As around 2030. Aircrew training starts in 2027 at Ebbing Air National Guard Base in Arkansas.",
       "why": "The jets, costed at about $4.06B with equipment, extend Lockheed's Asian export base as F-35 deliveries top 1,420.",
@@ -756,27 +767,6 @@
           "Defence Industry Europe",
           "https://defence-industry.eu/singapore-rolls-out-first-f-35b-stealth-fighter-as-lockheed-martins-global-f-35-deliveries-pass-1400-jets/",
           "19 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "SpaceX eyes Sunday for its Starship double-catch attempt, with Monday as backup",
-      "sum": "SpaceX is targeting 4pm ET on 20 Dec, 5am Monday in Singapore, for Starship Flight 16, with 21 Dec as backup; Elon Musk said there was \"some chance\" of flying Sunday if weather improves. It will try to catch both the booster and the ship with the launch tower, after Flight 15's booster ran short of fuel.",
-      "why": "Catching both stages would move SpaceX closer to fully reusable launches that could sharply cut costs for satellites and space missions.",
-      "src": [
-        [
-          "KRGV",
-          "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
-          "19 Dec"
-        ],
-        [
-          "Gizmodo",
-          "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162",
-          "18 Dec"
         ]
       ]
     },
@@ -811,32 +801,6 @@
       "tag": "Data",
       "lead": false,
       "new": false,
-      "h": "US housing starts drop 7.1% as single-family building falls to a six-year low",
-      "sum": "Housing starts fell 7.1% in November to an annual rate of 1.19M, below the 1.255M forecast, with single-family starts down 6.5% to 786,000. Permits dropped 8.2% to 1.19M, and single-family permits were 18.2% lower than a year earlier.",
-      "why": "Fewer starts shrink the pipeline for homebuilders and suppliers while mortgage rates above 7% keep buyers away.",
-      "src": [
-        [
-          "NAHB",
-          "https://www.nahb.org/news-and-economics/press-releases/2026/12/single-family-starts-fall-to-six-year-low-as-affordability-challenges-persist",
-          "17 Dec"
-        ],
-        [
-          "TickerSpark",
-          "https://tickerspark.ai/market/us-housing-starts-and-permits-sink-as-demand-weakens-1797547021927",
-          "17 Dec"
-        ],
-        [
-          "Fortune",
-          "https://fortune.com/2026/12/17/great-housing-reset-2026-home-sales-lowest-since-2010/",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
       "h": "US builder sentiment sinks to its lowest since 2012 even as mortgage rates ease",
       "sum": "The NAHB/Wells Fargo builder confidence index fell 1 point to 24 in December, its weakest since April 2012, and 42% of builders cut prices, by an average 7%, the most since December 2022. Freddie Mac's 30-year mortgage rate eased to 7.15% on 17 Dec from 7.23% a week earlier, against 6.21% a year ago.",
       "why": "Deeper price cuts squeeze builder margins heading into 2027, with buyer traffic stuck near 15-year lows.",
@@ -855,6 +819,22 @@
           "BigGo Finance",
           "https://finance.biggo.com/news/d3b2c75c-9046-424c-b821-a4970d462518",
           "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Singapore new home sales drop 77% in November as developers launch no projects",
+      "sum": "Developers sold 388 new private homes excluding ECs in November, down 77.4% from October's 1,716 but up 19.4% from a year earlier, URA data released on 15 Dec showed, with no new launches in the month. Thomson Reserve led with 126 units. January to November sales totalled 7,441, and about 12,400 homes could launch in 2027.",
+      "why": "Full-year sales look set to fall below 8,000 from 10,815 in 2025, testing demand ahead of 2027's heavier launch pipeline.",
+      "src": [
+        [
+          "99.co",
+          "https://www.99.co/singapore/insider/november-2026-developers-sales/",
+          "15 Dec"
         ]
       ]
     },
@@ -963,6 +943,14 @@
       "mon": "Dec",
       "ev": "Anthropic joins the Nasdaq 100",
       "note": "Expanded 50-stock FBM KLCI and the BOJ's higher rate also take effect",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "21",
+      "mon": "Dec",
+      "ev": "China loan prime rates",
+      "note": "Reuters poll sees 1-year at 3.00% and 5-year at 3.50%, unchanged for a 19th month",
       "key": false
     },
     {
