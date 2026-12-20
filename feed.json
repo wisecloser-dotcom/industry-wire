@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-20T14:44:24Z"
+    "label": "Morning edition",
+    "updated": "2026-12-20T23:56:08Z"
   },
   "tape": [
     {
@@ -41,17 +41,17 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$46,330",
-      "chg": "−1.4%",
+      "val": "~$46,320",
+      "chg": "−1.6%",
       "dir": "down",
-      "asof": "Sun 20 Dec, 6:45pm SGT, 24h"
+      "asof": "Mon 21 Dec, 7:45am SGT, 24h"
     },
     {
       "name": "USD/MYR",
       "val": "4.1820",
-      "chg": "+0.04%",
+      "chg": "+0.29%",
       "dir": "up",
-      "asof": "Fri 18 Dec, 6pm MYT close"
+      "asof": "Fri 18 Dec close, change on week"
     },
     {
       "name": "Anthropic",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Rubio says Hormuz flows are back to 80%",
-      "t": "but nightly Iranian attacks and fresh tanker-fire claims keep Brent near $90 heading into Monday's open."
+      "b": "Senate passes AI chip export curbs",
+      "t": "after the Nvidia scandal, and the House votes Monday on location checks for chips and limits on toolmakers selling to China."
     },
     {
-      "b": "Avengers heads for an all-time box office weekend",
-      "t": "with Saturday estimates pointing to a $388M North American debut and a near-record frame alongside Dune: Part Three."
+      "b": "Iran war fight sinks the US defense bill",
+      "t": "in a 56-42 Senate vote, while a drone strike briefly halts Iraqi oil loading and Brent holds above $90."
     },
     {
-      "b": "Anthropic joins the Nasdaq 100 on Monday",
-      "t": "opening a short Christmas week in which Wednesday's PCE inflation data will test bets on a January Fed hike."
+      "b": "Avengers posts a record $365M opening",
+      "t": "and $975M worldwide, driving the best North American box office weekend on record at an estimated $462M."
     }
   ],
   "sectors": [
@@ -154,25 +154,25 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Wall Street enters Christmas week after the S&P 500's best three days since April 2025",
-      "sum": "The S&P 500 rose 1.46% to 7,301.33 on 18 Dec, capping a 5.9% three-day run, while the Nasdaq gained 1.92% and the Dow added 601 points to 49,574.63. The VIX fell to 17.39, its lowest close since 4 Nov. Micron slid 6.2% and Nike 6.6%.",
-      "why": "The rebound erases much of December's slide, but a 10-year yield near 4.98% and January hike bets still cap valuations.",
+      "new": true,
+      "h": "US stock futures edge higher as Wall Street opens a holiday-shortened week",
+      "sum": "S&P 500 futures rose about 0.1% and Dow futures gained 55 points in Sunday evening trade, while Nasdaq 100 futures were flat to slightly higher after the index jumped 5.8% last week. Australia's ASX 200 opened 0.8% higher on Monday. US markets close early on 24 Dec and stay shut on Christmas Day.",
+      "why": "Thin holiday trading could magnify moves around Wednesday's PCE inflation report, a key test for bets on a January Fed hike.",
       "src": [
         [
-          "Miltonberg Edge",
-          "https://miltonbergedge.com/daily/2026-12-18",
-          "18 Dec"
+          "CNBC via Longbridge",
+          "https://longbridge.com/en/news/309304155",
+          "20 Dec"
         ],
         [
-          "US News America",
-          "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/",
-          "19 Dec"
+          "Bloomberg via Swissinfo",
+          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "21 Dec"
         ],
         [
-          "Finviz",
-          "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
-          "18 Dec"
+          "Admirals",
+          "https://admiralmarkets.com/analytics/traders-blog/stock-futures-sunday-20-december-2026",
+          "20 Dec"
         ]
       ]
     },
@@ -181,9 +181,9 @@
       "tag": "Outlook",
       "lead": false,
       "new": false,
-      "h": "Anthropic joins the Nasdaq 100 as PCE inflation data headlines a short Christmas week",
-      "sum": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join the Nasdaq 100 before Monday's open, replacing Alnylam, CoreWeave, DexCom, Microchip and Old Dominion. November PCE inflation, a third Q3 GDP estimate and durable goods orders land on Wednesday, after core PCE ran at 3.3% in October. US stocks close early on 24 Dec and shut for Christmas.",
-      "why": "With futures pricing over 80% odds of a January Fed hike, hot inflation data could jolt thin holiday trading.",
+      "h": "Anthropic, GM and three others join the Nasdaq 100 as PCE data headlines a short week",
+      "sum": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join the Nasdaq 100 before Monday's open, replacing Alnylam, CoreWeave, DexCom, Microchip and Old Dominion. The Conference Board's consumer confidence index lands on Tuesday, followed on Wednesday by November PCE inflation and the third estimate of third-quarter GDP.",
+      "why": "With markets pricing about an 85% chance of a January Fed hike, hot inflation data could jolt thin holiday trading.",
       "src": [
         [
           "MLQ.ai",
@@ -191,89 +191,40 @@
           "19 Dec"
         ],
         [
-          "Financial Markets",
-          "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
-          "19 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Breaking",
-      "lead": true,
-      "new": true,
-      "auto": true,
-      "h": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "sum": "",
-      "why": "",
-      "src": [
-        [
-          "CNA",
-          "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
+          "Admirals",
+          "https://admiralmarkets.com/analytics/traders-blog/stock-futures-sunday-20-december-2026",
           "20 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Milestone",
-      "lead": false,
-      "new": false,
-      "h": "Anthropic closes above $2 trillion for the first time ahead of its Nasdaq 100 debut",
-      "sum": "Anthropic shares jumped 12.8% to a record $155.07 on 18 Dec, a sixth straight gain, valuing the AI developer at about $2.07T on shares outstanding. The stock, which listed at $83 in November, joins the Nasdaq 100 before Monday's open, and JPMorgan estimates about $12.7B of index fund buying.",
-      "why": "A $2T valuation puts Anthropic among the world's largest companies and shows investors still paying up for leading AI model makers.",
-      "src": [
-        [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-          "18 Dec"
         ],
         [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
-          "18 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-          "18 Dec"
+          "Market Index",
+          "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december",
+          "21 Dec"
         ]
       ]
     },
     {
       "s": "tech",
       "tag": "Regulatory",
-      "lead": false,
+      "lead": true,
       "new": true,
-      "h": "Nvidia board tells Congress it consulted Trump officials before reinstating Huang",
-      "sum": "In a 16 Dec letter to Senator Cory Booker, Nvidia's board said it saw no obvious replacement for Jensen Huang and spoke with National Intelligence Director Jay Clayton and Treasury Secretary Scott Bessent after he resigned on 12 Nov. A Vance adviser told the board on 22 Nov that reinstating him posed no security risk. Booker wants fuller answers.",
-      "why": "Congressional scrutiny of the CEO's return adds governance and political risk at the world's dominant AI chip supplier.",
+      "h": "Senate passes AI chip export curbs after the Nvidia scandal, with a House vote due Monday",
+      "sum": "The Senate approved by unanimous consent early on 20 Dec a package that would give Congress more say over AI chip sales to China, require location checks on export-controlled chips, and extend US curbs to foreign toolmakers such as ASML that keep selling to China. The House takes it up Monday under rules needing two-thirds support.",
+      "why": "Analysts see earnings risk for large Asian tech firms, while chipmakers and toolmakers face new compliance costs and tighter limits on China sales.",
       "src": [
         [
-          "CBS News",
-          "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
-          "18 Dec"
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling",
+          "20 Dec"
         ],
         [
           "Quartz",
-          "https://qz.com/nvidia-board-letter-congress-jensen-huang-reinstated-121826",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Product",
-      "lead": false,
-      "new": true,
-      "h": "Google launches Gemini Helium, cutting coding costs as AI model prices tumble",
-      "sum": "Google released Gemini Helium on 18 Dec, saying it answers coding requests up to twice as fast as last month's Gemini 4 Hydrogen and trims the cost of coding tasks by 20% to 30% at unchanged per-token rates. It is rolling out in the Gemini app, Search's AI Mode, Workspace and the Gemini API.",
-      "why": "Rapid releases at flat or falling prices squeeze AI labs' margins while cutting costs for businesses building on their models.",
-      "src": [
+          "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026",
+          "20 Dec"
+        ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
-          "18 Dec"
+          "Bloomberg via Swissinfo",
+          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "21 Dec"
         ]
       ]
     },
@@ -281,26 +232,63 @@
       "s": "tech",
       "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "US plans to require location checks on AI chips within weeks, Lutnick says",
-      "sum": "Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 Dec that a rule requiring chipmakers to build location-verification software into AI chips would come within weeks, and that remote-access curbs would extend to US data centres. He said 127,000 Nvidia H200 chips had gone to China under licences carrying a 25% government cut.",
-      "why": "Tracking requirements would add compliance costs for chipmakers and tighten scrutiny of AI chip buyers in Southeast Asia.",
+      "new": true,
+      "h": "Microsoft pulls its quantum-safe encryption deadline forward to 2027, citing AI",
+      "sum": "Microsoft said on 18 Dec it will move critical products and cloud services to hybrid post-quantum cryptography by the end of 2027, two years earlier than the 2029 goal it set in June. Azure CTO Mark Russinovich cited recent findings by frontier AI labs that AI can uncover new attacks on the maths behind today's encryption.",
+      "why": "A faster timeline from a major cloud provider adds pressure on banks, governments and software makers to upgrade their encryption sooner.",
       "src": [
         [
-          "Fortune",
-          "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
-          "17 Dec"
+          "MLQ.ai",
+          "https://mlq.ai/news/microsoft-pulls-post-quantum-cryptography-deadline-forward-two-years-to-2027-citing-ai-attack-risks/",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
+      "h": "Alphabet paid $362M in EU tax outside Ireland on about $100B of European sales",
+      "sum": "Alphabet's first EU country-by-country tax report showed about $1.2B of profit and $362M of income tax across EU states outside Ireland in 2025, Reuters reported on 20 Dec. Ireland booked about $6.2B of profit and $1.1B of tax, and Google Ireland, which bills most European advertisers, had revenue of 95B euros.",
+      "why": "New EU disclosure rules show how little profit Big Tech books in its largest markets, feeding Europe's profit-shifting and digital tax debates.",
+      "src": [
+        [
+          "Reuters via Global Banking & Finance",
+          "https://www.globalbankingandfinance.com/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100/",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": true,
+      "new": true,
+      "h": "Senate confirms Capital One's Brian Johnson as CFPB chief in a 103-nominee vote",
+      "sum": "The Senate confirmed 103 Trump nominees in one 50-47 vote just after midnight on 20 Dec, including Capital One executive Brian Johnson as CFPB director, Steven Levine and Kristin Johnson to the SEC, and Nathan Anonick and Matthew Rowland to the CFTC. Johnson then has 60 days to decide whether to pursue cutting two-thirds of CFPB jobs.",
+      "why": "His arrival revives plans to shrink the consumer watchdog, easing oversight of banks and lenders before Democrats take control of Congress in January.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+          "20 Dec"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/senate-confirms-103-trump-nominees-overnight-and-rejects-his-ftc-pick/",
+          "20 Dec"
         ]
       ]
     },
     {
       "s": "banking",
       "tag": "Rates",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Fed's Williams says AI-driven demand will likely require somewhat higher rates",
       "sum": "New York Fed President John Williams told CNBC on 18 Dec that AI investment is a persistent demand shock that will lift inflation for a couple of years, implying somewhat higher rates. The Fed raised its range to 4.00%-4.25% on 9 Dec, and Goldman Sachs now expects the cycle's last hike in January rather than March.",
-      "why": "Williams votes on every rate decision, so his view strengthens the case for a January hike and higher funding costs.",
+      "why": "Williams votes on every rate decision, and markets now price about an 85% chance of a January hike.",
       "src": [
         [
           "CNBC",
@@ -311,27 +299,11 @@
           "Reuters via Investing.com",
           "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
           "16 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "US bank stocks end a record 12-day slide but stay in a bear market",
-      "sum": "The SPDR S&P Bank ETF ended its longest losing streak on record on 16 Dec after 12 straight declines, leaving the KBW Bank Index about 24% below its 14 Aug peak. Analysts cite a flatter yield curve as the Fed signals more hikes in 2027, plus cyberattacks on financial firms.",
-      "why": "Tighter lending margins and cyber risks threaten bank earnings into 2027, though some analysts argue the sell-off has gone too far.",
-      "src": [
-        [
-          "Inc.",
-          "https://www.inc.com/phil-rosen/bank-stocks-losing-streak-bear-market/91456806",
-          "17 Dec"
         ],
         [
-          "Quartz",
-          "https://qz.com/bank-stocks-bear-market-record-losing-streak-121626",
-          "16 Dec"
+          "Market Index",
+          "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december",
+          "21 Dec"
         ]
       ]
     },
@@ -365,15 +337,36 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Bitcoin drifts lower near $46,300 as thin weekend trading erodes Friday's bounce",
-      "sum": "Bitcoin traded near $46,330 at 6:45pm Singapore time on 20 Dec, down about 1.4% over 24 hours on Gemini exchange data, after touching $47,424 earlier in the day. Ether slipped about 1% to near $1,548. The Crypto Fear and Greed Index read 12 on 19 Dec, signalling extreme fear.",
-      "why": "Sliding prices and extreme fear readings show buyers remain scarce heading into the year-end holiday lull.",
+      "new": true,
+      "h": "Bitcoin slips to about $46,300 as wallets dormant since 2018 move $1B of coins",
+      "sum": "Bitcoin traded near $46,318 at 7:45am Singapore time on 21 Dec, down about 1.6% over 24 hours on Gemini exchange data, after briefly topping $47,000 on Sunday. On 20 Dec, 23 addresses last used in March 2018 moved about 23,000 BTC, worth roughly $1.07B, to a single address; the purpose is unknown.",
+      "why": "Moves by long-dormant holders tend to stoke fears of selling in a market already short of buyers and losing ETF demand.",
       "src": [
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
-          "19 Dec"
+          "The Crypto Basic",
+          "https://thecryptobasic.com/2026/12/20/tcb-daily-edition-what-happened-in-crypto-on-december-20-2026/",
+          "20 Dec"
+        ],
+        [
+          "Bloomberg via Swissinfo",
+          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Saylor signals another Strategy bitcoin buy despite a $24.7B paper loss",
+      "sum": "Michael Saylor posted a chart captioned \"An orange dot for Christmas\" on 20 Dec, hinting at a further Strategy purchase. The company held 853,500 BTC as of its 14 Dec filing, bought for $64.35B and worth about $39.68B, and had added 4,984 BTC across seven straight weekly updates.",
+      "why": "Strategy is one of the last steady big buyers, and its deepening losses test the model of companies holding bitcoin as a treasury asset.",
+      "src": [
+        [
+          "Bitcoin.com News",
+          "https://news.bitcoin.com/featured/michael-saylor-hints-at-another-strategy-bitcoin-buy-before-christmas/",
+          "20 Dec"
         ]
       ]
     },
@@ -390,22 +383,6 @@
           "crypto.news",
           "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/",
           "19 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Product",
-      "lead": false,
-      "new": false,
-      "h": "Binance to launch round-the-clock futures on gold, silver, SanDisk and a chip ETF",
-      "sum": "Binance said it will list USDC-settled perpetual futures on gold, silver, SanDisk shares and the SOXL leveraged chip ETF, with trading starting on 21 Dec. The gold and silver contracts allow leverage of up to 100 times, and all four markets trade around the clock.",
-      "why": "Crypto exchanges are moving into 24-hour trading of traditional assets, competing directly with brokers and futures exchanges.",
-      "src": [
-        [
-          "The Crypto Basic",
-          "https://thecryptobasic.com/2026/12/18/tcb-daily-edition-what-happened-in-crypto-on-december-18-2026/",
-          "18 Dec"
         ]
       ]
     },
@@ -450,15 +427,15 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "EU approves Lilly's Foundayo obesity pill, with launches planned in up to 30 countries",
-      "sum": "Eli Lilly said the European Commission approved Foundayo, its once-daily obesity pill, and that launches could reach up to 30 countries starting this month. In a 72-week trial, patients on the top dose who stayed on treatment lost 12.4kg on average, against 1.0kg on placebo.",
-      "why": "A needle-free option could widen access to obesity treatment in Europe as drugmakers compete on price and convenience.",
+      "new": true,
+      "h": "FDA approves Novartis's Khondaya, the first targeted drug for Sjögren's disease",
+      "sum": "The FDA approved ianalumab, sold as Khondaya, on 15 Dec for adults with severe Sjögren's disease, a narrower label than the moderate-to-severe patients studied in two phase 3 trials. Both trials met their main goal, cutting disease-activity scores by 1 to 1.3 points more than placebo. Novartis still expects multibillion-dollar peak sales.",
+      "why": "The first targeted therapy opens a market of over half a million diagnosed US patients, though the narrow label may slow early uptake.",
       "src": [
         [
-          "Quartz",
-          "https://qz.com/lilly-foundayo-europe-launch-30-countries-obesity-pill-121826",
-          "18 Dec"
+          "Fierce Pharma",
+          "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
+          "15 Dec"
         ]
       ]
     },
@@ -467,6 +444,22 @@
       "tag": "Event",
       "lead": true,
       "new": true,
+      "h": "Drone strike on a tanker briefly halts Iraqi crude loading at Basra",
+      "sum": "Basra Oil Company paused crude pumping on 20 Dec as a precaution after a drone hit the funnel of the tanker SHT2 at a ship-to-ship transfer area in Iraqi waters; no one was injured. Iran's Revolutionary Guards also claimed two more tankers struck mines near Hormuz, which could not be verified.",
+      "why": "Strikes on Iraqi loading points threaten a major Gulf export route and keep a war premium in oil even as Hormuz traffic recovers.",
+      "src": [
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
       "h": "Rubio says Hormuz energy flows are back to 80%, with only Iranian oil shut in",
       "sum": "Secretary of State Marco Rubio told Fox News that energy shipments through the Strait of Hormuz have recovered to 80% of pre-war levels, with 20 to 30 vessels crossing each night, and that Iranian crude is the only oil unable to leave the Middle East. He said Iranian forces still fire on ships every night or two.",
       "why": "A largely reopened Gulf route limits supply losses, but nightly attacks mean the war premium in oil has not gone away.",
@@ -480,37 +473,11 @@
     },
     {
       "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Iran claims four tankers hit in a day as storms halt Hormuz shipping overnight",
-      "sum": "Iran's Revolutionary Guards said four tankers caught fire after explosions on 19 Dec during ship-to-ship crude transfers in the eastern Strait of Hormuz; none were named and there was no independent confirmation. Iran also barred Hormuz traffic from Saturday evening to Sunday morning, citing storms. Trump said on 18 Dec that Iran would have no oil within two weeks.",
-      "why": "Repeated attack claims keep a risk premium in oil before Monday's open, though Julius Baer sees no meaningful supply disruption yet.",
-      "src": [
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
-          "19 Dec"
-        ],
-        [
-          "TASS",
-          "https://tass.com/world/2238365",
-          "19 Dec"
-        ],
-        [
-          "Udayavani",
-          "https://udayavani.com/international/in-another-two-weeks-they-will-have-no-oil-trump-says-us-wants-to-finish-the-job-with-iran-688675?lang=en",
-          "19 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Brent settles at $90, up more than 5% on the week, after renewed tanker attacks",
-      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, its first close above $90 since 8 Dec, and gained more than 5% on the week, while US crude slipped 0.32% to $81.25. Iran reportedly hit at least eight tankers across the region within 24 hours on 17 Dec, the most since the war began in February.",
+      "h": "Brent holds above $90 after a 5% weekly gain driven by tanker attacks",
+      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, its first close above $90 since 8 Dec, for a weekly gain of more than 5%, and stayed above $90 in early Asian trade on Monday. Iran reportedly hit at least eight tankers within 24 hours on 17 Dec, the most since the war began in February.",
       "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
       "src": [
         [
@@ -519,9 +486,9 @@
           "19 Dec"
         ],
         [
-          "Nation Thailand",
-          "https://nationthailand.com/news/world/40074805",
-          "19 Dec"
+          "Bloomberg via Swissinfo",
+          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "21 Dec"
         ]
       ]
     },
@@ -530,14 +497,14 @@
       "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "Congress clears a ban on Chinese-linked cars and software, sending the bill to Trump",
-      "sum": "The House voted 405-7 on 17 Dec to accept Senate changes to the Connected Vehicle Security Act, a day after the Senate passed it unanimously. The bill bars vehicles and connected-car software and hardware tied to China, Russia, Iran and North Korea for at least 15 years. Lawmakers expect President Trump to sign it.",
+      "h": "Trump could sign the 15-year ban on Chinese-linked cars as soon as Monday",
+      "sum": "Senator Bernie Moreno expects Trump to sign the Connected Vehicle Security Act as soon as 21 Dec, after the House backed it 405-7. It bars vehicles tied to China, Russia, Iran and North Korea from 1 Jan 2027, Chinese-linked software from model-year 2027 cars and connectivity hardware from 2030, with ownership caps of 25% through 2029.",
       "why": "The law would keep Chinese carmakers out of the US market and force automakers to vet connected-car supply chains.",
       "src": [
         [
-          "24/7 Wall St.",
-          "https://247wallst.com/investing/2026/12/17/ford-is-still-down-11-this-year-could-congresss-15-year-ban-on-chinese-cars-now-headed-to-trump-get-ford-stock-back-to-13/",
-          "17 Dec"
+          "The Next Web",
+          "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress",
+          "20 Dec"
         ],
         [
           "CarNewsChina",
@@ -548,22 +515,17 @@
     },
     {
       "s": "autos",
-      "tag": "Restructuring",
+      "tag": "Jobs",
       "lead": false,
-      "new": false,
-      "h": "Volvo Cars sells its Chengdu plant and 75% of its Ghent factory to Geely companies",
-      "sum": "Volvo Cars will sell its Chengdu plant to a Geely Auto unit for 1.43B yuan and 75% of its Ghent, Belgium, factory to a Geely joint venture at a preliminary equity value of 343M euros, CnEVPost reported on 18 Dec. Volvo will keep building cars at both sites under contract, after a third-quarter operating loss of SEK 5.6B.",
-      "why": "Sharing plants with its Chinese parent cuts Volvo's fixed costs as China sales fall and its cash reserves shrink.",
+      "new": true,
+      "h": "Tesla plans thousands of Berlin hires for a €3B hall that could build 1M Cybercabs a year",
+      "sum": "Giga Berlin manager André Thierig said a new 500,000-square-metre hall able to make up to 1 million Cybercabs a year will need a substantial four-digit number of extra workers, on top of about 13,000 today. Preparation starts in early 2027, battery cells follow in mid-2027 and Cybercab output in 2029.",
+      "why": "A European Cybercab line would extend Tesla's robotaxi bet beyond the US, where its driverless service faces fresh safety scrutiny.",
       "src": [
         [
-          "CnEVPost",
-          "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely",
-          "18 Dec"
-        ],
-        [
-          "Motor1",
-          "https://motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/",
-          "17 Dec"
+          "Drive Tesla",
+          "https://driveteslacanada.ca/news/tesla-giga-berlin-thousands-new-hires-cybercab/",
+          "20 Dec"
         ]
       ]
     },
@@ -590,29 +552,8 @@
     },
     {
       "s": "retail",
-      "tag": "Event",
-      "lead": true,
-      "new": false,
-      "h": "Retailers bank on a record 173.8M Super Saturday shoppers in the final holiday stretch",
-      "sum": "The NRF and Prosper Insights projected a record 173.8 million people would shop in stores or online on 19 Dec, up from 158.9 million last year, after shoppers had finished only about half their gift buying by early December. Sensormatic expects overall holiday store traffic to fall about 3.5% from last year.",
-      "why": "The last weekend before Christmas is decisive for retailers' fourth-quarter sales, and weaker foot traffic puts more weight on conversion.",
-      "src": [
-        [
-          "TheStreet via Yahoo Finance",
-          "https://finance.yahoo.com/small-business/articles/holiday-shoppers-face-big-problem-020000014.html",
-          "18 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/economy/articles/last-minute-shopping-bonanza-super-211726793.html",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
       "tag": "Earnings",
-      "lead": false,
+      "lead": true,
       "new": false,
       "h": "Nike heads for its worst year on record after a 6.5% drop on weak sales",
       "sum": "Nike shares fell 6.5% on 18 Dec, leaving them down about half this year and on course to beat 1984's 46% fall as their worst year. Fiscal second-quarter revenue fell 11% to $11.02B, with Greater China down 29%, and EPS dropped to 37 cents from 53 cents.",
@@ -637,16 +578,37 @@
     },
     {
       "s": "retail",
-      "tag": "Data",
+      "tag": "Earnings",
       "lead": false,
-      "new": false,
-      "h": "US consumer sentiment climbs to a 10-month high as inflation worries ease",
-      "sum": "The University of Michigan's consumer sentiment index rose to 56.4 in December from 51.5 in November, its highest in 10 months, and long-run inflation expectations eased to 3.2% from 3.3%.",
-      "why": "Improving confidence during the final shopping stretch bodes well for retailers' holiday sales.",
+      "new": true,
+      "h": "Carnival lifts its dividend 33% as record bookings point to higher 2027 cruise yields",
+      "sum": "Carnival's fiscal fourth-quarter adjusted EPS of $0.24 beat the $0.22 forecast on revenue of $6.46B, and it expects net yields to rise about 2.8% in 2027 with nearly two-thirds of the year already booked. Its 2027 EPS guidance of about $2.50 trailed estimates, but the shares traded about 6.9% higher on 18 Dec.",
+      "why": "Strong forward bookings at high prices show travel spending holding up even as goods sellers such as Nike struggle.",
       "src": [
         [
-          "CFO Dive",
-          "https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/",
+          "Stocktwits",
+          "https://stocktwits.com/news-articles/markets/equity/carnival-ceo-says-company-is-well-positioned-to-deliver-higher-yields-in-2027-here-s-what-q4-earnings-show/cNddtWoRa5j",
+          "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
+      "h": "Retailers bank on a record 173.8M Super Saturday shoppers in the final holiday stretch",
+      "sum": "The NRF and Prosper Insights projected a record 173.8 million people would shop in stores or online on 19 Dec, up from 158.9 million last year, after shoppers had finished only about half their gift buying by early December. Sensormatic expects overall holiday store traffic to fall about 3.5% from last year.",
+      "why": "The last weekend before Christmas is decisive for retailers' fourth-quarter sales, and weaker foot traffic puts more weight on conversion.",
+      "src": [
+        [
+          "TheStreet via Yahoo Finance",
+          "https://finance.yahoo.com/small-business/articles/holiday-shoppers-face-big-problem-020000014.html",
+          "18 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/economy/articles/last-minute-shopping-bonanza-super-211726793.html",
           "18 Dec"
         ]
       ]
@@ -656,24 +618,19 @@
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "Avengers: Doomsday on track for a record $388M debut after a $180M first day",
-      "sum": "Avengers: Doomsday took $180M in North America from Thursday previews and Friday, the biggest single day on record, and The Numbers' Saturday estimates point to a $388.1M three-day opening, above July's $360M record. Disney put its worldwide total at $533M through Friday. With Dune: Part Three near $83.7M, the weekend is close to an all-time high of $488M.",
+      "h": "Avengers: Doomsday sets an all-time opening record with an estimated $365M",
+      "sum": "Disney estimated a $365M North American debut for Avengers: Doomsday, the biggest opening on record, and $975M worldwide, second only to Avengers: Endgame. With Dune: Part Three adding about $78M, the weekend's domestic total reached an estimated $462M, about $25M above the previous record.",
       "why": "A record frame lifts Disney and cinema chains, capping a year in which the box office bounced back.",
       "src": [
         [
-          "The Numbers",
-          "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus",
-          "19 Dec"
+          "Disney",
+          "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+          "20 Dec"
         ],
         [
-          "Screen Rant",
-          "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result/",
-          "19 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
-          "18 Dec"
+          "Boxoffice Pro",
+          "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/",
+          "20 Dec"
         ]
       ]
     },
@@ -716,48 +673,43 @@
     },
     {
       "s": "aero",
-      "tag": "Policy",
+      "tag": "Setback",
       "lead": true,
-      "new": false,
-      "h": "Trump urges Congress to pass the stalled $1.15T defense bill after three House defeats",
-      "sum": "Trump said on 18 Dec that Congress must pass the fiscal 2027 NDAA so the military can finish its Iran campaign, after the House rejected it three times. Senate Armed Services chairman Roger Wicker warned that without it enlistment bonuses lapse and $14B of construction stalls. Democrats want curbs on offensive Iran operations. Congress ends on 3 Jan.",
-      "why": "Failure would end a 65-year run of annual defense bills and hold up 38 multi-year purchase authorities that contractors rely on.",
+      "new": true,
+      "h": "Senate blocks the $1.15T defense bill in a 56-42 vote over Iran war limits",
+      "sum": "A motion to advance the fiscal 2027 NDAA fell four votes short of 60 early on 20 Dec, in the Senate's last scheduled vote of the year, as Democrats sought curbs on offensive operations against Iran. Troop pay raises, about $40B for munitions restocking and more than 30 special pays and bonuses now hang in limbo.",
+      "why": "The bill has passed every year since 1961, and its failure leaves the Pentagon on a stopgap with no new procurement.",
       "src": [
         [
-          "Daily Beirut",
-          "https://dailybeirut.com/en/world/trump-demands-passage-defense-bill-end-mission-iran/",
-          "19 Dec"
+          "Political.org",
+          "https://political.org/2026/12/20/senate-fails-to-advance-annual-defense-bill-ending-congresss-65-year-streak-of-passing-the-ndaa/",
+          "20 Dec"
         ],
         [
-          "Sen. Roger Wicker",
-          "https://www.wicker.senate.gov/2026/12/18/chairman-wicker-warns-of-expiring-authorities-significant-bipartisan-legislation/",
-          "18 Dec"
-        ],
-        [
-          "The Defense Post",
-          "https://thedefensepost.com/2026/12/17/us-fails-pass-defense-bill/",
-          "17 Dec"
+          "Türkiye Today",
+          "https://www.turkiyetoday.com/world/us-defense-bill-blocked-in-senate-56-42-as-iran-war-dispute-sinks-115t-plan-3234899",
+          "20 Dec"
         ]
       ]
     },
     {
       "s": "aero",
-      "tag": "Event",
+      "tag": "Setback",
       "lead": false,
       "new": false,
-      "h": "SpaceX readies Starship for a Sunday double-catch attempt, with Monday as backup",
-      "sum": "SpaceX is targeting 4pm ET on 20 Dec, 5am Monday in Singapore, for Starship Flight 16, with 21 Dec as backup; Elon Musk said there was \"some chance\" of flying Sunday if weather improves. It will try to catch both the booster and the ship with the launch tower, after Flight 15's booster ran short of fuel.",
+      "h": "SpaceX scrubs Starship's double-catch flight over a pad leak and retries Monday",
+      "sum": "SpaceX called off Starship Flight 16 in the final 20 minutes of the 20 Dec countdown after spotting a propellant leak in ground systems, not the rocket. It now targets 3pm Texas time on 21 Dec, 5am Tuesday in Singapore, with 22 Dec as backup, and will try to catch both the booster and the ship.",
       "why": "Catching both stages would move SpaceX closer to fully reusable launches that could sharply cut costs for satellites and space missions.",
       "src": [
         [
-          "KRGV",
-          "https://www.krgv.com/news/starship-16th-flight-test-could-still-launch-sunday-at-boca-chica-weather-permitting",
-          "19 Dec"
+          "Seeking Alpha",
+          "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak",
+          "20 Dec"
         ],
         [
-          "Gizmodo",
-          "https://gizmodo.com/spacex-plans-to-retry-the-starship-double-catch-this-weekend-heres-how-to-watch-2000854162",
-          "18 Dec"
+          "Particle",
+          "https://particle.news/story/spacex-delays-starship-flight-16-after-ground-propellant-leak",
+          "20 Dec"
         ]
       ]
     },
@@ -843,7 +795,7 @@
       "s": "property",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore new home sales drop 77% in November as developers launch no projects",
       "sum": "Developers sold 388 new private homes excluding ECs in November, down 77.4% from October's 1,716 but up 19.4% from a year earlier, URA data released on 15 Dec showed, with no new launches in the month. Thomson Reserve led with 126 units. January to November sales totalled 7,441, and about 12,400 homes could launch in 2027.",
       "why": "Full-year sales look set to fall below 8,000 from 10,815 in 2025, testing demand ahead of 2027's heavier launch pipeline.",
@@ -857,8 +809,29 @@
     },
     {
       "s": "sgmy",
-      "tag": "Regulatory",
+      "tag": "Markets",
       "lead": true,
+      "new": false,
+      "h": "FBM KLCI expands to 50 stocks today, with analysts eyeing a 1,500-1,520 range",
+      "sum": "Bursa's benchmark grows from 30 to 50 constituents from 21 Dec, adding names such as Alliance Bank, Inari Amertron, Top Glove, Westports and ViTrox, with new entrants at half weight. The index ended last week at 1,516.48, down 15.36 points, and Rakuten Trade expects it to hold between 1,500 and 1,520 this week.",
+      "why": "A broader benchmark reshuffles index fund holdings, while year-end window dressing may support heavyweights in thin holiday trade.",
+      "src": [
+        [
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut",
+          "3 Dec"
+        ],
+        [
+          "New Straits Times",
+          "https://www.nst.com.my/business/corporate/2026/12/1602768/year-end-window-dressing-may-support-fbm-klci-holiday-shortened",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "US adds 47 firms to its chip blacklist, many of them in Singapore and Malaysia",
       "sum": "The US Commerce Department added 47 entities in 12 jurisdictions to its Entity List on 18 Dec, mostly over alleged diversion of AI chips and servers. About 13 entries are in Singapore and nine in Malaysia, including cloud operators Novagate, Aolani and ZData. Megaspeed's Indonesian unit was also listed.",
@@ -885,75 +858,41 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "FBM KLCI widens to 50 stocks on Monday after Bursa ends a 13-day slide",
-      "sum": "The FBM KLCI expands from 30 to 50 constituents from 21 Dec, adding names such as Alliance Bank, Inari Amertron, Top Glove, Westports and ViTrox, and its coverage of Main Market value rises to about 70.5% from 58.8%. New entrants start at half weight. The index rose 4.84 points to 1,516.48 on 18 Dec, ending 13 straight losses.",
-      "why": "A broader benchmark reshuffles index fund holdings while foreign selling and US chip curbs weigh on Malaysian stocks.",
+      "new": true,
+      "h": "Citi downgrades DBS as Singapore's STI hits its lowest close since January",
+      "sum": "Citi cut DBS to neutral from buy and lowered its target to S$63 from S$78, citing softer wealth management, weaker loan demand and data centre headwinds, helping drive the STI down 1.41% to 4,687.85 on 17 Dec, its lowest close since early January. The index recovered to 4,705.43 on 18 Dec.",
+      "why": "Doubts over AI-linked lending and new US chip licensing rules are weighing on Singapore's banks, the heaviest weights in the index.",
       "src": [
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut",
-          "3 Dec"
+          "Longbridge",
+          "https://longbridge.com/en/news/309113689",
+          "18 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/business/2026/12/18/bursa-malaysia-snaps-13-day-losing-streak-as-late-buying-lifts-fbm-klci",
+          "Longbridge",
+          "https://longbridge.com/en/news/309179766",
           "18 Dec"
         ]
       ]
     },
     {
       "s": "sgmy",
-      "tag": "Data",
+      "tag": "Rates",
       "lead": false,
-      "new": false,
-      "h": "Malaysia's exports jump a record 75.4% in November on chip and AI demand",
-      "sum": "Exports rose 75.4% from a year earlier to RM236.9B, the fastest pace on record and above the 67.6% median in a Bloomberg survey, official data showed on 18 Dec. Electrical and electronic goods added RM63.9B, and shipments to the US rose 108%. The trade surplus reached RM42.0B, while inflation held at 1.9%.",
-      "why": "The AI hardware boom is powering Malaysia's trade and growth, though new US curbs on advanced chip sales pose a risk.",
+      "new": true,
+      "h": "Ringgit seen firming this week as an economist flags a possible Bank Negara hike",
+      "sum": "The ringgit closed at 4.1820 per US dollar on 18 Dec, 0.29% weaker on the week, and Bank Muamalat's Mohd Afzanizam Abdul Rashid expects it to trade between 4.16 and 4.17 this week. He said a solid outlook, 1.9% inflation and double-digit export growth could pave the way for an OPR hike in early 2027.",
+      "why": "A Bank Negara hike would raise borrowing costs for Malaysian firms and homebuyers while lending support to the ringgit.",
       "src": [
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/18/rm42b-trade-surplus-754pc-export-growth-malaysia-posts-blockbuster-nov-figures/247665",
-          "18 Dec"
-        ],
-        [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/business/2026/12/18/exports-grow-at-record-pace-in-november-on-tech-boom",
-          "18 Dec"
-        ],
         [
           "Bernama",
-          "https://www.bernama.com/en/market/news.php?id=2649702",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Singapore's three big banks shed about $44B in value on AI lending worries",
-      "sum": "DBS, OCBC and UOB have lost about $44B in market value since the US tightened AI chip export rules in mid-November, Bloomberg reported on 18 Dec. The banks led regional data centre lending, though such loans are under 2% of total loans at DBS and UOB and about 3% at OCBC. DBS shares are down about 23% since 1 Oct.",
-      "why": "New US licensing rules for AI chips in Singapore and Malaysia threaten the data centre boom that had lifted bank lending and valuations.",
-      "src": [
-        [
-          "Bloomberg via Yahoo News",
-          "https://sg.news.yahoo.com/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow-062903423.html",
-          "18 Dec"
+          "https://www.bernama.com/en/market/news.php?id=2649854",
+          "19 Dec"
         ]
       ]
     }
   ],
   "week": [
-    {
-      "dow": "Sun",
-      "day": "20",
-      "mon": "Dec",
-      "ev": "SpaceX Starship Flight 16",
-      "note": "Double-catch try; window opens 4pm ET, 5am SGT Monday; 21 Dec backup",
-      "key": false
-    },
     {
       "dow": "Mon",
       "day": "21",
@@ -971,11 +910,27 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "21",
+      "mon": "Dec",
+      "ev": "House votes on AI chip export bills",
+      "note": "Fast-track votes need two-thirds; the Senate passed its package on 20 Dec",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "21",
+      "mon": "Dec",
+      "ev": "SpaceX Starship Flight 16 retry",
+      "note": "Double-catch try at 3pm Texas time, 5am Tue SGT; 22 Dec backup",
+      "key": false
+    },
+    {
       "dow": "Tue",
       "day": "22",
       "mon": "Dec",
       "ev": "Paychex and KB Home earnings",
-      "note": "Paychex before the open, KB Home after the close",
+      "note": "Paychex before the open, KB Home after the close; consumer confidence also due",
       "key": false
     },
     {
@@ -983,7 +938,7 @@
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "October core was 3.3%; Q3 GDP, new home sales and Singapore November CPI also due",
+      "note": "Q3 GDP third estimate and Singapore November CPI also due",
       "key": true
     },
     {
