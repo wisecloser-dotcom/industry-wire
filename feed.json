@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-19T10:54:27Z"
+    "label": "Morning edition",
+    "updated": "2026-12-20T00:02:55Z"
   },
   "tape": [
     {
@@ -34,17 +34,17 @@
     },
     {
       "name": "Brent crude",
-      "val": "$90.01/bbl",
-      "chg": "+0.39%",
+      "val": "$90.02/bbl",
+      "chg": "+0.40%",
       "dir": "up",
       "asof": "Fri 18 Dec settle"
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,000",
-      "chg": "+5.5%",
+      "val": "~$47,100",
+      "chg": "+2.8%",
       "dir": "up",
-      "asof": "Sat 19 Dec, 6pm SGT, 24h"
+      "asof": "Sun 20 Dec, 8am SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Hormuz mine strikes keep oil on edge",
-      "t": "as Iran says two tankers caught fire on Saturday, after Brent rose 6% last week and the US widened Iran oil sanctions."
+      "b": "Iran presses its Hormuz mine campaign",
+      "t": "claiming two more tankers ablaze on Saturday, while Trump says Iran will have no oil within two weeks as the US blockade tightens."
     },
     {
-      "b": "Stocks bank a 3.3% weekly gain",
-      "t": "and Anthropic tops $2 trillion before joining the Nasdaq 100, but hawkish Fed talk puts Wednesday's PCE data in focus."
+      "b": "Stocks head into Christmas week on a rally",
+      "t": "after a 3.3% weekly gain, with Anthropic joining the Nasdaq 100 on Monday and PCE inflation data due Wednesday."
     },
     {
       "b": "Hollywood heads for its biggest weekend ever",
-      "t": "as Avengers: Doomsday takes at least $175M on day one and Dune: Part Three opens, with five films pacing for $485M."
+      "t": "as Avengers: Doomsday takes $180M on day one and tracks toward a $370M opening, which would beat July's all-time high."
     }
   ],
   "sectors": [
@@ -155,19 +155,45 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Wall Street rises for a third day as the S&P 500 notches a 3.3% weekly gain",
-      "sum": "The S&P 500 rose 1.46% to 7,301.33 on 18 Dec, the Nasdaq gained 1.92% and the Dow added 601 points to 49,574.63. For the week the S&P climbed 3.33% and the Nasdaq 5.51%, while the VIX fell to 17.39. Micron slid 6.2%, and cybersecurity stocks such as CrowdStrike rose almost 6%.",
-      "why": "The rebound has erased most of December's losses, though a 10-year Treasury yield near 4.98% still caps stock valuations.",
+      "h": "Wall Street enters Christmas week after the S&P 500's best three days since April 2025",
+      "sum": "The S&P 500 rose 1.46% to 7,301.33 on 18 Dec, capping a 5.9% three-day run, while the Nasdaq gained 1.92% and the Dow added 601 points to 49,574.63. The VIX fell to 17.39, its lowest close since 4 Nov. Micron slid 6.2% and Nike 6.6%.",
+      "why": "The rebound erases much of December's slide, but a 10-year yield near 4.98% and January hike bets still cap valuations.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+          "Miltonberg Edge",
+          "https://miltonbergedge.com/daily/2026-12-18",
           "18 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+          "US News America",
+          "https://usnewsamerica.com/the-morning-briefing-saturday-december-19-2026/",
+          "19 Dec"
+        ],
+        [
+          "Finviz",
+          "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins",
           "18 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Outlook",
+      "lead": false,
+      "new": false,
+      "h": "Anthropic joins the Nasdaq 100 as PCE inflation data headlines a short Christmas week",
+      "sum": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join the Nasdaq 100 before Monday's open, replacing Alnylam, CoreWeave, DexCom, Microchip and Old Dominion. November PCE inflation, a third Q3 GDP estimate and durable goods orders land on Wednesday, after core PCE ran at 3.3% in October. US stocks close early on 24 Dec and shut for Christmas.",
+      "why": "With futures pricing over 80% odds of a January Fed hike, hot inflation data could jolt thin holiday trading.",
+      "src": [
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/",
+          "19 Dec"
+        ],
+        [
+          "Financial Markets",
+          "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+          "19 Dec"
         ]
       ]
     },
@@ -175,7 +201,7 @@
       "s": "markets",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "SEC scraps its two-decade-old order protection rule for US stock trading",
       "sum": "The SEC rescinded Rule 611 of Regulation NMS on 18 Dec, ending a 2005 requirement that trades not execute at prices worse than the best quote shown on another venue, along with limits on locked and crossed quotes. The change takes effect 180 days after publication in the Federal Register.",
       "why": "Exchanges and brokers gain more freedom in routing orders, which the SEC expects to improve execution for large institutional trades.",
@@ -188,22 +214,6 @@
         [
           "MLQ.ai",
           "https://mlq.ai/news/sec-rescinds-2005-reg-nms-trade-through-rule-611-and-locked-market-rule-610e/",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "US agrees to open tariff refunds to smaller importers, with up to $30B at stake",
-      "sum": "The Trump administration agreed in a court filing on 18 Dec to give smaller importers access to its electronic refund system for tariffs the Supreme Court struck down in February, potentially returning up to $30B. It has 60 days to update the system. Customs had refunded $138B of an estimated $166B in illegal duties by 24 Nov.",
-      "why": "Refunds would return cash to small retailers and manufacturers squeezed by duties, while new tariffs on 14 trading partners start in January.",
-      "src": [
-        [
-          "Reuters via Al Jazeera",
-          "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers",
           "18 Dec"
         ]
       ]
@@ -238,7 +248,7 @@
       "s": "tech",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Anthropic will block Claude from AI pretraining work and delays its next training run",
       "sum": "Anthropic said on 18 Dec that, starting with its next Opus model, Claude will refuse work on LLM pretraining, including training data, tokenizers, model architectures, optimizers and scaling. It also pushed back its next major pretraining run by at least six weeks and is testing a 14-day wait before using new frontier models for its own research.",
       "why": "A leading lab voluntarily slowing AI-assisted AI research adds pressure on rivals and regulators to weigh similar binding rules.",
@@ -262,27 +272,27 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
+      "tag": "Earnings",
       "lead": false,
       "new": false,
-      "h": "Nvidia makes overseas AI clouds vet end users and pitches a chip-rental model",
-      "sum": "Nvidia now requires cloud providers renting its chips to vet customers further down the chain, keep records and report suspected export breaches, CNBC reported on 18 Dec. Bloomberg reported Nvidia is also pitching non-US clouds a model in which it keeps ownership of Vera Rubin systems, taking roughly the first $5 an hour of rental revenue.",
-      "why": "Tighter controls aim to stop smuggling to China but could slow chip deliveries to Asian data centres and shift Nvidia toward recurring revenue.",
+      "h": "Micron falls 6% as export licensing clouds its outlook despite record sales",
+      "sum": "Micron's fiscal first-quarter revenue jumped 366% to $63.61B with an 87% adjusted gross margin, but its forecast of about $68B for the current quarter points to slower growth. CEO Sanjay Mehrotra said export licensing, data centre rules and financing, and weak consumer markets had hit demand. Shares fell 6.2% on 18 Dec.",
+      "why": "Micron's caution suggests US chip controls are starting to dent AI hardware demand even as memory supply stays tight.",
       "src": [
         [
-          "The Next Web",
-          "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+          "StockAnalysis",
+          "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+          "17 Dec"
+        ],
+        [
+          "Financial Markets",
+          "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+          "19 Dec"
+        ],
+        [
+          "Miltonberg Edge",
+          "https://miltonbergedge.com/daily/2026-12-18",
           "18 Dec"
-        ],
-        [
-          "MLQ.ai",
-          "https://mlq.ai/news/nvidia-pitches-5hour-revenue-share-and-chip-ownership-model-to-non-us-clouds/",
-          "17 Dec"
-        ],
-        [
-          "Quartz",
-          "https://qz.com/nvidia-proposing-revenue-sharing-terms-ai-chip-leasing-121726",
-          "17 Dec"
         ]
       ]
     },
@@ -309,22 +319,22 @@
     },
     {
       "s": "banking",
-      "tag": "Policy",
+      "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Trump says he wants Fed governor Cook out as a White House report on her nears",
-      "sum": "Trump said on 18 Dec he wants Fed Governor Lisa Cook removed, and adviser Kevin Hassett said a report recommending whether to fire her over alleged mortgage misstatements will reach him soon. A Supreme Court ruling in June allows removal only for cause meeting a substantial threshold. Cook denies wrongdoing.",
-      "why": "Removing a sitting governor would test the Fed's independence just as it weighs further rate hikes.",
+      "new": true,
+      "h": "US bank stocks end a record 12-day slide but stay in a bear market",
+      "sum": "The SPDR S&P Bank ETF ended its longest losing streak on record on 16 Dec after 12 straight declines, leaving the KBW Bank Index about 24% below its 14 Aug peak. Analysts cite a flatter yield curve as the Fed signals more hikes in 2027, plus cyberattacks on financial firms.",
+      "why": "Tighter lending margins and cyber risks threaten bank earnings into 2027, though some analysts argue the sell-off has gone too far.",
       "src": [
         [
-          "Reuters via Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/trump-review-white-house-report-171149745.html",
-          "18 Dec"
+          "Inc.",
+          "https://www.inc.com/phil-rosen/bank-stocks-losing-streak-bear-market/91456806",
+          "17 Dec"
         ],
         [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-          "18 Dec"
+          "Quartz",
+          "https://qz.com/bank-stocks-bear-market-record-losing-streak-121626",
+          "16 Dec"
         ]
       ]
     },
@@ -359,19 +369,19 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin holds near $47,000 after an ether-led short squeeze lifts crypto",
-      "sum": "Bitcoin traded near $47,000 on 19 Dec, up about 5% in 24 hours and roughly 11% above its 16 Dec low of $42,507. Ether gained about 9% to near $1,560 as some $137M of bearish futures bets were liquidated, CoinGlass data showed. Trading volume stayed thin.",
-      "why": "The bounce eases pressure on exchanges and crypto lenders after heavy selling, though thin volume leaves the recovery's durability in doubt.",
+      "h": "Bitcoin holds above $47,000 into the weekend after an ether-led rebound",
+      "sum": "Bitcoin traded near $47,100 early on 20 Dec Singapore time, up about 3% in 24 hours and roughly 11% above its 16 Dec low of $42,507. Ether held near $1,560 after jumping almost 10% on 19 Dec. The Crypto Fear and Greed Index still read 12, signalling extreme fear.",
+      "why": "The bounce eases pressure on exchanges and crypto lenders, but extreme fear readings and thin volume leave its durability in doubt.",
       "src": [
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/crypto-prices-today-december-19-2026",
+          "19 Dec"
+        ],
         [
           "Bloomingbit",
           "https://en.bloomingbit.io/feed/news/126932",
           "18 Dec"
-        ],
-        [
-          "CryptoNews",
-          "https://cryptonews.net/news/bitcoin/33922722/",
-          "19 Dec"
         ]
       ]
     },
@@ -379,7 +389,7 @@
       "s": "fintech",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US bitcoin ETFs lose $902M in a week even as ether funds draw inflows",
       "sum": "US spot bitcoin ETFs had net outflows of $902.4M in the week to 18 Dec, with four days of withdrawals before a $12.6M inflow on Friday. BlackRock's IBIT lost $433.2M and Fidelity's FBTC $394.7M, while ether ETFs took in a net $47.7M.",
       "why": "Persistent fund outflows show institutions remain wary, leaving crypto prices reliant on thin trading and short covering.",
@@ -393,21 +403,16 @@
     },
     {
       "s": "fintech",
-      "tag": "Deal",
+      "tag": "Product",
       "lead": false,
-      "new": false,
-      "h": "Ramp raises $3B at a $78B valuation as business spending software booms",
-      "sum": "Corporate card and spending software firm Ramp raised $3B at a $78B valuation in a round led by Coatue, with Thrive Capital, Founders Fund and TPG as co-leads, it said on 16 Dec. Ramp expects to end 2026 with annualised revenue above $2.5B, more than double a year earlier, and serves 100,000 businesses.",
-      "why": "The mega-round shows investors backing fintechs that sell AI-driven finance tools to businesses rather than consumers.",
+      "new": true,
+      "h": "Binance to launch round-the-clock futures on gold, silver, SanDisk and a chip ETF",
+      "sum": "Binance said it will list USDC-settled perpetual futures on gold, silver, SanDisk shares and the SOXL leveraged chip ETF, with trading starting on 21 Dec. The gold and silver contracts allow leverage of up to 100 times, and all four markets trade around the clock.",
+      "why": "Crypto exchanges are moving into 24-hour trading of traditional assets, competing directly with brokers and futures exchanges.",
       "src": [
         [
-          "Ramp via PR Newswire",
-          "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
-          "16 Dec"
-        ],
-        [
-          "FinTech Global",
-          "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week",
+          "The Crypto Basic",
+          "https://thecryptobasic.com/2026/12/18/tcb-daily-edition-what-happened-in-crypto-on-december-18-2026/",
           "18 Dec"
         ]
       ]
@@ -418,7 +423,7 @@
       "lead": true,
       "new": false,
       "h": "FDA approves Novo's Glemway, the first combined GLP-1 and amylin weight-loss shot",
-      "sum": "The FDA approved Glemway, Novo Nordisk's once-weekly combination of semaglutide and cagrilintide, on 17 Dec. Main-trial patients lost an average 22.7% of body weight after 68 weeks, versus 2.3% on placebo. Cash prices start at $149, with the US launch due in late December, and Novo shares rose 3.4% in early European trade on 18 Dec.",
+      "sum": "The FDA approved Glemway, Novo Nordisk's once-weekly combination of semaglutide and cagrilintide, on 17 Dec. Main-trial patients lost an average 22.7% of body weight after 68 weeks, versus 2.3% on placebo. Self-pay patients will pay $149 for a first fill and $299 after that, with telehealth sales from late December and wide availability in early January.",
       "why": "The approval gives Novo a stronger rival to Lilly's Zepbound as both race to lead the next generation of obesity drugs.",
       "src": [
         [
@@ -427,9 +432,9 @@
           "17 Dec"
         ],
         [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
-          "18 Dec"
+          "Fierce Pharma",
+          "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
+          "17 Dec"
         ]
       ]
     },
@@ -467,27 +472,27 @@
     },
     {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Event",
       "lead": true,
-      "new": true,
-      "h": "Iran says two tankers hit mines near Hormuz as the US widens Iran oil sanctions",
-      "sum": "Iran's Revolutionary Guards said on 19 Dec that two unnamed oil tankers hit mines and caught fire near the Strait of Hormuz; the claim was not independently confirmed. A day earlier the US sanctioned Indian, Pakistani and Turkish firms over Iranian oil trade. Traffic through the strait is about 80% below pre-war levels, UKMTO data show.",
-      "why": "Fresh tanker strikes add supply risk before Monday's open, after Brent already gained 6% last week.",
+      "new": false,
+      "h": "Iran says two more tankers hit mines near Hormuz as Trump vows to cut off its oil",
+      "sum": "Iran's Revolutionary Guards said two tankers struck mines and caught fire on 19 Dec, one north of Oman's Ghanam Island; there was no independent confirmation. UKMTO logged six tanker strikes on 17-18 Dec. Trump said on 18 Dec that Iran would have no oil within two weeks, as the US blockade and new sanctions tighten.",
+      "why": "Repeated strikes keep a risk premium in oil before Monday's open, after Brent gained 6.2% last week.",
       "src": [
         [
-          "Shafaq News",
-          "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz",
+          "Press TV (Iranian state media)",
+          "https://www.presstv.co.uk/Detail/2026/12/19/783534/irgc-navy-two-more-trespassing-oil-tankers-hit-naval-mines-in-strait-of-hormuz-go-up-in-flames",
           "19 Dec"
         ],
         [
-          "Gulf News",
-          "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327",
-          "19 Dec"
-        ],
-        [
-          "Reuters via Arab News",
-          "https://www.arabnews.com/world/us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade-3017008",
+          "Euronews",
+          "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
           "18 Dec"
+        ],
+        [
+          "Udayavani",
+          "https://udayavani.com/international/in-another-two-weeks-they-will-have-no-oil-trump-says-us-wants-to-finish-the-job-with-iran-688675?lang=en",
+          "19 Dec"
         ]
       ]
     },
@@ -496,14 +501,14 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Brent settles at $90 for a 6% weekly gain after renewed attacks on tankers",
-      "sum": "Brent rose 0.39% to settle at $90.01 a barrel on 18 Dec, up 6.18% for the week, while US crude slipped 0.32% to $81.25 but gained 5.25% on the week. Both benchmarks rose about 3% on Wednesday and 4% on Thursday as attacks on Middle East tankers revived supply fears. Thin pre-holiday trading could exaggerate moves.",
+      "h": "Brent settles at $90 for a 6.2% weekly gain after renewed attacks on tankers",
+      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, up 6.2% for the week, while US crude slipped 0.32% to $81.25 but gained 5.2% on the week. Attacks on tankers in and around the Gulf revived supply fears, and thin pre-holiday trading could exaggerate moves.",
       "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
       "src": [
         [
-          "EnergyNow",
-          "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
-          "18 Dec"
+          "Nation Thailand",
+          "https://nationthailand.com/news/world/40074805",
+          "19 Dec"
         ]
       ]
     },
@@ -511,15 +516,15 @@
       "s": "energy",
       "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Exxon and Chevron sign preliminary deals to return to Iraq's giant oilfields",
-      "sum": "Iraq's government said it signed preliminary development agreements with ExxonMobil for the Majnoon field, targeting capacity of 970,000 barrels a day, and with Chevron for West Qurna-2, targeting 800,000 barrels a day. Chevron also signed a term sheet for the Nasiriyah field. Exxon left Iraq's upstream sector in 2024 and Chevron in 2025.",
-      "why": "A return of US majors would bring capital to Iraq's ageing fields and add large, low-cost reserves to their portfolios.",
+      "new": true,
+      "h": "TotalEnergies takes 25% of NextDecade's next Texas LNG expansion and signs 20-year deal",
+      "sum": "TotalEnergies agreed on 17 Dec to take 25% stakes in the joint ventures for NextDecade's Train 6 and RG2 projects at Rio Grande LNG in Texas, and to buy about 1.5 million tonnes a year for 20 years. It will also buy about $121M of NextDecade shares. A Train 6 investment decision is targeted for late 2027.",
+      "why": "Backing from a European major helps finance new US LNG export capacity while Gulf shipping remains disrupted.",
       "src": [
         [
-          "Bloomberg via Rigzone",
-          "https://rigzone.com/news/wire/chevron_exxon_move_closer_to_regaining_iraq_foothold-16-dec-2026-185330-article",
-          "16 Dec"
+          "NextDecade via Business Wire",
+          "https://finviz.com/news/435028/nextdecade-and-totalenergies-announce-strategic-train-6-and-rg2-framework-agreement-and-train-6-spa",
+          "17 Dec"
         ]
       ]
     },
@@ -546,27 +551,22 @@
     },
     {
       "s": "autos",
-      "tag": "Setback",
+      "tag": "Restructuring",
       "lead": false,
-      "new": false,
-      "h": "Stellantis hits a record low after reports it is delaying payments to suppliers",
-      "sum": "Stellantis shares fell about 9% in Milan on 16 Dec to 2.58 euros, their lowest since the 2021 merger, after Bloomberg and Reuters reported that year-end payments to at least four suppliers were pushed into 2027. The stock lost 14% over the week and about 74% this year. Nine North American plants will idle in early January.",
-      "why": "Cash strain at the maker of Jeep and Ram could ripple through its suppliers and dealers as it cuts output.",
+      "new": true,
+      "h": "Volvo Cars sells its Chengdu plant and 75% of its Ghent factory to Geely companies",
+      "sum": "Volvo Cars will sell its Chengdu plant to a Geely Auto unit for 1.43B yuan and 75% of its Ghent, Belgium, factory to a Geely joint venture at a preliminary equity value of 343M euros, CnEVPost reported on 18 Dec. Volvo will keep building cars at both sites under contract, after a third-quarter operating loss of SEK 5.6B.",
+      "why": "Sharing plants with its Chinese parent cuts Volvo's fixed costs as China sales fall and its cash reserves shrink.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/articles/stellantis-reportedly-delaying-supplier-payments-055244395.html",
-          "16 Dec"
-        ],
-        [
-          "Euronews",
-          "https://www.euronews.com/2026/12/16/stellantis-shares-down-9-as-payments-to-suppliers-postponed-after-production-stops",
-          "16 Dec"
-        ],
-        [
-          "Benzinga",
-          "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street",
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely",
           "18 Dec"
+        ],
+        [
+          "Motor1",
+          "https://motor1.com/news/819175/volvo-geely-ghent-chengdu-plants/",
+          "17 Dec"
         ]
       ]
     },
@@ -596,8 +596,8 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "A record 173.8M Americans are expected to shop on Super Saturday",
-      "sum": "The NRF and Prosper Insights project a record 173.8 million people will shop in stores or online on 19 Dec, up from 158.9 million last year, after shoppers had finished only about half their gift buying by early December. Sensormatic expects overall holiday store traffic to fall about 3.5% from last year.",
+      "h": "Retailers bank on a record 173.8M Super Saturday shoppers in the final holiday stretch",
+      "sum": "The NRF and Prosper Insights projected a record 173.8 million people would shop in stores or online on 19 Dec, up from 158.9 million last year, after shoppers had finished only about half their gift buying by early December. Sensormatic expects overall holiday store traffic to fall about 3.5% from last year.",
       "why": "The last weekend before Christmas is decisive for retailers' fourth-quarter sales, and weaker foot traffic puts more weight on conversion.",
       "src": [
         [
@@ -659,24 +659,24 @@
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "Avengers: Doomsday tops $175M on day one, heading for a record US opening",
-      "sum": "Marvel's Avengers: Doomsday took at least $175M in the US from Thursday previews and Friday, ahead of Spider-Man: Brand New Day's $169.8M opening-day record, and is tracking for $360M-$380M over the weekend, Deadline reported. It had $243.4M abroad by Friday. Dune: Part Three added about $40M on its first day.",
-      "why": "With the top five films pacing for a record $485M weekend, the release lifts Disney and cinema chains at a crucial time.",
+      "h": "Avengers: Doomsday sets a $180M opening-day record and tracks for a $370M debut",
+      "sum": "Marvel's Avengers: Doomsday took about $180M in the US from Thursday previews and Friday, a record, and Deadline projects a $370M three-day opening, ahead of Spider-Man: Brand New Day's $360.1M record from July. Dune: Part Three took $40M on its first day, and the weekend market is tracking an all-time high near $477M.",
+      "why": "A record frame lifts Disney and cinema chains, capping a year in which the box office bounced back.",
       "src": [
         [
-          "Deadline via Daily Geek Report",
-          "https://dailygeekreport.com/2026/12/19/box-office-doomsday-bound-for-360m-380m-all-time-opening-record/",
+          "TV Insider via Yahoo",
+          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsday-headed-time-record-173929738.html",
           "19 Dec"
         ],
         [
-          "The Disney Scoop",
-          "https://thedisneyscoop.com/avengers-doomsday-heads-for-record-360m-380m-us-opening",
+          "Screen Rant",
+          "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-domestic-result/",
           "19 Dec"
         ],
         [
-          "Screen Daily",
-          "https://www.screendaily.com/news/avengers-doomsday-posts-101-3m-international-opening-day-box-office-led-by-china-uk-record/5223512.article",
-          "17 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
+          "18 Dec"
         ]
       ]
     },
@@ -745,17 +745,27 @@
     },
     {
       "s": "aero",
-      "tag": "Deal",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "US notifies Congress of about $7B in arms sales to Israel, sidestepping Democratic holds",
-      "sum": "The State Department notified Congress on 18 Dec of roughly $7B in offensive weapons sales to Israel, including tens of thousands of heavy bombs, The New York Times reported. Senior Democrats Jeanne Shaheen and Gregory Meeks had held up a $2.8B bomb sale since September, and the timing ahead of a recess makes a disapproval vote unlikely.",
-      "why": "Large munitions orders support US weapons makers' backlogs, while bypassing congressional review raises political risk for future sales.",
+      "new": true,
+      "h": "Trump presses South Korea on troop costs as both sides pledge warship cooperation",
+      "sum": "At a two-hour Mar-a-Lago summit on 18 Dec, Trump pressed President Lee Jae Myung over the cost of stationing about 28,500 US troops in South Korea and the US trade deficit. The leaders agreed to speed up shipbuilding cooperation, including naval vessels, and Lee sought faster progress on nuclear-powered submarines.",
+      "why": "Closer warship cooperation could open US naval work to Korean shipyards, while troop-cost demands add strain to the alliance.",
       "src": [
         [
-          "Quartz",
-          "https://qz.com/state-department-congress-7-billion-israel-arms-sales-121826",
-          "18 Dec"
+          "Aju Press",
+          "https://www.ajupress.com/view/20261219135527286",
+          "19 Dec"
+        ],
+        [
+          "South China Morning Post",
+          "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "19 Dec"
+        ],
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/politics/2026/12/19/korea-us-leaders-reaffirm-shipbuilding-cooperation",
+          "19 Dec"
         ]
       ]
     },
@@ -862,7 +872,7 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Bursa Malaysia ends a 13-day losing streak ahead of the KLCI's widening to 50 stocks",
       "sum": "The FBM KLCI rose 4.84 points to 1,516.48 on 18 Dec, ending 13 straight losing sessions, as late buying in heavyweights such as Petronas Chemicals and Press Metal lifted the index. Turnover nearly doubled to RM3.38B. Rakuten Trade's Thong Pak Leng linked part of the buying to repositioning before the index widens to 50 stocks on Monday.",
       "why": "A 50-stock benchmark reshuffles index fund holdings, while foreign selling and US chip curbs have weighed on Malaysian stocks this month.",
@@ -885,7 +895,7 @@
       "lead": false,
       "new": false,
       "h": "Malaysia's exports jump a record 75.4% in November on chip and AI demand",
-      "sum": "Exports rose 75.4% from a year earlier to RM236.9B, the fastest pace on record and above the 67.6% median in a Bloomberg survey, official data showed on 18 Dec. Electrical and electronic goods added RM63.9B, and shipments to the US rose 108%. Imports climbed 51.3%, leaving a RM42.0B surplus, the 79th monthly surplus in a row.",
+      "sum": "Exports rose 75.4% from a year earlier to RM236.9B, the fastest pace on record and above the 67.6% median in a Bloomberg survey, official data showed on 18 Dec. Electrical and electronic goods added RM63.9B, and shipments to the US rose 108%. The trade surplus reached RM42.0B, while inflation held at 1.9%.",
       "why": "The AI hardware boom is powering Malaysia's trade and growth, though new US curbs on advanced chip sales pose a risk.",
       "src": [
         [
@@ -896,6 +906,11 @@
         [
           "Free Malaysia Today",
           "https://www.freemalaysiatoday.com/category/business/2026/12/18/exports-grow-at-record-pace-in-november-on-tech-boom",
+          "18 Dec"
+        ],
+        [
+          "Bernama",
+          "https://www.bernama.com/en/market/news.php?id=2649702",
           "18 Dec"
         ]
       ]
@@ -938,8 +953,8 @@
       "dow": "Tue",
       "day": "22",
       "mon": "Dec",
-      "ev": "US consumer confidence",
-      "note": "Conference Board December reading, 10am ET",
+      "ev": "Paychex and KB Home earnings",
+      "note": "Paychex before the open, KB Home after the close",
       "key": false
     },
     {
@@ -947,7 +962,7 @@
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "Core seen at 3.3%; Q3 GDP and Singapore November CPI also due",
+      "note": "October core was 3.3%; Q3 GDP and Singapore November CPI also due",
       "key": true
     },
     {
