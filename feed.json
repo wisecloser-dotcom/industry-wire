@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-20T10:56:25Z"
+    "updated": "2026-12-20T14:44:24Z"
   },
   "tape": [
     {
@@ -199,8 +199,25 @@
     },
     {
       "s": "tech",
-      "tag": "Milestone",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Milestone",
+      "lead": false,
       "new": false,
       "h": "Anthropic closes above $2 trillion for the first time ahead of its Nasdaq 100 debut",
       "sum": "Anthropic shares jumped 12.8% to a record $155.07 on 18 Dec, a sixth straight gain, valuing the AI developer at about $2.07T on shares outstanding. The stock, which listed at $83 in November, joins the Nasdaq 100 before Monday's open, and JPMorgan estimates about $12.7B of index fund buying.",
