@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-21T16:26:47Z"
+    "updated": "2026-12-21T23:10:32Z"
   },
   "tape": [
     {
@@ -203,6 +203,23 @@
       "lead": true,
       "new": true,
       "auto": true,
+      "h": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "auto": true,
       "h": "Nvidia Stock Just Added US$700 Billion In Six Days",
       "sum": "",
       "why": "",
@@ -300,8 +317,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Bank of Japan's rate-hike push faces political test in 2027",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/bank-japans-rate-hike-push-faces-political-test-in-2027-6730751",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "China holds lending rates for a 19th month as calls for 2027 easing build",
       "sum": "China kept its one-year loan prime rate at 3.00% and the five-year rate at 3.50% on 21 Dec, as all 26 participants in a Reuters survey expected. Beijing has reaffirmed a loose policy stance for 2027, and Barclays sees 10 basis points of rate cuts next year, possibly in the first quarter.",
