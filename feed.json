@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-21T10:50:25Z"
+    "updated": "2026-12-21T16:26:47Z"
   },
   "tape": [
     {
@@ -199,8 +199,25 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Nvidia Stock Just Added US$700 Billion In Six Days",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/12/21/nvidia-stock-just-added-us700-billion-in-six-days/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-stock-just-added-us700-billion-in-six-days",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
       "new": true,
       "h": "Nscale's $45B Anthropic site had a steel collapse before work stopped, FT says",
       "sum": "Part of a steel frame came down in high winds in early December at Nscale's Monarch campus in West Virginia, days before it paused construction on 9 Dec, the Financial Times reported. No injuries were reported. Nscale called it a localised incident and has until February to secure financing for the 460MW contract.",
