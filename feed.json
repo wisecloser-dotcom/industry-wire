@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-20T23:56:08Z"
+    "label": "Midday edition",
+    "updated": "2026-12-21T04:53:17Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$90.02/bbl",
-      "chg": "+0.40%",
+      "val": "~$90.35/bbl",
+      "chg": "+0.4%",
       "dir": "up",
-      "asof": "Fri 18 Dec settle"
+      "asof": "Mon 21 Dec, late morning SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$46,320",
-      "chg": "−1.6%",
+      "val": "~$45,660",
+      "chg": "−1.7%",
       "dir": "down",
-      "asof": "Mon 21 Dec, 7:45am SGT, 24h"
+      "asof": "Mon 21 Dec, 12:50pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1820",
-      "chg": "+0.29%",
+      "val": "4.1875",
+      "chg": "+0.13%",
       "dir": "up",
-      "asof": "Fri 18 Dec close, change on week"
+      "asof": "Mon 21 Dec, 12:07pm SGT"
     },
     {
-      "name": "Anthropic",
-      "val": "$155.07",
-      "chg": "+12.8%",
-      "dir": "up",
-      "asof": "Fri 18 Dec close"
+      "name": "FBM KLCI",
+      "val": "1,508.37",
+      "chg": "−0.53%",
+      "dir": "down",
+      "asof": "Mon 21 Dec, 11:54am SGT"
     }
   ],
   "bigpic": [
     {
-      "b": "Senate passes AI chip export curbs",
-      "t": "after the Nvidia scandal, and the House votes Monday on location checks for chips and limits on toolmakers selling to China."
+      "b": "Malaysia's ruling alliance splits",
+      "t": "as Barisan Nasional pulls its ministers from Anwar's government, pushing the ringgit to its weakest since November 2025."
     },
     {
-      "b": "Iran war fight sinks the US defense bill",
-      "t": "in a 56-42 Senate vote, while a drone strike briefly halts Iraqi oil loading and Brent holds above $90."
+      "b": "The AI chip crackdown widens",
+      "t": "as the US House votes Monday on export curbs and Singapore appoints an inspector to examine Nvidia customer Megaspeed."
     },
     {
-      "b": "Avengers posts a record $365M opening",
-      "t": "and $975M worldwide, driving the best North American box office weekend on record at an estimated $462M."
+      "b": "AI demand still drives Asia",
+      "t": "with Korean chip exports up 237% in the first 20 days of December and Taiwan's stock benchmark up 3% on Monday."
     }
   ],
   "sectors": [
@@ -155,24 +155,24 @@
       "tag": "Markets",
       "lead": true,
       "new": true,
-      "h": "US stock futures edge higher as Wall Street opens a holiday-shortened week",
-      "sum": "S&P 500 futures rose about 0.1% and Dow futures gained 55 points in Sunday evening trade, while Nasdaq 100 futures were flat to slightly higher after the index jumped 5.8% last week. Australia's ASX 200 opened 0.8% higher on Monday. US markets close early on 24 Dec and stay shut on Christmas Day.",
-      "why": "Thin holiday trading could magnify moves around Wednesday's PCE inflation report, a key test for bets on a January Fed hike.",
+      "h": "Asian stocks rally as AI optimism outweighs new US chip curbs",
+      "sum": "Taiwan's benchmark rose 3% by late morning on 21 Dec, with TSMC up 3.5%, while Japan's Nikkei gained 1.3% and South Korea's Kospi 1.7%. The Hang Seng added 0.9% to 22,201 by midday on tech gains. Malaysia's FBM KLCI lagged, down 0.5%, after the ruling coalition split.",
+      "why": "Investors are looking past Senate-backed export limits for now, but Monday's House vote and Wednesday's US inflation data could test the rebound.",
       "src": [
         [
-          "CNBC via Longbridge",
-          "https://longbridge.com/en/news/309304155",
-          "20 Dec"
-        ],
-        [
-          "Bloomberg via Swissinfo",
-          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "MLQ.ai",
+          "https://mlq.ai/news/taiex-rises-3-and-nikkei-13-as-malaysia-lags-on-coalition-split/",
           "21 Dec"
         ],
         [
-          "Admirals",
-          "https://admiralmarkets.com/analytics/traders-blog/stock-futures-sunday-20-december-2026",
-          "20 Dec"
+          "Investing.com",
+          "https://uk.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5046265",
+          "21 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/finance/article/351936/Hong-Kong-stocks-rise-by-noon-Alibaba-up-4pc",
+          "21 Dec"
         ]
       ]
     },
@@ -182,7 +182,7 @@
       "lead": false,
       "new": false,
       "h": "Anthropic, GM and three others join the Nasdaq 100 as PCE data headlines a short week",
-      "sum": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join the Nasdaq 100 before Monday's open, replacing Alnylam, CoreWeave, DexCom, Microchip and Old Dominion. The Conference Board's consumer confidence index lands on Tuesday, followed on Wednesday by November PCE inflation and the third estimate of third-quarter GDP.",
+      "sum": "Anthropic, GM, Hilton, Kimberly-Clark and Medline join the Nasdaq 100 before Monday's US open. Consumer confidence lands on Tuesday, then November PCE inflation and third-quarter GDP on Wednesday. New York Fed President John Williams said on 18 Dec that AI-driven demand may call for higher rates.",
       "why": "With markets pricing about an 85% chance of a January Fed hike, hot inflation data could jolt thin holiday trading.",
       "src": [
         [
@@ -191,13 +191,29 @@
           "19 Dec"
         ],
         [
-          "Admirals",
-          "https://admiralmarkets.com/analytics/traders-blog/stock-futures-sunday-20-december-2026",
-          "20 Dec"
+          "FXStreet",
+          "https://www.fxstreet.com/news/japanese-yen-weakens-as-boj-lifts-rates-to-31-year-high-202612210152",
+          "21 Dec"
         ],
         [
-          "Market Index",
-          "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december",
+          "Investing.com",
+          "https://uk.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5046265",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "IPO",
+      "lead": false,
+      "new": true,
+      "h": "Hong Kong's biggest IPO year since 2010 is ending with a slump",
+      "sum": "Hong Kong listings have raised $52.8B in 2026, the most since 2010, but only just over $3B came in the fourth quarter, against $22.4B in July to September. Nine of the year's ten largest IPOs trade below their offer price, and 658 applications were pending at end-November.",
+      "why": "Weak trading after listing and a long queue point to a slower 2027 for Asia's busiest fundraising hub.",
+      "src": [
+        [
+          "IntelliNews",
+          "https://www.intellinews.com/hong-kongs-record-ipo-year-ends-in-a-658-company-traffic-jam-intellinews-lambda/",
           "21 Dec"
         ]
       ]
@@ -206,9 +222,9 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
-      "h": "Senate passes AI chip export curbs after the Nvidia scandal, with a House vote due Monday",
-      "sum": "The Senate approved by unanimous consent early on 20 Dec a package that would give Congress more say over AI chip sales to China, require location checks on export-controlled chips, and extend US curbs to foreign toolmakers such as ASML that keep selling to China. The House takes it up Monday under rules needing two-thirds support.",
+      "new": false,
+      "h": "House votes Monday on AI chip export curbs after the Senate passes its package",
+      "sum": "The US House takes up AI chip export bills on 21 Dec under fast-track rules that need two-thirds support. The Senate's package, passed by unanimous consent on 20 Dec, would give Congress more say over chip sales to China, require location checks on controlled chips and extend curbs to foreign toolmakers such as ASML.",
       "why": "Analysts see earnings risk for large Asian tech firms, while chipmakers and toolmakers face new compliance costs and tighter limits on China sales.",
       "src": [
         [
@@ -230,41 +246,104 @@
     },
     {
       "s": "tech",
-      "tag": "Policy",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Microsoft pulls its quantum-safe encryption deadline forward to 2027, citing AI",
-      "sum": "Microsoft said on 18 Dec it will move critical products and cloud services to hybrid post-quantum cryptography by the end of 2027, two years earlier than the 2029 goal it set in June. Azure CTO Mark Russinovich cited recent findings by frontier AI labs that AI can uncover new attacks on the maths behind today's encryption.",
-      "why": "A faster timeline from a major cloud provider adds pressure on banks, governments and software makers to upgrade their encryption sooner.",
+      "h": "South Korea's chip exports jump 237% in the first 20 days of December",
+      "sum": "Korean exports rose 83.5% from a year earlier to a record $78.9B in the first 20 days of December, customs data showed on 21 Dec. Chip shipments climbed 237.3% to $39.3B, making up 49.8% of the total, and exports to China rose 129%.",
+      "why": "Korea's early trade data is a closely watched gauge of global chip demand, and shows AI memory orders still accelerating.",
       "src": [
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/microsoft-pulls-post-quantum-cryptography-deadline-forward-two-years-to-2027-citing-ai-attack-risks/",
-          "18 Dec"
+          "Korea JoongAng Daily",
+          "https://www.koreajoongangdaily.com/business/chip-boom-drives-record-december-exports/13032805",
+          "21 Dec"
+        ],
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498",
+          "21 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Data",
+      "tag": "Outlook",
       "lead": false,
-      "new": false,
-      "h": "Alphabet paid $362M in EU tax outside Ireland on about $100B of European sales",
-      "sum": "Alphabet's first EU country-by-country tax report showed about $1.2B of profit and $362M of income tax across EU states outside Ireland in 2025, Reuters reported on 20 Dec. Ireland booked about $6.2B of profit and $1.1B of tax, and Google Ireland, which bills most European advertisers, had revenue of 95B euros.",
-      "why": "New EU disclosure rules show how little profit Big Tech books in its largest markets, feeding Europe's profit-shifting and digital tax debates.",
+      "new": true,
+      "h": "OpenAI's lenders push for shorter loans and stricter terms, FT reports",
+      "sum": "Lenders funding OpenAI's data centre build-out want faster repayment and tighter debt rules, with some seeking three-year deals instead of the usual five, the Financial Times reported on 20 Dec. OpenAI plans about $600B of AI infrastructure spending through 2030 and is projected to lose $45B this year.",
+      "why": "Tougher credit for the largest AI spender could slow orders for suppliers such as Nvidia, Broadcom and CoreWeave.",
       "src": [
         [
-          "Reuters via Global Banking & Finance",
-          "https://www.globalbankingandfinance.com/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100/",
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout",
           "20 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Rates",
       "lead": true,
       "new": true,
+      "h": "China holds lending rates for a 19th month as calls for 2027 easing build",
+      "sum": "China kept its one-year loan prime rate at 3.00% and the five-year rate at 3.50% on 21 Dec, as all 26 participants in a Reuters survey expected. Beijing has reaffirmed a loose policy stance for 2027, and Barclays sees 10 basis points of rate cuts next year, possibly in the first quarter.",
+      "why": "Rising rates in the US and Japan limit Beijing's room to cut even as weak demand at home argues for easing.",
+      "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/china-holds-lending-benchmarks-in-december-for-19th-successive-month-5097391",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "Hong Kong orders banks to redo cyber checks after a run of attacks",
+      "sum": "The Hong Kong Monetary Authority has told all banks to repeat cybersecurity checks and plans an expert group on quantum-computing risks, TokenPost reported. Separately, broker Hung Sing Securities halted exchange trading from 18 Dec after intruders placed unauthorised trades, and asked regulators to freeze the accounts involved.",
+      "why": "Hung Sing says over half of Hong Kong brokers use the same trading software supplier, so the risk may extend beyond one firm.",
+      "src": [
+        [
+          "TokenPost",
+          "https://www.tokenpost.com/news/regulation/79240",
+          "21 Dec"
+        ],
+        [
+          "Dimsum Daily",
+          "https://www.dimsumdaily.hk/hong-kong-brokerages-hit-by-coordinated-cyberattacks-hung-sing-urges-account-freezes-before-monday/",
+          "20 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
+      "new": false,
+      "h": "Bank of Japan lifts rates to 1.5%, a 31-year high, and signals further increases",
+      "sum": "The BOJ raised its policy rate 25 basis points to about 1.5% on 18 Dec in a 7-2 vote, its third hike this year, effective 21 Dec, and said it will keep raising rates. The yen has weakened since, trading near 161.65 per dollar early on Monday.",
+      "why": "Higher Japanese yields could pull capital home from overseas markets and raise costs for borrowers in yen across Asia.",
+      "src": [
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
+          "18 Dec"
+        ],
+        [
+          "FXStreet",
+          "https://www.fxstreet.com/news/japanese-yen-weakens-as-boj-lifts-rates-to-31-year-high-202612210152",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
       "h": "Senate confirms Capital One's Brian Johnson as CFPB chief in a 103-nominee vote",
       "sum": "The Senate confirmed 103 Trump nominees in one 50-47 vote just after midnight on 20 Dec, including Capital One executive Brian Johnson as CFPB director, Steven Levine and Kristin Johnson to the SEC, and Nathan Anonick and Matthew Rowland to the CFTC. Johnson then has 60 days to decide whether to pursue cutting two-thirds of CFPB jobs.",
       "why": "His arrival revives plans to shrink the consumer watchdog, easing oversight of banks and lenders before Democrats take control of Congress in January.",
@@ -282,65 +361,13 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "Fed's Williams says AI-driven demand will likely require somewhat higher rates",
-      "sum": "New York Fed President John Williams told CNBC on 18 Dec that AI investment is a persistent demand shock that will lift inflation for a couple of years, implying somewhat higher rates. The Fed raised its range to 4.00%-4.25% on 9 Dec, and Goldman Sachs now expects the cycle's last hike in January rather than March.",
-      "why": "Williams votes on every rate decision, and markets now price about an 85% chance of a January hike.",
-      "src": [
-        [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "18 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
-          "16 Dec"
-        ],
-        [
-          "Market Index",
-          "https://marketindex.com.au/news/asx-200-live-today-monday-21st-december",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "Bank of Japan lifts rates to 1.5%, a 31-year high, and signals further increases",
-      "sum": "The BOJ raised its policy rate 25 basis points to about 1.5% on 18 Dec in a 7-2 vote, its third hike this year, effective 21 Dec, and said it will keep raising rates after core inflation quickened to 2.6% in November. Japan's 10-year yield rose 4 basis points to 2.695% and the yen firmed to about 160.9 per dollar.",
-      "why": "Higher Japanese yields could pull capital home from overseas markets and raise costs for borrowers in yen across Asia.",
-      "src": [
-        [
-          "MLQ.ai",
-          "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/",
-          "18 Dec"
-        ],
-        [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/us-futures-drop-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074",
-          "18 Dec"
-        ],
-        [
-          "Xinhua",
-          "https://english.news.cn/20261218/11c27ea5154c4979aefb1e229dc5f4de/c.html",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Bitcoin slips to about $46,300 as wallets dormant since 2018 move $1B of coins",
-      "sum": "Bitcoin traded near $46,318 at 7:45am Singapore time on 21 Dec, down about 1.6% over 24 hours on Gemini exchange data, after briefly topping $47,000 on Sunday. On 20 Dec, 23 addresses last used in March 2018 moved about 23,000 BTC, worth roughly $1.07B, to a single address; the purpose is unknown.",
-      "why": "Moves by long-dormant holders tend to stoke fears of selling in a market already short of buyers and losing ETF demand.",
+      "new": false,
+      "h": "Bitcoin slides below $46,000 as ETF outflows and old-wallet moves weigh",
+      "sum": "Bitcoin traded near $45,660 at 12:50pm Singapore time on 21 Dec, down about 1.7% over 24 hours on Gemini data, after touching $47,318 on Sunday. US spot bitcoin ETFs lost a net $902.4M last week, and wallets dormant since 2018 moved about 23,000 BTC on 20 Dec.",
+      "why": "Fund withdrawals and moves by long-dormant holders are stoking fears of selling in a market already short of buyers.",
       "src": [
         [
           "The Crypto Basic",
@@ -348,8 +375,29 @@
           "20 Dec"
         ],
         [
-          "Bloomberg via Swissinfo",
-          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "crypto.news",
+          "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/",
+          "19 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Kakao Pay and Coinbase team up to explore a won stablecoin",
+      "sum": "South Korea's Kakao Pay and Coinbase agreed to study how a won-backed stablecoin could be used overseas, with Coinbase sharing technical know-how. No token launch, issuer or reserve manager was announced. Kakao Pay has about 7 million daily users across its services.",
+      "why": "A won token would test demand beyond dollar stablecoins, though Korea's proposed rules would first limit issuance to groups majority-owned by banks.",
+      "src": [
+        [
+          "The Defiant",
+          "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
+          "21 Dec"
+        ],
+        [
+          "Newsquawk",
+          "https://newsquawk.com/headlines/kakaopay-377300-ks-partners-with-coinbase-coin-to-explore-a-wondenominated-stablecoin-for-overseas-use",
           "21 Dec"
         ]
       ]
@@ -358,7 +406,7 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Saylor signals another Strategy bitcoin buy despite a $24.7B paper loss",
       "sum": "Michael Saylor posted a chart captioned \"An orange dot for Christmas\" on 20 Dec, hinting at a further Strategy purchase. The company held 853,500 BTC as of its 14 Dec filing, bought for $64.35B and worth about $39.68B, and had added 4,984 BTC across seven straight weekly updates.",
       "why": "Strategy is one of the last steady big buyers, and its deepening losses test the model of companies holding bitcoin as a treasury asset.",
@@ -367,22 +415,6 @@
           "Bitcoin.com News",
           "https://news.bitcoin.com/featured/michael-saylor-hints-at-another-strategy-bitcoin-buy-before-christmas/",
           "20 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US bitcoin ETFs lose $902M in a week even as ether funds draw inflows",
-      "sum": "US spot bitcoin ETFs had net outflows of $902.4M in the week to 18 Dec, with four days of withdrawals before a $12.6M inflow on Friday. BlackRock's IBIT lost $433.2M and Fidelity's FBTC $394.7M, while ether ETFs took in a net $47.7M.",
-      "why": "Persistent fund outflows show institutions remain wary, leaving crypto prices reliant on thin trading and short covering.",
-      "src": [
-        [
-          "crypto.news",
-          "https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026/",
-          "19 Dec"
         ]
       ]
     },
@@ -409,6 +441,22 @@
     },
     {
       "s": "biotech",
+      "tag": "Outlook",
+      "lead": false,
+      "new": true,
+      "h": "FDA rulings on Gilead and Mineralys drugs are due before Christmas",
+      "sum": "The FDA is due to rule on Mineralys's blood pressure pill lorundrostat by 22 Dec and on Gilead's anito-cel, a cell therapy for multiple myeloma, by 23 Dec. In a phase 2 trial, 96% of 117 anito-cel patients responded. Gilead gained the therapy in its $7.8B purchase of Arcellx.",
+      "why": "Approval would give Gilead a rival to J&J and Legend's Carvykti, whose third-quarter sales rose 36% to $710M.",
+      "src": [
+        [
+          "Stocktwits",
+          "https://stocktwits.com/news-articles/markets/equity/gilead-cancer-bet-3-fda-deadlines-new-sp500-entrant-biotech-stocks-watch-this-week/cNdftTcRado",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
       "tag": "Deal",
       "lead": false,
       "new": false,
@@ -424,50 +472,23 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "FDA approves Novartis's Khondaya, the first targeted drug for Sjögren's disease",
-      "sum": "The FDA approved ianalumab, sold as Khondaya, on 15 Dec for adults with severe Sjögren's disease, a narrower label than the moderate-to-severe patients studied in two phase 3 trials. Both trials met their main goal, cutting disease-activity scores by 1 to 1.3 points more than placebo. Novartis still expects multibillion-dollar peak sales.",
-      "why": "The first targeted therapy opens a market of over half a million diagnosed US patients, though the narrow label may slow early uptake.",
-      "src": [
-        [
-          "Fierce Pharma",
-          "https://www.fiercepharma.com/pharma/novartis-wins-first-fda-approval-sjogrens-khondaya-catch",
-          "15 Dec"
-        ]
-      ]
-    },
-    {
       "s": "energy",
       "tag": "Event",
       "lead": true,
       "new": true,
-      "h": "Drone strike on a tanker briefly halts Iraqi crude loading at Basra",
-      "sum": "Basra Oil Company paused crude pumping on 20 Dec as a precaution after a drone hit the funnel of the tanker SHT2 at a ship-to-ship transfer area in Iraqi waters; no one was injured. Iran's Revolutionary Guards also claimed two more tankers struck mines near Hormuz, which could not be verified.",
-      "why": "Strikes on Iraqi loading points threaten a major Gulf export route and keep a war premium in oil even as Hormuz traffic recovers.",
+      "h": "Houthi drone hits a Jeddah gas firm as attacks on Saudi energy widen",
+      "sum": "A Houthi drone struck Khazeen, a liquefied petroleum gas company in Jeddah, on 20 Dec, the Saudi-led coalition said. The Houthis also claimed hits on Jizan port and a pumping station on the East-West oil pipeline, which Saudi Arabia has not confirmed, and warned ships to leave its Red Sea ports.",
+      "why": "The East-West line lets Saudi crude bypass Hormuz, so attacks there threaten a key alternative export route.",
       "src": [
         [
-          "Euronews",
-          "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+          "Global Oil Shock",
+          "https://globaloilshock.com/en/news/houthi-drone-hits-jeddah-gas-firm-20-december-2026/",
           "20 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Rubio says Hormuz energy flows are back to 80%, with only Iranian oil shut in",
-      "sum": "Secretary of State Marco Rubio told Fox News that energy shipments through the Strait of Hormuz have recovered to 80% of pre-war levels, with 20 to 30 vessels crossing each night, and that Iranian crude is the only oil unable to leave the Middle East. He said Iranian forces still fire on ships every night or two.",
-      "why": "A largely reopened Gulf route limits supply losses, but nightly attacks mean the war premium in oil has not gone away.",
-      "src": [
+        ],
         [
-          "Business Today",
-          "https://www.businesstoday.in/world/story/rubio-says-strait-of-hormuz-oil-flows-are-80-back-leaving-only-iranian-crude-blocked-574567-2026-12-20",
-          "20 Dec"
+          "Geo News",
+          "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "21 Dec"
         ]
       ]
     },
@@ -476,19 +497,24 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Brent holds above $90 after a 5% weekly gain driven by tanker attacks",
-      "sum": "Brent rose 0.4% to settle at $90.02 a barrel on 18 Dec, its first close above $90 since 8 Dec, for a weekly gain of more than 5%, and stayed above $90 in early Asian trade on Monday. Iran reportedly hit at least eight tankers within 24 hours on 17 Dec, the most since the war began in February.",
-      "why": "The attacks keep a risk premium in prices even as forecasts of a 2027 supply surplus had pushed oil to four-month lows.",
+      "h": "Brent climbs above $90 again after a 6.2% weekly gain on tanker attacks",
+      "sum": "Brent traded between about $90.35 and $90.60 a barrel in Asia on 21 Dec after rising 6.2% last week. A drone strike on a tanker also led Iraq to pause crude pumping at Basra on 20 Dec as a precaution. The IEA still sees 2027 supply about 2.5 million barrels a day above demand.",
+      "why": "War risk is propping up prices even as forecasts point to a large oil surplus next year.",
       "src": [
         [
-          "The National",
-          "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/",
-          "19 Dec"
+          "The Nation Thailand",
+          "https://www.nationthailand.com/news/world/40074861",
+          "21 Dec"
         ],
         [
-          "Bloomberg via Swissinfo",
-          "https://swissinfo.ch/eng/us-futures-advance-as-chip-curbs-cloud-ai-rally:-markets-wrap/92575480",
+          "Investing.com",
+          "https://uk.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5046265",
           "21 Dec"
+        ],
+        [
+          "Euronews",
+          "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+          "20 Dec"
         ]
       ]
     },
@@ -515,37 +541,32 @@
     },
     {
       "s": "autos",
-      "tag": "Jobs",
+      "tag": "Restructuring",
       "lead": false,
       "new": true,
-      "h": "Tesla plans thousands of Berlin hires for a €3B hall that could build 1M Cybercabs a year",
-      "sum": "Giga Berlin manager André Thierig said a new 500,000-square-metre hall able to make up to 1 million Cybercabs a year will need a substantial four-digit number of extra workers, on top of about 13,000 today. Preparation starts in early 2027, battery cells follow in mid-2027 and Cybercab output in 2029.",
-      "why": "A European Cybercab line would extend Tesla's robotaxi bet beyond the US, where its driverless service faces fresh safety scrutiny.",
+      "h": "XPeng jumps 13% in Hong Kong on a report it will spin off its AI chip unit",
+      "sum": "XPeng shares rose about 13% to HK$39.68 on 21 Dec after 36Kr reported the carmaker has moved its Turing chip business into a separate entity and is seeking outside funding. The chip powers XPeng's cars, its humanoid robot and several Volkswagen models in China. Nio gained about 8%.",
+      "why": "Outside investors would share the cost of in-house chips, a path Nio and Li Auto have already taken this year.",
       "src": [
         [
-          "Drive Tesla",
-          "https://driveteslacanada.ca/news/tesla-giga-berlin-thousands-new-hires-cybercab/",
-          "20 Dec"
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/21/xpeng-surges-hk-report-turing-chip-unit-spinoff/",
+          "21 Dec"
         ]
       ]
     },
     {
       "s": "autos",
-      "tag": "Setback",
+      "tag": "Forecast",
       "lead": false,
-      "new": false,
-      "h": "Tesla pauses driverless rides in two Texas cities after an empty Cybercab crash",
-      "sum": "Tesla suspended robotaxi rides in Round Rock and Pflugerville, Texas, after an empty Cybercab hit a barrier on a 45mph road, and restricted service on faster roads. No one was hurt, and NHTSA has contacted Tesla without opening a formal probe. California is reviewing Tesla's driverless testing permit application. Tesla shares rose 4.23% on 18 Dec.",
-      "why": "Safety incidents could slow approvals for Tesla's robotaxi expansion, a key part of the case for its valuation.",
+      "new": true,
+      "h": "China car sales are set to fall about 19.5% in December, industry body says",
+      "sum": "The China Passenger Car Association forecast on 18 Dec that December retail sales will drop about 19.5% from a year earlier to 1.82 million. Electric and plug-in hybrid sales of 1.24 million would mark a 12th straight month of annual decline, and full-year car sales are seen down 21.8% at 18.5 million.",
+      "why": "Shrinking demand at home is pushing Chinese carmakers to lean harder on exports just as the US market closes to them.",
       "src": [
         [
-          "Benzinga",
-          "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash",
-          "18 Dec"
-        ],
-        [
-          "TradingKey",
-          "https://www.tradingkey.com/news/market-movers/262354697-market-movers-tsla-20261218",
+          "CnEVPost",
+          "https://cnevpost.com/2026/12/18/cpca-forecasts-china-dec-nev-retail-1-24-million/",
           "18 Dec"
         ]
       ]
@@ -578,38 +599,17 @@
     },
     {
       "s": "retail",
-      "tag": "Earnings",
+      "tag": "Milestone",
       "lead": false,
       "new": true,
-      "h": "Carnival lifts its dividend 33% as record bookings point to higher 2027 cruise yields",
-      "sum": "Carnival's fiscal fourth-quarter adjusted EPS of $0.24 beat the $0.22 forecast on revenue of $6.46B, and it expects net yields to rise about 2.8% in 2027 with nearly two-thirds of the year already booked. Its 2027 EPS guidance of about $2.50 trailed estimates, but the shares traded about 6.9% higher on 18 Dec.",
-      "why": "Strong forward bookings at high prices show travel spending holding up even as goods sellers such as Nike struggle.",
+      "h": "Labubu maker Pop Mart opens its first US global flagship on Fifth Avenue",
+      "sum": "Pop Mart opened the New York store on 18 Dec and plans more in Times Square, Soho, Los Angeles, Chicago and Las Vegas. It has about 100 US locations and aims for 113. Its Hong Kong shares are down 29% over the past year and more than 60% below last year's peak.",
+      "why": "Chinese consumer brands are looking abroad for growth, with China's retail sales up only 1% in the first 11 months of 2026.",
       "src": [
         [
-          "Stocktwits",
-          "https://stocktwits.com/news-articles/markets/equity/carnival-ceo-says-company-is-well-positioned-to-deliver-higher-yields-in-2027-here-s-what-q4-earnings-show/cNddtWoRa5j",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Retailers bank on a record 173.8M Super Saturday shoppers in the final holiday stretch",
-      "sum": "The NRF and Prosper Insights projected a record 173.8 million people would shop in stores or online on 19 Dec, up from 158.9 million last year, after shoppers had finished only about half their gift buying by early December. Sensormatic expects overall holiday store traffic to fall about 3.5% from last year.",
-      "why": "The last weekend before Christmas is decisive for retailers' fourth-quarter sales, and weaker foot traffic puts more weight on conversion.",
-      "src": [
-        [
-          "TheStreet via Yahoo Finance",
-          "https://finance.yahoo.com/small-business/articles/holiday-shoppers-face-big-problem-020000014.html",
-          "18 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/economy/articles/last-minute-shopping-bonanza-super-211726793.html",
-          "18 Dec"
+          "Forbes",
+          "https://www.forbes.com/sites/forbeschina/2026/12/20/labubu-doll-maker-pop-mart-opens-flagship-in-new-york/",
+          "20 Dec"
         ]
       ]
     },
@@ -619,7 +619,7 @@
       "lead": true,
       "new": false,
       "h": "Avengers: Doomsday sets an all-time opening record with an estimated $365M",
-      "sum": "Disney estimated a $365M North American debut for Avengers: Doomsday, the biggest opening on record, and $975M worldwide, second only to Avengers: Endgame. With Dune: Part Three adding about $78M, the weekend's domestic total reached an estimated $462M, about $25M above the previous record.",
+      "sum": "Disney estimated a $365M North American debut for Avengers: Doomsday, the biggest opening on record, and $975M worldwide, second only to Avengers: Endgame. The weekend's domestic total reached an estimated $462M. IMAX China took $29M from the film over five days, its biggest opening since 2019.",
       "why": "A record frame lifts Disney and cinema chains, capping a year in which the box office bounced back.",
       "src": [
         [
@@ -631,6 +631,32 @@
           "Boxoffice Pro",
           "https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/",
           "20 Dec"
+        ],
+        [
+          "IMAX China",
+          "https://www.prnewswire.com/apac/news-releases/avengers-doomsday-delivers-us29-million-in-imax-china-over-five-day-opening-weekend-marking-biggest-debut-since-2019-302972439.html",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "media",
+      "tag": "Product",
+      "lead": false,
+      "new": true,
+      "h": "Kuaishou jumps 11.5% after releasing a new version of its Kling AI video model",
+      "sum": "Kuaishou closed the Hong Kong morning session up 11.5% at HK$23.78 on 21 Dec, the best blue-chip performer, after releasing Kling 4.5 Preview, which makes clips of up to 45 seconds with multilingual dialogue. AI peers MiniMax and Zhipu rose 12.9% and 9.4%.",
+      "why": "Longer AI-made clips could open new revenue for short-video platforms and add pressure on traditional animation and advertising production.",
+      "src": [
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/309329768",
+          "21 Dec"
+        ],
+        [
+          "Zhitong via Longbridge",
+          "https://longbridge.com/en/news/309318536",
+          "21 Dec"
         ]
       ]
     },
@@ -656,26 +682,10 @@
       ]
     },
     {
-      "s": "media",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "FIFA confirms Netflix as the US home of the 2030 and 2034 men's World Cups",
-      "sum": "FIFA confirmed on 17 Dec that Netflix won US rights to the 2030 and 2034 men's World Cups, reportedly in both English and Spanish. Its bid was reported at $3.75B to $4B, nearly $700M above rival offers. Fox carried the last three men's tournaments, and Netflix already holds US and Canadian rights to the 2027 and 2031 Women's World Cups.",
-      "why": "Winning sport's biggest event marks streaming's deepest push yet into live rights long held by traditional broadcasters.",
-      "src": [
-        [
-          "Fox Sports",
-          "https://www.foxsports.com/articles/other/fifa-announces-netflix-wins-us-broadcast-rights-to-the-2030-and-2034-mens-world-cups",
-          "17 Dec"
-        ]
-      ]
-    },
-    {
       "s": "aero",
       "tag": "Setback",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Senate blocks the $1.15T defense bill in a 56-42 vote over Iran war limits",
       "sum": "A motion to advance the fiscal 2027 NDAA fell four votes short of 60 early on 20 Dec, in the Senate's last scheduled vote of the year, as Democrats sought curbs on offensive operations against Iran. Troop pay raises, about $40B for munitions restocking and more than 30 special pays and bonuses now hang in limbo.",
       "why": "The bill has passed every year since 1961, and its failure leaves the Pentagon on a stopgap with no new procurement.",
@@ -697,18 +707,18 @@
       "tag": "Setback",
       "lead": false,
       "new": false,
-      "h": "SpaceX scrubs Starship's double-catch flight over a pad leak and retries Monday",
-      "sum": "SpaceX called off Starship Flight 16 in the final 20 minutes of the 20 Dec countdown after spotting a propellant leak in ground systems, not the rocket. It now targets 3pm Texas time on 21 Dec, 5am Tuesday in Singapore, with 22 Dec as backup, and will try to catch both the booster and the ship.",
+      "h": "SpaceX retries Starship's double-catch flight on Monday after a pad leak",
+      "sum": "SpaceX aims to launch Starship Flight 16 in a 75-minute window from 3pm Texas time on 21 Dec, 5am Tuesday in Singapore, after a ground propellant leak stopped Sunday's attempt. It will try to catch both booster and ship and deploy 24 Starlink V3 satellites. Backup dates are 22 Dec and 4 Jan.",
       "why": "Catching both stages would move SpaceX closer to fully reusable launches that could sharply cut costs for satellites and space missions.",
       "src": [
         [
-          "Seeking Alpha",
-          "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak",
-          "20 Dec"
+          "Starlust",
+          "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/",
+          "21 Dec"
         ],
         [
-          "Particle",
-          "https://particle.news/story/spacex-delays-starship-flight-16-after-ground-propellant-leak",
+          "Seeking Alpha",
+          "https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak",
           "20 Dec"
         ]
       ]
@@ -745,7 +755,7 @@
       "lead": true,
       "new": false,
       "h": "Lennar has its worst week since 2020 after profit misses forecasts by 45%",
-      "sum": "Lennar's fiscal fourth-quarter adjusted EPS fell to $0.79 from $2.03, far below the $1.44 consensus, and revenue of $7.65B also missed as new orders dropped 20%. Gross margin on homes fell to 12.2% from 17%. Lennar plans about 70,000 deliveries in fiscal 2027, down from 77,670, and its shares lost almost 16% this week.",
+      "sum": "Lennar's fiscal fourth-quarter adjusted EPS fell to $0.79 from $2.03, far below the $1.44 consensus, as new orders dropped 20%, and its shares lost almost 16% last week. US builder confidence slipped to 24 in December, the lowest since April 2012, with 42% of builders cutting prices.",
       "why": "Deep margin cuts at a top US homebuilder show the price of moving homes while affordability is near historic lows.",
       "src": [
         [
@@ -754,40 +764,35 @@
           "17 Dec"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/real-estate/articles/lennar-shares-fall-nearly-8-111500461.html",
-          "17 Dec"
-        ],
-        [
           "Benzinga",
           "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street",
           "18 Dec"
+        ],
+        [
+          "NAHB",
+          "https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
+          "16 Dec"
         ]
       ]
     },
     {
       "s": "property",
-      "tag": "Data",
+      "tag": "Restructuring",
       "lead": false,
-      "new": false,
-      "h": "US builder sentiment sinks to its lowest since 2012 even as mortgage rates ease",
-      "sum": "The NAHB/Wells Fargo builder confidence index fell 1 point to 24 in December, its weakest since April 2012, and 42% of builders cut prices, by an average 7%, the most since December 2022. Freddie Mac's 30-year mortgage rate eased to 7.15% on 17 Dec from 7.23% a week earlier, against 6.21% a year ago.",
-      "why": "Deeper price cuts squeeze builder margins heading into 2027, with buyer traffic stuck near 15-year lows.",
+      "new": true,
+      "h": "Vanke pushes a $453M project repayment to 2031 as its bond deadline nears",
+      "sum": "China Vanke agreed with CITIC Trust to defer 3.04B yuan ($453M) owed on a Guangzhou project to January 2031, Caproasia reported on 19 Dec. Bondholders this month rejected a three-year extension on a note due 15 Dec but allowed 30 working days' grace. Vanke has about $52B of debt.",
+      "why": "The state-backed developer is a test of how far lenders and Beijing will go to prevent another large property default.",
       "src": [
         [
-          "NAHB",
-          "https://nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
-          "16 Dec"
-        ],
-        [
-          "Mortgage Daily",
-          "https://www.mortgagedaily.com/rates/mortgage-rates-weekly-recap-2026-12-19/",
+          "Caproasia",
+          "https://www.caproasia.com/2026/12/19/china-property-giant-4-8-billion-china-vanke-reaches-agreement-with-citic-trust-to-defer-453-million-cny-3-04-billion-repayment-till-2031-january-for-china-guangzhou-property-project-guangzhou-wa/",
           "19 Dec"
         ],
         [
-          "BigGo Finance",
-          "https://finance.biggo.com/news/d3b2c75c-9046-424c-b821-a4970d462518",
-          "18 Dec"
+          "IUX24",
+          "https://www.iux24.com/news/china-vanke-bondholders-reject-repayment-extension-but-grant-grace-period-20261211/",
+          "11 Dec"
         ]
       ]
     },
@@ -809,22 +814,79 @@
     },
     {
       "s": "sgmy",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "FBM KLCI expands to 50 stocks today, with analysts eyeing a 1,500-1,520 range",
-      "sum": "Bursa's benchmark grows from 30 to 50 constituents from 21 Dec, adding names such as Alliance Bank, Inari Amertron, Top Glove, Westports and ViTrox, with new entrants at half weight. The index ended last week at 1,516.48, down 15.36 points, and Rakuten Trade expects it to hold between 1,500 and 1,520 this week.",
-      "why": "A broader benchmark reshuffles index fund holdings, while year-end window dressing may support heavyweights in thin holiday trade.",
+      "new": true,
+      "h": "Barisan Nasional quits Anwar's government, sending the ringgit to a one-year low",
+      "sum": "Barisan Nasional said on 21 Dec it has lost confidence in Prime Minister Anwar Ibrahim and will withdraw all its ministers. Anwar would keep about 126 of 218 sitting MPs, a majority but short of two-thirds. The ringgit hit 4.194 per dollar, its weakest since November 2025, before recovering to 4.1875.",
+      "why": "An early election is now more likely, adding political risk to Malaysian markets already under pressure from a strong dollar.",
       "src": [
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/barisan-nasional-quits-anwars-unity-government-as-its-ministers-resign/",
+          "21 Dec"
+        ],
+        [
+          "Reuters via bdnews24",
+          "https://bdnews24.com/world/south-east-asia/cgkytl4fcj",
+          "21 Dec"
+        ],
+        [
+          "MalaysiaNow",
+          "https://www.malaysianow.com/news/2026/12/21/bn-quits-government-as-anwar-hangs-on-to-power-with-gps-grs-support",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "Singapore to appoint an inspector to probe Nvidia customer Megaspeed",
+      "sum": "Singapore will use the Companies Act to inspect Megaspeed and related firms, Senior Minister K. Shanmugam said in an interview aired on 21 Dec, and prosecutors see a legal basis for further action. US officials accuse Megaspeed of diverting AI chips to China, which it denies. New chip laws are also being considered.",
+      "why": "Singapore is protecting its standing as a trusted trade hub as US licence rules tighten for chips sent to the region.",
+      "src": [
+        [
+          "CNA via KhanList",
+          "https://khanlist.com/story/singapore-authorities-to-take-further-action-against-544bbde9",
+          "21 Dec"
+        ],
+        [
+          "Straits Times via Stomp",
+          "https://www.stomp.sg/trending-now/spore-prepared-consider-new-laws-against-abuse-advanced-chip-export-controls",
+          "21 Dec"
+        ],
+        [
+          "Taylor Tailored",
+          "https://www.taylortailored.co.uk/science-technology-1/singapore-megaspeed-inspector-chip-laws",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
+      "h": "FBM KLCI falls on its first day as a 50-stock index",
+      "sum": "Bursa's benchmark, widened from 30 to 50 constituents on 21 Dec, opened at 1,510.23 and slid to about 1,503 after the coalition split before trading at 1,508.37 just before noon, down 0.5%. New entrants such as Alliance Bank, Top Glove and Westports join at half weight.",
+      "why": "A broader benchmark reshuffles index fund holdings, and political uncertainty now overshadows hopes of year-end window dressing.",
+      "src": [
+        [
+          "Bernama via Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/business/2026/12/21/bursa-opens-lower-on-early-selling-pressure",
+          "21 Dec"
+        ],
+        [
+          "MLQ.ai",
+          "https://mlq.ai/news/barisan-nasional-quits-anwars-unity-government-as-its-ministers-resign/",
+          "21 Dec"
+        ],
         [
           "The Star",
           "https://www.thestar.com.my/business/business-news/2026/12/03/fbm-klci-expands-to-50-stocks-who-made-the-cut",
           "3 Dec"
-        ],
-        [
-          "New Straits Times",
-          "https://www.nst.com.my/business/corporate/2026/12/1602768/year-end-window-dressing-may-support-fbm-klci-holiday-shortened",
-          "20 Dec"
         ]
       ]
     },
@@ -853,43 +915,6 @@
           "18 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": true,
-      "h": "Citi downgrades DBS as Singapore's STI hits its lowest close since January",
-      "sum": "Citi cut DBS to neutral from buy and lowered its target to S$63 from S$78, citing softer wealth management, weaker loan demand and data centre headwinds, helping drive the STI down 1.41% to 4,687.85 on 17 Dec, its lowest close since early January. The index recovered to 4,705.43 on 18 Dec.",
-      "why": "Doubts over AI-linked lending and new US chip licensing rules are weighing on Singapore's banks, the heaviest weights in the index.",
-      "src": [
-        [
-          "Longbridge",
-          "https://longbridge.com/en/news/309113689",
-          "18 Dec"
-        ],
-        [
-          "Longbridge",
-          "https://longbridge.com/en/news/309179766",
-          "18 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Rates",
-      "lead": false,
-      "new": true,
-      "h": "Ringgit seen firming this week as an economist flags a possible Bank Negara hike",
-      "sum": "The ringgit closed at 4.1820 per US dollar on 18 Dec, 0.29% weaker on the week, and Bank Muamalat's Mohd Afzanizam Abdul Rashid expects it to trade between 4.16 and 4.17 this week. He said a solid outlook, 1.9% inflation and double-digit export growth could pave the way for an OPR hike in early 2027.",
-      "why": "A Bank Negara hike would raise borrowing costs for Malaysian firms and homebuyers while lending support to the ringgit.",
-      "src": [
-        [
-          "Bernama",
-          "https://www.bernama.com/en/market/news.php?id=2649854",
-          "19 Dec"
-        ]
-      ]
     }
   ],
   "week": [
@@ -898,15 +923,15 @@
       "day": "21",
       "mon": "Dec",
       "ev": "Anthropic joins the Nasdaq 100",
-      "note": "Expanded 50-stock FBM KLCI and the BOJ's higher rate also take effect",
+      "note": "GM, Hilton, Kimberly-Clark and Medline join too, before the US open",
       "key": false
     },
     {
       "dow": "Mon",
       "day": "21",
       "mon": "Dec",
-      "ev": "China loan prime rates",
-      "note": "Reuters poll sees 1-year at 3.00% and 5-year at 3.50%, unchanged for a 19th month",
+      "ev": "Umno supreme council meets",
+      "note": "8pm in Kuala Lumpur, hours after Barisan Nasional quit the government",
       "key": false
     },
     {
@@ -914,7 +939,7 @@
       "day": "21",
       "mon": "Dec",
       "ev": "House votes on AI chip export bills",
-      "note": "Fast-track votes need two-thirds; the Senate passed its package on 20 Dec",
+      "note": "US time; fast-track votes need two-thirds, and the Senate passed its package on 20 Dec",
       "key": false
     },
     {
@@ -922,7 +947,7 @@
       "day": "21",
       "mon": "Dec",
       "ev": "SpaceX Starship Flight 16 retry",
-      "note": "Double-catch try at 3pm Texas time, 5am Tue SGT; 22 Dec backup",
+      "note": "Double-catch try from 3pm Texas time, 5am Tue SGT; backups 22 Dec and 4 Jan",
       "key": false
     },
     {
@@ -931,6 +956,14 @@
       "mon": "Dec",
       "ev": "Paychex and KB Home earnings",
       "note": "Paychex before the open, KB Home after the close; consumer confidence also due",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "22",
+      "mon": "Dec",
+      "ev": "FDA decision on Mineralys's lorundrostat",
+      "note": "Once-daily pill for high blood pressure",
       "key": false
     },
     {
@@ -1002,7 +1035,7 @@
       "day": "10",
       "mon": "Jan",
       "ev": "US-China tariff truce expires",
-      "note": "US trade chief favours a short extension",
+      "note": "Trump and China's commerce ministry both say it will be extended",
       "key": true
     },
     {
