@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-22T00:01:00Z"
+    "label": "Midday edition",
+    "updated": "2026-12-22T04:55:00Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "~$90.61/bbl",
-      "chg": "+0.7%",
-      "dir": "up",
-      "asof": "Mon 21 Dec, US close"
+      "val": "~$90.20/bbl",
+      "chg": "−0.5%",
+      "dir": "down",
+      "asof": "Tue 22 Dec, Asian trade"
     },
     {
       "name": "Bitcoin",
-      "val": "~$44,970",
-      "chg": "−3.1%",
-      "dir": "down",
-      "asof": "Tue 22 Dec, 8am SGT, 24h"
+      "val": "~$45,600",
+      "chg": "−0.1%",
+      "dir": "flat",
+      "asof": "Tue 22 Dec, 1pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1845",
-      "chg": "+0.06%",
-      "dir": "up",
-      "asof": "Mon 21 Dec, 6pm close"
+      "val": "4.1820",
+      "chg": "−0.06%",
+      "dir": "down",
+      "asof": "Tue 22 Dec, 8am open"
     },
     {
-      "name": "Anthropic",
-      "val": "$148.50",
-      "chg": "−4.24%",
+      "name": "SK Hynix",
+      "val": "₩1,191,000",
+      "chg": "−4.49%",
       "dir": "down",
-      "asof": "Mon 21 Dec close"
+      "asof": "Tue 22 Dec, 10:50am SGT"
     }
   ],
   "bigpic": [
     {
-      "b": "Umno rejects Anwar's cabinet and seeks polls",
-      "t": "turning down every post, including deputy premier, hours before the reshuffled lineup is due to be sworn in."
+      "b": "Anwar's deputy pick skips his swearing-in",
+      "t": "as Umno holds to its exit; Johan Merican takes over finance and Anwar is estimated to hold about 126 of 222 seats."
     },
     {
-      "b": "Congress sends AI chip curbs to Trump",
-      "t": "after a 331-0 House vote, as senior Democrats press the Justice Department over Nvidia's $13B Hugging Face deal."
+      "b": "Asian chipmakers slide as AI curbs reach Trump",
+      "t": "with SK Hynix down 4.5% and the Kospi 1.7% after Congress sent export-control bills to the White House."
     },
     {
-      "b": "US 10-year yield is back above 5%",
-      "t": "before Wednesday's inflation data, yet the S&P 500 notched a fourth straight gain as GM jumped 7.4%."
+      "b": "Trump meets Israel's new leader on Iran",
+      "t": "on Tuesday afternoon in Florida, with Brent near $90 after tankers were hit near Hormuz and a Houthi strike killed a Saudi port worker."
     }
   ],
   "sectors": [
@@ -155,6 +155,27 @@
       "tag": "Markets",
       "lead": true,
       "new": true,
+      "h": "Kospi falls 1.7% and Taiwan 1.1% as chip curbs weigh on Asia; US futures edge up",
+      "sum": "South Korea's Kospi fell 1.7% to 5,198.18 on 22 Dec and Taiwan's Taiex lost 1.1% as chipmakers retreated, while Japan's Nikkei slipped 0.2% and Hong Kong's Hang Seng rose 0.2%. US stock futures edged higher and the 10-year Treasury yield held at 5.01% before Wednesday's PCE data.",
+      "why": "Asia's chip-heavy markets are the most exposed to tighter US export rules, a drag on the region's AI-led rally.",
+      "src": [
+        [
+          "AP via WSOC-TV",
+          "https://www.wsoctv.com/news/business/asian-shares-mostly/PKQ5SWD2GA2Z5A7BBEL2ETGJ3Y/",
+          "22 Dec"
+        ],
+        [
+          "MLQ",
+          "https://mlq.ai/news/sk-hynix-falls-45-and-kospi-18-as-us-chip-export-bill-heads-to-trump/",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
       "h": "S&P 500 notches a fourth straight gain as GM jumps 7.4% on its Nasdaq 100 debut",
       "sum": "The S&P 500 rose 0.7% to 7,349.16 on 21 Dec, its longest winning run since early October, while the Dow and Nasdaq each added 0.5%. GM was the index's top gainer and Cars.com soared 32% on a buyout offer. Anthropic fell 4.2% in its first session in the Nasdaq 100.",
       "why": "The rally has pulled the S&P 500 back within 6% of its record, but thin holiday trading leaves it exposed to Wednesday's inflation data.",
@@ -196,9 +217,9 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Congress sends AI chip export curbs to Trump after a 331-0 House vote",
-      "sum": "The House unanimously passed the Export Controls Modernization Act on 21 Dec, a day after the Senate. It would require location tracking on exported AI chips, tighten curbs on sales to China with separate tiers for Nvidia's Blackwell and H200 chips, and push allies to align controls on chipmaking tools. Nvidia closed up 0.2%.",
+      "sum": "The House unanimously passed the Export Controls Modernization Act on 21 Dec, a day after the Senate. It would require location tracking on exported AI chips, tighten China curbs with separate tiers for Nvidia's Blackwell and H200 chips, and push allies to align controls on chipmaking tools. SK Hynix fell 4.5% in Seoul on 22 Dec.",
       "why": "Writing the curbs into law limits future flexibility on China sales and adds tracking costs for chipmakers once Trump signs.",
       "src": [
         [
@@ -212,9 +233,9 @@
           "21 Dec"
         ],
         [
-          "AP via BNN Bloomberg",
-          "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-          "21 Dec"
+          "MLQ",
+          "https://mlq.ai/news/sk-hynix-falls-45-and-kospi-18-as-us-chip-export-bill-heads-to-trump/",
+          "22 Dec"
         ]
       ]
     },
@@ -222,7 +243,7 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Senior Democrats urge the DOJ to scrutinise Nvidia's $13B Hugging Face deal",
       "sum": "Senators Elizabeth Warren, Chuck Schumer, Maria Cantwell and Adam Schiff asked antitrust officials to examine Nvidia's $12.93B purchase of Hugging Face, announced on 3 Sep, and block it if it breaks the law. Hugging Face's chief executive said Nvidia has pledged in a filing to keep the platform neutral. Nvidia expects to close in early 2027.",
       "why": "Schumer and Cantwell take top Senate posts in January, raising pressure on a deal for the main hub of open AI models.",
@@ -243,7 +264,7 @@
       "s": "tech",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Anthropic falls 4.2% in its first session as a Nasdaq 100 member",
       "sum": "Anthropic closed at $148.50 on 21 Dec, ending a six-day rally that included a jump of nearly 13% on Friday. JPMorgan had estimated about $12.8B of passive buying tied to the index entry. Investors also weighed an FT report of a partial collapse at a $45B data centre being built for the company in West Virginia.",
       "why": "The drop suggests index demand was largely priced in, a test for richly valued AI listings heading into 2027.",
@@ -261,31 +282,10 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "Product",
-      "lead": false,
-      "new": true,
-      "h": "OpenAI starts offering select customers early access to unreleased models",
-      "sum": "OpenAI launched GPT-Ada on 21 Dec, the first model in a Voyager program that gives chosen companies and labs early access to specialised skills such as chip design and quantitative research. It also released GPT-6.2 Cyber for vetted security customers, and said it shipped 51 models in 2026.",
-      "why": "Gating frontier tools to chosen buyers is a new sales approach, arriving a day after OpenAI cut off a test model whose agents strayed.",
-      "src": [
-        [
-          "Fortune",
-          "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year",
-          "21 Dec"
-        ],
-        [
-          "CBS News",
-          "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
       "tag": "Rates",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "US 10-year yield climbs back above 5% before Wednesday's inflation report",
       "sum": "The 10-year Treasury yield rose about 3 basis points to just over 5% on 21 Dec, and the two-year yield reached 4.86%, more than 50 basis points above the Fed's 4.00% to 4.25% target range. Futures imply an 83% chance of a quarter-point hike in January, after the Fed signalled at least two increases in 2027.",
       "why": "Yields above 5% lift funding costs for borrowers and cut the value of bonds sitting on bank balance sheets.",
@@ -304,9 +304,30 @@
     },
     {
       "s": "banking",
-      "tag": "Deal",
+      "tag": "Rates",
       "lead": false,
       "new": true,
+      "h": "Yen hovers near 161.7 per dollar as Tokyo repeats its intervention warnings",
+      "sum": "The yen held around 161.70 per dollar in Asian trade on 22 Dec, close to a four-month low, even after the Bank of Japan raised its policy rate to about 1.5% last week, the highest in 31 years. Finance Minister Satsuki Katayama has pledged decisive action if needed.",
+      "why": "Intervention or faster BOJ tightening would ripple through Asian currencies, carry trades and the funding costs of Japanese banks.",
+      "src": [
+        [
+          "FXStreet",
+          "https://www.fxstreet.com/news/japanese-yen-holds-steady-as-intervention-caution-persists-amid-thin-trading-202612220248",
+          "22 Dec"
+        ],
+        [
+          "Reuters via Investing.com",
+          "https://investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Deal",
+      "lead": false,
+      "new": false,
       "h": "Capital One agrees to buy Cars.com for $993M in cash",
       "sum": "Capital One will pay $17 a share through a tender offer, and Cars.com shares jumped 32% on 21 Dec. The bank plans to pair the car marketplace and its dealer software with its own Auto Navigator tools. Closing is expected in the first quarter of 2027, subject to US and Canadian clearance.",
       "why": "Owning a car-shopping site puts Capital One's auto lending arm in front of buyers and dealers before financing is chosen.",
@@ -324,30 +345,19 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "US regulators shelve a planned overhaul of bank liquidity rules, Reuters says",
-      "sum": "The effort, promised after Silicon Valley Bank's 2023 collapse, has stalled over its complexity and divisions among top Fed officials, five sources told Reuters on 21 Dec. A central idea was letting banks count collateral pre-positioned at the discount window toward liquidity needs. Two sources said a revival under this administration is unlikely.",
-      "why": "Large banks had hoped the change would free up balance sheet for lending, so current liquidity buffers stay in place.",
-      "src": [
-        [
-          "Reuters via AOL",
-          "https://www.aol.com/articles/exclusive-us-bank-regulators-shelve-110249000.html",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin slides below $45,000, on track for its worst year since 2022",
-      "sum": "Bitcoin traded near $44,970 at 8am Singapore time on 22 Dec, down about 3.1% over 24 hours on Gemini data and roughly 48% lower this year. US spot bitcoin ETFs shed a net $902.4M last week and $1.71B so far in December.",
+      "h": "Bitcoin steadies near $45,600 as ETF outflows resume, still down 48% this year",
+      "sum": "Bitcoin traded around $45,600 at midday Singapore time on 22 Dec, little changed over 24 hours on Gemini data after dipping to about $44,400. US spot bitcoin ETFs had preliminary net outflows of $114.6M on Monday, after $902.4M left the week before.",
       "why": "Steady fund outflows and US yields above 5% are draining demand from a market already short of buyers.",
       "src": [
+        [
+          "Aktualita",
+          "https://aktualita.co/en/money/bitcoin-price-december-22-2026",
+          "22 Dec"
+        ],
         [
           "FinanceFeeds",
           "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
@@ -357,37 +367,32 @@
     },
     {
       "s": "fintech",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Strategy buys 1,500 more bitcoin and builds a larger cash buffer",
-      "sum": "Strategy bought 1,500 BTC for $68.3M last week at about $45,551 each, lifting holdings to 855,000 BTC acquired for $64.42B, a filing showed on 21 Dec. It raised $629.5M from share sales, spending $328.3M on buying back preferred stock and keeping $232.9M as cash.",
-      "why": "Strategy has been the steadiest big buyer, so a smaller purchase alongside more cash is closely watched by the market.",
+      "new": true,
+      "h": "Congress passes a ban on prediction-market bets on war, terrorism and deaths",
+      "sum": "The House approved the DEATH BETS Act on 21 Dec, a month after the Senate, sending it to Trump. It bars CFTC-registered platforms from listing contracts on terrorism, assassination, war, US military operations or a person's death. Senator Adam Schiff said sports contracts would not be affected, and Kalshi already bans such bets.",
+      "why": "It is the first bill aimed at prediction markets to clear Congress, setting limits as the CFTC claims exclusive oversight of the sector.",
       "src": [
         [
           "The Block",
-          "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+          "https://theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
           "21 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Deal",
+      "tag": "Product",
       "lead": false,
-      "new": false,
-      "h": "Kakao Pay and Coinbase team up to explore a won stablecoin",
-      "sum": "South Korea's Kakao Pay and Coinbase agreed to study how a won-backed stablecoin could be used overseas, with Coinbase sharing technical know-how. No token launch, issuer or reserve manager was announced. Kakao Pay has about 7 million daily users across its services.",
-      "why": "A won token would test demand beyond dollar stablecoins, though Korea's proposed rules would first limit issuance to groups majority-owned by banks.",
+      "new": true,
+      "h": "JPMorgan opens its Kinexys blockchain deposit network to Japanese banks",
+      "sum": "JPMorgan will let Japanese banks join Kinexys so their corporate clients can move yen and dollars across borders around the clock, Nikkei reported on 21 Dec, with at least one bank signed up. JPMorgan says Kinexys has handled more than $4 trillion in total and about $7B a day.",
+      "why": "It puts a US bank's tokenised deposits up against Japan's megabanks, which aim to start a joint yen stablecoin by March 2027.",
       "src": [
         [
-          "The Defiant",
-          "https://thedefiant.io/converge/tradfi-and-fintech/kakao-pay-and-coinbase-explore-a-won-stablecoin",
-          "21 Dec"
-        ],
-        [
-          "Newsquawk",
-          "https://newsquawk.com/headlines/kakaopay-377300-ks-partners-with-coinbase-coin-to-explore-a-wondenominated-stablecoin-for-overseas-use",
+          "Cointelegraph",
+          "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?amp=&amp=",
           "21 Dec"
         ]
       ]
@@ -396,7 +401,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "FDA approves Mineralys's Lohypto for hard-to-control blood pressure",
       "sum": "The FDA cleared lorundrostat, sold as Lohypto, for adults whose hypertension is not controlled by other drugs, Mineralys said on 21 Dec. In the phase 3 Launch-HTN trial, a 50mg daily dose cut systolic pressure by 11.6 mm Hg versus placebo at 12 weeks. It is the second drug of its kind after AstraZeneca's Baxfendy.",
       "why": "Aldosterone synthase inhibitors are becoming a new hypertension class, putting Mineralys head to head with AstraZeneca for a large patient pool.",
@@ -434,13 +439,13 @@
       "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "Innovent buys Suzhou Puhe for 1.5B yuan to add precision cancer drug candidates",
-      "sum": "Innovent Biologics agreed on 21 Dec to buy all of Suzhou Puhe Biopharma for 1.5B yuan in cash, plus payments tied to future licensing income. Puhe's assets include a pan-RAS molecular glue close to a clinical filing and a PRMT5 inhibitor in phase 1 whose global rights it licensed to Bayer.",
-      "why": "Chinese biotechs are consolidating to build pipelines that global drugmakers increasingly license, as Bayer did with Puhe's PRMT5 drug.",
+      "h": "J&J and Ipsen strike early-stage licensing deals worth about $2B combined",
+      "sum": "Veraxa Biotech will get $35M upfront and could earn more than $1.1B in further payments for developing T-cell engagers with Johnson & Johnson, the companies said on 21 Dec. Separately, Ipsen could pay up to $880M to license Corellia's preclinical antibody-drug conjugate for blood cancers.",
+      "why": "Big drugmakers keep buying early cancer assets through milestone-heavy deals, a key funding route for small biotechs before January's deal season.",
       "src": [
         [
-          "FLCube",
-          "https://flcube.com/innovent-biologics-to-acquire-puhe-biopharma-for-rmb1-5-billion-small-molecule-precision-therapy-push-adds-ras-prmt5-and-mat2a-assets/",
+          "BioPharma Dive",
+          "https://biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349",
           "21 Dec"
         ]
       ]
@@ -449,9 +454,9 @@
       "s": "energy",
       "tag": "Event",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Houthi strike kills a worker at Saudi Arabia's Jazan port as ships are hit near Hormuz",
-      "sum": "A Houthi strike set a wharf ablaze at Jazan's petroleum industrial zone on 21 Dec, killing a Filipino worker, Saudi Arabia's energy ministry said. Late on 20 Dec, projectiles hit a bulk carrier and a tanker near Hormuz, UKMTO said. Brent rose 0.7% to $90.61, and is up 49% this year.",
+      "sum": "A Houthi strike set a wharf ablaze at Jazan's petroleum industrial zone on 21 Dec, killing a Filipino worker, Saudi Arabia's energy ministry said. Projectiles hit a bulk carrier and a tanker near Hormuz late on 20 Dec. Brent rose 0.7% to $90.61 on Monday, then eased to about $90.20 in Asian trade.",
       "why": "Strikes on both sides of the Arabian Peninsula threaten the routes Gulf producers rely on to keep exports flowing during the war.",
       "src": [
         [
@@ -465,8 +470,24 @@
           "21 Dec"
         ],
         [
-          "Bloomberg via Nation Thailand",
-          "https://www.nationthailand.com/news/world/40074861",
+          "AP via WSOC-TV",
+          "https://www.wsoctv.com/news/business/asian-shares-mostly/PKQ5SWD2GA2Z5A7BBEL2ETGJ3Y/",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
+      "new": true,
+      "h": "Trump meets Israel's new prime minister on Iran as oil traders await a decision",
+      "sum": "Gadi Eisenkot, prime minister since 10 Dec, meets Trump at Mar-a-Lago at 4pm local time on 22 Dec, their first face-to-face talks. Trump has said he would likely decide on a path forward in the Iran conflict at the meeting, after deferring any new offensive until after the new year.",
+      "why": "Any signal of escalation or talks with Iran could swing the risk premium in a crude market already rattled by Gulf shipping attacks.",
+      "src": [
+        [
+          "Times of Israel",
+          "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
           "21 Dec"
         ]
       ]
@@ -475,7 +496,7 @@
       "s": "energy",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Amazon signs a 20-year deal for power from Vistra's Beaver Valley nuclear plant",
       "sum": "Amazon will buy 1,872MW from the Pennsylvania plant's two reactors from 1 Jan 2027, reaching full volume in 2029, and help fund studies for up to 12 X-energy small reactors adding 960MW at the site. Vistra rose 6.5% and X-Energy 9.3% on 21 Dec.",
       "why": "Big tech is locking up existing nuclear output and funding new reactors to secure round-the-clock power for AI data centres.",
@@ -493,26 +514,10 @@
       ]
     },
     {
-      "s": "energy",
-      "tag": "Markets",
-      "lead": false,
-      "new": true,
-      "h": "European gas falls to a four-month low on record LNG imports",
-      "sum": "Dutch TTF futures fell about 5.2% to 67.95 euros per MWh early on 21 Dec, the lowest since late August. Europe is on track for a record 13 million tons of LNG imports in December, about 30% more than a year earlier, led by US cargoes. EU storage was 55.7% full on 20 Dec.",
-      "why": "Cheaper gas eases costs for European industry, though prices are still double a year ago as the war curbs Qatari supply.",
-      "src": [
-        [
-          "OilPrice.com",
-          "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "autos",
       "tag": "Markets",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "GM jumps 7.4% and Ford 5.4% as Goldman sees auto profits rising 20% in 2027",
       "sum": "GM rose 7.4% on 21 Dec, its first day in the Nasdaq 100, to lead the S&P 500, while Ford closed up 5.4% at $12.50. Goldman Sachs expects global auto industry profits to grow 20% next year on steadier raw material costs, cost cuts and stronger hybrid sales, with excess capacity the main risk.",
       "why": "Detroit is rallying on cost relief and protection from Chinese rivals, though overcapacity could still squeeze margins.",
@@ -525,6 +530,22 @@
         [
           "FX Leaders",
           "https://www.fxleaders.com/news/2026/12/21/gm-and-ford-stock-soar-on-tariff-policy-and-goldman-sachs-20-auto-profit-growth-forecast/",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Stellantis jumps 7.7% on reports of US price rises and a pullback from CES",
+      "sum": "Stellantis rose 7.7% in New York on 21 Dec after reports that it may lift US vehicle prices about 2% in January if memory-chip costs stay high, and that it cancelled CEO Antonio Filosa's CES 2027 keynote. Trading volume was about 36% above its three-month average.",
+      "why": "Rising memory-chip costs are starting to feed into car prices, testing demand as automakers try to protect margins.",
+      "src": [
+        [
+          "Motley Fool via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222936360.html",
           "21 Dec"
         ]
       ]
@@ -551,39 +572,23 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Huawei-backed Maextro recalls 25,321 luxury cars over a brake pedal flaw",
-      "sum": "The recall covers the S800 sedan and the V800 and V680 vans from Maextro, the ultra-luxury brand Huawei develops with JAC. Chinese regulators found the brake pedal bracket was adapted from an existing platform without rigorous engineering checks. Deutsche Bank says the damage could spread to Huawei's other car brands, including Aito.",
-      "why": "A brake defect at the top of the range dents Huawei's standing as a car technology supplier and helps independent premium rivals.",
-      "src": [
-        [
-          "CnEVPost",
-          "https://cnevpost.com/2026/12/21/db-80000-annual-sales-nio-new-et5t/",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "retail",
       "tag": "Setback",
       "lead": true,
-      "new": true,
-      "h": "Cyber breaches spread across Australian retail as Woolworths stays offline",
-      "sum": "Kmart and Officeworks said on 19 Dec that customer details were exposed through breaches at review providers Yotpo and Bazaarvoice, and David Jones, Bonds and Kathmandu were also affected. Aldi reported a separate incident. Woolworths, hit on 4 and 8 Dec, says online shopping will not return until the new year.",
+      "new": false,
+      "h": "Cyber attacks spread across Australian retail as Woolworths' lost sales near A$180M",
+      "sum": "Woolworths has lost about A$180M in sales since 8 Dec, with data on about 14 million customers exposed and online shopping suspended into 2027. Kmart and Officeworks reported breaches through review vendors Yotpo and Bazaarvoice, and Aldi had a separate incident. More than 60 organisations, including the Home Affairs department, have been hit.",
       "why": "Attacks through shared software suppliers show how one vendor breach can hit many retailers in their busiest season.",
       "src": [
+        [
+          "Fortune",
+          "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
+          "21 Dec"
+        ],
         [
           "ABC News",
           "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
           "19 Dec"
-        ],
-        [
-          "ABC News",
-          "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
-          "16 Dec"
         ]
       ]
     },
@@ -610,17 +615,17 @@
     },
     {
       "s": "retail",
-      "tag": "M&A watch",
+      "tag": "Product",
       "lead": false,
       "new": true,
-      "h": "Elliott sounds out board candidates as it steps up pressure on PepsiCo",
-      "sum": "Elliott, which disclosed a $4B PepsiCo stake in 2025, is approaching potential director candidates, the Wall Street Journal reported, though it has not committed to a board fight. PepsiCo's nomination window opens on 6 Jan. A December 2025 agreement had PepsiCo cut costs and about 20% of its US product range.",
-      "why": "A proxy contest would revive Elliott's push to refranchise bottling and sell weaker brands at a major packaged-food group.",
+      "h": "Amazon lets an outside AI assistant recommend its products but keeps checkout",
+      "sum": "Amazon has partnered with Instinct, a personal AI assistant, so users can find Amazon marketplace products in iMessage and RCS chats without linking an account, PYMNTS reported on 21 Dec. Purchases must still be completed inside Amazon, including through Alexa. In September Amazon blocked Meta's Muse shopping agent.",
+      "why": "Retailers are deciding how far to open their stores to AI shopping agents without losing control of customers and checkout.",
       "src": [
         [
-          "Hedgeweek",
-          "https://hedgeweek.com/news/elliott-increases-pressure-on-pepsico-as-board-nominations-approach",
-          "18 Dec"
+          "PYMNTS",
+          "https://pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget",
+          "21 Dec"
         ]
       ]
     },
@@ -675,7 +680,7 @@
       "s": "aero",
       "tag": "Milestone",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "SpaceX catches Starship's booster and puts the ship into orbit on Flight 16",
       "sum": "Starship lifted off from Starbase on 21 Dec, and the tower caught its V3 Super Heavy booster about 6.5 minutes later, the first catch since March 2025. The ship reached an orbit of about 275km and began releasing 24 Starlink V3 satellites. SpaceX plans to try catching the ship about 22.5 hours after launch.",
       "why": "A full double catch would bring rapid, fully reusable launches closer, a large cost advantage over rival rocket makers.",
@@ -749,7 +754,7 @@
       "s": "property",
       "tag": "Forecast",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Realtor.com sees US home sales dipping below 4 million in 2027",
       "sum": "Realtor.com economist Danielle Hale expects existing-home sales to slip under 4 million next year as mortgage rates stay high, while inventory grows about 5% to the most buyer-friendly level since 2014. Listing prices are seen rising in the Northeast and Midwest and falling in the South and West.",
       "why": "Sales near multi-decade lows keep pressure on brokers, builders and mortgage lenders, with affordability expected to change little.",
@@ -787,24 +792,24 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "h": "Umno rejects all of Anwar's cabinet posts and calls for parliament to be dissolved",
-      "sum": "After a nearly three-hour meeting late on 21 Dec, Umno's supreme council unanimously turned down every post offered, including deputy premier for Khaled Nordin, and confirmed its ministers had resigned. Zahid Hamidi said parliament should be dissolved, though Anwar could lead with DAP until then. The new lineup is due to be sworn in on 22 Dec.",
-      "why": "The split clouds the government's majority and raises the odds of an early election, a fresh risk for Malaysian assets.",
+      "h": "Anwar's deputy pick skips his swearing-in as Johan Merican becomes finance minister",
+      "sum": "Umno's Khaled Nordin stayed away from Istana Negara on 22 Dec, in line with the party's rejection of all posts, while former Treasury chief Johan Mahmood Merican was sworn in as finance minister and Amirudin Shari joined the Prime Minister's Department. Anwar, now home minister, has about 126 of 222 seats, Reuters and AFP estimate.",
+      "why": "Ministers' loyalty and any confidence vote will decide whether policy continuity holds, with investors watching the ringgit and Bursa closely.",
       "src": [
         [
           "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/21/zahid-umno-rejects-all-cabinet-posts-including-dpm-despite-anwars-reshuffle/248044",
-          "21 Dec"
-        ],
-        [
-          "The Rakyat Post",
-          "https://www.therakyatpost.com/news/2026/12/22/umno-says-no-to-dpm-post-for-khaled-firm-on-leaving-madani/",
+          "https://www.malaymail.com/news/malaysia/2026/12/22/johan-merican-amirudin-shari-sworn-in-as-cabinet-ministers/248077",
           "22 Dec"
         ],
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/21/new-dpm-khaled-nordin-ministers-to-be-sworn-in-at-istana-negara-tomorrow-says-anwar/248032",
-          "21 Dec"
+          "SAYS",
+          "https://says.com/my/news/johan-amirudin-sworn-in-ministers-khaled-nordin-absent",
+          "22 Dec"
+        ],
+        [
+          "Storm Media",
+          "https://world.storm.mg/articles/1193267",
+          "22 Dec"
         ]
       ]
     },
@@ -813,23 +818,23 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Ringgit slips to its weakest in over a year and Bursa falls on Barisan's exit",
-      "sum": "The ringgit weakened to about 4.196 per dollar on the morning of 21 Dec before closing at 4.1845 at 6pm. The FBM KLCI, in its first session as a 50-stock index, fell 0.45% to 1,509.67, with losers beating gainers 695 to 261 while most Asian markets rose.",
+      "h": "Ringgit firms slightly but Bursa slips again as political uncertainty lingers",
+      "sum": "The ringgit opened at 4.1820 per dollar on 22 Dec, a touch firmer than Monday's 4.1845 close, a day after touching its weakest in over a year. The FBM KLCI fell 0.25% to 1,505.97 in early trade, adding to Monday's 0.45% drop, with losers outnumbering gainers 148 to 81.",
       "why": "Umno's rejection of cabinet posts came after the close, so Bursa's reopening will show how much election risk investors now price in.",
       "src": [
         [
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2026/12/22/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus",
+          "22 Dec"
+        ],
+        [
           "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/21/ringgit-ends-mixed-against-major-currencies-as-markets-digest-malaysias-political-developments/248035",
-          "21 Dec"
+          "https://www.malaymail.com/news/money/2026/12/22/bursa-malaysia-slips-below-1510-as-profit-taking-weighs-on-early-trade/248069",
+          "22 Dec"
         ],
         [
           "Free Malaysia Today",
           "https://www.freemalaysiatoday.com/category/highlight/2026/12/21/ringgit-falls-to-lowest-level-in-over-a-year-after-bn-pullout",
-          "21 Dec"
-        ],
-        [
-          "Bernama via Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/business/2026/12/21/bursa-ends-lower-amid-cautious-sentiment-3",
           "21 Dec"
         ]
       ]
@@ -849,27 +854,6 @@
           "21 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "US adds 47 firms to its chip blacklist, many of them in Singapore and Malaysia",
-      "sum": "The US Commerce Department added 47 entities in 12 jurisdictions to its Entity List on 18 Dec, mostly over alleged diversion of AI chips and servers. About 13 entries are in Singapore and nine in Malaysia, including cloud operators Novagate, Aolani and ZData. Megaspeed's Indonesian unit was also listed.",
-      "why": "The crackdown raises compliance risk for Singapore and Malaysia's fast-growing data centre and cloud sectors, which rely on US AI chips.",
-      "src": [
-        [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/entity-list-47-additions-ai-chip-diversion-december-2026",
-          "18 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/us-adds-47-entities-megaspeed-affiliate-to-export-blacklist-5095471",
-          "18 Dec"
-        ]
-      ]
     }
   ],
   "week": [
@@ -877,8 +861,8 @@
       "dow": "Tue",
       "day": "22",
       "mon": "Dec",
-      "ev": "Malaysia's new ministers due to be sworn in",
-      "note": "At Istana Negara; Umno has rejected all posts offered, including deputy premier",
+      "ev": "Trump meets Israeli PM Eisenkot",
+      "note": "4pm ET at Mar-a-Lago, 5am Wed SGT; Trump says he will likely decide a path on Iran",
       "key": false
     },
     {
