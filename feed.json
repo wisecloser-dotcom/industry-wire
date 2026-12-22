@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-22T17:46:21Z"
+    "updated": "2026-12-22T22:36:51Z"
   },
   "tape": [
     {
@@ -449,6 +449,23 @@
       "s": "energy",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "OPEC Loses Its Grip on Oil Markets After Iran War",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "OilPrice",
+          "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "auto": true,
       "h": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
