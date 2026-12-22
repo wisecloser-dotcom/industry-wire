@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-22T10:52:00Z"
+    "updated": "2026-12-22T17:46:21Z"
   },
   "tape": [
     {
@@ -449,6 +449,23 @@
       "s": "energy",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Norway’s Oil Production Plunges Nearly 9% as Europe Heads Into Peak Winter",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "OilPrice",
+          "https://oilprice.com/Energy/Crude-Oil/Norways-Oil-Production-Plunges-Nearly-9-as-Europe-Heads-Into-Peak-Winter.html",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "h": "LNG tanker hit off the UAE as Brent climbs to a two-week high above $91",
       "sum": "An LNG tanker was struck by a projectile 7 nautical miles off Khor Fakkan and caught fire, since put out, UKMTO said on 22 Dec, a day after a tanker was hit 32 miles off Iraq's Faw. Brent rose 1.1% to $91.63 by 0946 GMT, outweighing news that Saudi crude exports hit an eight-month high in October.",
