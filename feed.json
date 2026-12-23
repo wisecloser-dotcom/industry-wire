@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-22T23:56:39Z"
+    "updated": "2026-12-23T02:54:57Z"
   },
   "tape": [
     {
@@ -273,8 +273,25 @@
     },
     {
       "s": "banking",
-      "tag": "Deal",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Bank of Japan agreed to keep raising rates, some want hike to neutral ‘soon’, October minutes show",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Deal",
+      "lead": false,
       "new": true,
       "h": "Capital One agrees to buy Cars.com for $993M to offer car loans earlier in the sale",
       "sum": "Capital One will pay $17 a share in cash, a 32.5% premium, valuing Cars.com at about $1.37B including debt. It plans to link its Auto Navigator and Dealer Navigator financing tools to a marketplace with over 24 million monthly users and nearly 20,000 dealers. Cars.com jumped 32% on 21 Dec, and the deal should close in early 2027.",
