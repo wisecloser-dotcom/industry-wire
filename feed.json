@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Midday edition",
-    "updated": "2026-12-23T05:02:31Z"
+    "updated": "2026-12-23T09:20:46Z"
   },
   "tape": [
     {
@@ -220,8 +220,25 @@
     },
     {
       "s": "tech",
-      "tag": "Deal",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Deal",
+      "lead": false,
       "new": true,
       "h": "Intel lines up Chinese commitments for over 2M AI chips worth up to $22B, Reuters says",
       "sum": "ByteDance, Alibaba and Tencent are among Chinese firms that have committed to buy more than 2 million of Intel's Crescent Island inference chips, priced at $8,000 to $11,000 each, Reuters reported on 22 Dec. Sources differed on whether firm orders exist, and mass production starts in Q2 2027. Nvidia paused shipments of a China-compliant chip this month.",
