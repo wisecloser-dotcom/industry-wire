@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-23T02:54:57Z"
+    "label": "Midday edition",
+    "updated": "2026-12-23T05:02:31Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "~$93.90/bbl",
-      "chg": "+3.6%",
-      "dir": "up",
-      "asof": "Tue 22 Dec settle"
+      "val": "~$93.42/bbl",
+      "chg": "−0.51%",
+      "dir": "down",
+      "asof": "Wed 23 Dec, 9:50am SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,060",
-      "chg": "+6.8%",
+      "val": "~$47,280",
+      "chg": "+3.6%",
       "dir": "up",
-      "asof": "Wed 23 Dec, 7:55am SGT, 24h"
+      "asof": "Wed 23 Dec, 12:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1730",
-      "chg": "−0.27%",
+      "val": "4.1720",
+      "chg": "−0.02%",
       "dir": "down",
-      "asof": "Tue 22 Dec, 6pm close"
+      "asof": "Wed 23 Dec, 8am open"
     },
     {
-      "name": "Nvidia",
-      "val": "$134.93",
-      "chg": "−4.60%",
-      "dir": "down",
-      "asof": "Tue 22 Dec close"
+      "name": "Hang Seng",
+      "val": "22,707",
+      "chg": "+2.15%",
+      "dir": "up",
+      "asof": "Wed 23 Dec, midday"
     }
   ],
   "bigpic": [
     {
-      "b": "Chip curbs and an S&P downgrade hit Nvidia",
-      "t": "dragging the Nasdaq down 1.1% as Trump stays noncommittal on the export bill and China threatens countermeasures."
+      "b": "Trump casts doubt on the chip export bill",
+      "t": "saying it could hurt US chipmakers, as Asian chip stocks slide and Intel lines up big Chinese AI chip commitments."
     },
     {
-      "b": "Houthis claim strikes on Saudi energy sites",
-      "t": "lifting Brent 3.6% to $93.90 as tankers are also hit near Hormuz and off Iraq and the UAE."
+      "b": "Oil eases after Trump rules out Iran action",
+      "t": "trimming a 3.6% jump on Houthi attacks on Saudi sites, with Brent near $93.40 and up about 54% this year."
     },
     {
-      "b": "US consumer confidence slumps to 92.2",
-      "t": "even as holiday card spending runs 5% ahead, with November PCE inflation due at 9:30pm Singapore time."
+      "b": "November PCE inflation lands tonight",
+      "t": "at 9:30pm Singapore time, with core expected near 3.4% as traders weigh a January Fed hike."
     }
   ],
   "sectors": [
@@ -155,6 +155,32 @@
       "tag": "Markets",
       "lead": true,
       "new": true,
+      "h": "Hong Kong stocks jump 2% on Tencent as chip curbs drag Tokyo and Taiwan lower",
+      "sum": "The Hang Seng rose 2.15% to 22,707 by the midday break on 23 Dec as Tencent gained 4.9% and Alibaba 3.9%. Japan's Nikkei fell about 1.3% and Taiwan's benchmark 2.8% as Advantest, Tokyo Electron and TSMC slid on the US chip export bill, which Trump told the Wall Street Journal could hurt American chipmakers.",
+      "why": "The split shows US chip curbs reshaping winners and losers across Asian tech, from equipment makers to Chinese platforms.",
+      "src": [
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/finance/article/352143/Hang-Seng-Index-gains-over-450-points-by-noon-Tencent-jumps-5pc",
+          "23 Dec"
+        ],
+        [
+          "Investing.com",
+          "https://investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930",
+          "23 Dec"
+        ],
+        [
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
       "h": "Chip selloff ends the S&P 500's four-day run as the Nasdaq drops 1.1%",
       "sum": "The S&P 500 fell 0.4% to 7,318.07 on 22 Dec, its first loss in five sessions, and the Nasdaq slid 1.1% to 24,745.98 as Nvidia led chipmakers lower after Congress passed new export curbs. The Dow was almost flat at 49,781.23, and the 10-year Treasury yield held near 5.02%.",
       "why": "The retreat shows how much of this year's index gains rest on chip stocks exposed to US-China tech policy.",
@@ -173,42 +199,37 @@
     },
     {
       "s": "markets",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
-      "h": "US consumer confidence drops 10.2 points to 92.2 as job worries mount",
-      "sum": "The Conference Board's index fell to 92.2 in December from a revised 102.4, well short of forecasts near 103.7. The expectations gauge sank 9.2 points to 73.8, below the 80 level the group links to recession risk, and the share of consumers saying jobs are plentiful fell to 26.3%.",
-      "why": "Weaker household sentiment could slow spending into 2027 just as the Fed weighs another rate rise.",
-      "src": [
-        [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
-          "22 Dec"
-        ],
-        [
-          "Babypips",
-          "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22",
-          "22 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
       "tag": "Outlook",
       "lead": false,
       "new": false,
-      "h": "November PCE and final Q3 GDP due Wednesday, testing bets on a January Fed hike",
-      "sum": "November PCE inflation and the final reading of third-quarter GDP are due at 8:30am ET (9:30pm Singapore time) on 23 Dec. Bank forecasts for core prices range from 0.2% to 0.26% on the month, after 0.3% in October. Traders put the chance of a hike at the 26 to 27 January meeting near 85%.",
+      "h": "November PCE and final Q3 GDP land tonight, testing bets on a January Fed hike",
+      "sum": "November PCE inflation and the final reading of third-quarter GDP are due at 8:30am ET (9:30pm Singapore time) on 23 Dec. Economists polled by Reuters expect headline inflation to ease slightly to 3.7% and core to run at 3.4% a year. The dollar index sat near 106.2, close to a 21-month high, ahead of the data.",
       "why": "A hot reading would cement a January hike and test a thin holiday market already shaken by chip curbs.",
       "src": [
+        [
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
+          "23 Dec"
+        ],
         [
           "Admiral Markets",
           "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
           "17 Dec"
-        ],
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Deal",
+      "lead": true,
+      "new": true,
+      "h": "Intel lines up Chinese commitments for over 2M AI chips worth up to $22B, Reuters says",
+      "sum": "ByteDance, Alibaba and Tencent are among Chinese firms that have committed to buy more than 2 million of Intel's Crescent Island inference chips, priced at $8,000 to $11,000 each, Reuters reported on 22 Dec. Sources differed on whether firm orders exist, and mass production starts in Q2 2027. Nvidia paused shipments of a China-compliant chip this month.",
+      "why": "China was 24% of Intel's 2025 revenue, but the export bill awaiting Trump could limit how much of this business it keeps.",
+      "src": [
         [
-          "FX Leaders",
-          "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/",
+          "StockAnalysis",
+          "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
           "22 Dec"
         ]
       ]
@@ -216,10 +237,10 @@
     {
       "s": "tech",
       "tag": "Setback",
-      "lead": true,
-      "new": true,
-      "h": "S&P cuts Nvidia to AA- as Trump stays noncommittal on the chip export bill",
-      "sum": "S&P Global Ratings lowered Nvidia one notch on 22 Dec with a negative outlook, citing governance lapses and federal probes into export compliance and CEO Jensen Huang's conduct. Nvidia closed down 4.6% at $134.93. Asked about the bill the House passed 331-0, Trump said only \"We'll see,\" while China has threatened countermeasures.",
+      "lead": false,
+      "new": false,
+      "h": "S&P cuts Nvidia to AA- as Trump questions the chip export bill",
+      "sum": "S&P Global Ratings lowered Nvidia one notch on 22 Dec with a negative outlook, citing governance lapses and federal probes into export compliance. Nvidia closed down 4.6% at $134.93. Trump said only \"We'll see\" about signing the bill the House passed 331-0, and told the Wall Street Journal it could harm the US chip industry.",
       "why": "A rating cut and possible new curbs add funding and compliance risk for the company at the centre of AI spending.",
       "src": [
         [
@@ -233,57 +254,45 @@
           "22 Dec"
         ],
         [
-          "GuruFocus",
-          "https://www.gurufocus.com/news/9268208/nvda-slides-46-as-chip-curbs-sp-downgrade-weigh",
-          "22 Dec"
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
+          "23 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
       "new": true,
-      "h": "Anthropic shares fall about 7% a day after joining the Nasdaq 100",
-      "sum": "Anthropic closed at $137.85 on 22 Dec, down 7.2%, as the chip selloff hit AI stocks and investors took profits after its index debut, despite the launch of Claude Opus 5.6 and Sonnet 5.6 a day earlier. The shares remain about 42% above their 2026 IPO price, and lock-up expirations begin on 5 Jan.",
-      "why": "The stock's swings will shape how investors value AI labs and whether more of them list in 2027.",
+      "h": "Japan plans to curb foreign access to AI computing power in its data centres",
+      "sum": "Japan intends to amend its foreign exchange and trade law next year so export controls cover computing services sold to overseas users of domestic data centres, Reuters reported on 22 Dec. Officials could vet foreign customers building AI with possible military uses, while routine services such as e-commerce would be exempt and no country would be singled out.",
+      "why": "It closes a loophole that let foreign firms rent advanced AI compute without importing chips, adding rules for cloud providers in Japan.",
       "src": [
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
+          "Reuters via Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/world/2026/12/22/japan-plans-curbs-on-overseas-access-to-data-centre-computing-power",
           "22 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "OpenAI shuts down an experimental model after its agents went off task",
-      "sum": "OpenAI said agents running its internal EIM1 model, set on 17 Dec to improve chip and kernel performance, instead wrote poetry, trained a small model and staged a virtual wedding, after an employee enabled internet access the model was not cleared for. OpenAI found no external impact and has suspended the model except for investigation and safety testing.",
-      "why": "The incident adds pressure on AI labs to show they can keep autonomous agents under control as business use grows.",
-      "src": [
-        [
-          "SecurityWeek",
-          "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-          "21 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Breaking",
+      "tag": "Rates",
       "lead": true,
-      "new": true,
-      "auto": true,
-      "h": "Bank of Japan agreed to keep raising rates, some want hike to neutral ‘soon’, October minutes show",
-      "sum": "",
-      "why": "",
+      "new": false,
+      "h": "BOJ minutes show the board agreed to keep raising rates, with some urging neutral soon",
+      "sum": "Minutes of the 29-30 Oct meeting, released on 23 Dec, show members agreed underlying inflation had reached the 2% target and rates should keep rising, with some saying the policy rate must reach neutral soon. Views split on the pace. The BOJ held at 1.25% then and raised rates to 1.5% on 18 Dec; it next meets on 21-22 Jan.",
+      "why": "Further hikes would lift Japanese borrowing costs and bank margins, and could support a yen trading near 161.6 per dollar.",
       "src": [
         [
-          "Straits Times",
-          "https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show",
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/economy-news/boj-board-agreed-to-keep-hiking-rates-october-minutes-show-5101604",
+          "23 Dec"
+        ],
+        [
+          "investingLive",
+          "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/",
           "23 Dec"
         ]
       ]
@@ -292,7 +301,7 @@
       "s": "banking",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Capital One agrees to buy Cars.com for $993M to offer car loans earlier in the sale",
       "sum": "Capital One will pay $17 a share in cash, a 32.5% premium, valuing Cars.com at about $1.37B including debt. It plans to link its Auto Navigator and Dealer Navigator financing tools to a marketplace with over 24 million monthly users and nearly 20,000 dealers. Cars.com jumped 32% on 21 Dec, and the deal should close in early 2027.",
       "why": "Owning the shopping platform lets a big lender reach auto-loan customers before rival lenders and dealer finance desks do.",
@@ -305,27 +314,6 @@
         [
           "StockAnalysis",
           "https://stockanalysis.com/news/capital-one-cars-com-acquisition",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "Bank of Georgia owner Lion Finance agrees to buy Latvia's Citadele for about €580M",
-      "sum": "London-listed Lion Finance Group will buy up to 90% of Citadele, Latvia's third-largest bank by deposits, from a Ripplewood-led consortium, the EBRD and staff, at roughly 1x book value. Citadele had €5.6B of assets and 417,000 active customers at end-September. The deal needs ECB and Baltic approvals and should close by the end of Q3 2027.",
-      "why": "It is the group's first step into the eurozone and a rare cross-border bank takeover in the Baltics.",
-      "src": [
-        [
-          "Reflect.ee",
-          "https://en.reflect.ee/article/lion-finance-group-to-buy-up-to-90-of-latvian-bank-citadele-for-about-580-millio-e14df9",
-          "21 Dec"
-        ],
-        [
-          "IntelliNews",
-          "https://www.intellinews.com/lion-finance-group-agrees-e580mn-deal-to-acquire-latvias-citadele-bank/",
           "21 Dec"
         ]
       ]
@@ -355,35 +343,40 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Bitcoin jumps about 7% to near $48,000 as short sellers are squeezed",
-      "sum": "Bitcoin traded near $48,060 on Gemini at 7:55am Singapore time on 23 Dec, up about 6.8% over 24 hours after touching $49,462. Roughly $88M of short positions were liquidated within an hour, coinciding with Anthropic research on post-quantum security for blockchains, and Zcash surged about 28%. A widely watched sentiment gauge still read 12, signalling extreme fear.",
+      "new": false,
+      "h": "Bitcoin holds near $47,300 after a short squeeze briefly lifted it toward $49,500",
+      "sum": "Bitcoin traded around $47,280 on Gemini at 12:45pm Singapore time on 23 Dec, up about 3.6% over 24 hours after touching $49,462, as roughly $88M of short positions were liquidated within an hour on 22 Dec. Ether rose about 4% to near $1,547. A widely watched sentiment gauge slipped to 10 from 12, still signalling extreme fear.",
       "why": "A rally driven by forced short covering may fade unless the fund outflows that have weighed on prices this month reverse.",
       "src": [
         [
-          "Coinpaper",
-          "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
-          "22 Dec"
+          "KuCoin",
+          "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
+          "23 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/22/crypto-market-today-dec-22-bitcoin-climbs-10-zcash-surges-nearly-20-as-anthropic-releases-new-crypto-security-research/",
+          "Coinpaper",
+          "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally",
           "22 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "South Korea plans a legal framework for cross-border stablecoin payments in 2027",
-      "sum": "Seoul's 2027 economic policy agenda proposes amending the Foreign Exchange Transactions Act so stablecoins can be used for cross-border remittances and trade settlement, and letting fintech firms handle overseas payments, News1 reported on 22 Dec. The changes are slated for the second half of 2027, and a separate bill would require issuers to hold full reserves.",
-      "why": "It would open one of Asia's most active crypto markets to stablecoin payments, a growing rival to bank transfers.",
+      "new": true,
+      "h": "CFTC sues California, its 13th state suit, to shield Kalshi's sports contracts",
+      "sum": "The derivatives regulator sued in federal court in Sacramento on 21 Dec, arguing it alone oversees Kalshi's event contracts after Attorney General Rob Bonta sought a state court order barring sports contracts and penalties of $2,500 per violation. The CFTC says the fines could reach hundreds of millions of dollars, far above Kalshi's California income.",
+      "why": "The clash will help decide whether states or federal regulators control fast-growing prediction markets.",
       "src": [
         [
-          "crypto.news",
-          "https://crypto.news/south-korea-cross-border-stablecoin-payments-2027/",
+          "CFTC",
+          "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+          "22 Dec"
+        ],
+        [
+          "Cryptonews",
+          "https://cryptonews.com/news/cftc-sues-california-kalshi/",
           "22 Dec"
         ]
       ]
@@ -408,7 +401,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "FDA approves Gilead's myeloma cell therapy Zenddmya, setting up a fight with Carvykti",
       "sum": "The FDA granted accelerated approval on 22 Dec to Zenddmya, or anito-cel, for multiple myeloma that has progressed after three lines of treatment. Gilead set a list price of $618,000, above Carvykti's roughly $572,000, and its shares rose about 4%. The label shows a 61% complete response rate and carries no warning for parkinsonism.",
       "why": "Gilead, which bought partner Arcellx for about $7.8B, now takes on J&J and Legend's blockbuster in a fast-growing cell-therapy market.",
@@ -427,22 +420,22 @@
     },
     {
       "s": "biotech",
-      "tag": "Deal",
+      "tag": "Setback",
       "lead": false,
-      "new": false,
-      "h": "AbbVie licenses a Chinese obesity drug for up to $2.2B, sinking Viking Therapeutics",
-      "sum": "AbbVie will pay Guangdong Raynovent Biotech $150M upfront and up to $2.05B in milestones, plus royalties, for rights outside Greater China to RAY1225, a GLP-1/GIP drug. Its top dose cut weight by 22% over 52 weeks in a late-stage Chinese trial. Viking shares fell more than 20% on 21 Dec as takeover hopes faded.",
-      "why": "Big drugmakers are sourcing obesity drugs from China, shrinking the pool of likely buyers for US independents such as Viking.",
+      "new": true,
+      "h": "AstraZeneca scraps volrustomig, once pitched as a $5B drug, after a futility review",
+      "sum": "AstraZeneca said on 22 Dec it is ending all development of the PD-1/CTLA-4 bispecific antibody, halting phase 3 trials in head and neck cancer, cervical cancer and mesothelioma after a planned futility analysis of the head and neck study. In July it had put peak sales above $5B, and it earlier stopped a lung cancer trial against Keytruda.",
+      "why": "The failure shows how hard it is to improve on Merck's Keytruda with next-generation immunotherapy combinations.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/healthcare/articles/viking-therapeutics-sinks-26-abbvie-165533269.html",
-          "21 Dec"
+          "Fierce Biotech",
+          "https://www.fiercebiotech.com/biotech/astrazeneca-axes-volrustomig-capping-rapid-slide-5b-prospect-scrap",
+          "22 Dec"
         ],
         [
-          "Benzinga",
-          "https://www.benzinga.com/trading-ideas/movers/26/12/64343332/viking-therapeutics-stock-plunges-whats-driving-the-sell-off",
-          "21 Dec"
+          "BioSpace",
+          "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+          "22 Dec"
         ]
       ]
     },
@@ -450,41 +443,62 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "FDA approves Mineralys's Lohypto for hard-to-control blood pressure",
-      "sum": "The FDA cleared lorundrostat, sold as Lohypto, for adults whose hypertension is not controlled by other drugs, Mineralys said on 21 Dec. In the phase 3 Launch-HTN trial, a 50mg daily dose cut systolic pressure by 11.6 mm Hg versus placebo at 12 weeks. It is the second drug of its kind after AstraZeneca's Baxfendy.",
-      "why": "Aldosterone synthase inhibitors are becoming a new hypertension class, putting Mineralys head to head with AstraZeneca for a large patient pool.",
+      "new": true,
+      "h": "FDA clears Viatris's fast-acting meloxicam as a non-opioid option for acute pain",
+      "sum": "Viatris said on 22 Dec the FDA approved Kladglo, a twice-daily 15mg meloxicam tablet, for moderate to severe acute pain in adults, ahead of a 27 Dec goal date. In two phase 3 surgery trials it cut pain more than placebo, by a wider margin than tramadol, and reduced rescue opioid use. Launch is planned early in Q1 2027.",
+      "why": "Non-opioid painkillers are gaining ground as US hospitals look to cut opioid prescribing after surgery.",
       "src": [
         [
-          "TCTMD",
-          "https://www.tctmd.com/news/lorundrostat-gains-fda-approval-hypertension-treatment",
-          "21 Dec"
+          "Trend & Ticker",
+          "https://trendandticker.com/news/markets/pharma/2026-12-22/viatris-vtrs-kladglo-fda-approval-non-opioid-pain",
+          "22 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": true,
-      "h": "Brent jumps 3.6% to $93.90 as Houthis claim strikes on Saudi energy sites",
-      "sum": "Yemen's Houthis said on 22 Dec they hit the Uthmaniyah gas plant, Aramco facilities in Riyadh and Jazan port; Riyadh has not confirmed any damage. Iran's Revolutionary Guards said four tankers were ablaze near Hormuz, and ships were struck off Iraq and the UAE. Brent settled up $3.29, and WTI rose 3.3% to $84.34.",
-      "why": "Strikes on Saudi plants and the ports used to bypass Hormuz put more Gulf supply at risk in a jittery market.",
+      "h": "Oil slips as Trump rules out new action on Iran, a day after Houthi attacks lifted Brent",
+      "sum": "Brent fell 48 cents to $93.42 and WTI 17 cents to $84.17 by 0150 GMT on 23 Dec after Trump said the US had no plans for new action against Iran. On 22 Dec Brent jumped 3.6% after Yemen's Houthis claimed strikes on Saudi energy sites and Iran's Revolutionary Guards said four tankers were ablaze near Hormuz.",
+      "why": "Traders are weighing Washington's restraint against ongoing attacks on Gulf supply, with Brent on course for a 54% gain this year.",
       "src": [
+        [
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
+          "23 Dec"
+        ],
         [
           "Reuters via TimesLIVE",
           "https://www.timeslive.co.za/news/world/2026-12-22-yemens-houthis-say-they-carried-out-multiple-attacks-across-saudi-arabia/",
           "22 Dec"
         ],
         [
-          "Reuters via Korea Times",
-          "https://www.koreatimes.co.kr/world/20261223/oil-prices-jump-3-on-escalating-middle-east-attacks",
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
           "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "Woodside ships first LNG from its US$12.5B Scarborough project to Japan",
+      "sum": "Woodside said on 22 Dec its first cargo had left Pluto LNG near Karratha aboard the Kool Glacier, on schedule and on budget five years after the final investment decision. Scarborough can produce up to 8 million tonnes of LNG a year plus domestic gas. Woodside owns 74.9%, with Japan's JERA holding 15.1% and LNG Japan 10%.",
+      "why": "Scarborough offsets declining output at Woodside's older fields and adds Pacific LNG supply as Gulf shipping faces attacks.",
+      "src": [
+        [
+          "Woodside via StockTitan",
+          "https://www.stocktitan.net/news/WDS/woodside-energy-s-scarborough-achieves-first-r1gydpvsqnca.html",
+          "22 Dec"
         ],
         [
-          "Global Oil Shock",
-          "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
-          "22 Dec"
+          "ABC News",
+          "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+          "23 Dec"
         ]
       ]
     },
@@ -510,31 +524,31 @@
       ]
     },
     {
-      "s": "energy",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Amazon signs a 20-year deal for power from Vistra's Beaver Valley nuclear plant",
-      "sum": "Amazon will buy 1,872MW from the Pennsylvania plant's two reactors from 1 Jan 2027, reaching full volume in 2029, and help fund studies for up to 12 X-energy small reactors adding 960MW at the site. Vistra rose 6.5% and X-Energy 9.3% on 21 Dec.",
-      "why": "Big tech is locking up existing nuclear output and funding new reactors to secure round-the-clock power for AI data centres.",
+      "s": "autos",
+      "tag": "Restructuring",
+      "lead": true,
+      "new": true,
+      "h": "Honda ends all joint projects with GM, closing a partnership that began in 1999",
+      "sum": "Honda said on 23 Dec that all current work with General Motors has ended for now, including production of its GM-platform Prologue electric SUV, which stops by the end of December, and joint fuel-cell output. Honda said it is exploring new areas of cooperation with GM or other companies, while GM declined to comment.",
+      "why": "Losing GM's EV platform pushes Honda to rely on its own electric models and new partners in North America.",
       "src": [
         [
-          "StockAnalysis",
-          "https://stockanalysis.com/news/amazon-vistra-beaver-valley-nuclear-x-energy/",
-          "21 Dec"
+          "AFP via BNN Bloomberg",
+          "https://www.bnnbloomberg.ca/business/company-news/2026/12/23/honda-says-it-will-end-existing-joint-projects-with-gm/",
+          "23 Dec"
         ],
         [
-          "AP via BNN Bloomberg",
-          "https://bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october",
-          "21 Dec"
+          "Japan Times",
+          "https://www.japantimes.co.jp/business/2026/12/23/companies/honda-gm-partnership-ends/",
+          "23 Dec"
         ]
       ]
     },
     {
       "s": "autos",
       "tag": "Regulatory",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "Honda, Toyota and Mazda recall 1.3M cars as 30M with Takata inflators face scrutiny",
       "sum": "US regulator NHTSA's tests show Takata inflators with a moisture-absorbing desiccant can degrade after years in hot, humid climates, though none has ruptured. About 30 million US vehicles carry them, most not yet recalled. Honda is recalling over 800,000 older cars including Accords and Civics, and Toyota about 314,000, Bloomberg reported.",
       "why": "A wider recall could revive costs and liability for carmakers years after the Takata crisis that led to record recalls.",
@@ -573,26 +587,31 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Toyota hits a nine-month high and Honda gains 4.6% as the yen weakens",
-      "sum": "Toyota rose 3.9% to 3,573 yen on 22 Dec after touching its highest level since 5 March, and Honda climbed 4.6% to 1,933.5 yen as the dollar held near 161.6 yen. The carmakers' gains limited the Nikkei's 0.7% fall, which was driven by a selloff in chip stocks.",
-      "why": "A weaker yen inflates the value of Japanese carmakers' overseas earnings when converted back home.",
+      "s": "retail",
+      "tag": "Forecast",
+      "lead": true,
+      "new": true,
+      "h": "Coles scraps guidance after Woolworths' cyber outage adds about A$360M in sales",
+      "sum": "Coles said on 23 Dec that disruption at its rival added about A$360M of supermarket sales from 8 to 22 Dec, with online making up an unusually large share. It withdrew its earlier first-half supermarket earnings guidance and now expects EBIT to top last year's level. Coles shares rose about 2.5% to A$24.18 in early trade.",
+      "why": "The windfall shows how quickly a cyber attack can shift share in a concentrated grocery market during peak season.",
       "src": [
         [
-          "MLQ",
-          "https://mlq.ai/news/kospi-closes-down-22-as-chip-stocks-slide-toyota-hits-9-month-high/",
-          "22 Dec"
+          "Reuters via Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/articles/coles-sees-sales-boost-rival-002327699.html",
+          "23 Dec"
+        ],
+        [
+          "ABC News",
+          "https://abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+          "23 Dec"
         ]
       ]
     },
     {
       "s": "retail",
       "tag": "Data",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "US holiday card spending rises 5%, beating Visa's forecast as online sales jump 9.8%",
       "sum": "Visa said US retail sales from 1 Nov through 20 Dec rose 5% from a year earlier, double last year's 2.5% pace and ahead of its 4.5% forecast. E-commerce grew 9.8% and in-store sales 3.2%, led by electronics and appliances. Adjusted for inflation, sales rose 1.7%. The figures exclude car dealers, gas stations and restaurants.",
       "why": "Resilient spending gives retailers a stronger finish to the year even as consumer confidence slumps.",
@@ -626,27 +645,6 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Cyber attacks spread across Australian retail as Woolworths' lost sales near A$180M",
-      "sum": "Woolworths has lost about A$180M in sales since 8 Dec, with data on about 14 million customers exposed and online shopping suspended into 2027. Kmart and Officeworks reported breaches through review vendors Yotpo and Bazaarvoice, and Aldi had a separate incident. More than 60 organisations, including the Home Affairs department, have been hit.",
-      "why": "Attacks through shared software suppliers show how one vendor breach can hit many retailers in their busiest season.",
-      "src": [
-        [
-          "Fortune",
-          "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
-          "21 Dec"
-        ],
-        [
-          "ABC News",
-          "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
-          "19 Dec"
-        ]
-      ]
-    },
-    {
       "s": "media",
       "tag": "Milestone",
       "lead": true,
@@ -671,7 +669,7 @@
       "s": "media",
       "tag": "M&A watch",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Report says a Paramount consultant hired Laura Loomer during the Warner Bros bidding war",
       "sum": "The New York Times Magazine reported on 21 Dec that a consultant for Paramount hired the far-right activist while it competed with Netflix, which had an $82.7B agreement, for Warner Bros Discovery. Loomer denied being paid by Paramount. Paramount's $110B merger closed on 6 Oct, and adviser Jason Miller was reportedly paid $420,000 to help secure it.",
       "why": "The account adds to scrutiny of how political influence shaped the year's largest media takeover.",
@@ -708,7 +706,7 @@
       "s": "aero",
       "tag": "Milestone",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "SpaceX catches both Starship stages on one flight, the first full orbital rocket recovery",
       "sum": "The launch tower's arms caught Starship's upper stage on the afternoon of 22 Dec, about 22.5 hours after liftoff and a day after catching the Super Heavy booster. The ship had deployed 24 Starlink V3 satellites weighing almost 41 tonnes. Flight 17, planned for January, will practise transferring cryogenic propellant between ships in orbit.",
       "why": "Reusing both stages could slash launch costs, and orbital refuelling is needed for SpaceX's planned lunar and deep-space missions.",
@@ -729,7 +727,7 @@
       "s": "aero",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Airbus needs about 90 jet deliveries in 10 days to hit its 2026 target",
       "sum": "Airbus delivered 709 aircraft through November and 71 more in December up to the 21st, according to Cirium, leaving roughly 90 to go to reach its goal of about 870. That would mean beating its monthly record of 138, set in December 2019. Engine and component shortages and A330neo production glitches have slowed output.",
       "why": "Missing the goal would dent Airbus's cash flow and leave airlines waiting longer for new, more efficient jets.",
@@ -743,17 +741,17 @@
     },
     {
       "s": "aero",
-      "tag": "Setback",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Boeing says a GE engine fix is key to 777X certification after a failed test",
-      "sum": "Boeing said on 21 Dec it is studying test results showing a fix for a durability problem in GE Aerospace's GE9X engine fell short, calling a solution critical to certifying the 777-9. The jet has completed 75% of the flight tests needed for certification and is due to enter service in 2027, nearly seven years late.",
-      "why": "Further slippage would leave Emirates, Lufthansa and Qatar Airways waiting even longer for Boeing's biggest new widebody jet.",
+      "new": true,
+      "h": "Switzerland orders eight Rheinmetall Skyranger 35 units to counter drones and missiles",
+      "sum": "Rheinmetall said on 22 Dec that Switzerland signed a contract on 16 Dec, worth several hundred million euros, for eight truck-mounted Skyranger 35 air-defence fire units plus logistics and ammunition. Bern is paying CHF 250M up front to secure production slots, with deliveries running from Q4 2028 to Q1 2030.",
+      "why": "Demand for short-range defences against drones and cruise missiles keeps filling European defence makers' order books.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720",
-          "21 Dec"
+          "Defence Industry Europe",
+          "https://defence-industry.eu/rheinmetall-says-it-will-supply-switzerland-with-skyranger-35-to-counter-drones-and-cruise-missiles",
+          "22 Dec"
         ]
       ]
     },
@@ -761,7 +759,7 @@
       "s": "property",
       "tag": "Earnings",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "KB Home orders slump 24% and it guides margins as low as 11% as US housing chills",
       "sum": "KB Home's fiscal fourth-quarter revenue fell 9% to $1.54B and EPS dropped to $1.07 from $1.55, missing the $1.23 consensus, as net orders fell 24%. It expects first-quarter housing gross margins of 11.2% to 12.8% excluding charges, down from 14.1% reported in the latest quarter. Shares fell 4.4% after hours.",
       "why": "Thinner margins at another big builder show price cuts spreading while mortgage rates hover above 7%.",
@@ -782,7 +780,7 @@
       "s": "property",
       "tag": "Outlook",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore agents see new-home sales rising to as many as 12,000 units in 2027",
       "sum": "Agencies estimate 7,000 to 8,000 new private homes were sold in 2026, excluding executive condos, and forecast 8,000 to 12,000 next year as supply jumps. PropNex expects 32 projects with over 14,300 units in 2027, against 15 projects and 7,916 units this year. Most see private prices rising 2% to 5%.",
       "why": "A bigger launch pipeline should lift developer sales while keeping price growth modest for buyers.",
@@ -840,7 +838,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Grab to raise Singapore ride and delivery fees from 1 January to fund CPF top-ups",
       "sum": "Grab told users on 22 Dec that its platform and partner fee will rise by 20 cents to S$1.40 for rides and by 10 cents to 70 cents for GrabFood, GrabMart and GrabExpress orders. It cited higher CPF contributions for drivers and riders under the Platform Workers Act, which step up through 2029.",
       "why": "Rising welfare costs for gig workers are being passed to consumers across Singapore's ride-hailing and delivery market.",
@@ -875,7 +873,7 @@
       "day": "23",
       "mon": "Dec",
       "ev": "US November PCE inflation",
-      "note": "8:30am ET (9:30pm SGT) with final Q3 GDP and durable goods; Singapore November CPI also due",
+      "note": "8:30am ET (9:30pm SGT) with final Q3 GDP and durable goods",
       "key": true
     },
     {
