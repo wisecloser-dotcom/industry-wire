@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-23T10:58:11Z"
+    "updated": "2026-12-23T16:46:59Z"
   },
   "tape": [
     {
@@ -278,8 +278,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Dollar gains as inflation, growth data back Fed hike bets",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "BOJ minutes show the board agreed to keep raising rates, with some urging neutral soon",
       "sum": "Minutes of the 29-30 Oct meeting, released on 23 Dec, show members agreed underlying inflation had reached the 2% target and rates should keep rising, with some saying the policy rate must reach neutral soon. Views split on the pace. The BOJ held at 1.25% then and raised rates to 1.5% on 18 Dec; it next meets on 21-22 Jan.",
