@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Midday edition",
-    "updated": "2026-12-24T04:50:32Z"
+    "updated": "2026-12-24T08:00:00Z"
   },
   "tape": [
     {
@@ -152,8 +152,25 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Imperial Brands supports $38 billion takeover bid, extends regulatory deadline",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/imperial-brands-supports-38-billion-takeover-bid-extends-regulatory-deadline-6735721",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Dow closes above 50,000 as chip stocks rebound and oil falls after hot inflation data",
       "sum": "The Dow rose 0.65% to 50,106.46 on 23 Dec, the S&P 500 gained 0.82% to 7,378.44 and the Nasdaq added 1.14% to 25,028.96. Nvidia climbed 4.36% and the VIX fell 9% to 15.77, while the 10-year Treasury yield sat near 5.03% after core inflation hit a three-year high.",
