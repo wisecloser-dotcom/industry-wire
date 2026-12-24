@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-23T23:59:21Z"
+    "updated": "2026-12-24T01:54:58Z"
   },
   "tape": [
     {
@@ -278,8 +278,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/12/24/gold-holds-near-us3620-as-traders-assess-fed-rate-outlook/?utm_source=rss&utm_medium=rss&utm_campaign=gold-holds-near-us3620-as-traders-assess-fed-rate-outlook",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Dollar firms as core PCE inflation hits a three-year high, backing a January Fed hike",
       "sum": "Core PCE prices rose 0.2% in November for a 3.4% annual rate, the highest since November 2023, while headline inflation was 3.8%. Third-quarter GDP growth held at 4.3%. The dollar index rose about 0.3% to 106.4 and the 10-year yield edged up to 5.03%, with futures pricing an 82.7% chance of a January hike.",
