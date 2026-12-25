@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-24T23:52:00Z"
+    "updated": "2026-12-25T00:57:15Z"
   },
   "tape": [
     {
@@ -152,8 +152,25 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNA",
+          "https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": true,
       "h": "Wall Street gains in a shortened Christmas Eve session, capping a winning week",
       "sum": "The Dow rose 0.86% to 50,539.15, the S&P 500 added 0.71% to 7,430.93 and the Nasdaq gained 0.63% to 25,187.15 before the 1pm ET close on 24 Dec. For the week the Dow rose 1.95% and the S&P 500 1.78%. Volume was about 10.4B shares, well below the 18.6B average, and trading resumes on 28 Dec.",
@@ -267,8 +284,25 @@
     },
     {
       "s": "banking",
-      "tag": "Data",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Tokyo Core Inflation Accelerates To 3.1%, Keeping BOJ Rate Hike In View",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Business Today MY",
+          "https://www.businesstoday.com.my/2026/12/25/tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view/?utm_source=rss&utm_medium=rss&utm_campaign=tokyo-core-inflation-accelerates-to-3-1-keeping-boj-rate-hike-in-view",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Data",
+      "lead": false,
       "new": true,
       "h": "Tokyo core inflation climbs to 3.1% in December, a touch below forecasts",
       "sum": "Tokyo consumer prices excluding fresh food rose 3.1% from a year earlier in December, up from 2.9% but under the 3.2% median forecast, data showed on 25 Dec. A gauge that also strips out energy rose 2.6%, in line with expectations. BOJ Governor Kazuo Ueda said on 24 Dec that AI-driven demand will help set the timing of further hikes.",
