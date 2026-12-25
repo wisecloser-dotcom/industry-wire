@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-25T04:54:03Z"
+    "label": "Evening edition",
+    "updated": "2026-12-25T10:49:08Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,300",
-      "chg": "+4.7%",
+      "val": "~$50,500",
+      "chg": "+4.6%",
       "dir": "up",
-      "asof": "Fri 25 Dec, 12:45pm SGT, 24h"
+      "asof": "Fri 25 Dec, 6:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -54,25 +54,25 @@
       "asof": "Thu 24 Dec close"
     },
     {
-      "name": "Nikkei 225",
-      "val": "60,247.34",
-      "chg": "−0.6%",
+      "name": "Shanghai Comp.",
+      "val": "3,557.74",
+      "chg": "−0.72%",
       "dir": "down",
-      "asof": "Fri 25 Dec, morning session"
+      "asof": "Fri 25 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Japan approves a record ¥151.7 trillion budget",
-      "t": "with ¥13.4 trillion for defence and record debt costs, as Tokyo shares slip in thin Christmas trade."
+      "b": "Gulf war spills further onto shipping lanes",
+      "t": "as two sailors go missing after a tanker strike off Oman and Trump claims the US controls Hormuz and Iran's oil."
     },
     {
-      "b": "Gulf conflict edges closer to energy sites",
-      "t": "as Iran claims US drone kills and the Houthis claim Saudi refinery strikes, though Brent held near $91 before the holiday."
+      "b": "Beijing escalates its war of words on chips",
+      "t": "accusing Washington of weaponising trade as Trump readies the export bill, pushing Shanghai stocks down 0.7% on Christmas Day."
     },
     {
-      "b": "Big Tech heads into 2027 under pressure",
-      "t": "as Trump readies the chip export bill, Oracle weighs deep job cuts to fund AI and a Dutch court halts Meta glasses sales."
+      "b": "Japan's carmakers edge toward consolidation",
+      "t": "as Honda and Nissan reportedly open talks on a capital tie-up and Toyota's global sales fall for a 10th straight month."
     }
   ],
   "sectors": [
@@ -154,24 +154,24 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Tokyo shares slip in thin Christmas trade as Japan approves a record ¥151.7trn budget",
-      "sum": "The Nikkei 225 fell 0.6% to 60,247.34 in Friday morning trade and Shanghai lost 0.4%, while Wall Street, Europe and most of Asia were shut. Japan's cabinet approved a fiscal 2027 budget that caps new bonds at ¥39.5 trillion but lifts debt servicing to a record ¥34.7 trillion, assuming a 3.9% interest rate.",
-      "why": "A record budget built on bullish tax forecasts keeps fiscal worries alive in a bond market already pricing further BOJ hikes.",
+      "new": false,
+      "h": "Shanghai and Tokyo close lower on Christmas Day as US chip curbs weigh on tech",
+      "sum": "The Shanghai Composite fell 0.72% to 3,557.74 as chipmakers sold off on fears of tighter US export controls, and the Nikkei 225 lost 0.6% to 60,245.04, with Minebea Mitsumi and Yaskawa among the biggest decliners. Wall Street, Europe and most of Asia were shut. Japan's cabinet approved a record ¥151.7 trillion budget for fiscal 2027.",
+      "why": "Chip curbs are hitting Chinese tech shares first, while Japan's record budget keeps fiscal worries alive in its bond market.",
       "src": [
         [
-          "AP via KIRO 7",
-          "https://www.kiro7.com/news/business/shares-fall-japan/TXQDGHM2ZMZQ7GE2XGI6LO6BY4/",
+          "AP via KSAT",
+          "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
           "25 Dec"
         ],
         [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/economy/policy/articles/japans-cabinet-approves-record-budget-001938899.html",
+          "Matrix News",
+          "https://web.matrixnews.in/news/mz7vjypoixs26/shanghai-stocks-fall-0-72-percent-amid-concern-over-us-semiconductor-curbs",
           "25 Dec"
         ],
         [
-          "Aju Press",
-          "https://www.ajupress.com/view/20261225110645391",
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
           "25 Dec"
         ]
       ]
@@ -228,24 +228,24 @@
       "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "Trump says he will sign the chip export bill despite warning it could spark a trade war",
-      "sum": "Trump told NBC News on 24 Dec he would sign the bill even though it could cause many problems. Passed unanimously by Congress, it tightens curbs on advanced chips, requires chip tracking to stop smuggling and presses allies to restrict chipmaking tool exports. China's embassy warned of resolute countermeasures, and Nvidia slipped about 0.7% after hours.",
-      "why": "The law could shut Nvidia and toolmakers out of more Chinese sales and invite Beijing curbs on rare earths that chipmakers rely on.",
+      "h": "Trump says he will sign the chip export bill as China accuses the US of weaponising trade",
+      "sum": "Trump told NBC on 24 Dec he would not veto the bill, which passed the House 331-0, keeps a ban on exporting Nvidia Blackwell-class chips to China for at least 18 months and requires chip tracking. China's embassy threatened resolute countermeasures, and a commerce ministry report said Washington ignores trade rules. ASML warned servicing curbs could speed Chinese rivals.",
+      "why": "The law could cut Nvidia and chip toolmakers off from more Chinese sales and invite retaliation from Beijing.",
       "src": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "25 Dec"
+        ],
         [
           "Yahoo Finance",
           "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
           "24 Dec"
         ],
         [
-          "Reuters via Arab News",
-          "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718",
-          "24 Dec"
-        ],
-        [
-          "Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/trump-plans-sign-sweeping-ai-194829285.html",
-          "24 Dec"
+          "Tom's Hardware",
+          "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
+          "22 Dec"
         ]
       ]
     },
@@ -253,7 +253,7 @@
       "s": "tech",
       "tag": "Jobs",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Oracle executives weigh cutting more than 41,000 jobs to fund AI data centres, report says",
       "sum": "Some Oracle executives want global headcount below 100,000, from about 141,000 in May, Business Insider reported on 24 Dec; the company has not approved a target or timeline. Oracle spent $59.3B on capital projects in the first half of its fiscal year and still expects $90B to $95B for the full year.",
       "why": "Cuts on that scale would show how AI infrastructure spending is squeezing payrolls even at the largest software companies.",
@@ -274,7 +274,7 @@
       "s": "tech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
       "sum": "An Amsterdam court ruled on 24 Dec, in a case brought by consumer group Consumentenbond and two digital rights groups, that Meta must halt sales of its Ray-Ban and Oakley camera glasses and stop using Dutch residents' footage to train AI. Penalties of €100,000 a day, capped at €10M, start on 18 Jan. Meta plans to appeal.",
       "why": "The ruling hits a key growth product for Meta and could encourage similar privacy challenges to camera wearables across Europe.",
@@ -359,35 +359,19 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin holds near $49,300 ahead of a $9.5B Christmas Day options expiry",
-      "sum": "Bitcoin touched $49,950 on Gemini over the past day and traded near $49,340 at 12:45pm SGT on 25 Dec, up about 4.7%. About $9.5B of Deribit options expire at 4pm SGT. US spot ETFs have seen roughly $2B of net outflows this month, and a widely watched sentiment gauge remains in extreme fear.",
-      "why": "A large expiry in thin holiday trading can trigger sharp swings as dealers unwind hedges around key strike prices.",
+      "h": "Bitcoin climbs back above $50,000 as a $9.5B options expiry passes quietly",
+      "sum": "Bitcoin traded near $50,500 on Gemini early on the evening of 25 Dec in Singapore, up about 4.6% in 24 hours, after roughly $9.5B of Deribit options expired at 4pm SGT without a sharp move. US spot bitcoin ETFs took in $281.7M on 24 Dec, their largest daily inflow since 8 Dec, led by Fidelity and BlackRock.",
+      "why": "Returning ETF demand after weeks of outflows could steady prices, though bitcoin is still down about 45% this year.",
       "src": [
         [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000",
+          "BBN Times",
+          "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
           "25 Dec"
         ],
         [
-          "KuCoin",
-          "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+          "EconoTimes",
+          "https://econotimes.com/Bitcoin-Reaches-50-257-as-December-Price-Rebound-Continues-1789774",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "OCC reconsiders a $1.3B operating buffer it would require of stablecoin issuers",
-      "sum": "The OCC said in a 22 Dec bulletin it will weigh requests from individual licence applicants to adjust a rule requiring 12 months of operating expenses in reserve, which it estimates at about $1.3B across issuers. Industry groups say the calculation could make some businesses unworkable. The rule takes effect on 18 Jan 2027.",
-      "why": "A smaller buffer would lower the cost of entering the regulated US stablecoin market for banks and fintechs.",
-      "src": [
-        [
-          "crypto.news",
-          "https://crypto.news/occ-stablecoin-buffer-genius-act-review",
-          "24 Dec"
         ]
       ]
     },
@@ -472,12 +456,12 @@
     },
     {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Event",
       "lead": true,
       "new": true,
-      "h": "Iran says it downed three US drones as Gulf attacks hit Kuwait and shipping off Oman",
-      "sum": "Iran claimed early on 25 Dec that it downed or disabled three US drones near the Gulf, including an MQ-9 south of Jask; the US has not confirmed this. Kuwait intercepted hostile drones on 24 Dec and a tanker was attacked 19nm northeast of Khasab, with crew safe. Brent for February settled 15 cents higher at $90.80.",
-      "why": "Attacks spreading along Gulf export routes keep a war premium in crude and push up shipping and insurance costs.",
+      "h": "Two sailors missing after a tanker strike off Oman as Trump claims control of Hormuz",
+      "sum": "A projectile hit the tanker MT Al Tarf at anchor off Shinas, Oman, on 24 Dec, leaving two Indian seafarers missing and three injured. Trump said the US controls Iran's oil and the Strait of Hormuz, while Iran claimed three US drone kills that Washington has not confirmed. Hormuz crossings fell 41% to 126 last week.",
+      "why": "Attacks spreading along Gulf export routes keep a war premium in crude, with Brent on course for a roughly 48% annual gain.",
       "src": [
         [
           "Gulf News",
@@ -485,14 +469,14 @@
           "25 Dec"
         ],
         [
-          "Iran International",
-          "https://www.iranintl.com/en/202612241188",
-          "24 Dec"
+          "Gulf News",
+          "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+          "25 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
-          "24 Dec"
+          "Gulf News",
+          "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829",
+          "25 Dec"
         ]
       ]
     },
@@ -500,7 +484,7 @@
       "s": "energy",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Saudi Arabia intercepts a Houthi missile as the group claims strikes on Saudi refineries",
       "sum": "The Saudi-led coalition said it destroyed a ballistic missile fired at the Eastern Province on 24 Dec, causing no injuries. The Houthis claimed attacks on the Shedgum gas plant, a distillation tower at the Yanbu refinery, a Riyadh refinery and a Riyadh power station. No damage has been confirmed, and Aramco did not comment.",
       "why": "Renewed Houthi targeting of Saudi energy assets adds a second source of supply risk beyond the Strait of Hormuz.",
@@ -514,6 +498,32 @@
           "TheReader",
           "https://thereader.ai/news/politics/saudi-arabia-intercepts-houthi-missile-as-rebels-claim-attacks-on-riyadh-power-station-saudi-oil-refineries-6b2cca12515c0f0a72871a43",
           "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
+      "new": true,
+      "h": "US-brokered Christmas truce largely halts long-range Russia-Ukraine strikes",
+      "sum": "A 48-hour truce began late on 23 Dec, and both Putin and Zelensky said no long-range strikes had followed, though each side alleged frontline violations. Russia hit Ukrainian energy infrastructure in a large barrage just before it started. Two more truces are planned, from 31 Dec to 2 Jan and from 6 to 8 Jan.",
+      "why": "A longer pause would spare Russian refineries, about half of whose capacity Reuters estimated had been idled by Ukrainian drones.",
+      "src": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+          "24 Dec"
+        ],
+        [
+          "RFE/RL",
+          "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html",
+          "24 Dec"
+        ],
+        [
+          "Militarnyi",
+          "https://militarnyi.com/en/news/half-russias-oil-refining-capacity-idle-ukrainian-strikes-reuters/",
+          "8 Dec"
         ]
       ]
     },
@@ -543,10 +553,15 @@
       "tag": "M&A watch",
       "lead": true,
       "new": false,
-      "h": "Nissan posts its biggest gain in two years as Honda reportedly seeks a capital tie-up",
-      "sum": "Nissan closed up 12.75% at ¥288.2 in Tokyo on 24 Dec, its largest one-day rise since December 2024, after NHK said Honda had approached it about closer ties including a capital alliance. Reports also said Toyota had offered hybrid technology, though Toyota said it is not considering a stake. Nissan and Honda declined to comment.",
+      "h": "Honda and Nissan reportedly open talks on a capital tie-up as Nissan shares surge",
+      "sum": "The Yomiuri Shimbun and other Japanese media reported on 25 Dec that the two have begun discussing a Honda investment in Nissan and possible future integration; neither company has confirmed it. Nissan jumped 12.75% on 24 Dec. Toyota, reported to have offered hybrid technology, says it is not considering a stake. Earlier merger talks collapsed in February 2025.",
       "why": "A tie-up would reshape Japan's car industry as weaker carmakers struggle to fund hybrids and EVs alone.",
       "src": [
+        [
+          "SBS News",
+          "https://news.sbs.co.kr/english/article.do?news_id=N1008909807",
+          "25 Dec"
+        ],
         [
           "Financial Markets",
           "https://www.financialmarkets.com/article/nissan-had-its-best-day-in-two-years-on-talk-of-a-toyota-stake-toyota-says-it-is",
@@ -555,6 +570,32 @@
         [
           "Reuters via Investing.com",
           "https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Toyota's global sales fall 7.6% in November, a 10th straight drop, as China slumps 22%",
+      "sum": "Toyota and Lexus sold 832,301 vehicles worldwide in November, as China sales fell 22% to 120,610 and US sales 8.1% to 195,508, while Europe rose 6.9%. Electrified models made up about 57% of sales, and battery EV sales jumped 80.5% to 38,838. Global production rose 1.5% to 834,313.",
+      "why": "Cheaper local electric and hybrid models keep eroding foreign brands in China, squeezing Japanese carmakers' volumes and profits.",
+      "src": [
+        [
+          "El Fondo",
+          "https://www.el-fondo.com/en/news/toyota-global-sales-drop-76-in-november",
+          "24 Dec"
+        ],
+        [
+          "CBT News",
+          "https://www.cbtnews.com/toyota-november-2026-production-and-sales-analysis",
+          "24 Dec"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/toyota-global-sales-fall-10th-month-china-122426",
           "24 Dec"
         ]
       ]
@@ -581,22 +622,6 @@
         [
           "Tesla North",
           "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
-          "22 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Carmakers await word on Trump's threatened 50% tariff on Canadian vehicles from 1 Jan",
-      "sum": "Trump threatened in August to double tariffs on Canadian cars, trucks and parts to 50% from 1 Jan, and no formal order has followed. Officials at four big carmakers told the Detroit News some Canada-built models could not be imported without price rises. US trade representative Jamieson Greer said on 15 Dec a deal was close.",
-      "why": "Canadian plants are woven into US vehicle supply chains, so a jump in duties would raise costs across the industry.",
-      "src": [
-        [
-          "Detroit News via CPA Practice Advisor",
-          "https://cpapracticeadvisor.com/2026/12/22/autos-in-the-dark-on-potential-50-tariffs-on-canada-hoping-for-delay/196601",
           "22 Dec"
         ]
       ]
@@ -645,17 +670,17 @@
     },
     {
       "s": "retail",
-      "tag": "Regulatory",
+      "tag": "Forecast",
       "lead": false,
-      "new": false,
-      "h": "DOJ deepens its antitrust review of DoorDash's $17B purchase of Instacart",
-      "sum": "DoorDash said it received a second request for information from the Justice Department, which Bloomberg said could add several months to the review. The company still expects the deal, announced in October, to close by the end of 2027 or in the first half of 2028. A group of Democratic senators had urged regulators to examine it.",
-      "why": "The review will test regulators' tolerance for consolidation in app-based food and grocery delivery.",
+      "new": true,
+      "h": "UK Boxing Day spending forecast to slip 2.1% to £3.73bn as households trim budgets",
+      "sum": "VoucherCodes expects 22.9 million shoppers to spend £3.73bn on Boxing Day, with 15.1 million in stores and 7.8 million online. Spending from Christmas Day to New Year's Eve is forecast to dip 0.8% to £14.03bn, and average household outlay to fall by almost £6 to £474.72.",
+      "why": "Weaker post-Christmas sales would squeeze UK retailers during one of their busiest trading weeks of the year.",
       "src": [
         [
-          "PYMNTS",
-          "https://www.pymnts.com/legal/antitrust/2026/doordashs-17-billion-instacart-deal-faces-more-doj-scrutiny/",
-          "22 Dec"
+          "Business Matters",
+          "https://bmmagazine.co.uk/news/boxing-day-spending-2026-forecast-uk-retailers/",
+          "24 Dec"
         ]
       ]
     },
@@ -747,7 +772,7 @@
       "s": "aero",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Boeing 777-9 slips again as Lufthansa sees no delivery before 2028 after engine fix fails",
       "sum": "Lufthansa, the launch customer, says its first 777-9 will not arrive before 2028, and Emirates, with 270 777X jets on order, dropped the plane from its 2027 schedule after GE's redesigned GE9X turbine seal failed validation tests. Boeing says 75% of certification flight tests are done but has not set a new delivery date.",
       "why": "Another delay to a jet already about eight years late strains Boeing's cash flow and forces airlines to keep ageing widebodies flying.",
@@ -823,44 +848,28 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Singapore property investment sales set a record in 2026, but a drop is forecast for 2027",
-      "sum": "Cushman & Wakefield put 2026 investment sales at about S$48.2B as at 20 Nov, up 45% from S$33.3B in 2025, and Colliers said the total tops the 2007 peak of S$43.4B. Office and retail deals more than doubled to about S$20B. CBRE expects private-sector deals to fall about 20% in 2027.",
-      "why": "Rising US and Sora rates are narrowing the gap between borrowing costs and property yields, which could cool deal-making next year.",
-      "src": [
-        [
-          "EdgeProp Singapore",
-          "https://www.edgeprop.sg/property-news/commercial-mega-deals-lift-investment-sales-record-high-2026",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": false,
-      "h": "Umno joins the opposition despite the king's order that Anwar's ministers stay on",
-      "sum": "Sultan Ibrahim ordered all ministers and deputies to remain in government on 24 Dec, but Umno said its seven ministers and five deputies had already resigned, declared itself part of the opposition and called a special assembly for 9 Jan. Trade minister Johari Abdul Ghani said he would serve out the term.",
-      "why": "The standoff clouds policy continuity heading into 2027, even as Malaysian stocks and the ringgit firmed on Thursday.",
+      "new": true,
+      "h": "Anwar rules out dissolving Parliament, saying 128 MPs still back his government",
+      "sum": "Speaking in Langkawi on 25 Dec, Anwar said his government was stable and that a 2022 pact between Pakatan Harapan and Barisan Nasional bars early dissolution. Umno has quit the cabinet and joined the opposition, but trade minister Johari Abdul Ghani said he would obey the king's order to stay on. Umno meets on 9 Jan.",
+      "why": "A claimed working majority eases snap election fears, though Umno's 9 Jan assembly could reopen questions over the coalition.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/24/umno-declares-itself-part-of-opposition-bloc-calls-special-general-assembly-for-jan-9/248346",
-          "24 Dec"
+          "The Sun via Bernama",
+          "https://thesun.my/news/no-reason-to-dissolve-parliament-support-remains-strong-anwar/",
+          "25 Dec"
         ],
         [
-          "SCMP",
-          "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
-          "24 Dec"
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-ready-to-explain-to-umno-decision-to-remain-minister",
+          "25 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/24/christmas-cheer-for-fbm-klci-ringgit-strengthens",
-          "24 Dec"
+          "Borneo Post",
+          "https://www.theborneopost.com/2026/12/25/pm-anwar-no-reason-to-dissolve-parliament-support-remains-strong/",
+          "25 Dec"
         ]
       ]
     },
@@ -924,14 +933,6 @@
     }
   ],
   "week": [
-    {
-      "dow": "Fri",
-      "day": "25",
-      "mon": "Dec",
-      "ev": "Bitcoin options expiry",
-      "note": "About $9.5B of contracts expire on Deribit at 4pm SGT",
-      "key": false
-    },
     {
       "dow": "Mon",
       "day": "28",
