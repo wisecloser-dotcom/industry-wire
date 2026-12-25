@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-25T10:49:08Z"
+    "label": "Morning edition",
+    "updated": "2026-12-25T23:53:54Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$50,500",
-      "chg": "+4.6%",
+      "val": "~$49,900",
+      "chg": "+1.2%",
       "dir": "up",
-      "asof": "Fri 25 Dec, 6:45pm SGT, 24h"
+      "asof": "Sat 26 Dec, 7:45am SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Gulf war spills further onto shipping lanes",
-      "t": "as two sailors go missing after a tanker strike off Oman and Trump claims the US controls Hormuz and Iran's oil."
+      "b": "Iran turns up pressure on shipping and tech",
+      "t": "claiming 14 tankers hit Hormuz mines in two days and threatening US AI data centres, as Washington dismisses the mine claims as lies."
     },
     {
-      "b": "Beijing escalates its war of words on chips",
-      "t": "accusing Washington of weaponising trade as Trump readies the export bill, pushing Shanghai stocks down 0.7% on Christmas Day."
+      "b": "Beijing threatens retaliation over the chip bill",
+      "t": "warning of supply chain chaos and weighing rare earth curbs as Trump prepares to sign curbs on Nvidia's top chips."
     },
     {
-      "b": "Japan's carmakers edge toward consolidation",
-      "t": "as Honda and Nissan reportedly open talks on a capital tie-up and Toyota's global sales fall for a 10th straight month."
+      "b": "Holiday trade lifts risk, but not gold",
+      "t": "as bitcoin hovers near $50,000 and Doomsday posts a record-tying run, while gold heads for a third weekly loss."
     }
   ],
   "sectors": [
@@ -180,6 +180,22 @@
       "s": "markets",
       "tag": "Markets",
       "lead": false,
+      "new": true,
+      "h": "Gold heads for a third weekly loss, about 35% below its January record",
+      "sum": "Spot gold was near $3,637 an ounce late in the holiday-shortened week, down 0.6% on the week and more than 15% this year, on course for its biggest annual fall since 2013. It peaked at $5,594.82 in late January. CME data put the odds of a January Fed hike at 85% and of another in March at about 63%.",
+      "why": "Expected Fed hikes and a firm dollar are draining demand for non-yielding bullion, weighing on gold miners and funds.",
+      "src": [
+        [
+          "Reuters via The Star",
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/no-more-glitter-gold--to-suffer-third-straight-weekly-loss-on-fed-rate-hike-concerns",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Wall Street gains in a shortened Christmas Eve session, capping a winning week",
       "sum": "The Dow rose 0.86% to 50,539.15, the S&P 500 added 0.71% to 7,430.93 and the Nasdaq gained 0.63% to 25,187.15 before the 1pm ET close on 24 Dec. For the week the Dow rose 1.95% and the S&P 500 1.78%. Volume was about 10.4B shares, well below the 18.6B average, and trading resumes on 28 Dec.",
@@ -198,54 +214,75 @@
       ]
     },
     {
-      "s": "markets",
+      "s": "tech",
       "tag": "Policy",
-      "lead": false,
+      "lead": true,
       "new": false,
-      "h": "US and China extend their trade truce by six months to 10 July 2027",
-      "sum": "Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the extension of last year's Busan agreement on 23 Dec; it had been due to lapse on 10 Jan. China's commerce ministry confirmed the new date, but its notice on rare earth export controls still runs only to 10 Jan, and Beijing has threatened countermeasures over the chip bill.",
-      "why": "The extension removes a January tariff cliff, though the pending chip bill could still provoke Chinese retaliation.",
+      "h": "China warns of supply chain chaos as Trump prepares to sign the chip export bill",
+      "sum": "China's commerce ministry said on 25 Dec that signing the Export Controls Modernization Act would cause chaos in global supply chains and vowed decisive countermeasures, after Reuters reported Beijing is weighing broader rare earth curbs. Trump said on 24 Dec he would sign the bill, which bars licences for Nvidia Blackwell-class chips to China and tracks AI chips shipped abroad.",
+      "why": "The law could cut Nvidia and toolmakers off from more Chinese sales, while rare earth curbs would hit carmakers and defence suppliers.",
       "src": [
         [
           "Axios",
-          "https://www.axios.com/2026/12/23/china-trade-truce-chips",
-          "23 Dec"
+          "https://axios.com/2026/12/25/china-us-chips-rare-earths",
+          "25 Dec"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
-          "23 Dec"
+          "ABC News",
+          "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+          "25 Dec"
         ],
         [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
-          "23 Dec"
+          "Reuters via Japan Times",
+          "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
+          "24 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Policy",
-      "lead": true,
-      "new": false,
-      "h": "Trump says he will sign the chip export bill as China accuses the US of weaponising trade",
-      "sum": "Trump told NBC on 24 Dec he would not veto the bill, which passed the House 331-0, keeps a ban on exporting Nvidia Blackwell-class chips to China for at least 18 months and requires chip tracking. China's embassy threatened resolute countermeasures, and a commerce ministry report said Washington ignores trade rules. ASML warned servicing curbs could speed Chinese rivals.",
-      "why": "The law could cut Nvidia and chip toolmakers off from more Chinese sales and invite retaliation from Beijing.",
+      "tag": "Event",
+      "lead": false,
+      "new": true,
+      "h": "Iran's Guards threaten to hit US AI data centres in the region if the war resumes",
+      "sum": "IRGC spokesman Hossein Mohebbi told a Tehran news conference, billed as a Christmas message, that US AI infrastructure and investments worth hundreds of billions of dollars would be reduced to ashes if attacks restart. He said Gulf oil and gas output could be halted for years. Three AWS sites in the UAE and Bahrain were struck earlier in the war.",
+      "why": "Big US tech firms are building large Gulf data centres, and the threat raises the security cost of that expansion.",
       "src": [
         [
           "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
           "25 Dec"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+          "Türkiye Today",
+          "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244",
+          "25 Dec"
+        ],
+        [
+          "ASEAN NOW",
+          "https://aseannow.com/worldnews/irans-guards-threaten-to-hit-us-ai-datacentres-if-war-resumes-r3187",
+          "26 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Samsung and SK hynix stretch memory supply deals with big tech buyers to seven years",
+      "sum": "The Korean chipmakers have extended long-term supply agreements with large customers from a five-year maximum to as long as seven years, Seoul Economic Daily reported. Samsung has deals with 10 customers covering up to 70% of its capacity through 2030, while SK hynix has locked in more than half of its 2027-28 capacity with 14 customers.",
+      "why": "Buyers fear data-centre delays from memory shortages more than higher prices, giving chipmakers years of locked-in AI demand.",
+      "src": [
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
           "24 Dec"
         ],
         [
-          "Tom's Hardware",
-          "https://www.tomshardware.com/tech-industry/semiconductors/asml-and-eu-condemn-new-us-bans-on-chipmaking-equipment-for-china-warn-servicing-curbs-could-worsen-chip-shortages-and-put-ip-at-risk",
-          "22 Dec"
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/business/2026/12/23/samsung-sk-hynix-extend-memory-supply-contracts-to-seven",
+          "23 Dec"
         ]
       ]
     },
@@ -266,22 +303,6 @@
         [
           "NewsBytes",
           "https://www.newsbytesapp.com/news/business/oracle-may-cut-41-000-jobs-amid-massive-ai-spending-push/story",
-          "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
-      "sum": "An Amsterdam court ruled on 24 Dec, in a case brought by consumer group Consumentenbond and two digital rights groups, that Meta must halt sales of its Ray-Ban and Oakley camera glasses and stop using Dutch residents' footage to train AI. Penalties of €100,000 a day, capped at €10M, start on 18 Jan. Meta plans to appeal.",
-      "why": "The ruling hits a key growth product for Meta and could encourage similar privacy challenges to camera wearables across Europe.",
-      "src": [
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
           "24 Dec"
         ]
       ]
@@ -359,18 +380,18 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin climbs back above $50,000 as a $9.5B options expiry passes quietly",
-      "sum": "Bitcoin traded near $50,500 on Gemini early on the evening of 25 Dec in Singapore, up about 4.6% in 24 hours, after roughly $9.5B of Deribit options expired at 4pm SGT without a sharp move. US spot bitcoin ETFs took in $281.7M on 24 Dec, their largest daily inflow since 8 Dec, led by Fidelity and BlackRock.",
+      "h": "Bitcoin hovers near $50,000 after its first break above the level since 10 Dec",
+      "sum": "Bitcoin traded near $49,900 on Gemini early on 26 Dec in Singapore, up about 1.2% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. About $260M of short positions were liquidated, CoinGlass data showed, and US spot bitcoin ETFs took in $281.7M on 24 Dec, their best day since 8 Dec.",
       "why": "Returning ETF demand after weeks of outflows could steady prices, though bitcoin is still down about 45% this year.",
       "src": [
         [
-          "BBN Times",
-          "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
+          "Cointelegraph",
+          "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
           "25 Dec"
         ],
         [
-          "EconoTimes",
-          "https://econotimes.com/Bitcoin-Reaches-50-257-as-December-Price-Rebound-Continues-1789774",
+          "BBN Times",
+          "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
           "25 Dec"
         ]
       ]
@@ -387,6 +408,22 @@
         [
           "Forbes",
           "https://www.forbes.com/sites/digital-assets/2026/12/23/treasury-just-gave-state-licensed-stablecoin-issuers-a-year-of-breathing-room-and-a-hard-cap-on-growth/",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Restructuring",
+      "lead": false,
+      "new": true,
+      "h": "21Shares to close six US crypto ETFs, including leveraged Sui and Dogecoin funds",
+      "sum": "21Shares will shut its 2x Long HYPE, 2x Long Sui, 2x Long Dogecoin, FTSE Crypto 10, FTSE Crypto 10 ex-BTC and Canton Network ETFs after a routine review of its US range, it said on 23 Dec. Trading ends at the close on 4 Jan, and remaining holders will be paid net asset value on 8 Jan.",
+      "why": "The closures show investor appetite for niche altcoin funds fading even as money returns to the biggest bitcoin ETFs.",
+      "src": [
+        [
+          "21Shares via GlobeNewswire",
+          "https://www.globenewswire.com/news-release/2026/12/23/3427143/0/en/21shares-announces-closure-and-liquidation-of-six-u-s-etfs.html",
           "23 Dec"
         ]
       ]
@@ -459,6 +496,32 @@
       "tag": "Event",
       "lead": true,
       "new": true,
+      "h": "Iran says 14 tankers hit mines near Hormuz in two days; US says the claims are lies",
+      "sum": "Iran's army said two more tankers caught fire after hitting mines east of the Strait of Hormuz late on 24 Dec, taking its two-day tally to 14; it named no ships and the claims are unverified. Treasury Secretary Scott Bessent said the Guards were lying. Brent ended the week up 0.9% at $90.80.",
+      "why": "Even unverified mine claims deter tanker crossings, with Hormuz flows already running about 30% below prewar levels.",
+      "src": [
+        [
+          "The Defense Post",
+          "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
+          "25 Dec"
+        ],
+        [
+          "IBTimes UK",
+          "https://www.ibtimes.co.uk/bessent-iran-tanker-fires-strait-hormuz-1840895",
+          "25 Dec"
+        ],
+        [
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
       "h": "Two sailors missing after a tanker strike off Oman as Trump claims control of Hormuz",
       "sum": "A projectile hit the tanker MT Al Tarf at anchor off Shinas, Oman, on 24 Dec, leaving two Indian seafarers missing and three injured. Trump said the US controls Iran's oil and the Strait of Hormuz, while Iran claimed three US drone kills that Washington has not confirmed. Hormuz crossings fell 41% to 126 last week.",
       "why": "Attacks spreading along Gulf export routes keep a war premium in crude, with Brent on course for a roughly 48% annual gain.",
@@ -485,66 +548,24 @@
       "tag": "Event",
       "lead": false,
       "new": false,
-      "h": "Saudi Arabia intercepts a Houthi missile as the group claims strikes on Saudi refineries",
-      "sum": "The Saudi-led coalition said it destroyed a ballistic missile fired at the Eastern Province on 24 Dec, causing no injuries. The Houthis claimed attacks on the Shedgum gas plant, a distillation tower at the Yanbu refinery, a Riyadh refinery and a Riyadh power station. No damage has been confirmed, and Aramco did not comment.",
-      "why": "Renewed Houthi targeting of Saudi energy assets adds a second source of supply risk beyond the Strait of Hormuz.",
-      "src": [
-        [
-          "Modern Diplomacy",
-          "https://moderndiplomacy.eu/2026/12/24/is-saudi-arabia-facing-a-new-houthi-missile-threat-to-its-oil-infrastructure",
-          "24 Dec"
-        ],
-        [
-          "TheReader",
-          "https://thereader.ai/news/politics/saudi-arabia-intercepts-houthi-missile-as-rebels-claim-attacks-on-riyadh-power-station-saudi-oil-refineries-6b2cca12515c0f0a72871a43",
-          "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": true,
-      "h": "US-brokered Christmas truce largely halts long-range Russia-Ukraine strikes",
-      "sum": "A 48-hour truce began late on 23 Dec, and both Putin and Zelensky said no long-range strikes had followed, though each side alleged frontline violations. Russia hit Ukrainian energy infrastructure in a large barrage just before it started. Two more truces are planned, from 31 Dec to 2 Jan and from 6 to 8 Jan.",
+      "h": "Russia-Ukraine Christmas truce ends after Moscow rejects calls to extend it",
+      "sum": "The 48-hour truce expired at 2101 GMT on 25 Dec without major long-range strikes, though Russia alleged 3,556 Ukrainian breaches and Ukraine said Russian fire killed two people in Donetsk. The Kremlin said Putin had received no concrete proposal to extend it. Two more two-day truces are planned, for New Year's Eve and Orthodox Christmas in January.",
       "why": "A longer pause would spare Russian refineries, about half of whose capacity Reuters estimated had been idled by Ukrainian drones.",
       "src": [
+        [
+          "AFP via Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/world/2026/12/26/christmas-truce-between-russia-and-ukraine-comes-to-end",
+          "26 Dec"
+        ],
         [
           "CBS News",
           "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
           "24 Dec"
         ],
         [
-          "RFE/RL",
-          "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html",
-          "24 Dec"
-        ],
-        [
           "Militarnyi",
           "https://militarnyi.com/en/news/half-russias-oil-refining-capacity-idle-ukrainian-strikes-reuters/",
           "8 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "Ares agrees to buy XPLR Infrastructure for $11 a unit, doubling its market price",
-      "sum": "An Ares fund will acquire XPLR's public units for $11 in cash, about 100% above the 23 Dec close of $5.51, sending them up nearly 96% on 24 Dec. XPLR owns about 10GW of US renewable and battery projects; NextEra will keep about 30% and continue to run them. Closing is expected in the second quarter of 2027.",
-      "why": "The deal shows private infrastructure funds paying up for US renewable and storage portfolios that public markets had marked down.",
-      "src": [
-        [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/xplr-infrastructure-stock-soars-on-ares-acquisition-deal-at-11-per-unit-5103868",
-          "24 Dec"
-        ],
-        [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
-          "24 Dec"
         ]
       ]
     },
@@ -578,7 +599,7 @@
       "s": "autos",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Toyota's global sales fall 7.6% in November, a 10th straight drop, as China slumps 22%",
       "sum": "Toyota and Lexus sold 832,301 vehicles worldwide in November, as China sales fell 22% to 120,610 and US sales 8.1% to 195,508, while Europe rose 6.9%. Electrified models made up about 57% of sales, and battery EV sales jumped 80.5% to 38,838. Global production rose 1.5% to 834,313.",
       "why": "Cheaper local electric and hybrid models keep eroding foreign brands in China, squeezing Japanese carmakers' volumes and profits.",
@@ -672,7 +693,7 @@
       "s": "retail",
       "tag": "Forecast",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "UK Boxing Day spending forecast to slip 2.1% to £3.73bn as households trim budgets",
       "sum": "VoucherCodes expects 22.9 million shoppers to spend £3.73bn on Boxing Day, with 15.1 million in stores and 7.8 million online. Spending from Christmas Day to New Year's Eve is forecast to dip 0.8% to £14.03bn, and average household outlay to fall by almost £6 to £474.72.",
       "why": "Weaker post-Christmas sales would squeeze UK retailers during one of their busiest trading weeks of the year.",
@@ -689,19 +710,19 @@
       "tag": "Milestone",
       "lead": true,
       "new": false,
-      "h": "Avengers: Doomsday nears $500M at home in a record-tying week as Jumanji opens",
-      "sum": "Doomsday took $494.9M domestically through 23 Dec and $1.25B worldwide, and was set to pass $500M on its seventh day, tying the fastest run to that mark. Its $38.8M on Wednesday was a record for a non-opening Wednesday. Sony's Jumanji: Open World opens on Christmas Day, tracking near $45M to $50M for the weekend.",
+      "h": "Avengers: Doomsday posts the second-best Christmas Eve ever as it passes $500M at home",
+      "sum": "Doomsday took $24.7M on 24 Dec, behind only The Force Awakens' $27.3M, lifting its domestic total to $519.7M and its worldwide gross to nearly $1.3B after it tied the fastest run to $500M. Jumanji: Open World made $5.6M on Christmas Eve and is tracking $50M to $60M for the weekend, while Dune: Part Three reached $116.8M at home.",
       "why": "A strong holiday run caps the first $10B domestic year since 2019, bolstering studios and cinema chains heading into 2027.",
       "src": [
         [
-          "Deadline via Yahoo",
-          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-tying-brand-day-fastest-171921508.html",
-          "24 Dec"
+          "The Playlist",
+          "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/",
+          "25 Dec"
         ],
         [
-          "Yahoo Entertainment",
-          "https://www.yahoo.com/entertainment/movies/box-office-results/articles/jumanji-open-world-eyes-50m-203000687.html",
-          "23 Dec"
+          "World of Reel",
+          "https://www.worldofreel.com/blog/2026/12/24/box-office-doomsday-24m",
+          "24 Dec"
         ]
       ]
     },
@@ -851,7 +872,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Anwar rules out dissolving Parliament, saying 128 MPs still back his government",
       "sum": "Speaking in Langkawi on 25 Dec, Anwar said his government was stable and that a 2022 pact between Pakatan Harapan and Barisan Nasional bars early dissolution. Umno has quit the cabinet and joined the opposition, but trade minister Johari Abdul Ghani said he would obey the king's order to stay on. Umno meets on 9 Jan.",
       "why": "A claimed working majority eases snap election fears, though Umno's 9 Jan assembly could reopen questions over the coalition.",
@@ -953,8 +974,8 @@
       "dow": "Tue",
       "day": "29",
       "mon": "Dec",
-      "ev": "US consumer confidence",
-      "note": "Conference Board index, 10am ET",
+      "ev": "US Case-Shiller home prices",
+      "note": "October data, 9am ET",
       "key": false
     },
     {
