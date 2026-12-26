@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-26T05:00:17Z"
+    "label": "Evening edition",
+    "updated": "2026-12-26T10:56:51Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,000",
-      "chg": "−0.7%",
+      "val": "~$49,400",
+      "chg": "−2.1%",
       "dir": "down",
-      "asof": "Sat 26 Dec, 1pm SGT, 24h"
+      "asof": "Sat 26 Dec, 7pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Conflict flares again over the holiday",
-      "t": "as Iran claims four more tankers hit Hormuz mines and Russia fires ballistic missiles at Kyiv soon after its truce lapsed."
+      "b": "Gulf tanker attacks widen over the holiday",
+      "t": "as Iran's navy claims three more mine strikes near Hormuz and a tanker is hit by a projectile off Saudi Arabia's Jubail."
     },
     {
-      "b": "Coinbase hit by a Christmas Day exploit",
-      "t": "losing an estimated $80M of corporate funds through a deposit bug, while bitcoin slips back below $50,000."
+      "b": "Trade truce holds despite the chip fight",
+      "t": "with Washington and Beijing extending their tariff pause to July 2027 while China threatens countermeasures over the US chip export bill."
     },
     {
-      "b": "Year-end week turns on rates and chips",
-      "t": "with Fed minutes due Wednesday, Beijing warning bond speculators and Trump's 1 Jan deadline to sign the chip export bill."
+      "b": "AI and crypto funding hit year-end jitters",
+      "t": "as SoftBank shelves its SB Energy listing and bitcoin slips after Coinbase lost an estimated $80M in a Christmas Day exploit."
     }
   ],
   "sectors": [
@@ -154,7 +154,7 @@
       "s": "markets",
       "tag": "Outlook",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Wall Street's final week of 2026 brings Fed minutes and $183B of Treasury note sales",
       "sum": "US markets reopen on 28 Dec after the S&P 500 rose 1.78% and the Dow 1.95% in the holiday-shortened week. The Treasury sells $69B of two-year and $70B of five-year notes on Monday and $44B of seven-year notes on Tuesday, minutes of the 9 Dec Fed hike follow on Wednesday, and markets close on 1 Jan.",
       "why": "With futures pricing roughly an 80-85% chance of a January hike, the minutes and auctions could set the tone for 2027 rate bets.",
@@ -173,27 +173,27 @@
     },
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Shanghai and Tokyo close lower on Christmas Day as US chip curbs weigh on tech",
-      "sum": "The Shanghai Composite fell 0.72% to 3,557.74 as chipmakers sold off on fears of tighter US export controls, and the Nikkei 225 lost 0.6% to 60,245.04, with Minebea Mitsumi and Yaskawa among the biggest decliners. Wall Street, Europe and most of Asia were shut. Japan's cabinet approved a record ¥151.7 trillion budget for fiscal 2027.",
-      "why": "Chip curbs are hitting Chinese tech shares first, while Japan's record budget keeps fiscal worries alive in its bond market.",
+      "new": true,
+      "h": "US and China extend their trade truce by six months to July 2027",
+      "sum": "Treasury Secretary Scott Bessent and trade envoy Jamieson Greer said on 23 Dec the truce, due to lapse on 10 Jan, now runs to 10 July 2027, and China's commerce ministry confirmed it. Current tariffs stay in place, and Washington expects rare earth supplies to keep flowing despite the dispute over the chip export bill.",
+      "why": "The extension removes a January tariff cliff for exporters and eases fears of a rare earth cutoff hitting chip and car supply chains.",
       "src": [
         [
-          "AP via KSAT",
-          "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
-          "25 Dec"
+          "Al Jazeera",
+          "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "24 Dec"
         ],
         [
-          "Matrix News",
-          "https://web.matrixnews.in/news/mz7vjypoixs26/shanghai-stocks-fall-0-72-percent-amid-concern-over-us-semiconductor-curbs",
-          "25 Dec"
+          "Euronews via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/us-china-extend-trade-truce-143952650.html",
+          "24 Dec"
         ],
         [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
-          "25 Dec"
+          "Asia Times",
+          "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
+          "24 Dec"
         ]
       ]
     },
@@ -251,26 +251,21 @@
     },
     {
       "s": "tech",
-      "tag": "Event",
+      "tag": "Setback",
       "lead": false,
-      "new": false,
-      "h": "Iran's Guards threaten to hit US AI data centres in the region if the war resumes",
-      "sum": "IRGC spokesman Hossein Mohebbi told a Tehran news conference, billed as a Christmas message, that US AI infrastructure and investments worth hundreds of billions of dollars would be reduced to ashes if attacks restart. He said Gulf oil and gas output could be halted for years. Three AWS sites in the UAE and Bahrain were struck earlier in the war.",
-      "why": "Big US tech firms are building large Gulf data centres, and the threat raises the security cost of that expansion.",
+      "new": true,
+      "h": "SoftBank shelves SB Energy listing as doubts grow over funding for AI data centres",
+      "sum": "SoftBank has paused plans to list SB Energy, its AI data-centre unit, Bloomberg reported on 25 Dec, citing financing doubts and souring sentiment toward AI spending. SB Energy had sought several billion dollars at about a $50B valuation for an Ohio campus leased to OpenAI, backed by an Nvidia guarantee of up to $105B.",
+      "why": "A stalled listing signals investors are growing wary of debt-funded AI build-outs, a risk for chip suppliers and data-centre developers.",
       "src": [
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+          "Investing.com via Yahoo Finance",
+          "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
           "25 Dec"
         ],
         [
-          "Türkiye Today",
-          "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244",
-          "25 Dec"
-        ],
-        [
-          "ASEAN NOW",
-          "https://aseannow.com/worldnews/irans-guards-threaten-to-hit-us-ai-datacentres-if-war-resumes-r3187",
+          "MarketSpeaker",
+          "https://marketspeaker.com/softbank-sb-energy-ipo-pause-ohio-data-center-financing",
           "26 Dec"
         ]
       ]
@@ -279,7 +274,7 @@
       "s": "tech",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "SK hynix commits $10B to an outside AI and chip investment fund for 2027",
       "sum": "SK hynix will put 13.4 trillion won, about $10B, in cash into an external AI and semiconductor fund in quarterly instalments through 2027, a regulatory filing on 24 Dec showed; the manager and target region are undecided. The memory maker posted a record 83.3 trillion won operating profit in the third quarter.",
       "why": "AI memory windfalls are turning chipmakers into major investors across the wider AI supply chain, spreading bets beyond their own fabs.",
@@ -300,7 +295,7 @@
       "s": "banking",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "China's central bank warns big bond investors as the 10-year yield sinks below 1.5%",
       "sum": "The PBOC's policy committee said on 25 Dec it will watch for irrational trading by major bond investors and assess the market from a macroprudential angle, after the 10-year yield fell below 1.5% for the first time this month. It kept a moderately loose stance, listing rate and reserve ratio cuts among its tools.",
       "why": "Record-low yields squeeze Chinese banks' interest margins, and the warning signals Beijing wants to curb one-way bets on bonds.",
@@ -319,27 +314,22 @@
     },
     {
       "s": "banking",
-      "tag": "Data",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Tokyo core inflation climbs to 3.1% in December, a touch below forecasts",
-      "sum": "Tokyo consumer prices excluding fresh food rose 3.1% from a year earlier in December, up from 2.9% but under the 3.2% median forecast, data showed on 25 Dec. A gauge that also strips out energy rose 2.6%, in line with expectations. BOJ Governor Kazuo Ueda said on 24 Dec that AI-driven demand will help set the timing of further hikes.",
-      "why": "Firm underlying inflation keeps another BOJ hike in play, which would widen Japanese bank margins and could support a weak yen.",
+      "new": true,
+      "h": "Fed freezes JPMorgan and Bank of America capital surcharges at 2026 levels through 2027",
+      "sum": "The Fed said on 21 Dec it will cap 2027 surcharges for the two banks at current levels, so JPMorgan's stays at 4.5% rather than rising to 5.0% and Bank of America's at 3.0% instead of 3.5%. A rule overhauling how the surcharges are calculated takes effect on 1 Jan 2028.",
+      "why": "Lower capital requirements leave the biggest US banks more room for lending, buybacks and dividends heading into 2027.",
       "src": [
         [
-          "investingLive",
-          "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/",
-          "25 Dec"
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132",
+          "21 Dec"
         ],
         [
-          "PiQ",
-          "https://piqmarkets.com/story/tokyo-core-inflation-accelerates-to-3-1-in-december",
-          "25 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
-          "24 Dec"
+          "Quartz",
+          "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226",
+          "22 Dec"
         ]
       ]
     },
@@ -373,9 +363,9 @@
       "s": "fintech",
       "tag": "Setback",
       "lead": true,
-      "new": true,
-      "h": "Coinbase says a deposit bug let attackers take company funds; trackers estimate $80M",
-      "sum": "Coinbase said attackers exploited a deposit-processing bug on 25 Dec to take what its security chief called a small amount of corporate cash; customer funds and systems were not affected and the flaw is patched. On-chain trackers estimate $80M to $86M was withdrawn, mostly USDC, and swapped into ether and DAI.",
+      "new": false,
+      "h": "Coinbase deposit bug let attackers take company funds; Bybit freezes part of the haul",
+      "sum": "Coinbase said attackers exploited a deposit-processing bug on 25 Dec to take corporate funds; customer money was not affected and the flaw is patched. Analysts estimate $80M to $86M was withdrawn, mostly USDC. On 26 Dec Bybit froze about 604,000 USDC sent to six of its deposit addresses, an on-chain investigator said.",
       "why": "A breach at the largest US-listed exchange, even with customer money safe, revives scrutiny of crypto platforms' security controls.",
       "src": [
         [
@@ -384,13 +374,13 @@
           "25 Dec"
         ],
         [
-          "Cointelegraph",
-          "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-          "25 Dec"
+          "Crypto Briefing",
+          "https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/",
+          "26 Dec"
         ],
         [
-          "Finance Magnates",
-          "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+          "Cointelegraph",
+          "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
           "25 Dec"
         ]
       ]
@@ -400,10 +390,15 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Bitcoin slips back toward $49,000 after its first break above $50,000 since 10 Dec",
-      "sum": "Bitcoin traded near $49,000 on Gemini at midday on 26 Dec in Singapore, down about 0.7% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. US spot bitcoin ETFs took in $281.7M on 24 Dec, following $274.1M of outflows over the previous three sessions, Farside data showed.",
+      "h": "Bitcoin slips about 2% in a day after briefly topping $50,000 on Christmas Day",
+      "sum": "Bitcoin traded near $49,400 on Gemini on the evening of 26 Dec in Singapore, down about 2% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. US spot bitcoin ETFs took in $281.7M on 24 Dec, following $274.1M of outflows over the previous three sessions, Farside data showed.",
       "why": "Returning ETF demand after weeks of outflows could steady prices, though bitcoin is still down about 45% this year.",
       "src": [
+        [
+          "CryptoTicker",
+          "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+          "26 Dec"
+        ],
         [
           "crypto.news",
           "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
@@ -500,45 +495,24 @@
       "tag": "Event",
       "lead": true,
       "new": true,
-      "h": "Iran's Guards claim four more tankers hit mines on both sides of Hormuz on Christmas Day",
-      "sum": "The IRGC said two tankers caught fire after hitting mines east of the Strait of Hormuz near Ghanam Island on 25 Dec and two more west of it that afternoon, calling them oil smugglers. No ships were named and the claims are unverified. Iran's army had already claimed 14 hits in two days, which Washington called lies.",
-      "why": "Mine claims on both sides of the strait push up insurance and freight costs, with Hormuz flows already about 30% below prewar levels.",
+      "h": "Iran's navy claims three more tanker mine hits as a tanker is struck off Saudi Arabia",
+      "sum": "Iran's navy said three tankers caught fire after hitting mines east of Hormuz from late 25 Dec to early 26 Dec, after the Guards claimed four hits on Christmas Day, all unverified. UKMTO confirmed a tanker was hit by a projectile 66 nautical miles off Saudi Arabia's Jubail on 25 Dec; its crew are safe.",
+      "why": "Attacks reaching the Saudi side of the Gulf threaten an export route Riyadh now leans on, keeping freight, insurance and crude risk premiums high.",
       "src": [
         [
-          "ANI via Business Standard",
-          "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+          "Reuters via Investing.com",
+          "https://uk.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5052253",
           "26 Dec"
         ],
         [
-          "The Defense Post",
-          "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
+          "Iran International",
+          "https://www.iranintl.com/en/202612251455",
           "25 Dec"
         ],
         [
-          "The National",
-          "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/tanker-struck-jubail-saudi-arabia-december-25-2026",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Breaking",
-      "lead": false,
-      "new": true,
-      "h": "Russia fires ballistic missiles at Kyiv about an hour after the Christmas truce expires",
-      "sum": "Two waves of ballistic missiles struck Kyiv early on 26 Dec after the 48-hour truce ended at 2101 GMT, hitting an infrastructure site and damaging a residential block, with power and water outages reported. Moscow had refused Kyiv's request to extend the pause to 8 Jan; the next 48-hour truce is due to start late on 30 Dec.",
-      "why": "A quick return to strikes undercuts hopes the holiday pauses grow into a ceasefire, keeping energy infrastructure on both sides at risk.",
-      "src": [
-        [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-          "26 Dec"
-        ],
-        [
-          "h.ua",
-          "https://en.h.ua/2026/12/26/russia-strikes-kyiv-after-christmas-ceasefire-stage",
-          "26 Dec"
         ]
       ]
     },
@@ -547,24 +521,24 @@
       "tag": "Event",
       "lead": false,
       "new": false,
-      "h": "Two sailors missing after a tanker strike off Oman as Trump claims control of Hormuz",
-      "sum": "A projectile hit the tanker MT Al Tarf at anchor off Shinas, Oman, on 24 Dec, leaving two Indian seafarers missing and three injured. Trump said the US controls Iran's oil and the Strait of Hormuz, while Iran claimed three US drone kills that Washington has not confirmed. Hormuz crossings fell 41% to 126 last week.",
-      "why": "Attacks spreading along Gulf export routes keep a war premium in crude, with Brent on course for a roughly 48% annual gain.",
+      "h": "Post-truce Russian strikes kill one in Kyiv and cut power across several regions",
+      "sum": "Ballistic missiles hit Kyiv about an hour after the 48-hour truce ended late on 25 Dec, killing one person and injuring at least 13, and Russia's military said it shelled a power station in Kyiv's Darnytsia district. Outages hit Kyiv and the Volyn, Zhytomyr and Zaporizhzhia regions. A New Year pause is due from 30 Dec to 1 Jan.",
+      "why": "A swift return to strikes on power plants undercuts hopes of a lasting ceasefire and keeps Ukraine's battered grid under strain through winter.",
       "src": [
         [
-          "Gulf News",
-          "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
-          "25 Dec"
+          "dpa via Yahoo News",
+          "https://www.yahoo.com/news/world/articles/power-cuts-ukraine-russia-resumes-091828823.html",
+          "26 Dec"
         ],
         [
-          "Gulf News",
-          "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
-          "25 Dec"
+          "Kyiv Independent",
+          "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+          "26 Dec"
         ],
         [
-          "Gulf News",
-          "https://gulfnews.com/uae/300-days-of-usisrael-iran-war-what-happens-next-what-uae-residents-need-to-know-today-dec-25-2026-1.500795829",
-          "25 Dec"
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "26 Dec"
         ]
       ]
     },
@@ -596,6 +570,27 @@
     },
     {
       "s": "autos",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "Carmakers still lack guidance days before Trump's threatened 50% tariff on Canada",
+      "sum": "Trump has said tariffs on Canadian cars, trucks, parts and steel rise to 50% on 1 Jan, but officials at four major carmakers told The Detroit News they had received no filings or implementation guidance, and no deal had been signed as of 22 Dec. US trade envoy Jamieson Greer says talks are at the \"five-yard line\".",
+      "why": "A doubling would raise costs on Canada-built vehicles and put tariffs on parts for the first time, disrupting North American supply chains.",
+      "src": [
+        [
+          "CBT News",
+          "https://www.cbtnews.com/automakers-await-clarity-50-tariffs",
+          "21 Dec"
+        ],
+        [
+          "Backfire News via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-50-tariffs-slam-124500038.html",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
       "tag": "Data",
       "lead": false,
       "new": false,
@@ -617,32 +612,6 @@
           "Quartz",
           "https://qz.com/toyota-global-sales-fall-10th-month-china-122426",
           "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "BYD outsells Hyundai in the EU for the first time as Tesla registrations more than double",
-      "sum": "BYD registered 34,318 cars in the EU in November, up 111% and lifting its share to 3.6%, while Hyundai's registrations fell 17.9%, ACEA data showed. Tesla's EU registrations jumped 140.7% to 29,183. The overall market grew 7.8% to 956,606 cars, while Volkswagen Group slipped 3.7%.",
-      "why": "Chinese brands are taking share fast in Europe's electric shift, squeezing established Korean and European carmakers.",
-      "src": [
-        [
-          "Autoblog",
-          "https://autoblog.com/news/byd-just-outsold-hyundai-and-kia-in-the-eu-for-the-first-time",
-          "24 Dec"
-        ],
-        [
-          "AktienCheck",
-          "https://aktiencheck.de/en/artikel/eu-neuzulassungen-november-2026",
-          "22 Dec"
-        ],
-        [
-          "Tesla North",
-          "https://teslanorth.com/2026/12/22/tesla-europe-november-2026-registrations/",
-          "22 Dec"
         ]
       ]
     },
@@ -669,6 +638,22 @@
     },
     {
       "s": "retail",
+      "tag": "Forecast",
+      "lead": false,
+      "new": true,
+      "h": "Australians tipped to spend A$1.64B in Boxing Day sales, a fall after inflation",
+      "sum": "The Australian Retail Council expects Boxing Day spending of A$1.64B, up 3.6% on last year but lower once inflation is taken into account, as households watch their budgets after several interest rate rises. The council's Fleur Brown said the period is challenging for many shoppers.",
+      "why": "Flat real spending in a key sales window adds pressure on Australian retailers already squeezed by higher borrowing costs.",
+      "src": [
+        [
+          "ABC News",
+          "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+          "26 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
       "tag": "Data",
       "lead": false,
       "new": false,
@@ -685,27 +670,6 @@
           "Asianet Newsable",
           "https://newsable.asianetnews.com/markets/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows-articleshow-qrb5co6",
           "23 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Forecast",
-      "lead": false,
-      "new": false,
-      "h": "UK Boxing Day spending seen slipping 2.1% as pre-Christmas footfall lags last year",
-      "sum": "VoucherCodes expects 22.9 million shoppers to spend £3.73bn on Boxing Day, down 2.1%, and spending from Christmas Day to New Year's Eve to dip 0.8% to £14.03bn. Sensormatic data showed UK footfall on 23 Dec 5.8% below a year earlier, with high streets down 6.6%, as shoppers held out for post-Christmas discounts.",
-      "why": "Weaker post-Christmas sales would squeeze UK retailers during one of their busiest trading weeks of the year.",
-      "src": [
-        [
-          "Business Matters",
-          "https://bmmagazine.co.uk/news/boxing-day-spending-2026-forecast-uk-retailers/",
-          "24 Dec"
-        ],
-        [
-          "Retail Rewired",
-          "https://retailrewired.co.uk/2026/12/24/festive-footfall-drags-its-heels-down-5-8-yoy-as-shoppers-hold-back-for-boxing-day-discounts/",
-          "24 Dec"
         ]
       ]
     },
@@ -795,9 +759,25 @@
     },
     {
       "s": "aero",
-      "tag": "Data",
+      "tag": "Setback",
       "lead": false,
       "new": true,
+      "h": "GAO warns Virginia-class submarines could fall up to 47 months behind schedule",
+      "sum": "The GAO's latest shipbuilding report, released on 21 Dec, says the attack submarine programme could face up to 13 more months of delay, leaving it as much as 47 months late, as the Navy puts Columbia-class ballistic missile submarines first for parts and labour. Australia plans to buy up to five Virginia-class boats under AUKUS.",
+      "why": "Slower submarine output strains US shipyards and raises doubts over AUKUS transfers, a key long-term order stream for the industry.",
+      "src": [
+        [
+          "Defense One",
+          "https://defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986",
+          "26 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "Airbus needs about 90 deliveries in the last 10 days of 2026 to hit its 870 target",
       "sum": "Airbus handed over 71 jets in December through the 21st, Cirium data cited by Bloomberg showed, leaving it needing about 90 more to reach its goal of roughly 870 for 2026. It had delivered 709 by end-November, and its monthly record is 138, set in December 2019. Engine shortages and A330neo glitches have slowed output.",
       "why": "Falling short would hurt Airbus's year-end cash flow and raise doubts about its production ramp-up as airlines scramble for new jets.",
@@ -810,31 +790,10 @@
       ]
     },
     {
-      "s": "aero",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Boeing 777-9 slips again as Lufthansa sees no delivery before 2028 after engine fix fails",
-      "sum": "Lufthansa, the launch customer, says its first 777-9 will not arrive before 2028, and Emirates, with 270 777X jets on order, dropped the plane from its 2027 schedule after GE's redesigned GE9X turbine seal failed validation tests. Boeing says 75% of certification flight tests are done but has not set a new delivery date.",
-      "why": "Another delay to a jet already about eight years late strains Boeing's cash flow and forces airlines to keep ageing widebodies flying.",
-      "src": [
-        [
-          "The Contrail",
-          "https://www.thecontrail.org/boeing-777x-delivery-2028-lufthansa-emirates-ge9x-dec-2026/",
-          "23 Dec"
-        ],
-        [
-          "Air Journal",
-          "https://www.air-journal.fr/en/2026-12-21-777-9-following-yet-another-setback-for-the-ge9x-emirates-and-lufthansa-are-planning-for-2027-without-boeings-widebody-aircraft-5285048.html",
-          "21 Dec"
-        ]
-      ]
-    },
-    {
       "s": "property",
       "tag": "Setback",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Vanke holders reject a three-year delay on a 2.2B yuan note but grant a grace period",
       "sum": "Holders of China Vanke's 2.22 billion yuan medium-term note due 28 Dec voted 95.7% against its repayment proposal but 93.8% backed a 30-working-day grace period, results released on 24 Dec showed. It is the second such outcome this month after a 1.2 billion yuan note, leaving the developer weeks to find a better offer.",
       "why": "A default by one of China's largest developers would deepen strain on a property sector that has yet to find a bottom.",
@@ -858,6 +817,22 @@
     },
     {
       "s": "property",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Vanke in talks to sell its mall unit to PAG-backed Newland at a 25B yuan valuation",
+      "sum": "PAG-backed Newland Commercial Management is in talks to buy SCPG, China Vanke's shopping-mall platform, at a potential valuation of about 25 billion yuan, Bloomberg reported on 23 Dec. Newland would put in about 1.5 billion yuan, with lenders and insurers expected to fund the rest. Fitch cut Vanke to restricted default the week before.",
+      "why": "Selling prized commercial assets is one of Vanke's few ways to raise cash, testing investor appetite for Chinese property.",
+      "src": [
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/property/article/352172/Vanke-to-sell-shopping-mall-unit-for-25b-yuan-to-PAG-backed-Newland-Bloomberg",
+          "23 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
       "tag": "Rates",
       "lead": false,
       "new": false,
@@ -869,27 +844,6 @@
           "Freddie Mac via GlobeNewswire",
           "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
           "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US new home sales sink 11% to 562,000, the slowest pace since September 2022",
-      "sum": "Sales fell 11.1% in November to a 562,000 annual rate, far below the 650,000 economists expected, and October was revised down to 632,000. Sales were 25.8% lower than a year earlier. Supply rose to 10.1 months at the current pace, while the median price climbed 2.3% to $411,800.",
-      "why": "Mortgage rates well above early-2026 levels are squeezing builders, who face more price cuts to clear inventory.",
-      "src": [
-        [
-          "Reuters via KFGO",
-          "https://kfgo.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november/",
-          "23 Dec"
-        ],
-        [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026",
-          "23 Dec"
         ]
       ]
     },
@@ -916,6 +870,27 @@
           "Borneo Post",
           "https://www.theborneopost.com/2026/12/25/pm-anwar-no-reason-to-dissolve-parliament-support-remains-strong/",
           "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Malaysian stocks head for their worst year since 2008 as politics and chip curbs bite",
+      "sum": "The FTSE Bursa Malaysia KLCI has slid about 13% since late August and hit an 18-month low this week after Barisan Nasional pulled its ministers from the cabinet, Reuters reported. The ringgit has since firmed to 4.157 per dollar, and Kenanga expects it to trade between 4.14 and 4.16 next week.",
+      "why": "AI-linked developers and power suppliers led losses, showing how political risk and US export curbs threaten Malaysia's data-centre boom.",
+      "src": [
+        [
+          "Reuters via Taipei Times",
+          "https://www.taipeitimes.com/News/editorials/archives/2026/12/26/2003870108",
+          "26 Dec"
+        ],
+        [
+          "Bernama via Newswav",
+          "https://newswav.com/article/ringgit-heads-into-final-trading-week-of-2026-on-firmer-footing-but-risks-l-A2612_XV4Bn6",
+          "26 Dec"
         ]
       ]
     },
@@ -1044,6 +1019,14 @@
       "key": false
     },
     {
+      "dow": "Tue",
+      "day": "5",
+      "mon": "Jan",
+      "ev": "US ISM manufacturing index",
+      "note": "December survey, 10am ET",
+      "key": false
+    },
+    {
       "dow": "Wed",
       "day": "6",
       "mon": "Jan",
@@ -1092,11 +1075,35 @@
       "key": false
     },
     {
+      "dow": "Thu",
+      "day": "14",
+      "mon": "Jan",
+      "ev": "TSMC fourth-quarter results",
+      "note": "Earnings conference at 2pm Taiwan and Singapore time",
+      "key": false
+    },
+    {
       "dow": "Fri",
       "day": "15",
       "mon": "Jan",
       "ev": "Takeover deadlines for Imperial Brands and Melrose",
       "note": "Altria and Japan Tobacco must firm up their Imperial offer; MTU must bid for Melrose or walk away",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "21",
+      "mon": "Jan",
+      "ev": "Bank Negara Malaysia rate decision",
+      "note": "First MPC meeting of 2027; OPR at 2.75%, statement 3pm",
+      "key": false
+    },
+    {
+      "dow": "Fri",
+      "day": "22",
+      "mon": "Jan",
+      "ev": "Bank of Japan rate decision",
+      "note": "Two-day meeting ends; quarterly Outlook Report due the same day",
       "key": false
     }
   ]
