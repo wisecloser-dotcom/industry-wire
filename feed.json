@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-25T23:53:54Z"
+    "label": "Midday edition",
+    "updated": "2026-12-26T05:00:17Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,900",
-      "chg": "+1.2%",
-      "dir": "up",
-      "asof": "Sat 26 Dec, 7:45am SGT, 24h"
+      "val": "~$49,000",
+      "chg": "−0.7%",
+      "dir": "down",
+      "asof": "Sat 26 Dec, 1pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Iran turns up pressure on shipping and tech",
-      "t": "claiming 14 tankers hit Hormuz mines in two days and threatening US AI data centres, as Washington dismisses the mine claims as lies."
+      "b": "Conflict flares again over the holiday",
+      "t": "as Iran claims four more tankers hit Hormuz mines and Russia fires ballistic missiles at Kyiv soon after its truce lapsed."
     },
     {
-      "b": "Beijing threatens retaliation over the chip bill",
-      "t": "warning of supply chain chaos and weighing rare earth curbs as Trump prepares to sign curbs on Nvidia's top chips."
+      "b": "Coinbase hit by a Christmas Day exploit",
+      "t": "losing an estimated $80M of corporate funds through a deposit bug, while bitcoin slips back below $50,000."
     },
     {
-      "b": "Holiday trade lifts risk, but not gold",
-      "t": "as bitcoin hovers near $50,000 and Doomsday posts a record-tying run, while gold heads for a third weekly loss."
+      "b": "Year-end week turns on rates and chips",
+      "t": "with Fed minutes due Wednesday, Beijing warning bond speculators and Trump's 1 Jan deadline to sign the chip export bill."
     }
   ],
   "sectors": [
@@ -152,8 +152,29 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Outlook",
       "lead": true,
+      "new": true,
+      "h": "Wall Street's final week of 2026 brings Fed minutes and $183B of Treasury note sales",
+      "sum": "US markets reopen on 28 Dec after the S&P 500 rose 1.78% and the Dow 1.95% in the holiday-shortened week. The Treasury sells $69B of two-year and $70B of five-year notes on Monday and $44B of seven-year notes on Tuesday, minutes of the 9 Dec Fed hike follow on Wednesday, and markets close on 1 Jan.",
+      "why": "With futures pricing roughly an 80-85% chance of a January hike, the minutes and auctions could set the tone for 2027 rate bets.",
+      "src": [
+        [
+          "Kalkine",
+          "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
+          "24 Dec"
+        ],
+        [
+          "N Globe News",
+          "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Shanghai and Tokyo close lower on Christmas Day as US chip curbs weigh on tech",
       "sum": "The Shanghai Composite fell 0.72% to 3,557.74 as chipmakers sold off on fears of tighter US export controls, and the Nikkei 225 lost 0.6% to 60,245.04, with Minebea Mitsumi and Yaskawa among the biggest decliners. Wall Street, Europe and most of Asia were shut. Japan's cabinet approved a record ¥151.7 trillion budget for fiscal 2027.",
@@ -180,36 +201,25 @@
       "s": "markets",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Gold heads for a third weekly loss, about 35% below its January record",
-      "sum": "Spot gold was near $3,637 an ounce late in the holiday-shortened week, down 0.6% on the week and more than 15% this year, on course for its biggest annual fall since 2013. It peaked at $5,594.82 in late January. CME data put the odds of a January Fed hike at 85% and of another in March at about 63%.",
+      "sum": "Spot gold was near $3,637 an ounce late in the holiday-shortened week, down 0.6% on the week and more than 15% this year, on course for its biggest annual fall since 2013, as the dollar index ended an eight-week winning streak. A Financial Times survey of analysts puts the median end-2027 forecast at about $4,500.",
       "why": "Expected Fed hikes and a firm dollar are draining demand for non-yielding bullion, weighing on gold miners and funds.",
       "src": [
         [
           "Reuters via The Star",
           "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/no-more-glitter-gold--to-suffer-third-straight-weekly-loss-on-fed-rate-hike-concerns",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Wall Street gains in a shortened Christmas Eve session, capping a winning week",
-      "sum": "The Dow rose 0.86% to 50,539.15, the S&P 500 added 0.71% to 7,430.93 and the Nasdaq gained 0.63% to 25,187.15 before the 1pm ET close on 24 Dec. For the week the Dow rose 1.95% and the S&P 500 1.78%. Volume was about 10.4B shares, well below the 18.6B average, and trading resumes on 28 Dec.",
-      "why": "Thin holiday trading magnifies moves, but the extended trade truce has revived the seasonal year-end rally despite Fed hike bets.",
-      "src": [
-        [
-          "N Globe News",
-          "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
-          "24 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/",
-          "24 Dec"
+          "Shanghai Metals Market",
+          "https://news.metal.com/newscontent/HAFVIUIBF6QTXHUISNS3NDCH6DS6A7DVZDRJYOA-dollar-ends-8-week-winning-streak-with-weekly-decline-domestic-metals-mostly-fall-shfe-copper-leads-gains-gold-and-silver-post-third-weekly-loss-overnight-market",
+          "26 Dec"
+        ],
+        [
+          "PANews",
+          "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
+          "26 Dec"
         ]
       ]
     },
@@ -219,9 +229,14 @@
       "lead": true,
       "new": false,
       "h": "China warns of supply chain chaos as Trump prepares to sign the chip export bill",
-      "sum": "China's commerce ministry said on 25 Dec that signing the Export Controls Modernization Act would cause chaos in global supply chains and vowed decisive countermeasures, after Reuters reported Beijing is weighing broader rare earth curbs. Trump said on 24 Dec he would sign the bill, which bars licences for Nvidia Blackwell-class chips to China and tracks AI chips shipped abroad.",
+      "sum": "China's commerce ministry warned of supply chain chaos and its Washington embassy vowed resolute countermeasures if the Export Controls Modernization Act becomes law, after Reuters reported Beijing is weighing broader rare earth curbs. Trump says he will sign the bill, which passed both chambers unanimously, requires chip tracking and tightens limits on chipmaking tools sold by US allies.",
       "why": "The law could cut Nvidia and toolmakers off from more Chinese sales, while rare earth curbs would hit carmakers and defence suppliers.",
       "src": [
+        [
+          "Taipei Times",
+          "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+          "26 Dec"
+        ],
         [
           "Axios",
           "https://axios.com/2026/12/25/china-us-chips-rare-earths",
@@ -231,11 +246,6 @@
           "ABC News",
           "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
           "25 Dec"
-        ],
-        [
-          "Reuters via Japan Times",
-          "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
-          "24 Dec"
         ]
       ]
     },
@@ -243,7 +253,7 @@
       "s": "tech",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Iran's Guards threaten to hit US AI data centres in the region if the war resumes",
       "sum": "IRGC spokesman Hossein Mohebbi told a Tehran news conference, billed as a Christmas message, that US AI infrastructure and investments worth hundreds of billions of dollars would be reduced to ashes if attacks restart. He said Gulf oil and gas output could be halted for years. Three AWS sites in the UAE and Bahrain were struck earlier in the war.",
       "why": "Big US tech firms are building large Gulf data centres, and the threat raises the security cost of that expansion.",
@@ -270,47 +280,47 @@
       "tag": "Deal",
       "lead": false,
       "new": true,
-      "h": "Samsung and SK hynix stretch memory supply deals with big tech buyers to seven years",
-      "sum": "The Korean chipmakers have extended long-term supply agreements with large customers from a five-year maximum to as long as seven years, Seoul Economic Daily reported. Samsung has deals with 10 customers covering up to 70% of its capacity through 2030, while SK hynix has locked in more than half of its 2027-28 capacity with 14 customers.",
-      "why": "Buyers fear data-centre delays from memory shortages more than higher prices, giving chipmakers years of locked-in AI demand.",
+      "h": "SK hynix commits $10B to an outside AI and chip investment fund for 2027",
+      "sum": "SK hynix will put 13.4 trillion won, about $10B, in cash into an external AI and semiconductor fund in quarterly instalments through 2027, a regulatory filing on 24 Dec showed; the manager and target region are undecided. The memory maker posted a record 83.3 trillion won operating profit in the third quarter.",
+      "why": "AI memory windfalls are turning chipmakers into major investors across the wider AI supply chain, spreading bets beyond their own fabs.",
       "src": [
         [
           "Seoul Economic Daily",
-          "https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years",
+          "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
           "24 Dec"
         ],
         [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/business/2026/12/23/samsung-sk-hynix-extend-memory-supply-contracts-to-seven",
-          "23 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Jobs",
-      "lead": false,
-      "new": false,
-      "h": "Oracle executives weigh cutting more than 41,000 jobs to fund AI data centres, report says",
-      "sum": "Some Oracle executives want global headcount below 100,000, from about 141,000 in May, Business Insider reported on 24 Dec; the company has not approved a target or timeline. Oracle spent $59.3B on capital projects in the first half of its fiscal year and still expects $90B to $95B for the full year.",
-      "why": "Cuts on that scale would show how AI infrastructure spending is squeezing payrolls even at the largest software companies.",
-      "src": [
-        [
-          "IANS via The Hawk",
-          "https://www.thehawk.in/news/economy-and-business/business/oracle-mulls-huge-job-cuts-as-ai-infrastructure-spending-surges-report",
-          "24 Dec"
-        ],
-        [
-          "NewsBytes",
-          "https://www.newsbytesapp.com/news/business/oracle-may-cut-41-000-jobs-amid-massive-ai-spending-push/story",
+          "The Next Web",
+          "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
           "24 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Data",
+      "tag": "Policy",
       "lead": true,
+      "new": true,
+      "h": "China's central bank warns big bond investors as the 10-year yield sinks below 1.5%",
+      "sum": "The PBOC's policy committee said on 25 Dec it will watch for irrational trading by major bond investors and assess the market from a macroprudential angle, after the 10-year yield fell below 1.5% for the first time this month. It kept a moderately loose stance, listing rate and reserve ratio cuts among its tools.",
+      "why": "Record-low yields squeeze Chinese banks' interest margins, and the warning signals Beijing wants to curb one-way bets on bonds.",
+      "src": [
+        [
+          "The News International",
+          "https://www.thenews.com.pk/latest/1429040-china-central-bank-vows-market-stability-and-ample-liquidity-as-bond-yields-slide",
+          "25 Dec"
+        ],
+        [
+          "Le Private Banker",
+          "https://leprivatebanker.com/2026/12/25/chinas-central-bank-flags-bond-market-risks-and-says-it-will-watch-irrational-trading-by-big-investors-after-yields-hit-a-record-low/",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Data",
+      "lead": false,
       "new": false,
       "h": "Tokyo core inflation climbs to 3.1% in December, a touch below forecasts",
       "sum": "Tokyo consumer prices excluding fresh food rose 3.1% from a year earlier in December, up from 2.9% but under the 3.2% median forecast, data showed on 25 Dec. A gauge that also strips out energy rose 2.6%, in line with expectations. BOJ Governor Kazuo Ueda said on 24 Dec that AI-driven demand will help set the timing of further hikes.",
@@ -360,38 +370,48 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Outlook",
-      "lead": false,
-      "new": false,
-      "h": "Bank stocks slide into a bear market even as Wall Street trading revenue jumps 25%",
-      "sum": "The KBW Nasdaq Bank Index fell more than 20% from its August peak this month, and Goldman Sachs, Morgan Stanley and Bank of America were at one point down over 30% from their 2026 highs. The five biggest banks made nearly $165B from trading and dealmaking in nine months, but KBW sees earnings growth slowing to 12-13% in 2027.",
-      "why": "Rising long-term rates, exposure to AI lending and tougher congressional scrutiny are weighing on lenders' valuations.",
+      "s": "fintech",
+      "tag": "Setback",
+      "lead": true,
+      "new": true,
+      "h": "Coinbase says a deposit bug let attackers take company funds; trackers estimate $80M",
+      "sum": "Coinbase said attackers exploited a deposit-processing bug on 25 Dec to take what its security chief called a small amount of corporate cash; customer funds and systems were not affected and the flaw is patched. On-chain trackers estimate $80M to $86M was withdrawn, mostly USDC, and swapped into ether and DAI.",
+      "why": "A breach at the largest US-listed exchange, even with customer money safe, revives scrutiny of crypto platforms' security controls.",
       "src": [
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/stocks/article/wall-street-banks-bumper-year-is-ending-on-a-sober-note-120000836.html",
-          "23 Dec"
+          "CoinDesk",
+          "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+          "25 Dec"
+        ],
+        [
+          "Cointelegraph",
+          "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "25 Dec"
+        ],
+        [
+          "Finance Magnates",
+          "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+          "25 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
       "tag": "Markets",
-      "lead": true,
+      "lead": false,
       "new": false,
-      "h": "Bitcoin hovers near $50,000 after its first break above the level since 10 Dec",
-      "sum": "Bitcoin traded near $49,900 on Gemini early on 26 Dec in Singapore, up about 1.2% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. About $260M of short positions were liquidated, CoinGlass data showed, and US spot bitcoin ETFs took in $281.7M on 24 Dec, their best day since 8 Dec.",
+      "h": "Bitcoin slips back toward $49,000 after its first break above $50,000 since 10 Dec",
+      "sum": "Bitcoin traded near $49,000 on Gemini at midday on 26 Dec in Singapore, down about 0.7% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. US spot bitcoin ETFs took in $281.7M on 24 Dec, following $274.1M of outflows over the previous three sessions, Farside data showed.",
       "why": "Returning ETF demand after weeks of outflows could steady prices, though bitcoin is still down about 45% this year.",
       "src": [
         [
-          "Cointelegraph",
-          "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+          "crypto.news",
+          "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
           "25 Dec"
         ],
         [
-          "BBN Times",
-          "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
+          "Cointelegraph",
+          "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
           "25 Dec"
         ]
       ]
@@ -408,22 +428,6 @@
         [
           "Forbes",
           "https://www.forbes.com/sites/digital-assets/2026/12/23/treasury-just-gave-state-licensed-stablecoin-issuers-a-year-of-breathing-room-and-a-hard-cap-on-growth/",
-          "23 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Restructuring",
-      "lead": false,
-      "new": true,
-      "h": "21Shares to close six US crypto ETFs, including leveraged Sui and Dogecoin funds",
-      "sum": "21Shares will shut its 2x Long HYPE, 2x Long Sui, 2x Long Dogecoin, FTSE Crypto 10, FTSE Crypto 10 ex-BTC and Canton Network ETFs after a routine review of its US range, it said on 23 Dec. Trading ends at the close on 4 Jan, and remaining holders will be paid net asset value on 8 Jan.",
-      "why": "The closures show investor appetite for niche altcoin funds fading even as money returns to the biggest bitcoin ETFs.",
-      "src": [
-        [
-          "21Shares via GlobeNewswire",
-          "https://www.globenewswire.com/news-release/2026/12/23/3427143/0/en/21shares-announces-closure-and-liquidation-of-six-u-s-etfs.html",
           "23 Dec"
         ]
       ]
@@ -496,24 +500,45 @@
       "tag": "Event",
       "lead": true,
       "new": true,
-      "h": "Iran says 14 tankers hit mines near Hormuz in two days; US says the claims are lies",
-      "sum": "Iran's army said two more tankers caught fire after hitting mines east of the Strait of Hormuz late on 24 Dec, taking its two-day tally to 14; it named no ships and the claims are unverified. Treasury Secretary Scott Bessent said the Guards were lying. Brent ended the week up 0.9% at $90.80.",
-      "why": "Even unverified mine claims deter tanker crossings, with Hormuz flows already running about 30% below prewar levels.",
+      "h": "Iran's Guards claim four more tankers hit mines on both sides of Hormuz on Christmas Day",
+      "sum": "The IRGC said two tankers caught fire after hitting mines east of the Strait of Hormuz near Ghanam Island on 25 Dec and two more west of it that afternoon, calling them oil smugglers. No ships were named and the claims are unverified. Iran's army had already claimed 14 hits in two days, which Washington called lies.",
+      "why": "Mine claims on both sides of the strait push up insurance and freight costs, with Hormuz flows already about 30% below prewar levels.",
       "src": [
+        [
+          "ANI via Business Standard",
+          "https://www.business-standard.com/amp/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+          "26 Dec"
+        ],
         [
           "The Defense Post",
           "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/",
           "25 Dec"
         ],
         [
-          "IBTimes UK",
-          "https://www.ibtimes.co.uk/bessent-iran-tanker-fires-strait-hormuz-1840895",
-          "25 Dec"
-        ],
-        [
           "The National",
           "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
           "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "h": "Russia fires ballistic missiles at Kyiv about an hour after the Christmas truce expires",
+      "sum": "Two waves of ballistic missiles struck Kyiv early on 26 Dec after the 48-hour truce ended at 2101 GMT, hitting an infrastructure site and damaging a residential block, with power and water outages reported. Moscow had refused Kyiv's request to extend the pause to 8 Jan; the next 48-hour truce is due to start late on 30 Dec.",
+      "why": "A quick return to strikes undercuts hopes the holiday pauses grow into a ceasefire, keeping energy infrastructure on both sides at risk.",
+      "src": [
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+          "26 Dec"
+        ],
+        [
+          "h.ua",
+          "https://en.h.ua/2026/12/26/russia-strikes-kyiv-after-christmas-ceasefire-stage",
+          "26 Dec"
         ]
       ]
     },
@@ -544,38 +569,12 @@
       ]
     },
     {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Russia-Ukraine Christmas truce ends after Moscow rejects calls to extend it",
-      "sum": "The 48-hour truce expired at 2101 GMT on 25 Dec without major long-range strikes, though Russia alleged 3,556 Ukrainian breaches and Ukraine said Russian fire killed two people in Donetsk. The Kremlin said Putin had received no concrete proposal to extend it. Two more two-day truces are planned, for New Year's Eve and Orthodox Christmas in January.",
-      "why": "A longer pause would spare Russian refineries, about half of whose capacity Reuters estimated had been idled by Ukrainian drones.",
-      "src": [
-        [
-          "AFP via Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/world/2026/12/26/christmas-truce-between-russia-and-ukraine-comes-to-end",
-          "26 Dec"
-        ],
-        [
-          "CBS News",
-          "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-          "24 Dec"
-        ],
-        [
-          "Militarnyi",
-          "https://militarnyi.com/en/news/half-russias-oil-refining-capacity-idle-ukrainian-strikes-reuters/",
-          "8 Dec"
-        ]
-      ]
-    },
-    {
       "s": "autos",
       "tag": "M&A watch",
       "lead": true,
       "new": false,
-      "h": "Honda and Nissan reportedly open talks on a capital tie-up as Nissan shares surge",
-      "sum": "The Yomiuri Shimbun and other Japanese media reported on 25 Dec that the two have begun discussing a Honda investment in Nissan and possible future integration; neither company has confirmed it. Nissan jumped 12.75% on 24 Dec. Toyota, reported to have offered hybrid technology, says it is not considering a stake. Earlier merger talks collapsed in February 2025.",
+      "h": "Honda and Nissan reportedly open talks on a capital tie-up; Nissan ends the week up 23%",
+      "sum": "Japanese media including the Yomiuri Shimbun reported on 25 Dec that the two are discussing a Honda investment in Nissan and possible integration; neither has confirmed it. Nissan shares slipped 2.4% to ¥281.30 on 25 Dec after a 12.75% jump the day before, ending the week up 23%. Toyota, reported to have offered hybrid technology, rules out a stake.",
       "why": "A tie-up would reshape Japan's car industry as weaker carmakers struggle to fund hybrids and EVs alone.",
       "src": [
         [
@@ -584,9 +583,9 @@
           "25 Dec"
         ],
         [
-          "Financial Markets",
-          "https://www.financialmarkets.com/article/nissan-had-its-best-day-in-two-years-on-talk-of-a-toyota-stake-toyota-says-it-is",
-          "24 Dec"
+          "MarketSpeaker",
+          "https://marketspeaker.com/nissan-shares-honda-talks-toyota-hybrid-engines/",
+          "25 Dec"
         ],
         [
           "Reuters via Investing.com",
@@ -694,13 +693,18 @@
       "tag": "Forecast",
       "lead": false,
       "new": false,
-      "h": "UK Boxing Day spending forecast to slip 2.1% to £3.73bn as households trim budgets",
-      "sum": "VoucherCodes expects 22.9 million shoppers to spend £3.73bn on Boxing Day, with 15.1 million in stores and 7.8 million online. Spending from Christmas Day to New Year's Eve is forecast to dip 0.8% to £14.03bn, and average household outlay to fall by almost £6 to £474.72.",
+      "h": "UK Boxing Day spending seen slipping 2.1% as pre-Christmas footfall lags last year",
+      "sum": "VoucherCodes expects 22.9 million shoppers to spend £3.73bn on Boxing Day, down 2.1%, and spending from Christmas Day to New Year's Eve to dip 0.8% to £14.03bn. Sensormatic data showed UK footfall on 23 Dec 5.8% below a year earlier, with high streets down 6.6%, as shoppers held out for post-Christmas discounts.",
       "why": "Weaker post-Christmas sales would squeeze UK retailers during one of their busiest trading weeks of the year.",
       "src": [
         [
           "Business Matters",
           "https://bmmagazine.co.uk/news/boxing-day-spending-2026-forecast-uk-retailers/",
+          "24 Dec"
+        ],
+        [
+          "Retail Rewired",
+          "https://retailrewired.co.uk/2026/12/24/festive-footfall-drags-its-heels-down-5-8-yoy-as-shoppers-hold-back-for-boxing-day-discounts/",
           "24 Dec"
         ]
       ]
@@ -791,6 +795,22 @@
     },
     {
       "s": "aero",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Airbus needs about 90 deliveries in the last 10 days of 2026 to hit its 870 target",
+      "sum": "Airbus handed over 71 jets in December through the 21st, Cirium data cited by Bloomberg showed, leaving it needing about 90 more to reach its goal of roughly 870 for 2026. It had delivered 709 by end-November, and its monthly record is 138, set in December 2019. Engine shortages and A330neo glitches have slowed output.",
+      "why": "Falling short would hurt Airbus's year-end cash flow and raise doubts about its production ramp-up as airlines scramble for new jets.",
+      "src": [
+        [
+          "Quartz",
+          "https://qz.com/airbus-90-planes-10-days-2026-delivery-target-122226",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
       "tag": "Setback",
       "lead": false,
       "new": false,
@@ -811,30 +831,35 @@
       ]
     },
     {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "EVA Air orders 16 Boeing 787-9s worth up to $6.76B to replace older widebodies",
-      "sum": "EVA Air's board approved the Dreamliners on 23 Dec at a maximum of $6.76B, plus four spare GE Aerospace GEnx engines for up to $239M, according to a Taiwan exchange filing. The jets will help replace its 777-300ERs and A330-300s and take its 787 fleet and orders to 50. GE shares rose about 2%.",
-      "why": "The order adds to Boeing's widebody backlog and shows Asian carriers renewing long-haul fleets despite high fuel costs.",
+      "s": "property",
+      "tag": "Setback",
+      "lead": true,
+      "new": true,
+      "h": "Vanke holders reject a three-year delay on a 2.2B yuan note but grant a grace period",
+      "sum": "Holders of China Vanke's 2.22 billion yuan medium-term note due 28 Dec voted 95.7% against its repayment proposal but 93.8% backed a 30-working-day grace period, results released on 24 Dec showed. It is the second such outcome this month after a 1.2 billion yuan note, leaving the developer weeks to find a better offer.",
+      "why": "A default by one of China's largest developers would deepen strain on a property sector that has yet to find a bottom.",
       "src": [
         [
-          "Air Journal",
-          "https://www.air-journal.fr/en/2026-12-23-boeing-787-9-eva-air-has-confirmed-orders-for-a-further-16-aircraft-worth-nearly-6-8-billion-dollars-and-is-preparing-for-the-post-777-300er-era-5285138.html",
-          "23 Dec"
+          "WorldAttention",
+          "https://worldattention.com/stories/december-2026-vanke-22-vanke-mtn005-bondholder-meeting-19551fb3f0",
+          "24 Dec"
         ],
         [
-          "Benzinga",
-          "https://www.benzinga.com/trading-ideas/movers/26/12/64418602/ge-aerospace-stock-climbs-whats-going-on",
-          "23 Dec"
+          "TipRanks",
+          "https://www.tipranks.com/news/company-announcements/china-vanke-announces-grace-period-arrangement-for-cn221802-000000-debt-balance-in-2022-fifth-tranche-notes",
+          "24 Dec"
+        ],
+        [
+          "Finimize",
+          "https://finimize.com/content/china-vanke-bondholders-said-no-to-a-three-year-extension",
+          "11 Dec"
         ]
       ]
     },
     {
       "s": "property",
       "tag": "Rates",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "US 30-year mortgage rate climbs to 7.21% heading into the new year",
       "sum": "Freddie Mac's average 30-year fixed rate rose to 7.21% in the week to 24 Dec from 7.15% a week earlier, against 6.18% a year ago. The 15-year rate rose to 6.59% from 6.55%. Its chief economist said rates were holding within a narrow range heading into Christmas.",
@@ -874,7 +899,7 @@
       "lead": true,
       "new": false,
       "h": "Anwar rules out dissolving Parliament, saying 128 MPs still back his government",
-      "sum": "Speaking in Langkawi on 25 Dec, Anwar said his government was stable and that a 2022 pact between Pakatan Harapan and Barisan Nasional bars early dissolution. Umno has quit the cabinet and joined the opposition, but trade minister Johari Abdul Ghani said he would obey the king's order to stay on. Umno meets on 9 Jan.",
+      "sum": "Anwar said on 25 Dec his government is stable with 128 MPs behind it and that a 2022 pact bars early dissolution. Umno has joined the opposition, but trade minister Johari Abdul Ghani, who stayed in the cabinet on the king's order, has rejected a party leader's claim that he forfeited his membership. Umno meets on 9 Jan.",
       "why": "A claimed working majority eases snap election fears, though Umno's 9 Jan assembly could reopen questions over the coalition.",
       "src": [
         [
@@ -883,30 +908,14 @@
           "25 Dec"
         ],
         [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/nation/2026/12/25/johari-ready-to-explain-to-umno-decision-to-remain-minister",
-          "25 Dec"
+          "AsiaOne",
+          "https://www.asiaone.com/malaysia/johari-abdul-ghani-dismisses-claims-umno-expulsion",
+          "26 Dec"
         ],
         [
           "Borneo Post",
           "https://www.theborneopost.com/2026/12/25/pm-anwar-no-reason-to-dissolve-parliament-support-remains-strong/",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Ringgit firms for a fourth day to 4.157 per dollar, near a 4.15 year-end target",
-      "sum": "The ringgit closed at 4.1570 per dollar on 24 Dec from 4.1660 a day earlier, and also gained against the Singapore dollar, yen, euro and pound. Kenanga cited year-end demand, the extended US-China truce and Brent easing to about $90, and sees a 4.14 to 4.16 range, warning that thin holiday trading can reverse moves.",
-      "why": "A steadier ringgit despite Umno's exit from government eases imported inflation and supports foreign appetite for Malaysian assets.",
-      "src": [
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/24/christmas-cheer-for-ringgit-as-four-day-rally-brings-rm415-year-end-target-within-reach/248383",
-          "24 Dec"
         ]
       ]
     },
@@ -971,6 +980,14 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "28",
+      "mon": "Dec",
+      "ev": "Vanke note payment due",
+      "note": "2.22 billion yuan note; holders approved a 30-working-day grace period",
+      "key": false
+    },
+    {
       "dow": "Tue",
       "day": "29",
       "mon": "Dec",
@@ -984,6 +1001,14 @@
       "mon": "Dec",
       "ev": "Fed minutes from the December meeting",
       "note": "Record of the 9 Dec rate hike, 2pm ET",
+      "key": false
+    },
+    {
+      "dow": "Wed",
+      "day": "30",
+      "mon": "Dec",
+      "ev": "Russia-Ukraine New Year truce begins",
+      "note": "Second 48-hour pause from 11:01pm Kyiv time",
       "key": false
     },
     {
