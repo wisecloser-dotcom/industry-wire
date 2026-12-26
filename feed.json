@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-26T10:56:51Z"
+    "label": "Morning edition",
+    "updated": "2026-12-26T23:51:51Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,400",
-      "chg": "−2.1%",
+      "val": "~$49,300",
+      "chg": "−1.3%",
       "dir": "down",
-      "asof": "Sat 26 Dec, 7pm SGT, 24h"
+      "asof": "Sun 27 Dec, 7:45am SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Gulf tanker attacks widen over the holiday",
-      "t": "as Iran's navy claims three more mine strikes near Hormuz and a tanker is hit by a projectile off Saudi Arabia's Jubail."
+      "b": "Gulf mine claims shadow oil's return",
+      "t": "as Iran's military reports four tankers ablaze near Hormuz, unverified, before full crude trading resumes on Monday with Brent near $91."
     },
     {
-      "b": "Trade truce holds despite the chip fight",
-      "t": "with Washington and Beijing extending their tariff pause to July 2027 while China threatens countermeasures over the US chip export bill."
+      "b": "Beijing lines up new industrial and AI rules",
+      "t": "planning 2027 curbs on solar and battery capacity as lawmakers take up a draft AI law and Trump readies the chip export bill."
     },
     {
-      "b": "AI and crypto funding hit year-end jitters",
-      "t": "as SoftBank shelves its SB Energy listing and bitcoin slips after Coinbase lost an estimated $80M in a Christmas Day exploit."
+      "b": "Holiday spending splits between screens and streets",
+      "t": "as Doomsday and Jumanji power a strong Christmas box office while UK Boxing Day footfall falls 11% in heavy rain."
     }
   ],
   "sectors": [
@@ -175,7 +175,7 @@
       "s": "markets",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US and China extend their trade truce by six months to July 2027",
       "sum": "Treasury Secretary Scott Bessent and trade envoy Jamieson Greer said on 23 Dec the truce, due to lapse on 10 Jan, now runs to 10 July 2027, and China's commerce ministry confirmed it. Current tariffs stay in place, and Washington expects rare earth supplies to keep flowing despite the dispute over the chip export bill.",
       "why": "The extension removes a January tariff cliff for exporters and eases fears of a rare earth cutoff hitting chip and car supply chains.",
@@ -251,9 +251,25 @@
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "China's legislature takes up a draft AI law at its 28-31 Dec session",
+      "sum": "The NPC Standing Committee meets in Beijing from 28 to 31 Dec and will deliberate a draft artificial intelligence law, Xinhua reported, a step toward dedicated AI legislation. China now regulates the field through 2023 interim measures for generative AI services and 2025 labelling rules for AI-generated content.",
+      "why": "A national AI law would set binding rules for Chinese model developers and for foreign firms serving China's market.",
+      "src": [
+        [
+          "Xinhua via Belt and Road Portal",
+          "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Setback",
+      "lead": false,
+      "new": false,
       "h": "SoftBank shelves SB Energy listing as doubts grow over funding for AI data centres",
       "sum": "SoftBank has paused plans to list SB Energy, its AI data-centre unit, Bloomberg reported on 25 Dec, citing financing doubts and souring sentiment toward AI spending. SB Energy had sought several billion dollars at about a $50B valuation for an Ohio campus leased to OpenAI, backed by an Nvidia guarantee of up to $105B.",
       "why": "A stalled listing signals investors are growing wary of debt-funded AI build-outs, a risk for chip suppliers and data-centre developers.",
@@ -267,27 +283,6 @@
           "MarketSpeaker",
           "https://marketspeaker.com/softbank-sb-energy-ipo-pause-ohio-data-center-financing",
           "26 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "SK hynix commits $10B to an outside AI and chip investment fund for 2027",
-      "sum": "SK hynix will put 13.4 trillion won, about $10B, in cash into an external AI and semiconductor fund in quarterly instalments through 2027, a regulatory filing on 24 Dec showed; the manager and target region are undecided. The memory maker posted a record 83.3 trillion won operating profit in the third quarter.",
-      "why": "AI memory windfalls are turning chipmakers into major investors across the wider AI supply chain, spreading bets beyond their own fabs.",
-      "src": [
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/business/2026/12/24/sk-hynix-to-invest-134-trillion-won-in-ai-chip-fund",
-          "24 Dec"
-        ],
-        [
-          "The Next Web",
-          "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027",
-          "24 Dec"
         ]
       ]
     },
@@ -317,6 +312,22 @@
       "tag": "Regulatory",
       "lead": false,
       "new": true,
+      "h": "Chinese lawmakers to weigh a draft financial law and a revamp of central bank rules",
+      "sum": "The NPC Standing Committee's 28-31 Dec session will consider a draft financial law alongside revisions to the Law on the People's Bank of China and the banking supervision and regulation law, Xinhua reported. The agenda, set at a meeting chaired by Zhao Leji, also includes a draft law on state-owned assets.",
+      "why": "Rewriting the central bank and bank supervision laws could reshape how China regulates lenders and contains financial risk.",
+      "src": [
+        [
+          "Xinhua via Belt and Road Portal",
+          "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
       "h": "Fed freezes JPMorgan and Bank of America capital surcharges at 2026 levels through 2027",
       "sum": "The Fed said on 21 Dec it will cap 2027 surcharges for the two banks at current levels, so JPMorgan's stays at 4.5% rather than rising to 5.0% and Bank of America's at 3.0% instead of 3.5%. A rule overhauling how the surcharges are calculated takes effect on 1 Jan 2028.",
       "why": "Lower capital requirements leave the biggest US banks more room for lending, buybacks and dividends heading into 2027.",
@@ -334,40 +345,19 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US jobless claims hold at 181,000 as brokerages pencil in more Fed hikes for 2027",
-      "sum": "Initial claims were unchanged at 181,000 in the week to 19 Dec, below the 190,000 expected, and the four-week average fell to 184,500, the lowest since 1969. Most brokerages polled by Reuters expect quarter-point Fed hikes in January and March, and CME data put January odds at about 85% as the 10-year yield closed at 5.03% on 24 Dec.",
-      "why": "A tight jobs market supports further tightening, lifting lending margins but raising funding costs and credit strain for borrowers.",
-      "src": [
-        [
-          "Advisor Perspectives",
-          "https://www.advisorperspectives.com/dshort/updates/2026/12/23/initial-jobless-claims-unchanged-from-last-week-lower-than-expected",
-          "23 Dec"
-        ],
-        [
-          "Reuters via Investing.com",
-          "https://investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741",
-          "22 Dec"
-        ],
-        [
-          "El Fondo",
-          "https://www.el-fondo.com/en/news/us-treasury-yields-close-mixed-as-10-year-note-reaches-5026",
-          "25 Dec"
-        ]
-      ]
-    },
-    {
       "s": "fintech",
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Coinbase deposit bug let attackers take company funds; Bybit freezes part of the haul",
-      "sum": "Coinbase said attackers exploited a deposit-processing bug on 25 Dec to take corporate funds; customer money was not affected and the flaw is patched. Analysts estimate $80M to $86M was withdrawn, mostly USDC. On 26 Dec Bybit froze about 604,000 USDC sent to six of its deposit addresses, an on-chain investigator said.",
+      "h": "Coinbase exploit drained about $86M, topping its last quarterly operating income",
+      "sum": "Coinbase said attackers used a deposit-processing bug on 25 Dec to take a small amount of corporate cash; customer funds were unaffected and the flaw is patched. On-chain data show 43 wallets withdrew about $86M, mostly USDC, more than the $61.7M operating income it reported last quarter, The Block said. Bybit froze about 604,000 USDC.",
       "why": "A breach at the largest US-listed exchange, even with customer money safe, revives scrutiny of crypto platforms' security controls.",
       "src": [
+        [
+          "The Block",
+          "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "26 Dec"
+        ],
         [
           "CoinDesk",
           "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -377,11 +367,6 @@
           "Crypto Briefing",
           "https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/",
           "26 Dec"
-        ],
-        [
-          "Cointelegraph",
-          "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-          "25 Dec"
         ]
       ]
     },
@@ -389,25 +374,20 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "Bitcoin slips about 2% in a day after briefly topping $50,000 on Christmas Day",
-      "sum": "Bitcoin traded near $49,400 on Gemini on the evening of 26 Dec in Singapore, down about 2% in 24 hours, after topping $50,600 on Christmas Day for the first time since 10 Dec. US spot bitcoin ETFs took in $281.7M on 24 Dec, following $274.1M of outflows over the previous three sessions, Farside data showed.",
-      "why": "Returning ETF demand after weeks of outflows could steady prices, though bitcoin is still down about 45% this year.",
+      "new": true,
+      "h": "US spot bitcoin ETFs head for their first year of net outflows, about $7.45B",
+      "sum": "US spot bitcoin ETFs had net outflows of $7.45B in 2026 through 24 Dec, Farside data cited by Cryptonews show, after inflows of $35.25B in 2024 and $21.35B in 2025; November's $6.20B exit was the worst month on record. Bitcoin traded near $49,300 on Gemini on Sunday morning in Singapore, down about 1.3% in 24 hours.",
+      "why": "Fading institutional demand removes a key prop for crypto prices and a growth engine for fund issuers such as BlackRock and Fidelity.",
       "src": [
         [
-          "CryptoTicker",
-          "https://cryptoticker.io/en/crypto-market-december-26-2026/",
+          "Cryptonews",
+          "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
           "26 Dec"
         ],
         [
-          "crypto.news",
-          "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally/",
-          "25 Dec"
-        ],
-        [
-          "Cointelegraph",
-          "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-          "25 Dec"
+          "The Motley Fool",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+          "26 Dec"
         ]
       ]
     },
@@ -450,22 +430,22 @@
     },
     {
       "s": "biotech",
-      "tag": "Deal",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Amgen strikes a siRNA alliance with Soufflé worth up to $7.1B",
-      "sum": "Amgen will pay $500M upfront, invest $150M to $200M in equity and pay up to $6.35B in milestones to use Soufflé's REMEDY platform, which uses cell-specific ligands to deliver gene-silencing drugs outside the liver. The pact covers multiple cell types and diseases but excludes heart and skeletal muscle, which Soufflé is pursuing itself.",
-      "why": "Delivering RNA drugs beyond the liver is the next frontier for the class, widening the range of diseases they could treat.",
+      "new": true,
+      "h": "FDA grants priority review to Compass's psilocybin drug for hard-to-treat depression",
+      "sum": "The FDA accepted Compass Pathways' application for COMP360, a synthetic psilocybin, in treatment-resistant depression, granting priority review with a 4 July 2027 target date and no advisory committee planned. The filing rests on two phase 3 trials, including one of 258 patients that showed a 3.6-point gain over placebo at six weeks.",
+      "why": "Approval would make it the first classical psychedelic cleared by the FDA, opening a new class of psychiatric treatment.",
       "src": [
         [
-          "pharmaphorum",
-          "https://pharmaphorum.com/news/amgen-mixes-71bn-rd-alliance-souffle",
-          "21 Dec"
+          "BioSpace",
+          "https://biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment",
+          "23 Dec"
         ],
         [
-          "PharmExec",
-          "https://www.pharmexec.com/view/amgen-souffl-therapeutics-7-billion-collaboration-sirna-medicines",
-          "22 Dec"
+          "Law Commentary",
+          "https://www.lawcommentary.com/articles/fda-psilocybin-depression-treatment-approval-2027",
+          "26 Dec"
         ]
       ]
     },
@@ -494,25 +474,41 @@
       "s": "energy",
       "tag": "Event",
       "lead": true,
-      "new": true,
-      "h": "Iran's navy claims three more tanker mine hits as a tanker is struck off Saudi Arabia",
-      "sum": "Iran's navy said three tankers caught fire after hitting mines east of Hormuz from late 25 Dec to early 26 Dec, after the Guards claimed four hits on Christmas Day, all unverified. UKMTO confirmed a tanker was hit by a projectile 66 nautical miles off Saudi Arabia's Jubail on 25 Dec; its crew are safe.",
-      "why": "Attacks reaching the Saudi side of the Gulf threaten an export route Riyadh now leans on, keeping freight, insurance and crude risk premiums high.",
+      "new": false,
+      "h": "Iran's military reports four tankers ablaze after mine hits, with no outside confirmation",
+      "sum": "Iran's military said four tankers caught fire on 26 Dec after hitting mines near the Strait of Hormuz while using routes it has not authorised, state TV reported. Reuters could not verify the claim, which follows a string of similar unconfirmed claims since Christmas Day. Brent settled at $90.80 on 24 Dec, and full oil trading resumes on 28 Dec.",
+      "why": "Repeated mine claims keep freight, insurance and crude risk premiums high as traders return from the holiday break.",
       "src": [
         [
-          "Reuters via Investing.com",
-          "https://uk.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5052253",
+          "Reuters via Deccan Herald",
+          "https://www.deccanherald.com/world/asia/four-tankers-hit-mines-near-strait-of-hormuz-reports-4268321",
           "26 Dec"
         ],
         [
-          "Iran International",
-          "https://www.iranintl.com/en/202612251455",
-          "25 Dec"
+          "Asharq Al-Awsat",
+          "https://english.aawsat.com/world/5357073-four-tankers-hit-mines-near-strait-hormuz",
+          "26 Dec"
         ],
         [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/tanker-struck-jubail-saudi-arabia-december-25-2026",
-          "25 Dec"
+          "FX Leaders",
+          "https://www.fxleaders.com/news/2026/12/26/strait-of-hormuz-tensions-keep-crude-oil-on-edge-as-holiday-markets-cool-below-91/",
+          "26 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "China plans to rein in solar and battery capacity in 2027 but sets no targets",
+      "sum": "China's industry ministry listed capacity control in solar, lithium batteries and other sectors among its 10 priorities for 2027 after a two-day work conference, pledging to tackle disorderly competition. It gave no targets, quotas or deadlines and named no companies. China holds about 85% of global solar and 80% of lithium-ion battery capacity, IEA figures show.",
+      "why": "Curbs on Chinese overcapacity could lift depressed solar and battery prices and ease pressure on rival manufacturers abroad.",
+      "src": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/china-solar-battery-capacity-controls-2027",
+          "26 Dec"
         ]
       ]
     },
@@ -570,9 +566,30 @@
     },
     {
       "s": "autos",
-      "tag": "Policy",
+      "tag": "Forecast",
       "lead": false,
       "new": true,
+      "h": "Toyota plans to build 10 million vehicles in 2027, including a record 5.3M hybrids",
+      "sum": "Toyota aims to build 10 million vehicles in 2027, up from an expected 9.7 million this year, including a record 5.3 million hybrids, Bloomberg reported. It plans to keep Japan output at 3.4 million, add locally developed EVs in China later in 2027 and start Lexus EV output at a new Shanghai plant.",
+      "why": "Betting on hybrids rather than pure EVs sets Toyota apart from rivals, even as its global sales have fallen nine months running.",
+      "src": [
+        [
+          "Bloomberg via Transport Topics",
+          "https://www.ttnews.com/articles/toyota-2027-global-target",
+          "23 Dec"
+        ],
+        [
+          "The Asia Auto Week",
+          "https://autonewsasia.substack.com/p/the-asia-auto-week-toyota-plans-10",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Carmakers still lack guidance days before Trump's threatened 50% tariff on Canada",
       "sum": "Trump has said tariffs on Canadian cars, trucks, parts and steel rise to 50% on 1 Jan, but officials at four major carmakers told The Detroit News they had received no filings or implementation guidance, and no deal had been signed as of 22 Dec. US trade envoy Jamieson Greer says talks are at the \"five-yard line\".",
       "why": "A doubling would raise costs on Canada-built vehicles and put tariffs on parts for the first time, disrupting North American supply chains.",
@@ -586,32 +603,6 @@
           "Backfire News via Yahoo Finance",
           "https://finance.yahoo.com/economy/policy/articles/trump-says-50-tariffs-slam-124500038.html",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Toyota's global sales fall 7.6% in November, a 10th straight drop, as China slumps 22%",
-      "sum": "Toyota and Lexus sold 832,301 vehicles worldwide in November, as China sales fell 22% to 120,610 and US sales 8.1% to 195,508, while Europe rose 6.9%. Electrified models made up about 57% of sales, and battery EV sales jumped 80.5% to 38,838. Global production rose 1.5% to 834,313.",
-      "why": "Cheaper local electric and hybrid models keep eroding foreign brands in China, squeezing Japanese carmakers' volumes and profits.",
-      "src": [
-        [
-          "El Fondo",
-          "https://www.el-fondo.com/en/news/toyota-global-sales-drop-76-in-november",
-          "24 Dec"
-        ],
-        [
-          "CBT News",
-          "https://www.cbtnews.com/toyota-november-2026-production-and-sales-analysis",
-          "24 Dec"
-        ],
-        [
-          "Quartz",
-          "https://qz.com/toyota-global-sales-fall-10th-month-china-122426",
-          "24 Dec"
         ]
       ]
     },
@@ -638,16 +629,21 @@
     },
     {
       "s": "retail",
-      "tag": "Forecast",
+      "tag": "Data",
       "lead": false,
       "new": true,
-      "h": "Australians tipped to spend A$1.64B in Boxing Day sales, a fall after inflation",
-      "sum": "The Australian Retail Council expects Boxing Day spending of A$1.64B, up 3.6% on last year but lower once inflation is taken into account, as households watch their budgets after several interest rate rises. The council's Fleur Brown said the period is challenging for many shoppers.",
-      "why": "Flat real spending in a key sales window adds pressure on Australian retailers already squeezed by higher borrowing costs.",
+      "h": "UK Boxing Day footfall falls 11% as heavy rain keeps shoppers off high streets",
+      "sum": "Footfall across UK shopping destinations was down 11% year on year by 5pm on Boxing Day, with high streets down 15.5%, retail parks 10.8% and shopping centres 2%, MRI Software data showed. Barclays expects Boxing Day spending of £3bn, down from £3.6bn last year, even though more adults said they planned to shop the sales.",
+      "why": "A weak start to the sales adds to strain on UK high street retailers after a year of tight household budgets.",
       "src": [
         [
-          "ABC News",
-          "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+          "PA via Yahoo News UK",
+          "https://uk.news.yahoo.com/boxing-day-sales-down-15-192156800.html",
+          "26 Dec"
+        ],
+        [
+          "ITV News",
+          "https://www.itv.com/news/2026-12-26/boxing-day-sales-off-to-steady-start-as-spending-expected-to-fall-this-year",
           "26 Dec"
         ]
       ]
@@ -677,20 +673,15 @@
       "s": "media",
       "tag": "Milestone",
       "lead": true,
-      "new": false,
-      "h": "Avengers: Doomsday posts the second-best Christmas Eve ever as it passes $500M at home",
-      "sum": "Doomsday took $24.7M on 24 Dec, behind only The Force Awakens' $27.3M, lifting its domestic total to $519.7M and its worldwide gross to nearly $1.3B after it tied the fastest run to $500M. Jumanji: Open World made $5.6M on Christmas Eve and is tracking $50M to $60M for the weekend, while Dune: Part Three reached $116.8M at home.",
+      "new": true,
+      "h": "Doomsday heads for a $122M second weekend as Jumanji sets a Christmas Day record",
+      "sum": "Avengers: Doomsday is estimated at $122M for its second weekend, lifting its domestic total to about $642M through Sunday after a record $365M opening. Jumanji: Open World took $25.8M on 25 Dec, the biggest Christmas Day opening on record, and is tracking about $56M for three days, while Dune: Part Three adds an estimated $36.6M.",
       "why": "A strong holiday run caps the first $10B domestic year since 2019, bolstering studios and cinema chains heading into 2027.",
       "src": [
         [
-          "The Playlist",
-          "https://theplaylist.net/avengers-doomsday-christmas-eve-box-office-jumanji-open-world-werwulf-20261225/",
-          "25 Dec"
-        ],
-        [
-          "World of Reel",
-          "https://www.worldofreel.com/blog/2026/12/24/box-office-doomsday-24m",
-          "24 Dec"
+          "TheWrap",
+          "https://www.thewrap.com/creative-content/movies/avengers-doomsday-saturday-christmas-box-office/",
+          "26 Dec"
         ]
       ]
     },
@@ -698,19 +689,14 @@
       "s": "media",
       "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "FCC appeals a ruling that blocked its early review of eight ABC station licences",
-      "sum": "The FCC filed notice on 21 Dec that it will appeal to the DC Circuit against Judge Loren AliKhan's 25 Nov injunction, which found its push for early renewal of eight ABC-owned stations' licences was likely retaliatory. The licences are not due until October 2028 at the earliest, and Disney says losing them would cost substantial revenue.",
-      "why": "The case tests how far regulators can use licensing to pressure broadcasters over content, a key risk for station owners.",
+      "new": true,
+      "h": "Roblox agrees to pay Texas $75M to settle a child safety lawsuit",
+      "sum": "Roblox will pay $75M to settle a lawsuit Texas filed in November 2025 alleging it misrepresented its safety measures, Attorney General Ken Paxton said on 23 Dec. It agreed to stronger age checks, limits on adult-child messaging, default screen time limits for under-13s, wider parental controls and independent compliance reviews.",
+      "why": "The deal sets a template for states pressing gaming and social platforms to tighten protections for young users.",
       "src": [
         [
-          "TheWrap via Yahoo",
-          "https://www.yahoo.com/news/politics/articles/fcc-appeals-ruling-blocking-early-155701212.html",
-          "22 Dec"
-        ],
-        [
-          "Cynopsis",
-          "https://cynopsis.com/cynopsis-12-23-2026-the-fcc-abc-fight-isnt-over-yet",
+          "Texas Attorney General",
+          "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
           "23 Dec"
         ]
       ]
@@ -761,7 +747,7 @@
       "s": "aero",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "GAO warns Virginia-class submarines could fall up to 47 months behind schedule",
       "sum": "The GAO's latest shipbuilding report, released on 21 Dec, says the attack submarine programme could face up to 13 more months of delay, leaving it as much as 47 months late, as the Navy puts Columbia-class ballistic missile submarines first for parts and labour. Australia plans to buy up to five Virginia-class boats under AUKUS.",
       "why": "Slower submarine output strains US shipyards and raises doubts over AUKUS transfers, a key long-term order stream for the industry.",
@@ -794,8 +780,8 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Vanke holders reject a three-year delay on a 2.2B yuan note but grant a grace period",
-      "sum": "Holders of China Vanke's 2.22 billion yuan medium-term note due 28 Dec voted 95.7% against its repayment proposal but 93.8% backed a 30-working-day grace period, results released on 24 Dec showed. It is the second such outcome this month after a 1.2 billion yuan note, leaving the developer weeks to find a better offer.",
+      "h": "Vanke wins a grace period on a 2.2B yuan note as it weighs selling its mall unit",
+      "sum": "Holders of China Vanke's 2.22 billion yuan note due 28 Dec voted 95.7% against a three-year repayment delay but 93.8% backed a 30-working-day grace period, results showed on 24 Dec. Vanke is also in talks to sell its SCPG mall unit to PAG-backed Newland at a valuation of about 25 billion yuan, Bloomberg reported.",
       "why": "A default by one of China's largest developers would deepen strain on a property sector that has yet to find a bottom.",
       "src": [
         [
@@ -809,25 +795,30 @@
           "24 Dec"
         ],
         [
-          "Finimize",
-          "https://finimize.com/content/china-vanke-bondholders-said-no-to-a-three-year-extension",
-          "11 Dec"
+          "The Standard",
+          "https://www.thestandard.com.hk/property/article/352172/Vanke-to-sell-shopping-mall-unit-for-25b-yuan-to-PAG-backed-Newland-Bloomberg",
+          "23 Dec"
         ]
       ]
     },
     {
       "s": "property",
-      "tag": "Deal",
+      "tag": "Policy",
       "lead": false,
       "new": true,
-      "h": "Vanke in talks to sell its mall unit to PAG-backed Newland at a 25B yuan valuation",
-      "sum": "PAG-backed Newland Commercial Management is in talks to buy SCPG, China Vanke's shopping-mall platform, at a potential valuation of about 25 billion yuan, Bloomberg reported on 23 Dec. Newland would put in about 1.5 billion yuan, with lenders and insurers expected to fund the rest. Fitch cut Vanke to restricted default the week before.",
-      "why": "Selling prized commercial assets is one of Vanke's few ways to raise cash, testing investor appetite for Chinese property.",
+      "h": "China's housing ministry plans a gradual shift from pre-sales to completed homes",
+      "sum": "A national housing work conference in Beijing on 23-24 Dec set 2027 priorities including a gradual move from pre-sales to selling finished homes, tying land supply to local inventory and stopping developer headquarters from diverting project funds. Unsold commercial housing floor area has fallen year on year for nine straight months since March, Shanghai Daily reported.",
+      "why": "Phasing out pre-sales would cut a key funding source for cash-strapped developers while shielding buyers from unfinished projects.",
       "src": [
         [
-          "The Standard",
-          "https://www.thestandard.com.hk/property/article/352172/Vanke-to-sell-shopping-mall-unit-for-25b-yuan-to-PAG-backed-Newland-Bloomberg",
-          "23 Dec"
+          "Shanghai Daily via City News Service",
+          "https://www.citynewsservice.cn/articles/shanghaidaily/news/property-sector-in-2027-new-development-model-taking-shape-urban-renewal-to-be-accelerated-zmz8lajm",
+          "24 Dec"
+        ],
+        [
+          "etnet via Longbridge",
+          "https://longbridge.com/en/news/309660947",
+          "24 Dec"
         ]
       ]
     },
@@ -851,25 +842,25 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": false,
-      "h": "Anwar rules out dissolving Parliament, saying 128 MPs still back his government",
-      "sum": "Anwar said on 25 Dec his government is stable with 128 MPs behind it and that a 2022 pact bars early dissolution. Umno has joined the opposition, but trade minister Johari Abdul Ghani, who stayed in the cabinet on the king's order, has rejected a party leader's claim that he forfeited his membership. Umno meets on 9 Jan.",
-      "why": "A claimed working majority eases snap election fears, though Umno's 9 Jan assembly could reopen questions over the coalition.",
+      "new": true,
+      "h": "Sarawak's GPS backs Anwar to the end of his term as Umno weighs its next move",
+      "sum": "Gabungan Parti Sarawak chief Abang Johari Openg said on 26 Dec his 23-MP coalition will back Anwar until his term ends, citing the need for continuity amid economic uncertainty, Bloomberg reported. Anwar is holding off on replacing Umno ministers after the king asked them to stay, while Umno decides its course on 9 Jan; Parliament reconvenes on 25 Jan.",
+      "why": "Backing from Sarawak's bloc shores up Anwar's majority and lowers the near-term odds of a snap election.",
       "src": [
         [
-          "The Sun via Bernama",
-          "https://thesun.my/news/no-reason-to-dissolve-parliament-support-remains-strong-anwar/",
-          "25 Dec"
-        ],
-        [
-          "AsiaOne",
-          "https://www.asiaone.com/malaysia/johari-abdul-ghani-dismisses-claims-umno-expulsion",
+          "Bloomberg via Spokesman-Review",
+          "https://www.spokesman.com/stories/2026/dec/26/key-malaysian-coalition-partner-backs-anwar-for-hi/",
           "26 Dec"
         ],
         [
-          "Borneo Post",
-          "https://www.theborneopost.com/2026/12/25/pm-anwar-no-reason-to-dissolve-parliament-support-remains-strong/",
-          "25 Dec"
+          "The Vibes",
+          "https://www.thevibes.com/articles/news/131206/anwar-waits-for-istana-umno-looks-to-party-assembly",
+          "26 Dec"
+        ],
+        [
+          "The Star",
+          "https://www.thestar.com.my/news/nation/2026/12/26/umno-egm-could-shape-future-of-unity-govt-say-analysts",
+          "26 Dec"
         ]
       ]
     },
@@ -877,7 +868,7 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Malaysian stocks head for their worst year since 2008 as politics and chip curbs bite",
       "sum": "The FTSE Bursa Malaysia KLCI has slid about 13% since late August and hit an 18-month low this week after Barisan Nasional pulled its ministers from the cabinet, Reuters reported. The ringgit has since firmed to 4.157 per dollar, and Kenanga expects it to trade between 4.14 and 4.16 next week.",
       "why": "AI-linked developers and power suppliers led losses, showing how political risk and US export curbs threaten Malaysia's data-centre boom.",
@@ -891,22 +882,6 @@
           "Bernama via Newswav",
           "https://newswav.com/article/ringgit-heads-into-final-trading-week-of-2026-on-firmer-footing-but-risks-l-A2612_XV4Bn6",
           "26 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Singapore to charge Megaspeed on Monday in its probe of Nvidia chip diversion to China",
-      "sum": "Singapore-based cloud firm Megaspeed will face two charges at the State Courts on 28 Dec under a law covering the benefits of corruption and other serious crimes, AFP reported. Police and customs have investigated it since February 2025 over suspected diversion of Nvidia AI chips to China, and an inspector was named this week to examine it and three others.",
-      "why": "The case puts Singapore's role as a regional data-centre and chip hub under scrutiny as Washington tightens export controls.",
-      "src": [
-        [
-          "AFP via Yahoo News Singapore",
-          "https://sg.news.yahoo.com/singapore-says-megaspeed-charged-nvidia-080607907.html",
-          "24 Dec"
         ]
       ]
     },
@@ -939,6 +914,14 @@
   ],
   "week": [
     {
+      "dow": "Sun",
+      "day": "27",
+      "mon": "Dec",
+      "ev": "China industrial profits",
+      "note": "November data, 9:30am SGT",
+      "key": false
+    },
+    {
       "dow": "Mon",
       "day": "28",
       "mon": "Dec",
@@ -960,6 +943,30 @@
       "mon": "Dec",
       "ev": "Vanke note payment due",
       "note": "2.22 billion yuan note; holders approved a 30-working-day grace period",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "28",
+      "mon": "Dec",
+      "ev": "Japan industrial output and retail sales",
+      "note": "November data, 7:50am SGT",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "28",
+      "mon": "Dec",
+      "ev": "Singapore industrial production",
+      "note": "November manufacturing output",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "28",
+      "mon": "Dec",
+      "ev": "China NPC Standing Committee session",
+      "note": "Runs to 31 Dec; draft AI law and financial law on the agenda",
       "key": false
     },
     {
@@ -1009,6 +1016,14 @@
       "ev": "Deadline for Trump to act on the chip export bill",
       "note": "He says he will sign it; also the date of his threatened 50% tariff on Canadian vehicles; markets closed",
       "key": true
+    },
+    {
+      "dow": "Fri",
+      "day": "2",
+      "mon": "Jan",
+      "ev": "Tesla fourth-quarter deliveries",
+      "note": "Visible Alpha consensus about 477,000",
+      "key": false
     },
     {
       "dow": "Tue",
