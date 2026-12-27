@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-27T07:35:44Z"
+    "label": "Evening edition",
+    "updated": "2026-12-27T10:45:46Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,250",
-      "chg": "+0.7%",
+      "val": "~$49,750",
+      "chg": "+1.5%",
       "dir": "up",
-      "asof": "Sun 27 Dec, 12:45pm SGT, 24h"
+      "asof": "Sun 27 Dec, 6:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
+      "b": "Malaysia's coalition crisis becomes an election countdown",
+      "t": "as Zahid returns as deputy prime minister, says a royal decree sets polls by June 2027, and Anwar meets the king on Monday."
+    },
+    {
       "b": "Gulf mine claims hang over oil's return",
-      "t": "as Iran reports more tankers ablaze near Hormuz, claims Washington dismisses, before full crude trading resumes on Monday with Brent near $91."
+      "t": "as Iran's unverified reports of four tankers ablaze near Hormuz meet Monday's full reopening of crude trading, with Brent near $91."
     },
     {
-      "b": "China's profit engine narrows to AI hardware",
-      "t": "as November industrial profit growth slows to 4.9%, Beijing pledges to steady stocks and lawmakers meet from Monday on AI and financial laws."
-    },
-    {
-      "b": "Regulators tighten the screws on AI hardware",
-      "t": "as New York makes data centres pay their own power bills, a Dutch court halts Meta glasses sales and Trump readies the chip export bill."
+      "b": "AI hardware race speeds up under tighter curbs",
+      "t": "as SK Hynix starts making next-generation HBM4E memory, Trump readies the chip export bill and Singapore charges Megaspeed on Monday."
     }
   ],
   "sectors": [
@@ -152,25 +152,8 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Breaking",
-      "lead": true,
-      "new": true,
-      "auto": true,
-      "h": "The woman who went from bankruptcy to helping others with money woes",
-      "sum": "",
-      "why": "",
-      "src": [
-        [
-          "BBC",
-          "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-          "27 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
       "tag": "Outlook",
-      "lead": false,
+      "lead": true,
       "new": false,
       "h": "Wall Street's final week of 2026 brings Fed minutes and $183B of Treasury note sales",
       "sum": "US markets reopen on 28 Dec after the S&P 500 rose 1.78% and the Dow 1.95% in the holiday-shortened week. The Treasury sells $69B of two-year and $70B of five-year notes on Monday and $44B of seven-year notes on Tuesday, minutes of the 9 Dec Fed hike follow on Wednesday, and markets close on 1 Jan.",
@@ -192,7 +175,7 @@
       "s": "markets",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's industrial profit growth slows to 4.9% in November as AI hardware booms",
       "sum": "Profits at China's large industrial firms rose 4.9% year on year in November, down from 20.1% in October and the weakest pace since August, statistics bureau data showed on 27 Dec. January-November profits grew 14.8% to 7.45 trillion yuan, led by electronics makers, up 103.1%, while carmakers fell 28.5%.",
       "why": "The slowdown shows how heavily China's profit recovery leans on AI-driven electronics, leaving other manufacturers exposed if chip tensions with the US escalate.",
@@ -263,9 +246,30 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
+      "tag": "Product",
       "lead": false,
       "new": true,
+      "h": "SK Hynix starts producing next-generation HBM4E memory as Samsung closes in",
+      "sum": "SK Hynix said on 27 Dec it has begun mass production of eight-layer HBM4E chips, built on its 1c DRAM, with speeds above 16Gbps per pin and over 20% better power efficiency than HBM4. Early output is for customer qualification, and Omdia says volume hinges on Nvidia's Vera Rubin Ultra, due as early as late 2027.",
+      "why": "Leadership in AI memory sets pricing power in a market Gartner expects to grow from $83.9B this year to $158.7B next year.",
+      "src": [
+        [
+          "Reuters via AOL",
+          "https://www.aol.com/articles/sk-hynix-starts-hbm4e-chip-001214000.html",
+          "27 Dec"
+        ],
+        [
+          "Aju Press",
+          "https://www.ajupress.com/view/20261227102441307",
+          "27 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
       "h": "New York pauses big data centres and moves to make them pay their own power bills",
       "sum": "Governor Kathy Hochul signed a law pausing new data centres of 36MW or more until six months after a state grid review, under a deal with legislators. Changes due in January would end tax breaks and cheap hydropower for big sites, require 70% renewable power by 2040 and community payments of at least $1M per megawatt.",
       "why": "Tougher terms in a major US market could push AI data-centre developers toward friendlier states and raise build costs.",
@@ -278,27 +282,6 @@
         [
           "Spectrum News",
           "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
-          "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
-      "sum": "An Amsterdam court, ruling in urgent proceedings brought by the Consumentenbond and two privacy groups, found the glasses breach EU privacy law, ordered sales halted and barred Meta from processing recordings of people in the Netherlands without a legal basis. Penalties of €100,000 a day, capped at €10M, apply from 18 Jan. Meta says it will appeal.",
-      "why": "The first national sales ban on Meta's AI glasses tests how Europe's privacy rules will constrain camera-equipped wearables.",
-      "src": [
-        [
-          "IBTimes UK",
-          "https://www.ibtimes.co.uk/dutch-court-meta-smart-glasses-ban-privacy-1840842",
-          "25 Dec"
-        ],
-        [
-          "DutchReview",
-          "https://dutchreview.com/news/court-makes-netherlands-first-country-to-ban-sale-of-meta-glasses/",
           "24 Dec"
         ]
       ]
@@ -328,7 +311,7 @@
       "s": "banking",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's central bank and securities watchdog pledge joint steps to steady stocks",
       "sum": "PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing discussed on 24 Dec using two market support tools, strengthening Central Huijin's role as a quasi-stabilisation fund and providing ample liquidity. The Shanghai Composite fell 0.72% and the ChiNext 2.18% on 25 Dec, with decliners outnumbering gainers more than six to one.",
       "why": "Promised central bank liquidity for share buying signals Beijing will lean on its balance sheet to put a floor under falling stocks.",
@@ -393,18 +376,13 @@
       "lead": false,
       "new": false,
       "h": "US spot bitcoin ETFs head for their first year of net outflows, about $7.45B",
-      "sum": "US spot bitcoin ETFs had net outflows of $7.45B in 2026 through 24 Dec, Farside data cited by Cryptonews show, after inflows of $35.25B in 2024 and $21.35B in 2025. Bitcoin traded near $49,250 on Gemini at midday Sunday in Singapore, down about 17% in December and 44% this year.",
+      "sum": "US spot bitcoin ETFs had net outflows of $7.45B in 2026 through 24 Dec, Farside data cited by Cryptonews show, after inflows of $35.25B in 2024 and $21.35B in 2025. Bitcoin traded near $49,750 on Gemini on Sunday evening in Singapore, up about 1.5% in 24 hours but still sharply lower for the year.",
       "why": "Fading institutional demand removes a key prop for crypto prices and a growth engine for fund issuers such as BlackRock and Fidelity.",
       "src": [
         [
           "Cryptonews",
           "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
           "26 Dec"
-        ],
-        [
-          "World Today News",
-          "https://www.world-today-news.com/bitcoin-traded-49-241-40-down-17-december/",
-          "27 Dec"
         ]
       ]
     },
@@ -762,17 +740,22 @@
     },
     {
       "s": "aero",
-      "tag": "Setback",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "GAO warns Virginia-class submarines could fall up to 47 months behind schedule",
-      "sum": "The GAO's latest shipbuilding report, released on 21 Dec, says the attack submarine programme could face up to 13 more months of delay, leaving it as much as 47 months late, as the Navy puts Columbia-class ballistic missile submarines first for parts and labour. Australia plans to buy up to five Virginia-class boats under AUKUS.",
-      "why": "Slower submarine output strains US shipyards and raises doubts over AUKUS transfers, a key long-term order stream for the industry.",
+      "new": true,
+      "h": "Japan agrees to pay up to ¥1.66 trillion over five years to host US forces, up 57%",
+      "sum": "Japan's payments for fiscal 2027-2031 will rise from about ¥1.055 trillion to as much as ¥1.66 trillion, or ¥332 billion a year, Tokyo said on 25 Dec, below the more than ¥3 trillion Washington first sought. Funding for facility upgrades more than doubles to ¥391.4 billion, and Japan will put up to ¥225 billion toward a new US command centre.",
+      "why": "Bigger base-upgrade budgets bring more construction and equipment work, and the deal eases US pressure on Tokyo over burden sharing.",
       "src": [
         [
-          "Defense One",
-          "https://defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986",
+          "Euronews via Yahoo News",
+          "https://www.yahoo.com/news/us/articles/japan-agrees-principle-raise-us-133444845.html",
           "26 Dec"
+        ],
+        [
+          "SBS News",
+          "https://news.sbs.co.kr/english/article.do?news_id=N1008909710",
+          "25 Dec"
         ]
       ]
     },
@@ -781,10 +764,15 @@
       "tag": "Data",
       "lead": false,
       "new": false,
-      "h": "Airbus needs about 90 deliveries in the last 10 days of 2026 to hit its 870 target",
-      "sum": "Airbus handed over 71 jets in December through the 21st, Cirium data cited by Bloomberg showed, leaving it needing about 90 more to reach its goal of roughly 870 for 2026. It had delivered 709 by end-November, and its monthly record is 138, set in December 2019. Engine shortages and A330neo glitches have slowed output.",
+      "h": "Airbus still needs about 73 deliveries in the year's last six days to hit 870",
+      "sum": "Airbus handed over about 88 jets in December through Christmas Day, an Air Data News tally of Planespotters records shows, putting its 2026 total near 797 after 709 by end-November. Reaching its goal of about 870 needs roughly 12 a day to 31 Dec, and the low end of its 850-890 range needs 53. Its monthly record is 138.",
       "why": "Falling short would hurt Airbus's year-end cash flow and raise doubts about its production ramp-up as airlines scramble for new jets.",
       "src": [
+        [
+          "Air Data News",
+          "https://www.airdatanews.com/airbus-nears-year-end-with-more-than-70-aircraft-deliveries-still-needed-to-hit-2026-target/",
+          "26 Dec"
+        ],
         [
           "Quartz",
           "https://qz.com/airbus-90-planes-10-days-2026-delivery-target-122226",
@@ -857,27 +845,27 @@
     },
     {
       "s": "sgmy",
-      "tag": "Policy",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Sarawak's GPS backs Anwar to the end of his term as Umno weighs its next move",
-      "sum": "Gabungan Parti Sarawak chief Abang Johari Openg said on 26 Dec his 23-MP coalition will back Anwar until his term ends, citing the need for continuity amid economic uncertainty, Bloomberg reported. Anwar is holding off on replacing Umno ministers after the king asked them to stay, while Umno decides its course on 9 Jan; Parliament reconvenes on 25 Jan.",
-      "why": "Backing from Sarawak's bloc shores up Anwar's majority and lowers the near-term odds of a snap election.",
+      "new": true,
+      "h": "Zahid returns as Malaysia's deputy PM and says the king has set polls by June 2027",
+      "sum": "Umno chief Ahmad Zahid Hamidi said on 27 Dec that Barisan Nasional will retake its cabinet posts, with him back as deputy prime minister, after an audience with Sultan Ibrahim, and that a royal decree sets the next election for June 2027 at the latest. Anwar, who meets the king on 28 Dec, says such decisions rest on his advice.",
+      "why": "An early election shortens Anwar's runway for reforms and keeps political risk priced into Malaysian assets.",
       "src": [
         [
-          "Bloomberg via Spokesman-Review",
-          "https://www.spokesman.com/stories/2026/dec/26/key-malaysian-coalition-partner-backs-anwar-for-hi/",
-          "26 Dec"
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/27/anwar-to-meet-king-tomorrow-says-polls-and-cabinet-picks-hinge-on-pms-advice/248655",
+          "27 Dec"
         ],
         [
-          "The Vibes",
-          "https://www.thevibes.com/articles/news/131206/anwar-waits-for-istana-umno-looks-to-party-assembly",
-          "26 Dec"
+          "MalaysiaNow",
+          "https://www.malaysianow.com/news/2026/12/27/in-new-twist-to-unity-government-saga-zahid-returns-as-anwars-deputy-hints-at-polls-by-june-2027",
+          "27 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/26/umno-egm-could-shape-future-of-unity-govt-say-analysts",
-          "26 Dec"
+          "AsiaOne",
+          "https://www.asiaone.com/malaysia/zahid-says-bn-returning-govt-after-audience-king-ge16-june-2027",
+          "27 Dec"
         ]
       ]
     },
@@ -885,7 +873,7 @@
       "s": "sgmy",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore to charge Megaspeed on Monday over criminal proceeds in Nvidia chip probe",
       "sum": "Megaspeed International, at the centre of allegations that advanced Nvidia AI chips were diverted to China in breach of US export curbs, faces two charges of handling benefits of criminal conduct on 28 Dec, court records show. Police and customs have investigated it since February 2025, and each charge carries a fine of at least S$1M on conviction.",
       "why": "The case tests Singapore's standing as a hub for AI hardware trade as Washington tightens chip export enforcement.",
@@ -931,6 +919,14 @@
       "mon": "Dec",
       "ev": "Megaspeed charged in Singapore",
       "note": "Two charges at the State Courts in the Nvidia chip diversion probe",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "28",
+      "mon": "Dec",
+      "ev": "Anwar's audience with Malaysia's king",
+      "note": "He says election timing and cabinet picks rest on his advice",
       "key": false
     },
     {
