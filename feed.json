@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Midday edition",
-    "updated": "2026-12-27T04:47:43Z"
+    "updated": "2026-12-27T07:35:44Z"
   },
   "tape": [
     {
@@ -152,8 +152,25 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Outlook",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "The woman who went from bankruptcy to helping others with money woes",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "BBC",
+          "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+          "27 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Outlook",
+      "lead": false,
       "new": false,
       "h": "Wall Street's final week of 2026 brings Fed minutes and $183B of Treasury note sales",
       "sum": "US markets reopen on 28 Dec after the S&P 500 rose 1.78% and the Dow 1.95% in the holiday-shortened week. The Treasury sells $69B of two-year and $70B of five-year notes on Monday and $44B of seven-year notes on Tuesday, minutes of the 9 Dec Fed hike follow on Wednesday, and markets close on 1 Jan.",
