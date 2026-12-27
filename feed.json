@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-26T23:51:51Z"
+    "label": "Midday edition",
+    "updated": "2026-12-27T04:47:43Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,300",
-      "chg": "−1.3%",
-      "dir": "down",
-      "asof": "Sun 27 Dec, 7:45am SGT, 24h"
+      "val": "~$49,250",
+      "chg": "+0.7%",
+      "dir": "up",
+      "asof": "Sun 27 Dec, 12:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Gulf mine claims shadow oil's return",
-      "t": "as Iran's military reports four tankers ablaze near Hormuz, unverified, before full crude trading resumes on Monday with Brent near $91."
+      "b": "Gulf mine claims hang over oil's return",
+      "t": "as Iran reports more tankers ablaze near Hormuz, claims Washington dismisses, before full crude trading resumes on Monday with Brent near $91."
     },
     {
-      "b": "Beijing lines up new industrial and AI rules",
-      "t": "planning 2027 curbs on solar and battery capacity as lawmakers take up a draft AI law and Trump readies the chip export bill."
+      "b": "China's profit engine narrows to AI hardware",
+      "t": "as November industrial profit growth slows to 4.9%, Beijing pledges to steady stocks and lawmakers meet from Monday on AI and financial laws."
     },
     {
-      "b": "Holiday spending splits between screens and streets",
-      "t": "as Doomsday and Jumanji power a strong Christmas box office while UK Boxing Day footfall falls 11% in heavy rain."
+      "b": "Regulators tighten the screws on AI hardware",
+      "t": "as New York makes data centres pay their own power bills, a Dutch court halts Meta glasses sales and Trump readies the chip export bill."
     }
   ],
   "sectors": [
@@ -173,6 +173,27 @@
     },
     {
       "s": "markets",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "China's industrial profit growth slows to 4.9% in November as AI hardware booms",
+      "sum": "Profits at China's large industrial firms rose 4.9% year on year in November, down from 20.1% in October and the weakest pace since August, statistics bureau data showed on 27 Dec. January-November profits grew 14.8% to 7.45 trillion yuan, led by electronics makers, up 103.1%, while carmakers fell 28.5%.",
+      "why": "The slowdown shows how heavily China's profit recovery leans on AI-driven electronics, leaving other manufacturers exposed if chip tensions with the US escalate.",
+      "src": [
+        [
+          "Reuters via MarketScreener",
+          "https://www.marketscreener.com/news/china-s-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak-ce7959dbdc89fe27",
+          "27 Dec"
+        ],
+        [
+          "Startup Fortune",
+          "https://startupfortune.com/chinas-profit-growth-slows-sharply-as-ai-hardware-makers-double-earnings/",
+          "27 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
       "tag": "Policy",
       "lead": false,
       "new": false,
@@ -194,32 +215,6 @@
           "Asia Times",
           "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/",
           "24 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Gold heads for a third weekly loss, about 35% below its January record",
-      "sum": "Spot gold was near $3,637 an ounce late in the holiday-shortened week, down 0.6% on the week and more than 15% this year, on course for its biggest annual fall since 2013, as the dollar index ended an eight-week winning streak. A Financial Times survey of analysts puts the median end-2027 forecast at about $4,500.",
-      "why": "Expected Fed hikes and a firm dollar are draining demand for non-yielding bullion, weighing on gold miners and funds.",
-      "src": [
-        [
-          "Reuters via The Star",
-          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/no-more-glitter-gold--to-suffer-third-straight-weekly-loss-on-fed-rate-hike-concerns",
-          "25 Dec"
-        ],
-        [
-          "Shanghai Metals Market",
-          "https://news.metal.com/newscontent/HAFVIUIBF6QTXHUISNS3NDCH6DS6A7DVZDRJYOA-dollar-ends-8-week-winning-streak-with-weekly-decline-domestic-metals-mostly-fall-shfe-copper-leads-gains-gold-and-silver-post-third-weekly-loss-overnight-market",
-          "26 Dec"
-        ],
-        [
-          "PANews",
-          "https://panews.io/articles/01a2b013-8a39-7703-93b1-4d8b93160997",
-          "26 Dec"
         ]
       ]
     },
@@ -251,38 +246,43 @@
     },
     {
       "s": "tech",
-      "tag": "Policy",
+      "tag": "Regulatory",
       "lead": false,
       "new": true,
-      "h": "China's legislature takes up a draft AI law at its 28-31 Dec session",
-      "sum": "The NPC Standing Committee meets in Beijing from 28 to 31 Dec and will deliberate a draft artificial intelligence law, Xinhua reported, a step toward dedicated AI legislation. China now regulates the field through 2023 interim measures for generative AI services and 2025 labelling rules for AI-generated content.",
-      "why": "A national AI law would set binding rules for Chinese model developers and for foreign firms serving China's market.",
+      "h": "New York pauses big data centres and moves to make them pay their own power bills",
+      "sum": "Governor Kathy Hochul signed a law pausing new data centres of 36MW or more until six months after a state grid review, under a deal with legislators. Changes due in January would end tax breaks and cheap hydropower for big sites, require 70% renewable power by 2040 and community payments of at least $1M per megawatt.",
+      "why": "Tougher terms in a major US market could push AI data-centre developers toward friendlier states and raise build costs.",
       "src": [
         [
-          "Xinhua via Belt and Road Portal",
-          "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
-          "21 Dec"
+          "WAMC",
+          "https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill",
+          "24 Dec"
+        ],
+        [
+          "Spectrum News",
+          "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york",
+          "24 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "SoftBank shelves SB Energy listing as doubts grow over funding for AI data centres",
-      "sum": "SoftBank has paused plans to list SB Energy, its AI data-centre unit, Bloomberg reported on 25 Dec, citing financing doubts and souring sentiment toward AI spending. SB Energy had sought several billion dollars at about a $50B valuation for an Ohio campus leased to OpenAI, backed by an Nvidia guarantee of up to $105B.",
-      "why": "A stalled listing signals investors are growing wary of debt-funded AI build-outs, a risk for chip suppliers and data-centre developers.",
+      "new": true,
+      "h": "Dutch court orders Meta to stop selling its camera smart glasses in the Netherlands",
+      "sum": "An Amsterdam court, ruling in urgent proceedings brought by the Consumentenbond and two privacy groups, found the glasses breach EU privacy law, ordered sales halted and barred Meta from processing recordings of people in the Netherlands without a legal basis. Penalties of €100,000 a day, capped at €10M, apply from 18 Jan. Meta says it will appeal.",
+      "why": "The first national sales ban on Meta's AI glasses tests how Europe's privacy rules will constrain camera-equipped wearables.",
       "src": [
         [
-          "Investing.com via Yahoo Finance",
-          "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
+          "IBTimes UK",
+          "https://www.ibtimes.co.uk/dutch-court-meta-smart-glasses-ban-privacy-1840842",
           "25 Dec"
         ],
         [
-          "MarketSpeaker",
-          "https://marketspeaker.com/softbank-sb-energy-ipo-pause-ohio-data-center-financing",
-          "26 Dec"
+          "DutchReview",
+          "https://dutchreview.com/news/court-makes-netherlands-first-country-to-ban-sale-of-meta-glasses/",
+          "24 Dec"
         ]
       ]
     },
@@ -309,17 +309,22 @@
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Policy",
       "lead": false,
       "new": true,
-      "h": "Chinese lawmakers to weigh a draft financial law and a revamp of central bank rules",
-      "sum": "The NPC Standing Committee's 28-31 Dec session will consider a draft financial law alongside revisions to the Law on the People's Bank of China and the banking supervision and regulation law, Xinhua reported. The agenda, set at a meeting chaired by Zhao Leji, also includes a draft law on state-owned assets.",
-      "why": "Rewriting the central bank and bank supervision laws could reshape how China regulates lenders and contains financial risk.",
+      "h": "China's central bank and securities watchdog pledge joint steps to steady stocks",
+      "sum": "PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing discussed on 24 Dec using two market support tools, strengthening Central Huijin's role as a quasi-stabilisation fund and providing ample liquidity. The Shanghai Composite fell 0.72% and the ChiNext 2.18% on 25 Dec, with decliners outnumbering gainers more than six to one.",
+      "why": "Promised central bank liquidity for share buying signals Beijing will lean on its balance sheet to put a floor under falling stocks.",
       "src": [
         [
-          "Xinhua via Belt and Road Portal",
-          "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
-          "21 Dec"
+          "South China Morning Post",
+          "https://www.scmp.com/business/banking-finance/article/3379283/chinas-central-bank-securities-watchdog-vow-coordination-stabilise-stock-market",
+          "24 Dec"
+        ],
+        [
+          "Orient Ink",
+          "https://orientink.substack.com/p/pboc-csrc-support-tool-talks-precede",
+          "26 Dec"
         ]
       ]
     },
@@ -328,19 +333,14 @@
       "tag": "Regulatory",
       "lead": false,
       "new": false,
-      "h": "Fed freezes JPMorgan and Bank of America capital surcharges at 2026 levels through 2027",
-      "sum": "The Fed said on 21 Dec it will cap 2027 surcharges for the two banks at current levels, so JPMorgan's stays at 4.5% rather than rising to 5.0% and Bank of America's at 3.0% instead of 3.5%. A rule overhauling how the surcharges are calculated takes effect on 1 Jan 2028.",
-      "why": "Lower capital requirements leave the biggest US banks more room for lending, buybacks and dividends heading into 2027.",
+      "h": "Chinese lawmakers to weigh a draft financial law and a revamp of central bank rules",
+      "sum": "The NPC Standing Committee's 28-31 Dec session will consider a draft financial law alongside revisions to the Law on the People's Bank of China and the banking supervision and regulation law, Xinhua reported. The agenda, set at a meeting chaired by Zhao Leji, also includes a draft law on state-owned assets.",
+      "why": "Rewriting the central bank and bank supervision laws could reshape how China regulates lenders and contains financial risk.",
       "src": [
         [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/fed-holds-jpmorgan-bofa-capital-surcharges-flat-through-2027-5099132",
+          "Xinhua via Belt and Road Portal",
+          "https://eng.yidaiyilu.gov.cn/p/0K2D3LO5.html",
           "21 Dec"
-        ],
-        [
-          "Quartz",
-          "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226",
-          "22 Dec"
         ]
       ]
     },
@@ -374,9 +374,9 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US spot bitcoin ETFs head for their first year of net outflows, about $7.45B",
-      "sum": "US spot bitcoin ETFs had net outflows of $7.45B in 2026 through 24 Dec, Farside data cited by Cryptonews show, after inflows of $35.25B in 2024 and $21.35B in 2025; November's $6.20B exit was the worst month on record. Bitcoin traded near $49,300 on Gemini on Sunday morning in Singapore, down about 1.3% in 24 hours.",
+      "sum": "US spot bitcoin ETFs had net outflows of $7.45B in 2026 through 24 Dec, Farside data cited by Cryptonews show, after inflows of $35.25B in 2024 and $21.35B in 2025. Bitcoin traded near $49,250 on Gemini at midday Sunday in Singapore, down about 17% in December and 44% this year.",
       "why": "Fading institutional demand removes a key prop for crypto prices and a growth engine for fund issuers such as BlackRock and Fidelity.",
       "src": [
         [
@@ -385,9 +385,9 @@
           "26 Dec"
         ],
         [
-          "The Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
-          "26 Dec"
+          "World Today News",
+          "https://www.world-today-news.com/bitcoin-traded-49-241-40-down-17-december/",
+          "27 Dec"
         ]
       ]
     },
@@ -432,7 +432,7 @@
       "s": "biotech",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "FDA grants priority review to Compass's psilocybin drug for hard-to-treat depression",
       "sum": "The FDA accepted Compass Pathways' application for COMP360, a synthetic psilocybin, in treatment-resistant depression, granting priority review with a 4 July 2027 target date and no advisory committee planned. The filing rests on two phase 3 trials, including one of 258 patients that showed a 3.6-point gain over placebo at six weeks.",
       "why": "Approval would make it the first classical psychedelic cleared by the FDA, opening a new class of psychiatric treatment.",
@@ -476,7 +476,7 @@
       "lead": true,
       "new": false,
       "h": "Iran's military reports four tankers ablaze after mine hits, with no outside confirmation",
-      "sum": "Iran's military said four tankers caught fire on 26 Dec after hitting mines near the Strait of Hormuz while using routes it has not authorised, state TV reported. Reuters could not verify the claim, which follows a string of similar unconfirmed claims since Christmas Day. Brent settled at $90.80 on 24 Dec, and full oil trading resumes on 28 Dec.",
+      "sum": "Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz on routes it has not authorised, state media reported on 26 Dec. Reuters could not verify the claim, and US Treasury Secretary Scott Bessent has called similar claims lies. Brent settled at $90.80 on 24 Dec, and full oil trading resumes on 28 Dec.",
       "why": "Repeated mine claims keep freight, insurance and crude risk premiums high as traders return from the holiday break.",
       "src": [
         [
@@ -485,9 +485,9 @@
           "26 Dec"
         ],
         [
-          "Asharq Al-Awsat",
-          "https://english.aawsat.com/world/5357073-four-tankers-hit-mines-near-strait-hormuz",
-          "26 Dec"
+          "Türkiye Today",
+          "https://www.turkiyetoday.com/region/us-says-iran-lying-about-tankers-hitting-mines-in-hormuz-3235209",
+          "25 Dec"
         ],
         [
           "FX Leaders",
@@ -500,7 +500,7 @@
       "s": "energy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China plans to rein in solar and battery capacity in 2027 but sets no targets",
       "sum": "China's industry ministry listed capacity control in solar, lithium batteries and other sectors among its 10 priorities for 2027 after a two-day work conference, pledging to tackle disorderly competition. It gave no targets, quotas or deadlines and named no companies. China holds about 85% of global solar and 80% of lithium-ion battery capacity, IEA figures show.",
       "why": "Curbs on Chinese overcapacity could lift depressed solar and battery prices and ease pressure on rival manufacturers abroad.",
@@ -568,7 +568,7 @@
       "s": "autos",
       "tag": "Forecast",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Toyota plans to build 10 million vehicles in 2027, including a record 5.3M hybrids",
       "sum": "Toyota aims to build 10 million vehicles in 2027, up from an expected 9.7 million this year, including a record 5.3 million hybrids, Bloomberg reported. It plans to keep Japan output at 3.4 million, add locally developed EVs in China later in 2027 and start Lexus EV output at a new Shanghai plant.",
       "why": "Betting on hybrids rather than pure EVs sets Toyota apart from rivals, even as its global sales have fallen nine months running.",
@@ -631,7 +631,7 @@
       "s": "retail",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "UK Boxing Day footfall falls 11% as heavy rain keeps shoppers off high streets",
       "sum": "Footfall across UK shopping destinations was down 11% year on year by 5pm on Boxing Day, with high streets down 15.5%, retail parks 10.8% and shopping centres 2%, MRI Software data showed. Barclays expects Boxing Day spending of £3bn, down from £3.6bn last year, even though more adults said they planned to shop the sales.",
       "why": "A weak start to the sales adds to strain on UK high street retailers after a year of tight household budgets.",
@@ -673,7 +673,7 @@
       "s": "media",
       "tag": "Milestone",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Doomsday heads for a $122M second weekend as Jumanji sets a Christmas Day record",
       "sum": "Avengers: Doomsday is estimated at $122M for its second weekend, lifting its domestic total to about $642M through Sunday after a record $365M opening. Jumanji: Open World took $25.8M on 25 Dec, the biggest Christmas Day opening on record, and is tracking about $56M for three days, while Dune: Part Three adds an estimated $36.6M.",
       "why": "A strong holiday run caps the first $10B domestic year since 2019, bolstering studios and cinema chains heading into 2027.",
@@ -689,7 +689,7 @@
       "s": "media",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Roblox agrees to pay Texas $75M to settle a child safety lawsuit",
       "sum": "Roblox will pay $75M to settle a lawsuit Texas filed in November 2025 alleging it misrepresented its safety measures, Attorney General Ken Paxton said on 23 Dec. It agreed to stronger age checks, limits on adult-child messaging, default screen time limits for under-13s, wider parental controls and independent compliance reviews.",
       "why": "The deal sets a template for states pressing gaming and social platforms to tighten protections for young users.",
@@ -805,7 +805,7 @@
       "s": "property",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's housing ministry plans a gradual shift from pre-sales to completed homes",
       "sum": "A national housing work conference in Beijing on 23-24 Dec set 2027 priorities including a gradual move from pre-sales to selling finished homes, tying land supply to local inventory and stopping developer headquarters from diverting project funds. Unsold commercial housing floor area has fallen year on year for nine straight months since March, Shanghai Daily reported.",
       "why": "Phasing out pre-sales would cut a key funding source for cash-strapped developers while shielding buyers from unfinished projects.",
@@ -842,7 +842,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Sarawak's GPS backs Anwar to the end of his term as Umno weighs its next move",
       "sum": "Gabungan Parti Sarawak chief Abang Johari Openg said on 26 Dec his 23-MP coalition will back Anwar until his term ends, citing the need for continuity amid economic uncertainty, Bloomberg reported. Anwar is holding off on replacing Umno ministers after the king asked them to stay, while Umno decides its course on 9 Jan; Parliament reconvenes on 25 Jan.",
       "why": "Backing from Sarawak's bloc shores up Anwar's majority and lowers the near-term odds of a snap election.",
@@ -866,6 +866,27 @@
     },
     {
       "s": "sgmy",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": true,
+      "h": "Singapore to charge Megaspeed on Monday over criminal proceeds in Nvidia chip probe",
+      "sum": "Megaspeed International, at the centre of allegations that advanced Nvidia AI chips were diverted to China in breach of US export curbs, faces two charges of handling benefits of criminal conduct on 28 Dec, court records show. Police and customs have investigated it since February 2025, and each charge carries a fine of at least S$1M on conviction.",
+      "why": "The case tests Singapore's standing as a hub for AI hardware trade as Washington tightens chip export enforcement.",
+      "src": [
+        [
+          "AFP via Malay Mail",
+          "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351",
+          "24 Dec"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/singapore-megaspeed-criminal-charges-nvidia-chip-smuggling-122426",
+          "24 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
       "tag": "Markets",
       "lead": false,
       "new": false,
@@ -884,43 +905,9 @@
           "26 Dec"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Singapore core inflation jumps to 1.9% in November as services and food costs climb",
-      "sum": "MAS core inflation rose to 1.9% year on year in November from 1.5% in October, and headline inflation reached 2.3%, above the 2.0% economists expected, data showed on 23 Dec. Private transport inflation hit 8.9% on pricier cars. Officials expect core inflation to pick up in Q1 2027 and see risks tilted to the upside.",
-      "why": "A pickup in price pressures heading into 2027 leaves MAS less room to loosen policy at its January review.",
-      "src": [
-        [
-          "AsiaOne",
-          "https://www.asiaone.com/singapore/singapores-core-inflation-rises-2026-november",
-          "23 Dec"
-        ],
-        [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/economy/policy/articles/singapore-inflation-rises-more-expected-055348617.html",
-          "23 Dec"
-        ],
-        [
-          "Xinhua",
-          "https://english.news.cn/20261223/161227d8baf042e1b4f0442a77d68920/c.html",
-          "23 Dec"
-        ]
-      ]
     }
   ],
   "week": [
-    {
-      "dow": "Sun",
-      "day": "27",
-      "mon": "Dec",
-      "ev": "China industrial profits",
-      "note": "November data, 9:30am SGT",
-      "key": false
-    },
     {
       "dow": "Mon",
       "day": "28",
