@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Morning edition",
-    "updated": "2026-12-27T23:56:08Z"
+    "updated": "2026-12-28T02:49:45Z"
   },
   "tape": [
     {
@@ -288,8 +288,25 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+          "28 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "Fed minutes due 30 Dec may steer how fast Singapore home loan rates climb",
       "sum": "Minutes of the Fed's unanimous 9 Dec hike to 4-4.25% land on 30 Dec, after 17 of 18 officials pencilled in two or three increases in 2027. Some analysts expect three-month compounded SORA, used to price many Singapore home loans, to rise from about 1.4% in December to 1.56% in the first quarter of 2027.",
