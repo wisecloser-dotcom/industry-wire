@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2026-12-28T04:54:53Z"
+    "label": "Evening edition",
+    "updated": "2026-12-28T10:58:18Z"
   },
   "tape": [
     {
@@ -34,17 +34,17 @@
     },
     {
       "name": "Brent crude",
-      "val": "$90.25/bbl",
-      "chg": "−0.61%",
-      "dir": "down",
-      "asof": "Mon 28 Dec, 9:40am SGT"
+      "val": "$90.87/bbl",
+      "chg": "+0.08%",
+      "dir": "up",
+      "asof": "Mon 28 Dec, 4:21pm SGT"
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,600",
-      "chg": "−1.4%",
+      "val": "~$48,200",
+      "chg": "−3.2%",
       "dir": "down",
-      "asof": "Mon 28 Dec, 11:55am SGT, 24h"
+      "asof": "Mon 28 Dec, 6:55pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -55,24 +55,24 @@
     },
     {
       "name": "Kospi",
-      "val": "5,196.11",
-      "chg": "−0.96%",
+      "val": "5,139.09",
+      "chg": "−2.05%",
       "dir": "down",
-      "asof": "Mon 28 Dec, 10:50am SGT"
+      "asof": "Mon 28 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "China chip curbs rattle Asian markets",
-      "t": "as Kospi and Hang Seng drop about 1%, US futures slip, and Singapore charges Megaspeed over US$161.8M of Nvidia servers."
+      "b": "US strikes Cuban drone sites in Havana",
+      "t": "unsettling markets as US futures slip, oil briefly spikes $1 and Havana calls the attack a breach of international law."
     },
     {
-      "b": "Trump steps up his attack on the Fed",
-      "t": "calling it America's most dangerous enemy before Wednesday's minutes, while a Bank of Japan summary leans toward further rate hikes."
+      "b": "China chip curbs law hammers Asian tech",
+      "t": "with Hang Seng Tech down 3.5%, Kospi 2% and SMIC and Hua Hong over 5%, as Beijing threatens countermeasures."
     },
     {
-      "b": "Oil eases on US push for Iran talks",
-      "t": "with Brent near $90 as Tehran stays silent and Houthi strikes on Saudi power sites keep Gulf supply risks alive."
+      "b": "Malaysia's king freezes the political status quo",
+      "t": "keeping all ministers in post until Anwar seeks dissolution; a minor cabinet reshuffle is due in Ipoh on Tuesday as the KLCI gains."
     }
   ],
   "sectors": [
@@ -152,26 +152,26 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "Asian chip stocks slide and US futures dip as China curbs head for law",
-      "sum": "Seoul's Kospi fell 0.96% and Hong Kong's Hang Seng 1.06% by late morning on 28 Dec, with SK Hynix down 2.2% and Alibaba 2.6%, while the Nikkei slipped 0.4%. S&P 500 futures were about 0.3% lower and Nasdaq 100 futures about 0.4% ahead of Wall Street's reopening.",
-      "why": "Thin holiday trading magnifies fears that Chinese retaliation and tighter export rules will hit Asia's chip supply chain and AI-linked earnings.",
+      "new": false,
+      "h": "Asia ends lower and US futures slip as chip curbs and a Cuba strike sour the mood",
+      "sum": "Seoul's Kospi closed 2.1% lower at 5,139.09 and Hong Kong's Hang Seng fell 1.38% to 22,383 on 28 Dec, while the Nikkei slipped 0.5%. S&P 500 futures were about 0.5% lower and Nasdaq 100 futures about 1% lower in Europe's morning, and gold futures fell about 1% to $3,612 an ounce.",
+      "why": "Thin year-end trading is magnifying shocks from tighter US chip rules and fresh geopolitical risk ahead of Wednesday's Fed minutes.",
       "src": [
         [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html",
+          "AP via KSAT",
+          "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
           "28 Dec"
         ],
         [
-          "MLQ.ai",
-          "https://mlq.ai/news/hang-seng-falls-11-and-kospi-1-as-hyundai-motor-drops-44-in-seoul/",
+          "The Standard",
+          "https://thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
           "28 Dec"
         ],
         [
-          "Bloomberg via Swissinfo",
-          "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665",
+          "JBizNews",
+          "https://jbiznews.com/oil-little-changed-gold-stock-futures-slip-after-cuba-strike/",
           "28 Dec"
         ]
       ]
@@ -181,14 +181,14 @@
       "tag": "Outlook",
       "lead": false,
       "new": false,
-      "h": "Wall Street's last week of 2026 brings Fed minutes and $183B of Treasury note sales",
-      "sum": "US markets reopen on 28 Dec after the S&P 500 rose 1.78% in the holiday-shortened week and the 10-year yield closed at 5.04%. The Treasury sells $69B of two-year and $70B of five-year notes on Monday and $44B of seven-year notes on Tuesday, minutes of the 9 Dec Fed hike follow on Wednesday, and markets close on 1 Jan.",
-      "why": "With futures pricing roughly an 85% chance of a January hike, the minutes and auctions could set the tone for 2027 rate bets.",
+      "h": "Treasury sells $139B of two- and five-year notes today as markets await Fed minutes",
+      "sum": "The Treasury auctions $69B of two-year notes at 11:30am ET and $70B of five-year notes at 1pm ET on 28 Dec, then $44B of seven-year notes on Tuesday. The 10-year yield traded near 5.01% in Asian and early European hours, and minutes of the 9 Dec Fed hike follow at 2pm ET on Wednesday.",
+      "why": "With futures pricing about an 85% chance of a January hike, auction demand and the minutes could set the tone for 2027 rate bets.",
       "src": [
         [
-          "Kalkine",
-          "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
-          "24 Dec"
+          "FinancialMarkets.com",
+          "https://www.financialmarkets.com/article/the-treasury-sells-139-billion-of-two--and-five-year-notes-today-the-morning-bro",
+          "28 Dec"
         ],
         [
           "The Inference",
@@ -196,9 +196,9 @@
           "27 Dec"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/investing/2026/12/23/the-fed-s-preferred-core-inflation-metric-just-hit-a-three-year-high-increasing-the-odds-of-a-rate-hike-in-january/",
-          "23 Dec"
+          "Kalkine",
+          "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
+          "24 Dec"
         ]
       ]
     },
@@ -228,40 +228,45 @@
       "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "China chip curbs will become law without Trump's signature after he drops his pledge",
-      "sum": "Trump said on 27 Dec he will not sign the Export Controls Modernization Act but will not veto it, so it is set to become law once his deadline passes on 1 Jan. It bars licences for Nvidia's Blackwell chips to China, lets Congress review H200 sales, requires chip location tracking and presses US allies to curb chipmaking tool sales.",
-      "why": "Nvidia loses a path to China for its best chips and toolmakers such as ASML face pressure, while Beijing weighs rare earth retaliation.",
+      "h": "Asian chipmakers slump as US curbs on China sales near law and Beijing vows to respond",
+      "sum": "Hua Hong fell 6.4% and SMIC 5.6% in Hong Kong on 28 Dec, dragging the Hang Seng Tech index down 3.48%, while SK Hynix lost about 3.7% and Kioxia 3.2%. The Export Controls Modernization Act becomes law on 1 Jan without Trump's signature; Beijing has warned of resolute countermeasures and is weighing rare earth curbs.",
+      "why": "The law shuts Nvidia's best chips out of China and raises the risk of retaliation that could disrupt Asia's chip supply chain.",
       "src": [
         [
-          "Investing.com via Yahoo",
-          "https://www.yahoo.com/news/politics/articles/trump-says-won-t-sign-224604062.html",
-          "27 Dec"
+          "The Standard",
+          "https://thestandard.com.hk/finance/article/352482/Hong-Kong-tech-stocks-slide-as-trading-resumes-after-Christmas-holiday",
+          "28 Dec"
         ],
         [
-          "TNND via KUTV",
-          "https://kutv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-          "27 Dec"
+          "Fortune",
+          "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+          "28 Dec"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
-          "27 Dec"
+          "Korea JoongAng Daily",
+          "https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246",
+          "28 Dec"
         ]
       ]
     },
     {
       "s": "tech",
-      "tag": "Setback",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "S&P cuts Nvidia's credit rating to AA- over oversight gaps and export probes",
-      "sum": "S&P Global Ratings lowered Nvidia one notch to AA- and kept a negative outlook, citing weak senior management oversight and export-compliance investigations while still calling its finances strong. Nvidia has disclosed material weaknesses in reporting controls, which it says caused no misstatements, and set up a board committee on export compliance in November.",
-      "why": "A governance cloud over the AI chip leader adds to pressure from export probes just as US curbs on China sales tighten.",
+      "new": true,
+      "h": "China's legislature takes up its first comprehensive AI law at its year-end session",
+      "sum": "A draft artificial intelligence law with six chapters and 81 articles went to the NPC Standing Committee for a first reading on 28 Dec. It sets tiered oversight with special rules for critical AI, security risk controls across the AI lifecycle and penalties for breaches. The session, running to 31 Dec, also reviews a draft financial law.",
+      "why": "A national AI law would replace piecemeal rules with binding obligations for Chinese AI developers just as US chip curbs tighten.",
       "src": [
         [
-          "AP via Honolulu Star-Advertiser",
-          "https://www.staradvertiser.com/2026/12/22/breaking-news/sp-downgrades-nvidia-amid-governance-concerns-export-scrutiny/",
-          "22 Dec"
+          "PANews",
+          "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814",
+          "28 Dec"
+        ],
+        [
+          "CGTN",
+          "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html",
+          "24 Dec"
         ]
       ]
     },
@@ -290,7 +295,7 @@
       "s": "banking",
       "tag": "Policy",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "Trump calls the Fed America's 'most dangerous enemy' and demands rate cuts",
       "sum": "Trump wrote on Truth Social on 27 Dec that the Federal Reserve, not China or Russia, is the country's \"biggest and most dangerous enemy,\" and said the US should have the world's lowest rates. The Fed has hiked twice this year, most recently to 4-4.25% on 9 Dec; Trump has so far spared its chair, his pick Kevin Warsh.",
       "why": "Open attacks on the Fed days before its minutes stoke doubts about its independence, a risk for Treasury yields, the dollar and bank funding costs.",
@@ -311,19 +316,24 @@
       "s": "banking",
       "tag": "Rates",
       "lead": false,
-      "new": true,
-      "h": "BOJ summary leans toward further hikes as the weak yen weighs on policymakers",
-      "sum": "A summary of the Bank of Japan's 17-18 Dec meeting, when the board voted 7-2 to raise its policy rate to 1.5%, showed members debating how the weak yen feeds inflation and leaning toward more hikes without setting a pace. One warned delaying was risky as the yen fell; the yen traded near 162 per dollar on Monday.",
-      "why": "Further Japanese hikes would lift yields at home and could pull Japanese money back from overseas bond markets, affecting global borrowing costs.",
+      "new": false,
+      "h": "Yen slides to its weakest since July as a BOJ summary leans toward more hikes",
+      "sum": "The dollar rose to about 162.7 yen on 28 Dec, the yen's weakest level since July, when it touched 163.99 and Japan and the US intervened. A summary of the BOJ's 17-18 Dec meeting, which raised rates to 1.5% by a 7-2 vote, showed members debating the weak yen's inflation impact and leaning toward further hikes.",
+      "why": "A weaker yen raises intervention risk and the odds of faster Japanese hikes, which could pull Japanese money home from global bond markets.",
       "src": [
         [
-          "investingLive",
-          "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+          "Longbridge",
+          "https://longbridge.com/en/news/309858635",
           "28 Dec"
         ],
         [
           "FXStreet",
           "https://www.fxstreet.com/news/boj-summary-of-opinions-highlighted-the-debate-about-the-inflationary-impact-of-the-weak-yen-202612280211",
+          "28 Dec"
+        ],
+        [
+          "investingLive",
+          "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
           "28 Dec"
         ]
       ]
@@ -359,24 +369,24 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Coinbase exploit drained about $86M as its shares face a first post-hack session",
-      "sum": "Coinbase said attackers used a deposit-processing bug on 25 Dec to take a small amount of corporate cash; customer funds were unaffected, the flaw is patched and it is pursuing those responsible. On-chain data show about $86M withdrawn, mostly USDC, more than its $61.7M operating income last quarter, The Block said. Bybit froze about 604,000 USDC.",
+      "h": "Coinbase shares drop about 5% premarket in their first session since the Christmas hack",
+      "sum": "Coinbase fell about 5% in US premarket trade on 28 Dec, its first session since attackers used a deposit-processing bug on 25 Dec to take corporate cash. It has not disclosed the loss; on-chain trackers estimate about $86M, mostly USDC. Customer funds were unaffected, and about 604,000 USDC was frozen at Bybit.",
       "why": "A breach at the largest US-listed exchange, even with customer money safe, revives scrutiny of crypto platforms' security controls.",
       "src": [
+        [
+          "TipRanks",
+          "https://www.tipranks.com/news/why-coinbase-stock-coin-is-falling-in-premarket-trading-today-december-28",
+          "28 Dec"
+        ],
         [
           "The Block",
           "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
           "26 Dec"
         ],
         [
-          "Reuters via GV Wire",
-          "https://gvwire.com/2026/12/27/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/",
+          "Stocktwits",
+          "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl",
           "27 Dec"
-        ],
-        [
-          "Crypto Briefing",
-          "https://cryptobriefing.com/bybit-freezes-usdc-coinbase-exploit/",
-          "26 Dec"
         ]
       ]
     },
@@ -385,10 +395,15 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "Bitcoin slips below its realized price as US ETFs head for a first year of outflows",
-      "sum": "Bitcoin fell about 1.4% to roughly $48,600 by midday Monday in Asia, about 4% below its Christmas Day high of $50,681 and under its realized price near $49,490, FinScans reported. US spot bitcoin funds took in about $281.7M on 24 Dec, but 2026 net outflows total about $7.45B, Farside data cited by Cryptonews show.",
+      "h": "Bitcoin slides toward $48,000 as US spot ETFs head for their first year of outflows",
+      "sum": "Bitcoin fell more than 2% on 28 Dec to about $48,100, and ether lost 2.7% to about $1,534. Bitcoin sits below its realized price near $49,490, and 2026 net outflows from US spot bitcoin funds total about $7.45B, Farside data cited by Cryptonews show, despite inflows of about $281.7M on 24 Dec.",
       "why": "Fading institutional demand removes a key prop for crypto prices and a growth engine for fund issuers such as BlackRock and Fidelity.",
       "src": [
+        [
+          "Ukrmedia",
+          "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/",
+          "28 Dec"
+        ],
         [
           "FinScans",
           "https://finscans.com/news/2026/12/28/bitcoin-slips-to-48500-as-historical-year-end-weakness",
@@ -402,25 +417,35 @@
       ]
     },
     {
-      "s": "fintech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "Treasury finalises GENIUS Act rules giving state stablecoin issuers a year's grace",
-      "sum": "Treasury's final rule, published on 23 Dec, sets how states can be certified as running stablecoin regimes substantially similar to federal ones. State issuers with $10B or less outstanding that were issuing before 1 Dec 2026 get a safe harbor from 18 Jan 2027 until as late as 18 Jan 2028, with new issuance capped at twice the prior year's.",
-      "why": "The rules decide whether smaller issuers can stay under state oversight or must shift to the federal regime.",
+      "s": "biotech",
+      "tag": "Policy",
+      "lead": true,
+      "new": true,
+      "h": "Medicare's negotiated prices for 15 drugs, including Ozempic, take effect on 1 Jan",
+      "sum": "Medicare's second round of negotiated prices starts on 1 Jan, cutting 30-day costs for 15 drugs by 38% to 85% from 2024 list prices; semaglutide falls 71% to $274. CMS says 2024 net spending would have been about $12B, or 44%, lower. Novo also cuts US list prices of Ozempic, Wegovy and Rybelsus to $675 a month that day.",
+      "why": "Deeper government price cuts on blockbusters squeeze US revenue for Novo, GSK, Pfizer and AstraZeneca as Medicare widens negotiation.",
       "src": [
         [
-          "Forbes",
-          "https://www.forbes.com/sites/digital-assets/2026/12/23/treasury-just-gave-state-licensed-stablecoin-issuers-a-year-of-breathing-room-and-a-hard-cap-on-growth/",
-          "23 Dec"
+          "CMS",
+          "https://www.cms.gov/files/document/fact-sheet-negotiated-prices-ipay-2027.pdf",
+          "25 Nov"
+        ],
+        [
+          "MedPath",
+          "https://trial.medpath.com/news/medicare-s-second-round-of-negotiated-prices-takes-effect-jan-1-cutting-semaglutide-to-274-a-month",
+          "26 Dec"
+        ],
+        [
+          "Novo Nordisk via PR Newswire",
+          "https://www.prnewswire.com/news-releases/novo-nordisk-announces-significant-reduction-in-us-list-price-for-wegovy-ozempic-and-rybelsus-semaglutide-medicines-building-on-continued-efforts-to-expand-access-302695705.html",
+          "24 Feb"
         ]
       ]
     },
     {
       "s": "biotech",
       "tag": "Regulatory",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "FDA grants priority review to Merck and Moderna's personalised mRNA melanoma therapy",
       "sum": "The FDA accepted the application for intismeran autogene with Keytruda after surgery for high-risk stage IIB to IV melanoma, setting a 28 June 2027 decision date. In the phase 3 INTerpath-001 trial of 1,137 patients, the combination cut the risk of recurrence or death by 42% versus Keytruda alone.",
@@ -435,27 +460,6 @@
           "Zacks via Yahoo Finance",
           "https://finance.yahoo.com/healthcare/articles/fda-accepts-merck-modernas-filing-151900633.html",
           "23 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "biotech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "AbbVie licenses China's Raynovent obesity drug in a deal worth up to $2.2B",
-      "sum": "AbbVie will pay Guangdong Raynovent $150M upfront and up to $2.05B in milestones, plus royalties, for rights outside Greater China to RAY1225, a GLP-1/GIP drug dosed every two weeks. In a 52-week Chinese phase 3 trial, the 9mg dose cut body weight by 22.2% versus 1.8% on placebo. Viking Therapeutics shares fell about 28%.",
-      "why": "Big drugmakers keep turning to Chinese biotechs for obesity assets, cooling takeover hopes for US rivals such as Viking.",
-      "src": [
-        [
-          "Fierce Biotech",
-          "https://www.fiercebiotech.com/biotech/abbvie-pay-150m-upfront-phase-3-biweekly-zepbound-rival",
-          "21 Dec"
-        ],
-        [
-          "Stocktwits",
-          "https://stocktwits.com/news-articles/markets/equity/vktx-gpcr-mbx-stocks-drop-this-christmas-week-as-abb-vie-raynovent-obesity-drug-deal-cools-takeover-talk/cNdldpERaJr",
-          "24 Dec"
         ]
       ]
     },
@@ -482,27 +486,27 @@
     },
     {
       "s": "energy",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": true,
-      "h": "Oil slips toward $90 after a US letter seeking direct talks with Iran comes to light",
-      "sum": "Brent fell 0.61% to $90.25 a barrel early on 28 Dec after Axios reported that JD Vance and Scott Bessent wrote to Tehran proposing direct talks within days, without immediate sanctions or blockade relief. Tehran has not publicly responded and says Hormuz curbs stay until conditions such as ending the US blockade are met.",
-      "why": "Any opening toward talks could eventually ease Hormuz restrictions that have choked Gulf exports, tanker traffic and insurance since February.",
+      "h": "Oil spikes briefly on the Cuba strike, then steadies as Iran confirms a US message",
+      "sum": "Brent and WTI jumped about $1 after Trump announced the Cuba strike, then fell back; at 08:21 GMT Brent was up 0.08% at $90.87 and WTI up 0.21% at $81.10. Iran's foreign ministry confirmed receiving a US message about three weeks ago and said its own written proposal could be a starting point for diplomacy.",
+      "why": "Cuba is a net oil importer, so supply risk still centres on Hormuz, where Iran keeps curbs until its conditions are met.",
       "src": [
         [
-          "Axios",
-          "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
-          "27 Dec"
-        ],
-        [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40455589/oil-falls-as-us-push-for-direct-talks-with-iran-reduces-middle-east-tensions",
+          "Reuters via NewsBreak",
+          "https://www.newsbreak.com/reuters-555486/5094313321501-brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks",
           "28 Dec"
         ],
         [
-          "Iran International",
-          "https://www.iranintl.com/en/202612273098",
-          "27 Dec"
+          "Thursday Times",
+          "https://thursdaytimes.com/2026/12/28/news/international/iran-confirms-us-message-after-reports-of-vance-bessent-letter/",
+          "28 Dec"
+        ],
+        [
+          "Arab News",
+          "https://arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+          "28 Dec"
         ]
       ]
     },
@@ -511,24 +515,24 @@
       "tag": "Event",
       "lead": false,
       "new": false,
-      "h": "Houthi strikes hit Saudi power sites as Iran claims tankers struck mines near Hormuz",
-      "sum": "Debris from an intercepted Houthi missile killed two women and injured 24 in Riyadh on 26 Dec. On 27 Dec the Houthis claimed strikes on a Riyadh power plant and a Jeddah transmission site, and the Saudi-led coalition said a Jeddah transformer was hit and vowed a firm response. Iran's navies claimed four tankers hit mines near Hormuz, unconfirmed.",
-      "why": "Attacks reaching Saudi cities and grid assets lift the risk premium on Gulf supply, freight and insurance as traders return.",
+      "h": "Houthis claim strikes on Jeddah port and Riyadh power sites as Saudis vow a firm response",
+      "sum": "The Houthis claimed new attacks on Riyadh's Power Station No. 8 and on a power plant, oil tank and container terminal at Jeddah port. The Saudi-led coalition confirmed only a hit on a Jeddah transformer, said it downed three drones and vowed a firm response. UKMTO said a tanker was struck by a projectile off Oman's Khasab on Sunday.",
+      "why": "Attacks reaching Saudi cities, ports and grid assets lift the risk premium on Gulf supply, freight and insurance as traders return.",
       "src": [
+        [
+          "Türkiye Today",
+          "https://www.turkiyetoday.com/region/houthis-hit-sensitive-target-in-riyadh-saudi-coalition-denies-sanaa-palace-strike-3235374",
+          "28 Dec"
+        ],
+        [
+          "Arab News",
+          "https://arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+          "28 Dec"
+        ],
         [
           "Asharq Al-Awsat",
           "https://english.aawsat.com/gulf/5357151-civil-defense-2-women-killed-24-injured-debris-intercepted-houthi-missile-riyadh",
           "26 Dec"
-        ],
-        [
-          "SBS News",
-          "https://news.sbs.co.kr/english/article.do?news_id=N1008911739",
-          "28 Dec"
-        ],
-        [
-          "Xinhua",
-          "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html",
-          "27 Dec"
         ]
       ]
     },
@@ -550,8 +554,45 @@
     },
     {
       "s": "autos",
-      "tag": "M&A watch",
+      "tag": "Policy",
       "lead": true,
+      "new": false,
+      "h": "Carmakers still lack guidance days before Trump's threatened 50% tariff on Canada",
+      "sum": "Trump has said tariffs on Canadian cars, trucks, parts and steel rise to 50% on 1 Jan, but officials at four major carmakers told The Detroit News they had received no filings or implementation guidance, and no deal had been signed as of 22 Dec. US trade envoy Jamieson Greer says talks are at the \"five-yard line\".",
+      "why": "A doubling would raise costs on Canada-built vehicles and put tariffs on parts for the first time, disrupting North American supply chains.",
+      "src": [
+        [
+          "CBT News",
+          "https://www.cbtnews.com/automakers-await-clarity-50-tariffs",
+          "21 Dec"
+        ],
+        [
+          "Backfire News via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-50-tariffs-slam-124500038.html",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Forecast",
+      "lead": false,
+      "new": true,
+      "h": "Hyundai Motor tumbles as much as 7% on warnings of a fourth-quarter profit miss",
+      "sum": "Hyundai Motor fell as much as 7.04% to 303,500 won on 28 Dec, after a 23.2% five-day rally. Hanwha Investment & Securities forecast fourth-quarter operating profit of 1.446 trillion won, down 14.7% from a year earlier and 40.9% below consensus. A strong won, higher raw material costs and global sales down 5.9% in November weigh on results.",
+      "why": "A miss at Korea's largest carmaker would signal that currency swings, costs and weak sales are squeezing margins across the industry.",
+      "src": [
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/market/2026/12/28/hyundai-motor-tumbles-up-to-7-percent-on-earnings-shock",
+          "28 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "M&A watch",
+      "lead": false,
       "new": false,
       "h": "Nissan gives back 6% as reported Honda capital tie-up talks stay unconfirmed",
       "sum": "Nissan fell 6.39% to ¥263.30 in Tokyo on Monday morning, Nikkei reported, after jumping more than 20% last week on reports that Honda is discussing an investment in Nissan and possible future integration. Neither has confirmed the reports; Nissan is cutting 20,000 jobs and closing seven plants, and is also negotiating an engine partnership with Toyota.",
@@ -570,43 +611,6 @@
         [
           "SBS News",
           "https://news.sbs.co.kr/english/article.do?news_id=N1008909807",
-          "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Product",
-      "lead": false,
-      "new": true,
-      "h": "BYD gives 3 million cars free city driver assistance in an over-the-air update",
-      "sum": "BYD began rolling out city navigation for God's Eye C, its entry-level camera-and-radar driver-assistance tier, on 27 Dec, free for life, covering about 3 million cars in three batches through end-February. The Level 2 system needs hands on the wheel, and BYD says it is weaker in heavy rain and low light.",
-      "why": "Bundling advanced driver assistance free on cheap models raises the bar for rivals and undercuts carmakers that charge for such software.",
-      "src": [
-        [
-          "CarNewsChina",
-          "https://carnewschina.com/2026/12/27/byd-brings-city-navigation-to-3-million-cars-without-lidar-free-for-life",
-          "27 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Carmakers still lack guidance days before Trump's threatened 50% tariff on Canada",
-      "sum": "Trump has said tariffs on Canadian cars, trucks, parts and steel rise to 50% on 1 Jan, but officials at four major carmakers told The Detroit News they had received no filings or implementation guidance, and no deal had been signed as of 22 Dec. US trade envoy Jamieson Greer says talks are at the \"five-yard line\".",
-      "why": "A doubling would raise costs on Canada-built vehicles and put tariffs on parts for the first time, disrupting North American supply chains.",
-      "src": [
-        [
-          "CBT News",
-          "https://www.cbtnews.com/automakers-await-clarity-50-tariffs",
-          "21 Dec"
-        ],
-        [
-          "Backfire News via Yahoo Finance",
-          "https://finance.yahoo.com/economy/policy/articles/trump-says-50-tariffs-slam-124500038.html",
           "25 Dec"
         ]
       ]
@@ -657,20 +661,15 @@
       "s": "retail",
       "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "UK Boxing Day footfall falls 11% as heavy rain keeps shoppers off high streets",
-      "sum": "Footfall across UK shopping destinations was down 11% year on year by 5pm on Boxing Day, with high streets down 15.5%, retail parks 10.8% and shopping centres 2%, MRI Software data showed. Barclays expects Boxing Day spending of £3bn, down from £3.6bn last year, even though more adults said they planned to shop the sales.",
-      "why": "A weak start to the sales adds to strain on UK high street retailers after a year of tight household budgets.",
+      "new": true,
+      "h": "Retailers expect nearly a fifth of holiday sales back as return rules get stricter",
+      "sum": "Retailers surveyed by UPS's Happy Returns expect 19% of holiday sales to be returned, Fortune reported on 28 Dec. US shoppers sent back $706B of goods in 2025, Appriss Retail data show, of which $100B was fraud or abuse. Amazon may charge frequent returners shipping fees, and Home Depot cut its holiday decor return window to 30 days.",
+      "why": "Returns erode holiday margins, pushing chains to tighten policies and add fees even at the risk of irritating shoppers.",
       "src": [
         [
-          "PA via Yahoo News UK",
-          "https://uk.news.yahoo.com/boxing-day-sales-down-15-192156800.html",
-          "26 Dec"
-        ],
-        [
-          "ITV News",
-          "https://www.itv.com/news/2026-12-26/boxing-day-sales-off-to-steady-start-as-spending-expected-to-fall-this-year",
-          "26 Dec"
+          "Fortune",
+          "https://fortune.com/2026/12/28/holiday-returns-fraud-abuse-100-billion-retailers-shoppers/",
+          "28 Dec"
         ]
       ]
     },
@@ -729,8 +728,34 @@
     },
     {
       "s": "aero",
-      "tag": "Policy",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "h": "US F-35s strike a Havana naval shipyard that Trump says built attack drones",
+      "sum": "US Southern Command F-35s struck a military facility and naval shipyard in the Port of Havana early on 28 Dec, which Trump said housed Cuba's attack drone and missile program. Two US officials told CBS the strike was limited and no more were planned. Cuba called it a violation of international law, and Russia called it unprovoked aggression.",
+      "why": "Direct military action against Cuba opens a new front for US forces and adds geopolitical risk for markets and defence contractors.",
+      "src": [
+        [
+          "Fox News",
+          "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+          "28 Dec"
+        ],
+        [
+          "Lynnwood Times",
+          "https://lynnwoodtimes.com/2026/12/28/cuba-strike/",
+          "28 Dec"
+        ],
+        [
+          "The Standard",
+          "https://www.thestandard.com.hk/world/article/352500/Cuban-government-says-US-attack-violates-international-law",
+          "28 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Policy",
+      "lead": false,
       "new": false,
       "h": "Japan's cabinet approves a record ¥13.4 trillion for defence in its fiscal 2027 budget",
       "sum": "Prime Minister Sanae Takaichi's cabinet approved a record ¥151.7 trillion budget on 25 Dec, including about ¥13.4 trillion, or $83B, for the defence buildup. Funding covers submarines with vertical launch systems and the planned use of overseas AI to support Self-Defense Force decisions, within a five-year ¥66.3 trillion defence plan.",
@@ -750,22 +775,6 @@
           "Particle",
           "https://particle.news/story/japan-approves-record-133891-trillion-defence-budget-and-to-introduce-overseas-ai-for-sdf",
           "25 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "aero",
-      "tag": "Outlook",
-      "lead": false,
-      "new": true,
-      "h": "Taiwan expects arms deliveries to peak in 2027, from HIMARS to Patriots and F-16Vs",
-      "sum": "Taiwan expects weapons deliveries to peak in 2027, the Taipei Times reported on 27 Dec, citing security sources. Due next year are 18 HIMARS launchers, six PAC-3 Patriot systems, three NASAMS and 685 Switchblade 300 drones, with the 55 F-16V jets still owed arriving through 2027 and the first locally built submarine targeting delivery by end-2027.",
-      "why": "A delivery wave means revenue for US makers of F-16s, rocket launchers, Patriots and drones, and sharper deterrence for Taiwan.",
-      "src": [
-        [
-          "Taipei Times",
-          "https://www.taipeitimes.com/News/front/archives/2026/12/27/2003870150",
-          "27 Dec"
         ]
       ]
     },
@@ -795,24 +804,24 @@
       "tag": "Setback",
       "lead": true,
       "new": false,
-      "h": "Vanke's 2.2B yuan note falls due today under a 30-day grace period",
-      "sum": "Holders of China Vanke's 2.22 billion yuan note due 28 Dec voted 95.7% against a three-year repayment delay but 93.8% backed a 30-working-day grace period, results showed on 24 Dec. Vanke is also in talks to sell its SCPG mall unit to PAG-backed Newland at a valuation of about 25 billion yuan, Bloomberg reported.",
+      "h": "Vanke shares crash 13.6% to a record low as a 2.2B yuan note slips into grace period",
+      "sum": "Vanke's Hong Kong shares fell 13.56% to HK$1.53 on 28 Dec, a record low since listing, and its Shenzhen shares hit their lowest in over 20 years. Holders of its 2.22 billion yuan note due that day rejected a second extension but backed a 30-working-day grace period, which runs to 15 Feb 2027.",
       "why": "A default by one of China's largest developers would deepen strain on a property sector that has yet to find a bottom.",
       "src": [
         [
-          "WorldAttention",
-          "https://worldattention.com/stories/december-2026-vanke-22-vanke-mtn005-bondholder-meeting-19551fb3f0",
-          "24 Dec"
+          "Bastille Post via Longbridge",
+          "https://longbridge.com/en/news/309861212",
+          "28 Dec"
+        ],
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/309863477",
+          "28 Dec"
         ],
         [
           "TipRanks",
           "https://www.tipranks.com/news/company-announcements/china-vanke-announces-grace-period-arrangement-for-cn221802-000000-debt-balance-in-2022-fifth-tranche-notes",
           "24 Dec"
-        ],
-        [
-          "The Standard",
-          "https://www.thestandard.com.hk/property/article/352172/Vanke-to-sell-shopping-mall-unit-for-25b-yuan-to-PAG-backed-Newland-Bloomberg",
-          "23 Dec"
         ]
       ]
     },
@@ -857,24 +866,40 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
-      "new": false,
-      "h": "Anwar meets Malaysia's king as Zahid says BN stays and polls must come by June 2027",
-      "sum": "Anwar had his royal audience in Johor Bahru on Monday morning, with an official statement expected afterwards. Umno chief Zahid Hamidi says Sultan Ibrahim decreed that BN ministers keep their posts and that polls be held by June 2027, but the Attorney General's Chambers says ministers are appointed on the prime minister's advice and only he can seek dissolution.",
-      "why": "An early election shortens Anwar's runway for reforms and keeps political risk priced into Malaysian assets.",
+      "new": true,
+      "h": "Malaysia's king keeps Anwar's government in place and approves a minor reshuffle",
+      "sum": "After a nearly two-hour audience in Johor Bahru on 28 Dec, the palace said the government's status quo holds until Anwar advises dissolving Parliament, all ministers and deputy ministers can resume duties, and a minor reshuffle is approved. Anwar will announce it in Ipoh on 29 Dec; Sultan Ibrahim warned he will not entertain party lobbying.",
+      "why": "The decree restores near-term stability after BN's walkout but leaves election timing in Anwar's hands, a key risk for Malaysian assets.",
       "src": [
         [
-          "Bernama via Newswav",
-          "https://newswav.com/article/king-arrives-at-istana-pasir-pelangi-for-audience-with-anwar-A2612_a95oVR",
+          "AsiaOne",
+          "https://www.asiaone.com/malaysia/king-sultan-ibrahim-anwar-status-quo-government-minor-cabinet-reshuffle",
           "28 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid",
+          "Malay Mail",
+          "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-vows-to-uphold-kings-decree-for-national-stability/248766",
           "28 Dec"
         ],
         [
-          "The Rakyat Post",
-          "https://www.therakyatpost.com/news/2026/12/28/who-gets-to-hire-who-gets-to-fire-agc-explains-pms-constitutional-powers/",
+          "Borneo Post",
+          "https://www.theborneopost.com/2026/12/28/anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow-dec-29/",
+          "28 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Singapore factory output jumps 10.8% in November on AI and chip equipment demand",
+      "sum": "Singapore's manufacturing output rose 10.8% year on year in November, up from 6.2% in October, EDB data released on 28 Dec showed; excluding biomedical it grew 14.3%. Precision engineering surged 54.7% on semiconductor equipment and electronics rose 14.4%, while biomedical output fell 15.4%. Seasonally adjusted output rose 1.4% from October.",
+      "why": "AI-driven electronics demand is powering Singapore's industrial rebound, though US chip curbs on China could cloud the outlook.",
+      "src": [
+        [
+          "AsiaOne",
+          "https://www.asiaone.com/singapore-manufacturing-output-november-2026-edb",
           "28 Dec"
         ]
       ]
@@ -910,24 +935,24 @@
       "tag": "Markets",
       "lead": false,
       "new": false,
-      "h": "KLCI edges lower and the ringgit firms slightly as Malaysia awaits word from the palace",
-      "sum": "The FBM KLCI slipped 1.01 points to 1,546.51 in early trade on Monday after a 2% gain last week, and Malacca Securities said gains could be capped until Anwar's royal audience. The ringgit opened at 4.1555 per dollar from 4.157, with analyst Stephen Innes warning US chip curbs could weigh on it given Malaysia's chip supply chain ties.",
-      "why": "Political risk and US chip curbs threaten Malaysia's data-centre boom, keeping AI-linked developers and power suppliers volatile.",
+      "h": "KLCI rises for a fourth session to 1,559.61 as Singapore's STI edges lower",
+      "sum": "The FBM KLCI closed up 12.09 points, or 0.78%, at 1,559.61 on 28 Dec, its fourth straight gain on blue-chip buying, though decliners beat gainers 492 to 450. Hong Leong Bank added 46 sen. Singapore's Straits Times Index slipped 0.10% to 4,821.07, and the ringgit opened at 4.1555 per dollar.",
+      "why": "Steady buying in Malaysian blue chips shows investors looking past political noise, even as US chip curbs weigh on Asian tech.",
       "src": [
         [
-          "The Star",
-          "https://www.thestar.com.my/business/business-news/2026/12/28/slight-dip-on-fbm-klci-amid-slow-post-christmas-trading",
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/28/bursa-malaysia-rises-for-fourth-straight-session-on-blue-chip-buying/248767",
+          "28 Dec"
+        ],
+        [
+          "Business Upturn",
+          "https://businessupturn.com/asia/southeast-asia/singapore/singapore-stocks-edge-down-at-monday-close-as-sti-slips-marginally/",
           "28 Dec"
         ],
         [
           "Malay Mail",
           "https://www.malaymail.com/news/money/2026/12/28/ringgit-opens-marginally-higher-against-us-dollar-as-traders-await-fed-minutes/248692",
           "28 Dec"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/26/bursa-malaysia-eyes-positive-year-end-finish-as-institutional-buying-keeps-stocks-afloat/248548",
-          "26 Dec"
         ]
       ]
     }
@@ -937,32 +962,16 @@
       "dow": "Mon",
       "day": "28",
       "mon": "Dec",
-      "ev": "Vanke note payment due",
-      "note": "2.22 billion yuan note; holders approved a 30-working-day grace period",
-      "key": false
-    },
-    {
-      "dow": "Mon",
-      "day": "28",
-      "mon": "Dec",
-      "ev": "Singapore industrial production",
-      "note": "November manufacturing output",
-      "key": false
-    },
-    {
-      "dow": "Mon",
-      "day": "28",
-      "mon": "Dec",
-      "ev": "China NPC Standing Committee session",
-      "note": "Runs to 31 Dec; draft AI law and financial law on the agenda",
-      "key": false
-    },
-    {
-      "dow": "Mon",
-      "day": "28",
-      "mon": "Dec",
       "ev": "US two- and five-year note auctions",
-      "note": "$69B and $70B; $44B of seven-year notes follow on 29 Dec",
+      "note": "$69B at 11:30am ET and $70B at 1pm ET; $44B of seven-year notes follow on 29 Dec",
+      "key": false
+    },
+    {
+      "dow": "Tue",
+      "day": "29",
+      "mon": "Dec",
+      "ev": "Malaysia cabinet reshuffle announcement",
+      "note": "Anwar unveils a minor reshuffle in Ipoh after the king's decree",
       "key": false
     },
     {
@@ -994,7 +1003,7 @@
       "day": "31",
       "mon": "Dec",
       "ev": "China official PMIs",
-      "note": "December manufacturing and services surveys, 9:30am SGT",
+      "note": "December manufacturing and services surveys, 9:30am SGT; NPC Standing Committee session also closes",
       "key": false
     },
     {
@@ -1009,8 +1018,8 @@
       "dow": "Fri",
       "day": "1",
       "mon": "Jan",
-      "ev": "Chip export bill's signing deadline passes",
-      "note": "Set to become law without Trump's signature; his 50% Canada auto tariff and the EU ban on long-term Russian LNG contracts also start; US markets closed",
+      "ev": "Chip export bill becomes law",
+      "note": "Also starting: Trump's 50% Canada auto tariff, Medicare prices for 15 drugs and the EU ban on long-term Russian LNG contracts; US markets closed",
       "key": true
     },
     {
@@ -1019,6 +1028,14 @@
       "mon": "Jan",
       "ev": "Tesla fourth-quarter deliveries (expected)",
       "note": "Date not confirmed; Visible Alpha consensus about 477,000",
+      "key": false
+    },
+    {
+      "dow": "Mon",
+      "day": "4",
+      "mon": "Jan",
+      "ev": "Singapore advance fourth-quarter GDP",
+      "note": "Advance estimates for Q4 and full-year 2026, 8am",
       "key": false
     },
     {
