@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2026-12-28T23:55:17Z"
+    "label": "Midday edition",
+    "updated": "2026-12-29T04:48:10Z"
   },
   "tape": [
     {
@@ -34,45 +34,45 @@
     },
     {
       "name": "Brent crude",
-      "val": "$90.15/bbl",
-      "chg": "−0.7%",
-      "dir": "down",
-      "asof": "Mon 28 Dec settle, Feb contract"
+      "val": "~$91.1/bbl",
+      "chg": "+1.0%",
+      "dir": "up",
+      "asof": "Tue 29 Dec, noon SGT, Feb contract"
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,970",
-      "chg": "−0.5%",
-      "dir": "down",
-      "asof": "Tue 29 Dec, 8am SGT, 24h"
+      "val": "~$49,140",
+      "chg": "+1.8%",
+      "dir": "up",
+      "asof": "Tue 29 Dec, 12:50pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
-      "val": "4.1655",
-      "chg": "+0.20%",
-      "dir": "up",
-      "asof": "Mon 28 Dec, 6pm"
+      "val": "4.1650",
+      "chg": "−0.01%",
+      "dir": "down",
+      "asof": "Tue 29 Dec, 8am open"
     },
     {
-      "name": "New Fortress Energy",
-      "val": "$5.56",
-      "chg": "+26.65%",
+      "name": "Kospi",
+      "val": "5,200.88",
+      "chg": "+1.2%",
       "dir": "up",
-      "asof": "Mon 28 Dec close"
+      "asof": "Tue 29 Dec, midday"
     }
   ],
   "bigpic": [
     {
-      "b": "Cuba cuts ties after US strikes Havana",
-      "t": "as Trump warns more attacks could follow, though Wall Street dipped only 0.16% and oil settled lower on a stronger dollar."
+      "b": "Asia shrugs off the Cuba strike",
+      "t": "as the Kospi rises 1.2% and Taiwan 1.8% on chip buying, while the UN Security Council prepares an emergency session."
     },
     {
-      "b": "China chip law lands on Friday",
-      "t": "with Beijing vowing countermeasures; rare earth miners jumped as much as 19% while the chip index still closed 0.8% higher."
+      "b": "Pentagon clears China's top memory maker",
+      "t": "dropping CXMT from its military companies list days before tighter US chip export curbs take effect on Friday."
     },
     {
-      "b": "Weak bond demand ahead of Fed minutes",
-      "t": "as two-year notes sold at 4.864%, the highest auction yield since May 2024, with markets bracing for a January hike."
+      "b": "Anwar sidelines Zahid in a mini reshuffle",
+      "t": "naming Fadillah sole deputy prime minister, as Malaysian stocks extend year-end gains and the ringgit holds near 4.165."
     }
   ],
   "sectors": [
@@ -154,25 +154,20 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Wall Street edges lower as the Cuba strike and China chip law cool year-end buying",
-      "sum": "The S&P 500 fell 0.16% to 7,418.97 on 28 Dec, the Nasdaq 0.38% to 25,090.63 and the Dow 0.11% to 50,481.92, after the index's first two-week winning streak since early September. Cruise lines and airlines led losses, the VIX rose 5.4% to 15.62 and the 10-year yield eased to 5.03%.",
-      "why": "Thin holiday trading leaves stocks sensitive to geopolitical and trade shocks ahead of Wednesday's Fed minutes and Friday's market holiday.",
+      "new": true,
+      "h": "Asian stocks rebound as Cuba fears ease and chipmakers rally",
+      "sum": "Asian markets rose on 29 Dec as the lack of a Cuban response calmed nerves: by midday the Kospi was up 1.2% at 5,200.88, Taiwan's Taiex 1.8%, the Hang Seng 1.1% and the Nikkei 0.7%. SK Hynix gained 2.7% and MediaTek 4.5%. US futures were little changed after Monday's 0.16% dip in the S&P 500.",
+      "why": "The bounce suggests investors see the Cuba strike as contained, shifting focus back to Fed minutes and Friday's US chip curbs.",
       "src": [
         [
-          "AP via KRMG",
-          "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/",
-          "28 Dec"
+          "AP via ClickOnDetroit",
+          "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/",
+          "29 Dec"
         ],
         [
-          "AP via WPTF",
-          "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
-          "28 Dec"
-        ],
-        [
-          "Ad Hoc News",
-          "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-monday-5-40-prozent-higher-at-15-62-as-risks-return/70707891",
-          "28 Dec"
+          "Kaohoon International",
+          "https://kaohooninternational.com/markets/597358",
+          "29 Dec"
         ]
       ]
     },
@@ -206,6 +201,27 @@
       "s": "tech",
       "tag": "Policy",
       "lead": true,
+      "new": true,
+      "h": "Pentagon drops China's top memory maker CXMT from its military companies list",
+      "sum": "The Defense Department removed ChangXin Memory Technologies, China's largest DRAM maker, from its Section 1260H list of Chinese military companies in a Federal Register notice published on 29 Dec. Micron closed 1.8% lower on 28 Dec, while CXMT rose 0.7% in Shanghai on Tuesday. Huawei, BYD and Tencent remain on the list.",
+      "why": "Delisting eases US limits on a fast-growing rival to Micron and SK Hynix, though new export controls still threaten its access to chip tools.",
+      "src": [
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html",
+          "28 Dec"
+        ],
+        [
+          "AP via ClickOnDetroit",
+          "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/",
+          "29 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Policy",
+      "lead": false,
       "new": false,
       "h": "Chip curbs law takes effect Friday as rare earth miners soar on China retaliation fears",
       "sum": "Trump said on 27 Dec he will let the Export Controls Modernization Act become law without his signature, tightening Chinese access to advanced chips and chipmaking tools from 1 Jan. Beijing vowed resolute countermeasures. On 28 Dec Critical Metals jumped 19.4% and USA Rare Earth 13.1%; Micron fell 1.8%, but the PHLX chip index closed 0.84% higher.",
@@ -232,7 +248,7 @@
       "s": "tech",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Google bars its Gemini models from breaking encryption, following OpenAI and Anthropic",
       "sum": "Google said on 27 Dec it is rolling out safeguards on its Gemini Carbon and Neon models to block requests aimed at weakening widely used cryptography, after talks with the US government. Anthropic set a similar ban on 8 Dec and OpenAI on 17 Dec, after their tests reportedly exposed weaknesses in existing cryptography.",
       "why": "AI-driven code breaking threatens the encryption behind banking, the internet and crypto assets, speeding a costly shift to post-quantum security.",
@@ -250,31 +266,26 @@
       ]
     },
     {
-      "s": "tech",
+      "s": "banking",
       "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "China's legislature takes up its first comprehensive AI law at its year-end session",
-      "sum": "A draft artificial intelligence law with six chapters and 81 articles went to the NPC Standing Committee for a first reading on 28 Dec. It sets tiered oversight with special rules for critical AI, security risk controls across the AI lifecycle and penalties for breaches. The session, running to 31 Dec, also reviews a draft financial law.",
-      "why": "A national AI law would replace piecemeal rules with binding obligations for Chinese AI developers just as US chip curbs tighten.",
+      "lead": true,
+      "new": true,
+      "h": "US regulators shelve their overhaul of bank liquidity rules, Reuters reports",
+      "sum": "A Fed-led rewrite of post-crisis liquidity rules, which assumed far slower deposit flight than hit Silicon Valley Bank in 2023, has stalled, five people told Reuters, and two said it is unlikely to revive under this administration. Officials split over Treasury Secretary Bessent's push to let collateral pledged at the discount window count toward banks' liquidity buffers.",
+      "why": "Big banks lose hoped-for relief on holding Treasuries, while the Treasury market keeps a steady source of demand.",
       "src": [
         [
-          "PANews",
-          "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814",
-          "28 Dec"
-        ],
-        [
-          "CGTN",
-          "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html",
-          "24 Dec"
+          "Reuters via The Daily Star",
+          "https://thedailystar.net/business/global-economy/news/us-bank-regulators-shelve-long-awaited-liquidity-rules-4372351",
+          "29 Dec"
         ]
       ]
     },
     {
       "s": "banking",
       "tag": "Rates",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "Two-year Treasury auction yield hits its highest since May 2024 as demand weakens",
       "sum": "The Treasury sold $69B of two-year notes at 4.864% on 28 Dec, up from 4.700% in November and the highest since May 2024, as the bid-to-cover ratio fell to 2.47 from 2.65. A $70B five-year sale cleared at 4.888% with cover of 2.26, the lowest since September. $44B of seven-year notes follow on 29 Dec.",
       "why": "Softer demand for government debt as the Fed tightens pushes up funding costs that feed into bank deposits, loans and mortgages.",
@@ -318,27 +329,17 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "Yen slides to its weakest since July as a BOJ summary leans toward more hikes",
-      "sum": "The dollar rose to about 162.7 yen on 28 Dec, the yen's weakest level since July, when it touched 163.99 and Japan and the US intervened. A summary of the BOJ's 17-18 Dec meeting, which raised rates to 1.5% by a 7-2 vote, showed members debating the weak yen's inflation impact and leaning toward further hikes.",
-      "why": "A weaker yen raises intervention risk and the odds of faster Japanese hikes, which could pull Japanese money home from global bond markets.",
+      "s": "fintech",
+      "tag": "Data",
+      "lead": true,
+      "new": true,
+      "h": "Spot bitcoin ETFs head for their first year of net outflows, about $7.4B in 2026",
+      "sum": "US spot bitcoin ETFs have seen about $7.4B of net outflows so far in 2026, putting them on track for their first annual net withdrawal after roughly $57B of inflows over the previous two years, CryptoProwl reported on 28 Dec. Bitcoin hovered near $48,600, and CoinMarketCap's sentiment gauge read 12, deep in 'extreme fear'.",
+      "why": "A first year of ETF outflows signals that the institutional demand behind the last rally has reversed, weighing on prices.",
       "src": [
         [
-          "Longbridge",
-          "https://longbridge.com/en/news/309858635",
-          "28 Dec"
-        ],
-        [
-          "FXStreet",
-          "https://www.fxstreet.com/news/boj-summary-of-opinions-highlighted-the-debate-about-the-inflationary-impact-of-the-weak-yen-202612280211",
-          "28 Dec"
-        ],
-        [
-          "investingLive",
-          "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+          "CryptoProwl via Yahoo Finance",
+          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drives-crypto-market-rebound-173200753.html",
           "28 Dec"
         ]
       ]
@@ -346,8 +347,8 @@
     {
       "s": "fintech",
       "tag": "Markets",
-      "lead": true,
-      "new": true,
+      "lead": false,
+      "new": false,
       "h": "Strategy skips bitcoin purchases and buys back $243M of preferred stock instead",
       "sum": "Strategy bought no bitcoin from 21 to 27 Dec, keeping 855,000 BTC, a filing showed. It raised about $300M selling common stock and spent $242.6M buying back STRC preferred shares, which trade just below their $100 par. Its shares fell about 3.5% on 28 Dec with bitcoin near $48,500, roughly 45% lower this year.",
       "why": "The biggest corporate buyer stepping back removes a steady source of demand and signals strain in the bitcoin treasury model.",
@@ -373,7 +374,7 @@
       "s": "fintech",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Mt. Gox wallets move $1.66B of bitcoin in their first transfer in six months",
       "sum": "Wallets linked to the defunct exchange Mt. Gox sent 34,358 BTC, worth about $1.66B, to new addresses in two transfers on 28 Dec, Arkham data show, their first activity since June. The estate has not explained the move; past transfers sometimes preceded creditor repayments through exchanges such as Kraken and Bitstamp.",
       "why": "A large payout to creditors could add selling pressure to a market already weighed down by fund outflows and weak demand.",
@@ -386,53 +387,6 @@
         [
           "The Crypto Basic",
           "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026/",
-          "28 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Coinbase falls 3.6% in its first session since the Christmas Day hack",
-      "sum": "Coinbase shares fell about 3.6% on 28 Dec, their first session since attackers exploited a deposit-processing bug on 25 Dec to take corporate cash. The company has not disclosed the loss; blockchain trackers estimate $80M to $86M, about 1% of its $8.6B cash at end-September. Customer funds were unaffected and the bug is patched.",
-      "why": "A breach at the largest US-listed exchange, even with customer money safe, revives scrutiny of crypto platforms' security controls.",
-      "src": [
-        [
-          "The Company Chronicle",
-          "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-          "28 Dec"
-        ],
-        [
-          "FinancialMarkets.com",
-          "https://www.financialmarkets.com/article/strategy-and-coinbase-fell-far-harder-than-the-nasdaq-100-on-monday-the-exchange",
-          "28 Dec"
-        ],
-        [
-          "Finbold",
-          "https://finbold.com/coinbase-stock-crashes-below-100-amid-hack-fears/",
-          "28 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "Nomura agrees to sell its Swiss crypto unit Laser Digital to Marex after losses",
-      "sum": "Nomura said on 28 Dec it will sell its entire stake in Laser Digital to UK broker Marex, with closing expected in the first half of 2027; terms were not disclosed. The unit's trading losses contributed to a 10.6 billion yen pretax loss at Nomura's Europe, Middle East and Africa business in late 2025.",
-      "why": "A major Japanese broker retreating from crypto trading shows how volatile markets are testing traditional firms' digital asset ambitions.",
-      "src": [
-        [
-          "Cointelegraph",
-          "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
-          "28 Dec"
-        ],
-        [
-          "The Cryptonomist",
-          "https://en.cryptonomist.ch/2026/12/28/nomura-sells-laser-digital/",
           "28 Dec"
         ]
       ]
@@ -467,7 +421,7 @@
       "s": "biotech",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "J&J completes $2.2B Ollin deal, adding a phase 3 eye drug for wet AMD",
       "sum": "Johnson & Johnson said on 28 Dec it completed its acquisition of Ollin Biosciences for $2.2B upfront plus possible milestones. Ollin's lead drug, OLN324, targets VEGF and Ang2 in wet age-related macular degeneration and diabetic macular edema, which affect more than 40 million people. J&J expects a $0.90 hit to 2026 adjusted EPS.",
       "why": "The deal deepens J&J's push into ophthalmology, betting a two-target drug can win share in a large retinal disease market.",
@@ -509,20 +463,20 @@
       "s": "energy",
       "tag": "Markets",
       "lead": true,
-      "new": false,
-      "h": "Oil settles lower as a stronger dollar outweighs the Cuba strike and Hormuz attacks",
-      "sum": "February Brent settled 0.7% lower at $90.15 a barrel on 28 Dec and WTI fell 1.3% to $79.89 as the dollar strengthened. Kpler said the Cuba strike had minimal market impact. Iran's foreign minister said Hormuz stays shut until Tehran's demands are met, and a maritime centre counts 16 vessels struck since 1 Dec.",
-      "why": "Physical supply, not headlines, is driving prices, as Hormuz curbs offset forecasts of a global glut next year.",
+      "new": true,
+      "h": "Oil climbs 1% after two tankers are hit near Hormuz and US-Iran talks stall",
+      "sum": "Brent rose about 1% to $91.1 a barrel and WTI 1.1% to $80.8 in Asian trade on 29 Dec. Two tankers were struck by unknown projectiles off Oman's Musandam peninsula on 28 Dec, injuring one crew member, UKMTO said. Iran reportedly rejected direct talks unless the US lifts sanctions and ends its naval blockade.",
+      "why": "Repeated strikes on Gulf shipping keep a risk premium in crude despite forecasts of ample supply next year.",
       "src": [
         [
-          "Rigzone",
-          "https://rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article",
-          "28 Dec"
+          "Reuters via Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/world/2026/12/29/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz",
+          "29 Dec"
         ],
         [
-          "FinancialMarkets.com",
-          "https://www.financialmarkets.com/article/washington-asked-iran-for-direct-talks-in-a-letter-a-tanker-was-hit-near-hormuz",
-          "28 Dec"
+          "HDFC Sky",
+          "https://hdfcsky.com/news/brent-crude-oil-price-today-december-29-2026-brent-rises-1percent-to-91-1-on-hormuz-attacks",
+          "29 Dec"
         ]
       ]
     },
@@ -530,7 +484,7 @@
       "s": "energy",
       "tag": "Milestone",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "New Fortress Energy surges 27% as its Mexican floating LNG plant restarts",
       "sum": "New Fortress Energy said on 28 Dec its Fast LNG 1 unit off Altamira, Mexico, is producing again after a turbine failure knocked it offline in September; service restarted on 24 Dec and commissioning continues. Its shares jumped 26.65% to $5.56.",
       "why": "Restarting its flagship export unit restores a key revenue source for New Fortress after a months-long outage.",
@@ -551,7 +505,7 @@
       "s": "energy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "US natural gas slumps below $3 as warmer January forecasts erase the winter premium",
       "sum": "February Henry Hub futures fell below $3/MMBtu on 28 Dec, about 12% under their 24 Dec settlement, as forecasts turned warmer into the second week of January. Lower 48 output has averaged a record 115.81 Bcf a day in December, and storage sits 6.6% above the five-year average.",
       "why": "Cheaper gas squeezes producers' winter earnings but lowers fuel costs for utilities, power generators and LNG exporters.",
@@ -598,7 +552,7 @@
       "s": "autos",
       "tag": "Forecast",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Tesla delivery forecasts range from 477,000 to 495,000 ahead of its Q4 report",
       "sum": "Piper Sandler, RBC and Deutsche Bank expect 482,500 to 495,000 fourth-quarter deliveries, while a Visible Alpha consensus is about 477,000, against 418,227 a year earlier and 486,532 in the third quarter. Tesla usually reports in the first days of January; 2 Jan is likely but unconfirmed.",
       "why": "The figure is an early test of EV demand after a volatile year and a key input for Tesla's valuation.",
@@ -657,6 +611,22 @@
       "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "US holiday retail sales rose 5.7%, led by an 18% jump in electronics, Mastercard says",
+      "sum": "US retail sales excluding autos and gas rose 5.7% from a year earlier between 1 Nov and 20 Dec, Mastercard SpendingPulse said, in figures not adjusted for inflation. Online sales grew 13.7% and in-store 2.9%. Electronics and software led with an 18.4% rise, while apparel gained 3%, jewellery 1% and restaurants 6%.",
+      "why": "Strong online and tech spending favours e-commerce and electronics sellers over mall-based chains heading into January results.",
+      "src": [
+        [
+          "Mastercard",
+          "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+          "22 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "retail",
+      "tag": "Data",
+      "lead": false,
+      "new": false,
       "h": "UK Boxing Day footfall falls 9.4% as high streets suffer the steepest drop",
       "sum": "Visits to UK retail destinations fell 9.4% year on year on Boxing Day, MRI Software data show, with high streets down 13%, retail parks 9% and shopping centres 2.7%. Barclays expected Boxing Day spending of £3.0bn, down from £3.6bn in 2025, though Visa said festive spending rose 4.1% before Christmas.",
       "why": "Weaker post-Christmas traffic squeezes UK chains that rely on clearance sales to shift stock and protect margins.",
@@ -665,22 +635,6 @@
           "365 Retail",
           "https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/",
           "27 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "retail",
-      "tag": "Policy",
-      "lead": false,
-      "new": true,
-      "h": "US states weigh charging big employers such as Walmart and Amazon for staff on Medicaid",
-      "sum": "New Jersey can now charge employers with at least 50 staff up to $725 a year per worker or relative on Medicaid, expected to raise $145M annually; business groups are suing. Similar bills stalled in Colorado and Oregon, while California ordered a study as federal Medicaid cuts loom next year, Stateline reported.",
-      "why": "Fees tied to low-wage staff on public health cover could raise labour costs for big retailers and pressure them on pay.",
-      "src": [
-        [
-          "Stateline via The Bulletin",
-          "https://bendbulletin.com/2026/12/28/states-look-to-fine-walmart-amazon-for-low-wage-workers-on-medicaid",
-          "28 Dec"
         ]
       ]
     },
@@ -709,7 +663,7 @@
       "s": "media",
       "tag": "M&A watch",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "After the $110B Skydance-Warner deal, Netflix and Comcast top media's 2027 M&A watch",
       "sum": "With Skydance's $110B Warner Bros. Discovery deal closed in October, analysts are split on whether Netflix, down over 30% this year, will bid for NBCUniversal once Comcast spins it off, Deadline reported on 28 Dec. Lionsgate is seen in play, while Nexstar's $6B Tegna deal is on hold after a court ruling.",
       "why": "Consolidation is reshaping who owns Hollywood's studios and libraries, setting content costs and streaming competition into 2027.",
@@ -742,18 +696,23 @@
       "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Cuba cuts ties with the US after F-35 strikes on Havana as Trump warns of more",
-      "sum": "After US F-35s hit a Havana shipyard that Trump said housed attack drones, Cuba's foreign minister ended remaining diplomatic ties and ordered US diplomats out. Trump said 'we're not finished' if Cuba does not comply and threatened a more severe attack if it retaliates. Democrats plan a war powers resolution; the UN chief called the strikes illegal.",
+      "h": "UN Security Council to meet on US strikes on Cuba as Trump warns against retaliation",
+      "sum": "Four US F-35s dropped 32 bombs on a Havana shipyard that Trump says housed drone and missile work; Cuba denies having offensive weapons and has cut its remaining diplomatic ties. Trump warned that retaliation would bring a 'crippling' attack, and extra forces went to Guantanamo. The Security Council holds an emergency session on 29 Dec in New York.",
       "why": "A widening confrontation near US shores lifts demand for munitions and air defence while adding risk for Caribbean airlines and cruise lines.",
       "src": [
         [
-          "PBS NewsHour",
-          "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-          "28 Dec"
+          "ABC News",
+          "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+          "29 Dec"
         ],
         [
-          "Yahoo News",
-          "https://www.yahoo.com/news/us/articles/cuba-orders-us-diplomats-country-154824273.html",
+          "AP via ClickOnDetroit",
+          "https://www.clickondetroit.com/business/2026/12/29/asian-shares-advance-despite-losses-in-us-technology-stocks-after-strikes-on-cuba/",
+          "29 Dec"
+        ],
+        [
+          "PBS NewsHour",
+          "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
           "28 Dec"
         ]
       ]
@@ -762,7 +721,7 @@
       "s": "aero",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Nor'easter and Cuba strike snarl US air travel, with over 1,100 flights cancelled",
       "sum": "A powerful storm caused 1,114 cancellations on the US east coast on 28 Dec, with New York and Boston worst hit, and 5,398 US flights were delayed. EASA told airlines to avoid Havana's flight region, American waived fees for Cuba trips and Delta offered rebooking on Caribbean routes. AAA expects over 121 million holiday travellers.",
       "why": "Peak-season disruption raises airline costs for rebooking and crews, while Cuba tensions add a new airspace risk in the Caribbean.",
@@ -828,11 +787,27 @@
     },
     {
       "s": "property",
-      "tag": "Outlook",
+      "tag": "Data",
       "lead": false,
       "new": true,
+      "h": "Hong Kong home prices fall for a second month as buyers turn cautious on rates",
+      "sum": "Hong Kong private home prices fell 0.7% in November from October, Rating and Valuation Department data released on 29 Dec showed, after a revised 0.8% drop in October. Prices are still up 5.4% in the first 11 months, but agents describe a second-half consolidation as buyers grew wary of higher rates and stock market swings.",
+      "why": "A cooling Hong Kong market threatens developers' sales and margins after a 15-month rebound supported by mainland buyers.",
+      "src": [
+        [
+          "Reuters via Business Recorder",
+          "https://www.brecorder.com/news/40455785/hong-kong-home-prices-ease-for-a-second-month-in-november",
+          "29 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Outlook",
+      "lead": false,
+      "new": false,
       "h": "US home price index due today could show a third straight monthly fall",
-      "sum": "S&P Cotality Case-Shiller's October home price data are due at 9am ET on 29 Dec, alongside FHFA's index. The unadjusted national index slipped 0.31% in September, its second monthly drop, though prices were 2.1% higher than a year earlier. Mortgage rates averaged 7.21% in the week to 24 Dec, against 6.18% a year ago.",
+      "sum": "S&P Cotality Case-Shiller's October home price data are due at 9am ET on 29 Dec, or 10pm SGT, alongside FHFA's index. The unadjusted national index slipped 0.31% in September, its second monthly drop, though prices were 2.1% higher than a year earlier. Mortgage rates averaged 7.21% in the week to 24 Dec, against 6.18% a year ago.",
       "why": "Falling prices with mortgage rates above 7% would erode homeowner equity and builder margins without yet restoring affordability.",
       "src": [
         [
@@ -853,49 +828,28 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
-      "h": "Nearly 19,000 Singapore HDB flats become eligible for resale in 2027, up 40%",
-      "sum": "About 18,939 HDB flats in 28 projects will reach their five-year minimum occupation period in 2027, up from 13,480 this year, The Straits Times reported. Yishun leads with 3,638, followed by Tampines and Punggol. HDB resale prices dipped 0.1% to 0.3% in the first nine months of 2026, the first decline since 2019.",
-      "why": "More eligible flats could cool HDB resale prices while feeding upgrader demand for private homes.",
-      "src": [
-        [
-          "Little Big Red Dot",
-          "https://littlebigreddot.com/hdb-flats-mop-2027-yishun-tampines-punggol-bidadari/",
-          "28 Dec"
-        ],
-        [
-          "Straits Times via Head Topics",
-          "https://sg.headtopics.com/news/nearly-19-000-hdb-flats-to-hit-mop-in-2027-many-in-yishun-91078127",
-          "28 Dec"
-        ]
-      ]
-    },
-    {
       "s": "sgmy",
-      "tag": "Policy",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Anwar unveils a minor cabinet reshuffle in Ipoh today under the king's status quo decree",
-      "sum": "Anwar will announce a minor cabinet reshuffle in Ipoh on 29 Dec after the palace said on 28 Dec that the government's status quo holds until he seeks dissolution and all ministers may resume duties. Zahid says BN ministers will return and claims the king wants an election by June 2027, which Malaysiakini says differs from an earlier palace decree.",
-      "why": "The reshuffle steadies the government after BN's walkout, but election timing remains the key political risk for Malaysian assets.",
+      "new": true,
+      "h": "Anwar names Fadillah sole deputy PM and offers Zahid a lesser post in a mini reshuffle",
+      "sum": "In Ipoh on 29 Dec, Anwar said Fadillah Yusof will be Malaysia's only deputy prime minister and offered Umno president Zahid Hamidi a ministerial post in the Prime Minister's Department; Zahid has yet to accept. Zambry Abdul Kadir was dropped from the cabinet, with Lukanisman Awang Sauni becoming higher education minister.",
+      "why": "Demoting Zahid tests whether Umno stays in the coalition, keeping early-election risk in focus for Malaysian assets and policy.",
       "src": [
         [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2026/12/28/anwar-to-announce-minor-cabinet-reshuffle-in-ipoh-tomorrow-as-king-decrees-govt-status-quo/248764",
-          "28 Dec"
+          "The Edge Malaysia",
+          "https://theedgemalaysia.com/node/831235",
+          "29 Dec"
         ],
         [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid",
-          "28 Dec"
+          "The Edge Malaysia",
+          "https://theedgemalaysia.com/node/831237",
+          "29 Dec"
         ],
         [
-          "Malaysiakini",
-          "https://www.malaysiakini.com/news/917257-zahid-bn-ministers-deputy-ministers-to-return-to-govt",
-          "27 Dec"
+          "The Rakyat Post",
+          "https://www.therakyatpost.com/news/2026/12/29/zahid-hamidi-offered-new-role-in-pms-department-malaysia-only-has-one-dpm-now/",
+          "29 Dec"
         ]
       ]
     },
@@ -919,20 +873,20 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": false,
-      "h": "KLCI gains for a fourth day but the ringgit slips as the Cuba strike lifts the dollar",
-      "sum": "The FBM KLCI rose 0.78% to 1,559.61 on 28 Dec on buying in banks such as Public Bank and CIMB, though decliners beat gainers 492 to 450 on thin volume. The ringgit weakened to 4.1655 per dollar at 6pm from 4.1570 on Thursday as the Cuba strike fuelled safe-haven demand.",
-      "why": "Blue-chip buying is holding up Malaysian stocks into year-end, but a softer ringgit shows lingering sensitivity to global risk.",
+      "new": true,
+      "h": "KLCI extends gains on year-end window dressing as the ringgit opens slightly firmer",
+      "sum": "The FBM KLCI rose 0.19% to 1,562.63 by 9.10am on 29 Dec, after four straight gains, helped by year-end window dressing and buying in Maybank, Public Bank and CIMB. The ringgit opened at 4.1650 per dollar from 4.1655, with analysts expecting narrow ranges in thin holiday trade.",
+      "why": "Steady bank buying supports Malaysian stocks into year-end, though the reshuffle and Cuba tensions keep investors cautious.",
       "src": [
         [
           "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/28/bursa-malaysia-rises-for-fourth-straight-session-on-blue-chip-buying/248767",
-          "28 Dec"
+          "https://www.malaymail.com/news/money/2026/12/29/bursa-bucks-regional-gloom-extends-year-end-buying-momentum/248813",
+          "29 Dec"
         ],
         [
           "Malay Mail",
-          "https://www.malaymail.com/news/money/2026/12/28/ringgit-slips-against-us-dollar-as-cuba-strikes-fuel-safe-haven-demand/248773",
-          "28 Dec"
+          "https://www.malaymail.com/news/money/2026/12/29/ringgit-edges-higher-against-us-dollar-but-cuba-tensions-keep-investors-cautious/248796",
+          "29 Dec"
         ]
       ]
     }
@@ -942,16 +896,8 @@
       "dow": "Tue",
       "day": "29",
       "mon": "Dec",
-      "ev": "Malaysia cabinet reshuffle announcement",
-      "note": "Anwar unveils a minor reshuffle in Ipoh after the king's decree",
-      "key": false
-    },
-    {
-      "dow": "Tue",
-      "day": "29",
-      "mon": "Dec",
       "ev": "US Case-Shiller and FHFA home prices",
-      "note": "October data; Case-Shiller at 9am ET",
+      "note": "October data; Case-Shiller at 9am ET, 10pm SGT",
       "key": false
     },
     {
@@ -959,7 +905,7 @@
       "day": "29",
       "mon": "Dec",
       "ev": "US seven-year note auction",
-      "note": "$44B, after weak demand at Monday's two- and five-year sales",
+      "note": "$44B at 1pm ET, after weak demand at Monday's two- and five-year sales",
       "key": false
     },
     {
