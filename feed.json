@@ -1,50 +1,50 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2026-12-30T21:30:21Z"
+    "label": "Morning edition",
+    "updated": "2026-12-30T23:54:59Z"
   },
   "tape": [
     {
       "name": "S&P 500",
-      "val": "7,393.40",
-      "chg": "−0.34%",
+      "val": "7,331.44",
+      "chg": "−0.84%",
       "dir": "down",
-      "asof": "Tue 29 Dec close"
+      "asof": "Wed 30 Dec close"
     },
     {
       "name": "Nasdaq Comp.",
-      "val": "24,936.33",
-      "chg": "−0.61%",
+      "val": "24,729.82",
+      "chg": "−0.83%",
       "dir": "down",
-      "asof": "Tue 29 Dec close"
+      "asof": "Wed 30 Dec close"
     },
     {
       "name": "Dow Jones",
-      "val": "50,455.94",
-      "chg": "−0.05%",
+      "val": "49,962.51",
+      "chg": "−0.98%",
       "dir": "down",
-      "asof": "Tue 29 Dec close"
+      "asof": "Wed 30 Dec close"
     },
     {
       "name": "VIX",
-      "val": "15.55",
-      "chg": "+0.78%",
+      "val": "16.82",
+      "chg": "+8.17%",
       "dir": "up",
-      "asof": "Tue 29 Dec close"
+      "asof": "Wed 30 Dec close"
     },
     {
       "name": "Brent crude",
-      "val": "~$88.35/bbl",
-      "chg": "−1.1%",
+      "val": "~$87.03/bbl",
+      "chg": "−2.62%",
       "dir": "down",
-      "asof": "Wed 30 Dec, 12:20pm SGT, Feb contract"
+      "asof": "Wed 30 Dec settle"
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,760",
-      "chg": "+1.0%",
+      "val": "~$49,930",
+      "chg": "+3.9%",
       "dir": "up",
-      "asof": "Wed 30 Dec, 7pm SGT, 24h"
+      "asof": "Thu 31 Dec, 7:50am SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -54,25 +54,25 @@
       "asof": "Wed 30 Dec, 6pm MYT"
     },
     {
-      "name": "Nikkei 225",
-      "val": "61,060.46",
-      "chg": "+0.5%",
-      "dir": "up",
+      "name": "Nvidia",
+      "val": "$136.67",
+      "chg": "−2.46%",
+      "dir": "down",
       "asof": "Wed 30 Dec close"
     }
   ],
   "bigpic": [
     {
-      "b": "Asia's chip-heavy markets end 2026 bruised",
-      "t": "as the Kospi finishes 43% below its June record and Samsung posts its worst quarter since 2000, while the Nikkei gains over 20%."
+      "b": "Fed minutes point to more 2027 hikes",
+      "t": "as almost all officials back further increases and a couple are open to bigger moves, sending Wall Street lower for a third day."
     },
     {
-      "b": "Gulf conflict reaches Saudi Arabia's Red Sea coast",
-      "t": "as the Saudi-led coalition vows to strike back at Houthi attacks, though a large US crude build keeps Brent near $88."
+      "b": "Rival AI chips chip away at Nvidia",
+      "t": "as Google expects to match its chip volume next year and Oracle borrows from Broadcom to buy OpenAI's own processors."
     },
     {
-      "b": "Fed minutes test bets on a January hike",
-      "t": "with futures pricing about an 85% chance and 10-year Treasury yields above 5% ahead of the 3am SGT release."
+      "b": "Gulf tanker attacks reach Saudi Arabia's coast",
+      "t": "yet Brent fell 2.6% to $87 after an unexpected 5 million barrel jump in US crude stocks."
     }
   ],
   "sectors": [
@@ -154,6 +154,32 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
+      "new": true,
+      "h": "Wall Street falls a third day as Fed minutes signal more hikes; Dow drops below 50,000",
+      "sum": "The S&P 500 fell 0.84% to 7,331.44 on 30 Dec, the Nasdaq lost 0.83% and the Dow 493 points to 49,962.51, while the small-cap Russell 2000 slid 1.5%. Losses deepened after the Fed minutes, with Nvidia, Meta and other chip and AI names leading declines. The S&P is up 7.1% for 2026 with one session left.",
+      "why": "Thin year-end trading leaves stocks exposed as investors weigh higher US rates against stretched AI valuations heading into 2027.",
+      "src": [
+        [
+          "AP via Yahoo Finance",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+          "30 Dec"
+        ],
+        [
+          "CEO Economy",
+          "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+          "30 Dec"
+        ],
+        [
+          "AP via CP24",
+          "https://www.cp24.com/news/money/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Nikkei ends 2026 up more than 20% at a record year-end close as yen and JGBs slide",
       "sum": "The Nikkei rose 0.5% to 61,060.46 in its final 2026 session on 30 Dec, a record year-end close and a fourth straight double-digit annual gain, though far below June's 72,831.73 peak. The Topix gained 16.8% for the year. The yen traded near 162.4 per dollar and the 10-year JGB yield ended at 2.775%, its highest year-end level since 1995.",
@@ -188,35 +214,30 @@
       ]
     },
     {
-      "s": "markets",
+      "s": "tech",
       "tag": "Outlook",
-      "lead": false,
-      "new": false,
-      "h": "Fed minutes due at 3am SGT as markets price an 85% chance of a January hike",
-      "sum": "Minutes of the Fed's 8-9 Dec meeting, which raised rates to 4-4.25%, are due at 2pm ET on 30 Dec. CME FedWatch priced about an 85% chance of another quarter-point rise in January. The 10-year Treasury yield was near 5.08% early on Wednesday, US stock futures were little changed and Europe's STOXX 600 edged up 0.2%.",
-      "why": "A hawkish record would push borrowing costs higher for companies, homebuyers and governments already paying above 5% on long-term US debt.",
+      "lead": true,
+      "new": true,
+      "h": "Google expects TSMC to make as many AI chips for it as for Nvidia in 2027, Reuters says",
+      "sum": "Google expects contract chipmakers such as TSMC to produce about as many AI chips for it in 2027 as for Nvidia, Reuters reported on 29 Dec. UBS forecasts 9 million Google chips next year against 8.8 million for Nvidia, and Meta has agreed to rent most of a Google-backed venture's 2027 TPU capacity. Nvidia fell 2.5% on 30 Dec.",
+      "why": "Rising volumes of in-house chips from Google and OpenAI threaten Nvidia's pricing power and shift AI spending toward custom designs.",
       "src": [
         [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40456016/european-shares-set-for-best-month-since-april-fed-minutes-eyed",
+          "The Next Web (Reuters report)",
+          "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
           "30 Dec"
         ],
         [
-          "Premarket Daily",
-          "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/",
+          "BigGo Finance",
+          "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291",
           "30 Dec"
-        ],
-        [
-          "The Inference",
-          "https://theinference.org/article/fed-minutes-land-wednesday-december-30-and-they-decide-whether-the-january-hike-is-a-done-deal",
-          "27 Dec"
         ]
       ]
     },
     {
       "s": "tech",
       "tag": "Deal",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Broadcom is Oracle's lender of up to $15.7B to buy OpenAI's Jalapeño chips, report says",
       "sum": "Oracle's quarterly filing shows a secured supplier loan of up to $15.7B at a fixed 5.5%, repaid over five years and backed by the AI racks; Broadcom's annual report describes a matching loan to an unnamed customer. The Information reported on 29 Dec that Broadcom is the lender. Oracle would own the chips and lease the computing to OpenAI.",
@@ -241,82 +262,79 @@
     },
     {
       "s": "tech",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Samsung and SK Hynix drop almost 3% to close out their worst quarter in decades",
-      "sum": "Samsung Electronics fell 2.76% to 176,100 won and SK Hynix 2.85% to 1.12 million won on 30 Dec, Seoul's final 2026 session. Samsung lost about 34% this quarter, its worst since 2000, and SK Hynix is set for its biggest quarterly fall since 2008, as analysts cut forecasts on expected memory price declines.",
-      "why": "Collapsing valuations at the two biggest memory makers show investors doubt AI chip demand will last, a risk for the wider supply chain.",
-      "src": [
-        [
-          "Korea Times",
-          "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks",
-          "30 Dec"
-        ],
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000",
-          "30 Dec"
-        ],
-        [
-          "Bloomberg via Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/business/2026/12/30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
-          "30 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
       "tag": "Policy",
       "lead": false,
       "new": false,
-      "h": "China weighs rare earth and optical curbs to answer the US chip law due Friday",
-      "sum": "Foreign ministry spokesman Guo Jiakun said China will take resolute countermeasures if the US implements its new chip legislation, which Trump will let become law. Options discussed include slower rare earth licensing, curbs on optical transceivers, where Chinese makers hold about 60% of global revenue, and indium phosphide, plus the Anti-Foreign Sanctions Law and entity blacklists.",
-      "why": "Targeted retaliation on niche materials could raise costs for AI data centres and chipmakers without collapsing the trade truce that runs to July.",
+      "h": "China likely to start small in hitting back at the US chip law that takes effect Friday",
+      "sum": "The Export Controls Modernization Act, which bars licences to sell Nvidia Blackwell-class chips to China and tightens chip tool exports, becomes law on 1 Jan without Trump's signature. Beijing has vowed resolute countermeasures; government advisers told Bloomberg it will likely begin modestly, with options including slower rare earth licensing and curbs on optical transceivers.",
+      "why": "Calibrated retaliation on niche materials could raise costs for AI data centres and chipmakers without collapsing the trade truce that runs to July.",
       "src": [
+        [
+          "Quartz (Bloomberg report)",
+          "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
+          "30 Dec"
+        ],
         [
           "Seoul Economic Daily",
           "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
           "30 Dec"
         ],
         [
-          "Asia Times",
-          "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/",
-          "29 Dec"
+          "Yahoo Finance",
+          "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+          "28 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Breaking",
+      "tag": "Rates",
       "lead": true,
       "new": true,
-      "auto": true,
-      "h": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "sum": "",
-      "why": "",
+      "h": "Fed minutes show almost all officials see more hikes, with a couple open to bigger moves",
+      "sum": "Minutes of the 8-9 Dec meeting, which lifted rates to 4-4.25%, show almost all officials expect further increases and some saw merit in a half-point move. A couple said steps above a quarter point could suit 2027 if inflation, 3.8% in November, shows no convincing progress. Most judged disinflation had stalled. The next decision is on 27 Jan.",
+      "why": "A faster tightening path would lift borrowing costs for households and companies and keep pressure on bank funding and bond portfolios.",
       "src": [
         [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "The National",
+          "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
+          "30 Dec"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+          "30 Dec"
+        ],
+        [
+          "Quartz",
+          "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026",
           "30 Dec"
         ]
       ]
     },
     {
       "s": "banking",
-      "tag": "Breaking",
+      "tag": "Rates",
       "lead": false,
-      "new": true,
-      "auto": true,
-      "h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "sum": "",
-      "why": "",
+      "new": false,
+      "h": "Treasury yields dip after the Fed minutes, with the 10-year holding near 5.06%",
+      "sum": "The 10-year Treasury yield slipped 1 basis point to 5.06% on 30 Dec and the two-year eased to 4.83%, while the 30-year rose to 5.47%. Yields and the dollar edged lower after the minutes, suggesting much of the message was priced in. A $44B seven-year sale on 29 Dec drew the weakest demand in at least 20 such auctions.",
+      "why": "Long-term yields above 5% raise mortgage and corporate borrowing costs and weigh on the value of banks' bond holdings.",
       "src": [
         [
-          "CNBC",
-          "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "CEO Economy",
+          "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
           "30 Dec"
+        ],
+        [
+          "investingLive",
+          "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
+          "30 Dec"
+        ],
+        [
+          "FinancialMarkets.com",
+          "https://www.financialmarkets.com/article/bidding-for-seven-year-treasuries-was-the-thinnest-in-at-least-20-auctions-deale",
+          "29 Dec"
         ]
       ]
     },
@@ -324,7 +342,7 @@
       "s": "banking",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Yes Bank approves an SMBC deal worth up to $7.5B that would hand the Japanese bank control",
       "sum": "On 30 Dec Yes Bank's board backed a plan for Sumitomo Mitsui Banking Corp to take up to Rs 53,180 crore of new shares at Rs 22.10 each and merge its four Indian branches into the bank. An open offer for up to 26% could lift SMBC's stake from 24.9% to 62%. Shareholders vote on 23 Jan.",
       "why": "Control by a Japanese megabank would test India's openness to foreign ownership of lenders and reshape competition among private banks.",
@@ -342,51 +360,56 @@
       ]
     },
     {
-      "s": "banking",
-      "tag": "Rates",
-      "lead": false,
-      "new": false,
-      "h": "Treasury yields hold above 5% before the Fed minutes after soft debt auctions",
-      "sum": "The 10-year Treasury yield was 5.0785% early on 30 Dec after closing at 5.07%, with the two-year at 4.87% and the 30-year at 5.47%. A $44B seven-year sale on 29 Dec drew a bid-to-cover ratio of 2.30, the lowest in at least 20 such auctions, after soft two- and five-year sales on Monday.",
-      "why": "Weaker appetite for US debt lifts borrowing costs for mortgages and companies and weighs on the value of banks' bond holdings.",
+      "s": "fintech",
+      "tag": "Regulatory",
+      "lead": true,
+      "new": true,
+      "h": "Paxos, Fidelity and SoFi seek US stablecoin licences before the GENIUS Act starts 18 Jan",
+      "sum": "Seven firms, including Paxos, Fidelity Digital Assets, SoFi and MoonPay, have applied to the OCC to issue payment stablecoins before the GENIUS Act takes effect on 18 Jan. Issuers need a substantially complete application on file by then to keep operating during review, which can take up to 120 days. New York's own stablecoin rules also start on 18 Jan.",
+      "why": "Federal licensing will decide which banks and crypto firms can issue dollar stablecoins, in a market whose total value has shrunk since April.",
       "src": [
         [
-          "Premarket Daily",
-          "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/",
+          "PYMNTS",
+          "https://pymnts.com/cryptocurrency/2026/7-financial-firms-seek-stablecoin-licenses-before-genius-deadline",
           "30 Dec"
         ],
         [
-          "FinancialMarkets.com",
-          "https://www.financialmarkets.com/article/bidding-for-seven-year-treasuries-was-the-thinnest-in-at-least-20-auctions-deale",
-          "29 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "banking",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Yen ends Tokyo's year near 162.4 per dollar, close to levels that drew intervention",
-      "sum": "The yen traded at 162.435 per dollar on 30 Dec, down about 3.5% in 2026, after a 40-year low of 163.99 in July prompted record intervention. Japan spent about ¥27.1tn defending the yen this year through 26 Nov. Finance ministry figures covering 27 Nov to 28 Dec were due after Tokyo's close.",
-      "why": "A weaker yen raises import costs and pressure on the Bank of Japan, and fresh intervention would ripple through Asian currency and bond markets.",
-      "src": [
-        [
-          "Reuters via Alo Japan",
-          "https://www.alojapan.com/1582716/japans-nikkei-completes-20-annual-surge-as-yen-tumbles/",
+          "The Crypto Basic",
+          "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/",
           "30 Dec"
         ],
         [
-          "CTOL Digital",
-          "https://www.ctol.digital/news/japanese-yen-163-dollar-intervention-risk-carry-trade-2027/",
-          "28 Dec"
+          "crypto.news",
+          "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026/",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Breaking",
-      "lead": true,
+      "tag": "Markets",
+      "lead": false,
+      "new": false,
+      "h": "Bitcoin jumps toward $50,000 after the US close as short sellers are squeezed",
+      "sum": "Bitcoin climbed from about $48,200 to $49,946 within an hour of the US stock close on 30 Dec, just short of the $50,000 level last seen on 27 Dec, and traded near $49,900 early on 31 Dec. About $32M of short positions were liquidated. US spot bitcoin and ether ETFs had combined net outflows of $32.7M on 29 Dec.",
+      "why": "Thin holiday liquidity is magnifying swings, leaving crypto prices hostage to rate expectations after a year of fund outflows and deep losses.",
+      "src": [
+        [
+          "KuCoin News",
+          "https://www.kucoin.com/news/flash/bitcoin-price-surges-toward-50-000-in-late-day-rally",
+          "30 Dec"
+        ],
+        [
+          "The Crypto Basic",
+          "https://thecryptobasic.com/2026/12/30/tcb-daily-edition-what-happened-in-crypto-on-december-30-2026/",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": false,
       "h": "South Korea blocks Naver's $11.3B takeover of Upbit operator Dunamu",
       "sum": "The Fair Trade Commission on 30 Dec barred Naver Financial's share-swap purchase of Dunamu, valued at 15.1 trillion won. It cited risks in eight markets: Upbit handles about 70% of Korean crypto trading, Naver Pay 59% of online quick payments and Naver 62% of search traffic. It judged the firms' pledges insufficient; they said they deeply regret the ruling.",
@@ -405,69 +428,43 @@
       ]
     },
     {
-      "s": "fintech",
+      "s": "biotech",
       "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "US judge halts stock perpetual futures at Kalshi, Coinbase and Bitnomial",
-      "sum": "Judge Lorna Schofield in New York granted a preliminary injunction on 29 Dec staying the CFTC's approvals of single-stock perpetual futures, saying the agency acted unreasonably. The suit was brought by a group whose members include Cboe and Citadel Securities. The CFTC has seven days to comply; Kalshi's stock perps traded $10.75B of notional volume in November.",
-      "why": "The ruling stalls a fast-growing product for crypto exchanges and prediction markets and keeps the CFTC-SEC fight over stock derivatives in court.",
+      "lead": true,
+      "new": true,
+      "h": "Moderna avoids a $1.3B patent payment as an appeals court backs its government defence",
+      "sum": "The Federal Circuit ruled on 29 Dec that Arbutus and Genevant must pursue claims over about 500 million Spikevax doses bought under a 2020 US Army contract against the government, reversing a Delaware decision. That spares Moderna a contingent $1.3B payment on top of the $950M it paid in a July settlement. Moderna shares rose about 7%.",
+      "why": "The ruling strengthens a legal shield for drugmakers supplying governments in emergencies and removes a large overhang for Moderna.",
       "src": [
         [
-          "American Banker",
-          "https://www.americanbanker.com/news/court-halts-cftc-approvals-for-single-stock-perpetuals",
+          "Investing.com",
+          "https://www.investing.com/news/stock-market-news/moderna-stock-jumps-7-after-court-ruling-spares-13b-patent-payout-5106290",
           "29 Dec"
         ],
         [
-          "Crypto Times",
-          "https://www.cryptotimes.io/2026/12/30/us-judge-halts-cftc-approval-of-stock-perps-on-kalshi-coinbase/",
-          "30 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "Bitcoin steadies near $48,700 as US spot ETF flows turn slightly negative",
-      "sum": "Bitcoin traded near $48,700 on 30 Dec, up slightly over 24 hours but more than 61% below its October 2025 record of $126,080. US spot bitcoin ETFs had a net outflow of $12.7M on 29 Dec after inflows of $147.8M on 28 Dec and $281.7M on 24 Dec, Farside data show.",
-      "why": "Without steady fund buying, prices stay exposed after a year in which institutional demand reversed and sentiment sank to extreme fear.",
-      "src": [
-        [
-          "Crypto Times",
-          "https://www.cryptotimes.io/2026/12/30/bitcoin-price-today-50k-resistance-holds-amid-mixed-etf-flows-and-neutral-technicals/",
-          "30 Dec"
-        ],
-        [
-          "KuCoin News",
-          "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-147-8m-net-inflow-ethereum-etfs-record-9-7m-net-outflow-on-dec-29",
+          "Capital Digest",
+          "https://capitaldigest.com/appeals-court-shields-moderna-from-1-3-billion-patent-hit-as-shares-jump/",
           "29 Dec"
         ]
       ]
     },
     {
       "s": "biotech",
-      "tag": "Policy",
-      "lead": true,
+      "tag": "Milestone",
+      "lead": false,
       "new": true,
-      "h": "New US law makes biosimilars interchangeable by default, lifting Korean drugmakers",
-      "sum": "The Health Care Extenders and Improvement Act, signed by Trump on 29 Dec, deems FDA-approved biosimilars interchangeable with their reference biologics, so pharmacists can substitute them where state law allows; existing products qualify after 60 days. Samsung Biologics closed 8.45% higher in Seoul on 30 Dec, also helped by a union vote backing a wage deal.",
-      "why": "Easier substitution should speed uptake of cheaper copies of blockbuster biologics, squeezing originators' US sales and helping makers like Celltrion and Samsung Bioepis.",
+      "h": "FDA approves a record 61 novel drugs in 2026, beating the 59 cleared in 2018",
+      "sum": "The FDA's drugs centre approved 61 new medicines this year, topping its 2018 record of 59 and rebounding from 46 in 2025. They include Eli Lilly's GLP-1 weight-loss pill, two drugs in a new class of blood pressure treatments and the first oral carbapenem antibiotic. The biologics centre separately cleared the first mRNA flu vaccine.",
+      "why": "A faster approval pace supports drugmakers' revenue pipelines and biotech funding, even as US pricing pressure intensifies.",
       "src": [
         [
           "Becker's Hospital Review",
-          "https://www.beckershospitalreview.com/hospital-management-administration/trump-signs-healthcare-package-into-law-6-things-to-know/",
-          "29 Dec"
+          "https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/",
+          "28 Dec"
         ],
         [
-          "FLCube",
-          "https://flcube.com/us-senate-passes-h-r-11321-default-biosimilar-interchangeability-and-a-priority-nonprescription-drug-designation-await-trumps-signature/",
-          "24 Dec"
-        ],
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/market/2026/12/30/samsung-biologics-epis-jump-9-percent-on-labor-deal-us-rule",
+          "NPR via WRVO",
+          "https://www.wrvo.org/2026-12-30/with-61-novel-drug-approvals-2026-was-a-record-year-for-the-fda",
           "30 Dec"
         ]
       ]
@@ -499,43 +496,43 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Data",
-      "lead": false,
+      "s": "energy",
+      "tag": "Markets",
+      "lead": true,
       "new": false,
-      "h": "Drugmakers commit a record $162B to licensing Chinese medicines in 2026",
-      "sum": "Licensing deals for Chinese-developed drugs were worth up to $162B from January to mid-December, up from $114B in 2025, Evaluate Pharma data reported by the FT show, giving China over half of global deal value. Chinese firms took 63% of upfront payments, per DealForma; deals included Bristol Myers' pact with Hengrui worth up to $15.2B.",
-      "why": "China is becoming big pharma's main source of new drug candidates, though proposed US curbs on biotech ties could slow deals.",
+      "h": "Brent falls 2.6% to $87 as US crude stocks jump 5 million barrels against forecasts",
+      "sum": "Brent settled down $2.34 at $87.03 a barrel on 30 Dec and WTI lost 3.3% to $76.36. EIA data showed US crude stocks rose 5 million barrels to 428.3 million in the week to 25 Dec as refiners cut runs and exports eased; analysts had expected a 2.1 million barrel draw. Brent is still up about 43% this year.",
+      "why": "Building US stockpiles and forecasts of a 2027 surplus are outweighing Gulf attacks, squeezing producers' revenues heading into the new year.",
       "src": [
         [
-          "Dealroom (FT data)",
-          "https://dealroom.co/news/185424-china-nets-over-half-of-global-drug-licensing-value-as-pharma-commits-16/",
-          "29 Dec"
+          "Reuters via GV Wire",
+          "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/",
+          "30 Dec"
         ],
         [
-          "24/7 Wall St.",
-          "https://247wallst.com/investing/2026/12/29/big-pharma-is-making-a-162-billion-bet-on-china-washington-may-be-about-to-pull-the-plug/",
-          "29 Dec"
+          "Reuters via BOE Report",
+          "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "energy",
-      "tag": "Breaking",
-      "lead": true,
-      "new": true,
-      "h": "Saudi-led coalition downs Houthi missiles and drones and vows a military response",
-      "sum": "The Saudi-led coalition said on 30 Dec it destroyed two Houthi drones headed for southern and western Saudi Arabia and two cruise missiles, and would take military action against the sources of the threats. The Houthis had claimed strikes on Aramco and storage sites near Yanbu, Najran and Jazan and told shippers to avoid seven Saudi Red Sea ports.",
-      "why": "Escalation around Yanbu, Saudi Arabia's Red Sea outlet when Hormuz is disrupted, could raise freight and insurance costs for Gulf crude.",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
+      "h": "Tankers hit near Hormuz and Saudi Arabia's Jazan as the coalition vows to answer Houthis",
+      "sum": "UKMTO reported one tanker struck by an unidentified projectile in the Strait of Hormuz and another hit near Saudi Arabia's Jazan refinery early on 30 Dec; crews were safe. The Saudi-led coalition said it destroyed Houthi drones and cruise missiles and would strike their sources, after the Houthis claimed attacks on Aramco sites and warned shippers off seven Saudi ports.",
+      "why": "Attacks reaching Saudi Arabia's Red Sea coast threaten its main export route around Hormuz and raise freight and insurance costs.",
       "src": [
         [
-          "Asharq Al-Awsat",
-          "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation",
+          "Gulf News",
+          "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
           "30 Dec"
         ],
         [
-          "This is Beirut",
-          "https://thisisbeirut.com.lb/news/politics/saudi-led-coalition-intercepts-two-houthi-cruise-missiles-vows-military-response",
+          "Asharq Al-Awsat",
+          "https://english.aawsat.com/gulf/5358396-coalition-destroys-houthi-drones-missiles-fired-saudi-arabia-vows-retaliation",
           "30 Dec"
         ],
         [
@@ -547,37 +544,21 @@
     },
     {
       "s": "energy",
-      "tag": "Markets",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Oil extends its slide as industry data show an 8.5 million barrel US crude build",
-      "sum": "Brent's February contract fell 1.1% to $88.35 a barrel by 12:20pm SGT on 30 Dec and WTI slid to $78.08, extending its losing run. The API reported an 8.5 million barrel US crude build for the week to 25 Dec; if EIA data at 11:30pm SGT confirm it, it would be the largest since early August.",
-      "why": "Swelling US stocks and forecasts of a 2027 surplus are outweighing Gulf attacks, though Brent is still up almost 50% this year.",
+      "new": true,
+      "h": "NRG to build a $3.2B Texas gas plant to power a hyperscaler's AI data centre",
+      "sum": "NRG Energy will build a 1.2-gigawatt combined-cycle gas plant near Donie in Freestone County, Texas, for $3.2B, selling about 1GW to an unnamed investment-grade cloud and AI company under a 15-year contract and 200MW to the ERCOT grid. The two units are due in late 2029 and early 2030, built with a GE Vernova joint venture.",
+      "why": "Tech giants paying for dedicated generation show AI demand is driving new gas-fired plants and long-term contracts for power producers.",
       "src": [
         [
-          "Eastern Herald",
-          "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/",
+          "POWER Magazine",
+          "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
           "30 Dec"
         ],
         [
-          "HDFC Sky",
-          "https://hdfcsky.com/news/brent-crude-oil-price-today-december-30-2026-crude-falls-nearly-1percent-to-88-5-per-barrel-amid-attacks-on-saudi",
-          "30 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Event",
-      "lead": false,
-      "new": true,
-      "h": "Russian strikes cut power in Kyiv and Odesa hours before a New Year truce",
-      "sum": "Overnight Russian barrages on 30 Dec knocked out power and water in parts of Kyiv and much of Odesa, AP reported. Moscow said it hit military and energy targets, including a substation in Lviv region. A New Year truce runs from Thursday to 2 Jan, and each side was set to free 700 prisoners.",
-      "why": "Repeated damage to Ukraine's grid keeps it reliant on EU power imports and sustains demand for repair equipment and new generation.",
-      "src": [
-        [
-          "AP via News4JAX",
-          "https://www.news4jax.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
+          "Reuters via SquawkNews",
+          "https://squawknews.com/news/1173936-nrg-to-invest-3-2-billion-in-texas-gas-plant-for-ai-data-center-deal",
           "30 Dec"
         ]
       ]
@@ -586,6 +567,32 @@
       "s": "autos",
       "tag": "Policy",
       "lead": true,
+      "new": false,
+      "h": "No order yet for Trump's 50% tariff on Canadian cars as Friday's deadline nears",
+      "sum": "As of 30 Dec no White House order had been issued to raise US tariffs on Canadian vehicles to 50% and add a 50% duty on parts from 1 Jan, and four big carmakers had no implementation guidance. Carney says a trade deal is almost there, and the US ambassador has said the deadline could slip if talks progress.",
+      "why": "A doubling would raise costs across North America's integrated auto supply chain, hitting Canadian plants run by Toyota, Honda and Detroit carmakers.",
+      "src": [
+        [
+          "MITechNews",
+          "https://mitechnews.com/auto-tech/trumps-50-percent-canadian-auto-tariff-deadline-just-two-days-away-automakers-unions-sound-alarm-mitechnews-special-report-part-one-of-two/",
+          "30 Dec"
+        ],
+        [
+          "Money.ca",
+          "https://money.ca/news/economy/carney-trump-auto-tariff-trade-deal-canada",
+          "21 Dec"
+        ],
+        [
+          "Backfire News via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/trump-says-50-tariffs-slam-124500038.html",
+          "25 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Policy",
+      "lead": false,
       "new": false,
       "h": "China revives EV purchase subsidies for 2027, lifting BYD, Xpeng and Leapmotor",
       "sum": "From 2027 Chinese buyers of new electric and plug-in hybrid cars get 6% of the price, capped at 13,000 yuan, without trading in an old car; trade-ins earn up to 15,000 yuan and scrapping up to 20,000 yuan, while petrol cars lose support. BYD was up 4.3% at Hong Kong's midday break and Leapmotor rose as much as 5.2%.",
@@ -610,50 +617,45 @@
     },
     {
       "s": "autos",
-      "tag": "Milestone",
+      "tag": "Forecast",
       "lead": false,
       "new": true,
-      "h": "Leapmotor becomes the first Chinese EV startup to sell 1 million cars in a year",
-      "sum": "Leapmotor said on 28 Dec it had passed its 2026 target of 1 million vehicles early, up from 596,555 in 2025, after a record December. Overseas sales rose more than 240% with over 220,000 exports, helped by its Stellantis venture. It targets 1.4 million sales in 2027 and plans a second brand.",
-      "why": "Leapmotor's low-cost scale adds pressure on BYD and foreign rivals as Chinese carmakers push harder into export markets.",
+      "h": "Tesla's own analyst poll puts fourth-quarter deliveries just short of a record year",
+      "sum": "A consensus of 28 analysts compiled by Tesla averages 481,871 fourth-quarter deliveries, with figures expected on 2 Jan. That would bring 2026 to about 1.81 million, up 10.4% on 2025 but about 2,000 short of the 1,808,581 record set in 2023. Analysts also expect 16.8 GWh of energy storage deployments in the quarter.",
+      "why": "A record would ease worries about Tesla's demand, while a miss would underline pressure from cheaper Chinese rivals.",
       "src": [
         [
-          "CnEVPost",
-          "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/",
-          "28 Dec"
-        ],
-        [
-          "Global Times",
-          "https://www.globaltimes.cn/page/202612/1377036.shtml",
-          "28 Dec"
+          "Tesla News Wire",
+          "https://teslanewswire.com/articles/tesla-q4-2026-delivery-consensus-481871-vehicles-16-8-gwh-storage-dec-30-2026",
+          "30 Dec"
         ]
       ]
     },
     {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Trump's 50% tariff on Canadian cars is due Friday, but no order has been issued",
-      "sum": "As of 28 Dec no order had been published to raise US tariffs on Canadian vehicles and parts to 50% from 1 Jan, from 25% now. Ambassador Pete Hoekstra has said he hopes for a brief extension and Carney rules out a bad deal. Exemptions for US content keep the effective rate near 7%, a Detroit News analysis found.",
-      "why": "A doubling would raise costs across North America's integrated auto supply chains, hitting Canadian plants run by Toyota, Honda and Detroit carmakers.",
+      "s": "retail",
+      "tag": "Setback",
+      "lead": true,
+      "new": true,
+      "h": "Kering chief apologises for calling Gucci's top clients 'crazies'; shares hit 2016 low",
+      "sum": "Kering CEO Luca de Meo apologised on 30 Dec after a leaked clip from a 4 Dec Gucci town hall showed him mocking big-spending clients as easy money. Kering shares fell as much as 4.3% to their lowest since 2016 and are down more than 50% this year. Gucci provides about half of group profit.",
+      "why": "The gaffe deepens doubts over Gucci's recovery as European luxury groups face weak Chinese demand and their steepest share slump in years.",
       "src": [
         [
-          "The Boston Report",
-          "https://thebostonreport.com/2026/12/29/canada-auto-tariffs-automakers-friday-deadline",
-          "29 Dec"
+          "Business Standard",
+          "https://www.business-standard.com/world-news/gucci-owner-kering-ceo-apologises-for-calling-top-customers-crazies-126123001293_1.html",
+          "30 Dec"
         ],
         [
-          "N Globe",
-          "https://nglobenews.com/en/article/canada-us-auto-tariffs-50-percent-jan1-no-order-yet-2026-12-28",
-          "29 Dec"
+          "Reuters via Investing.com",
+          "https://www.investing.com/news/stock-market-news/european-luxury-stocks-shed-375-billion-in-bruising-2026-5097496",
+          "21 Dec"
         ]
       ]
     },
     {
       "s": "retail",
       "tag": "Policy",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "China drops phones, TVs and fridges from its 2027 trade-in subsidy scheme",
       "sum": "China's state planner and finance ministry extended consumer trade-in subsidies into 2027 on 29 Dec but dropped smartphones, tablets, televisions, refrigerators, computers and petrol cars, keeping electric vehicles, cleaning robots, kitchen gas appliances and water-saving fixtures. The 2026 scheme had 250 billion yuan and drove over 2.4 trillion yuan of sales; November retail sales rose just 0.5%.",
@@ -673,9 +675,9 @@
     },
     {
       "s": "retail",
-      "tag": "Breaking",
+      "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Reckitt to pay up to $425M to settle most US baby formula claims and pauses its buyback",
       "sum": "Reckitt's Mead Johnson unit agreed on 30 Dec to pay up to $425M to resolve over 15,000 US claims linking preterm infant formula to the gut disease NEC, including more than 80% of filed cases. Payments run through 2027 and 2028, and Reckitt suspended the remaining £350M of a £500M buyback. Shares rose about 2% in early London trade.",
       "why": "Settling most claims removes a large legal overhang for Reckitt and eases pressure on infant formula makers facing similar suits, such as Abbott.",
@@ -693,25 +695,35 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "US holiday retail sales rose 5.7%, led by an 18% jump in electronics, Mastercard says",
-      "sum": "US retail sales excluding autos and gas rose 5.7% from a year earlier between 1 Nov and 20 Dec, Mastercard SpendingPulse said, in figures not adjusted for inflation. Online sales grew 13.7% and in-store 2.9%. Electronics and software led with an 18.4% rise, while apparel gained 3%, jewellery 1% and restaurants 6%.",
-      "why": "Strong online and tech spending favours e-commerce and electronics sellers over mall-based chains heading into January results.",
+      "s": "media",
+      "tag": "Regulatory",
+      "lead": true,
+      "new": true,
+      "h": "Judge says paid early access to Trump's Truth Social posts is likely unconstitutional",
+      "sum": "US District Judge Paul Oetken found that Trump Media's Truth API, which charges up to $100,000 a month for real-time access to top accounts' posts, likely gives paying firms preferential access to government information. He deferred a decision on blocking it to 15 Jan; the White House will appeal. Trump Media shares fell about 10% on 30 Dec.",
+      "why": "The case tests whether platforms can sell premium data feeds built on official announcements, a product prized by trading firms.",
       "src": [
         [
-          "Mastercard",
-          "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-          "22 Dec"
+          "TIME",
+          "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/",
+          "30 Dec"
+        ],
+        [
+          "CBS News",
+          "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
+          "30 Dec"
+        ],
+        [
+          "AP via CP24",
+          "https://www.cp24.com/news/money/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "media",
       "tag": "Milestone",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Doomsday's $21.2M second Monday lifts it to $1.59B worldwide",
       "sum": "Avengers: Doomsday took $21.2M on 28 Dec, ahead of the second Mondays of Endgame and Spider-Man: Brand New Day, bringing it to $658.3M domestically and $1.59B worldwide. Jumanji: Open World added $8.5M for a four-day total of $64.1M, and Dune: Part Three made $8.2M, reaching $163.9M after 11 days.",
@@ -755,8 +767,34 @@
       "tag": "Event",
       "lead": true,
       "new": false,
+      "h": "Cuba cuts diplomatic ties with the US as Trump warns his patience is not unlimited",
+      "sum": "Cuba's foreign minister said on 29 Dec that Havana is severing relations with Washington and will order US diplomats out, after US strikes hit Havana's port on 28 Dec. Trump told a Mar-a-Lago summit of regional leaders that Rubio had delivered US terms and talks would be brief. UN chief Guterres called the strikes a breach of international law.",
+      "why": "A widening standoff near US shores lifts demand for surveillance and munitions while keeping Caribbean air routes disrupted in peak season.",
+      "src": [
+        [
+          "CBS News",
+          "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+          "30 Dec"
+        ],
+        [
+          "Political.org",
+          "https://political.org/2026/12/30/trump-says-rubio-in-extremely-good-talks-with-cuba-after-havana-strike/",
+          "30 Dec"
+        ],
+        [
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
       "h": "Trump weighs resuming major combat against Iran in the coming weeks, Axios reports",
-      "sum": "Trump is considering a return to major military operations against Iran in the coming weeks, Axios reported on 29 Dec, citing two US sources. Vice President Vance met Israeli national security adviser Nitzan Alon in Cincinnati that day, a meeting an official called routine. Iran has not answered a written US offer of direct talks.",
+      "sum": "Trump is considering a return to major military operations against Iran in the coming weeks, Axios reported on 29 Dec, citing two US sources. Vice President Vance met Israeli national security adviser Nitzan Alon in Cincinnati that day. Tehran says it will talk only if sanctions and the US naval blockade are lifted and military operations stop on all fronts.",
       "why": "Renewed strikes would lift demand for munitions and air defence, while adding fuel and insurance costs for airlines and shippers in the region.",
       "src": [
         [
@@ -768,32 +806,27 @@
           "investingLive",
           "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
           "29 Dec"
+        ],
+        [
+          "Gulf News",
+          "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "aero",
-      "tag": "Event",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "Trump says Rubio is in talks with Cuba's leaders, but Havana denies any contact",
-      "sum": "Trump said Secretary of State Marco Rubio is speaking with Cuban leaders daily to deliver US terms after the 28 Dec strikes, but Cuba's UN envoy said there have been no talks since the attacks. American has paused Havana flights until 2 Jan and EU carriers must avoid Cuban airspace until 4 Jan.",
-      "why": "A drawn-out standoff near US shores lifts demand for munitions and surveillance while keeping Caribbean airline routes disrupted in peak season.",
+      "new": true,
+      "h": "Europe's defence groups end 2026 with swelling order books as the FCAS fighter collapses",
+      "sum": "BAE Systems had £33bn of orders by mid-November, up from over £27bn a year earlier, Saab's order book was up 80% at end-September and Kongsberg's backlog hit a record 174.2bn crowns, Defense News reported. France and Germany abandoned their joint FCAS fighter in June, and Germany agreed this month to buy half of tank maker KNDS.",
+      "why": "Record backlogs show European rearmament turning into multi-year revenue, though failed joint projects keep the market split along national lines.",
       "src": [
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+          "Defense News",
+          "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/",
           "30 Dec"
-        ],
-        [
-          "UN News",
-          "https://news.un.org/en/story/2026/12/1169085",
-          "29 Dec"
-        ],
-        [
-          "AP via AZFamily",
-          "https://www.azfamily.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/",
-          "29 Dec"
         ]
       ]
     },
@@ -846,17 +879,17 @@
     },
     {
       "s": "property",
-      "tag": "Data",
+      "tag": "M&A watch",
       "lead": false,
-      "new": false,
-      "h": "Hong Kong home prices fall for a second month as buyers turn cautious on rates",
-      "sum": "Hong Kong private home prices fell 0.7% in November from October, Rating and Valuation Department data released on 29 Dec showed, after a revised 0.8% drop in October. Prices are still up 5.4% in the first 11 months, but agents describe a second-half consolidation as buyers grew wary of higher rates and stock market swings.",
-      "why": "A cooling Hong Kong market threatens developers' sales and margins after a 15-month rebound supported by mainland buyers.",
+      "new": true,
+      "h": "Second Horizon Capital in talks to buy mall owner Preit for almost $2B, WSJ reports",
+      "sum": "Florida-based Second Horizon Capital is in talks to buy Preit Realty and its 15 shopping centres, including New Jersey's 1.3 million sq ft Cherry Hill Mall, for just under $2B, the Wall Street Journal reported. Preit, controlled by lenders Redwood Capital and Nut Tree since April 2024 after two bankruptcies, is being advised by Eastdil Secured.",
+      "why": "A deal would test investor appetite for mid-tier US malls after years of distress and could set a valuation marker for the segment.",
       "src": [
         [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40455785/hong-kong-home-prices-ease-for-a-second-month-in-november",
-          "29 Dec"
+          "CRE Daily",
+          "https://credaily.com/briefs/nearly-2b-preit-mall-deal-would-test-the-midtier-comeback",
+          "30 Dec"
         ]
       ]
     },
@@ -865,24 +898,19 @@
       "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "Umno meets tonight as Zahid weighs Anwar's offer of a ministerial post",
-      "sum": "Umno's supreme council meets at 8pm on 30 Dec in Kuala Lumpur. Zahid Hamidi has until 31 Dec to accept Anwar's offer of a minister's post in the Prime Minister's Department, after Fadillah Yusof became sole deputy premier in a minor reshuffle. Five other Umno ministers kept their posts, while Umno Youth chief Akmal Saleh wants the party in opposition.",
-      "why": "Umno's choice before its 9 Jan special assembly will show whether Anwar's coalition holds, a key risk for Malaysian assets.",
+      "h": "Umno defers its answer on Anwar's reshuffle to a 9 Jan assembly, past his deadline",
+      "sum": "After a nearly four-hour meeting on 30 Dec, Umno's supreme council said the reshuffle, which dropped Zambry Abdul Kadir and did not restore Zahid Hamidi as deputy premier, breached the King's call for the status quo. A final decision will be made at its 9 Jan special assembly, after Anwar's 31 Dec deadline for Umno ministers to confirm their posts.",
+      "why": "Another week of uncertainty over Umno's place in the coalition keeps political risk in focus for Malaysian bonds, stocks and the ringgit.",
       "src": [
         [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/30/all-eyes-on-zahids-decision",
-          "30 Dec"
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2026/12/31/umno-leadership-defers-to-jan-9-assembly-to-decide-next-move",
+          "31 Dec"
         ],
         [
-          "Pocket News",
-          "https://pocketnews.com.my/2026/12/30/umno-to-hold-special-supreme-council-meeting-tonight-following-cabinet-reshuffle/",
+          "Malaysiakini",
+          "https://www.malaysiakini.com/news/917474-umno-defers-decision-on-cabinet-posts-to-jan-9-says-status-quo-decree-not-honoured",
           "30 Dec"
-        ],
-        [
-          "The Star",
-          "https://www.thestar.com.my/news/nation/2026/12/29/umno-supreme-council-to-meet-tomorrow-after-minor-cabinet-reshuffle",
-          "29 Dec"
         ]
       ]
     },
@@ -890,7 +918,7 @@
       "s": "sgmy",
       "tag": "Setback",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore Pools says data of about 494,000 customers was exposed in a cyberattack",
       "sum": "Singapore Pools said on 29 Dec an intrusion into its customer onboarding system, found and contained on 26 Dec, exposed names, ID numbers, addresses, birth dates and nationalities of about 494,000 people, plus some 500 documents. Betting accounts, balances and Singpass users were unaffected. Investment platform Endowus and hospital group IHH disclosed separate incidents the same day.",
       "why": "A cluster of breaches after Singapore raised its cyber alert level may push firms and regulators toward tougher data protection rules.",
@@ -911,7 +939,7 @@
       "s": "sgmy",
       "tag": "Markets",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Bursa rises for a sixth day as the ringgit slips to 4.17 per dollar",
       "sum": "The FBM KLCI rose 0.41% to 1,582.98 on 30 Dec, its sixth straight gain, closing at the day's high on turnover of RM1.76B; the index was down 6.17% for 2026 at Tuesday's close. The ringgit eased to 4.1695 per dollar at 6pm from 4.1575. Singapore's STI fell 0.24% to 4,877.56.",
       "why": "A year-end rebound and steady ringgit suggest investors are looking past Malaysia's political turmoil, at least until Umno decides.",
@@ -932,39 +960,39 @@
           "30 Dec"
         ]
       ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Grab sinks to a 12-month low, down about 48% this year despite rising profits",
+      "sum": "Singapore-based Grab fell 2.25% to $2.61 on 30 Dec, a fresh 12-month low, leaving its Nasdaq-listed shares down about 48% in 2026. Revenue rose 24% to about $3.1B in the first nine months and net income reached $373M, but investors have fretted over heavy spending and regulators blocking its purchase of Delivery Hero's Taiwan unit.",
+      "why": "Grab's slump shows investors punishing heavy spending even at profitable Southeast Asian platforms, a hurdle for regional tech fundraising.",
+      "src": [
+        [
+          "The Motley Fool",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-grab-falls-to-12-month-low-on-heavy-trading-volume/",
+          "30 Dec"
+        ]
+      ]
     }
   ],
   "week": [
     {
-      "dow": "Wed",
-      "day": "30",
+      "dow": "Thu",
+      "day": "31",
       "mon": "Dec",
-      "ev": "Fed minutes from the December meeting",
-      "note": "Record of the 9 Dec rate hike, 2pm ET, 3am SGT Thursday; EIA oil inventories at 10:30am ET",
-      "key": true
-    },
-    {
-      "dow": "Wed",
-      "day": "30",
-      "mon": "Dec",
-      "ev": "Russia-Ukraine New Year truce begins",
-      "note": "Second 48-hour pause from 11:01pm Kyiv time",
-      "key": false
-    },
-    {
-      "dow": "Wed",
-      "day": "30",
-      "mon": "Dec",
-      "ev": "Umno supreme council meeting",
-      "note": "8pm in Kuala Lumpur, a day before Anwar's cabinet deadline",
+      "ev": "China official PMIs",
+      "note": "December surveys, 9:30am SGT; manufacturing seen at 49.5 from 49.4",
       "key": false
     },
     {
       "dow": "Thu",
       "day": "31",
       "mon": "Dec",
-      "ev": "China official PMIs",
-      "note": "December manufacturing and services surveys, 9:30am SGT; NPC Standing Committee session also closes",
+      "ev": "US weekly jobless claims",
+      "note": "8:30am ET, last US trading day of 2026",
       "key": false
     },
     {
@@ -972,22 +1000,14 @@
       "day": "31",
       "mon": "Dec",
       "ev": "Volkswagen no-strike period ends",
-      "note": "IG Metall strikes possible from January",
-      "key": false
-    },
-    {
-      "dow": "Thu",
-      "day": "31",
-      "mon": "Dec",
-      "ev": "Deadline for Umno ministers to confirm posts",
-      "note": "Zahid must also decide on Anwar's offer of a minister's post",
+      "note": "IG Metall warning strikes possible from the first week of January",
       "key": false
     },
     {
       "dow": "Fri",
       "day": "1",
       "mon": "Jan",
-      "ev": "Chip export bill due to become law",
+      "ev": "Chip export law takes effect",
       "note": "Also starting: Trump's 50% Canada auto tariff, Medicare prices for 15 drugs and the EU ban on long-term Russian LNG contracts; US markets closed",
       "key": true
     },
@@ -996,7 +1016,7 @@
       "day": "2",
       "mon": "Jan",
       "ev": "Tesla fourth-quarter deliveries (expected)",
-      "note": "Date not confirmed; Visible Alpha consensus about 477,000",
+      "note": "Company-compiled consensus of 481,871 vehicles",
       "key": false
     },
     {
@@ -1004,7 +1024,7 @@
       "day": "4",
       "mon": "Jan",
       "ev": "Singapore advance fourth-quarter GDP",
-      "note": "Advance estimates for Q4 and full-year 2026, 8am; Seoul stocks reopen at 10am",
+      "note": "Advance estimates for Q4 and full-year 2026, 8am; Tokyo and Seoul markets reopen",
       "key": false
     },
     {
@@ -1019,16 +1039,8 @@
       "dow": "Tue",
       "day": "5",
       "mon": "Jan",
-      "ev": "US ISM manufacturing index",
-      "note": "December survey, 10am ET",
-      "key": false
-    },
-    {
-      "dow": "Tue",
-      "day": "5",
-      "mon": "Jan",
-      "ev": "CFTC deadline on stock perpetuals ruling",
-      "note": "Court gave the regulator seven days from 29 Dec to comply",
+      "ev": "US JOLTS job openings",
+      "note": "November data, 10am ET; CFTC also due to comply with the stock perpetuals ruling",
       "key": false
     },
     {
@@ -1036,15 +1048,15 @@
       "day": "6",
       "mon": "Jan",
       "ev": "CES 2027 opens in Las Vegas",
-      "note": "Runs to 9 Jan",
+      "note": "Runs to 9 Jan; eurozone flash December inflation also due",
       "key": false
     },
     {
       "dow": "Thu",
       "day": "7",
       "mon": "Jan",
-      "ev": "US ISM services index",
-      "note": "December survey, 10am ET; Volkswagen pay talks also resume",
+      "ev": "Volkswagen pay talks resume",
+      "note": "Next round in Hanover covering about 120,000 workers",
       "key": false
     },
     {
@@ -1060,7 +1072,7 @@
       "day": "9",
       "mon": "Jan",
       "ev": "Umno special general assembly",
-      "note": "Party to decide its political direction after quitting Anwar's government",
+      "note": "Party to decide whether its ministers stay in Anwar's cabinet",
       "key": false
     },
     {
@@ -1104,6 +1116,14 @@
       "key": false
     },
     {
+      "dow": "Mon",
+      "day": "18",
+      "mon": "Jan",
+      "ev": "GENIUS Act stablecoin rules take effect",
+      "note": "New York's stablecoin rules also start; US markets closed for Martin Luther King Jr. Day",
+      "key": false
+    },
+    {
       "dow": "Thu",
       "day": "21",
       "mon": "Jan",
@@ -1126,6 +1146,14 @@
       "ev": "Yes Bank shareholder vote on SMBC deal",
       "note": "Extraordinary general meeting on the share sale and branch merger",
       "key": false
+    },
+    {
+      "dow": "Wed",
+      "day": "27",
+      "mon": "Jan",
+      "ev": "Fed rate decision",
+      "note": "Two-day meeting ends; futures put about an 85% chance on a quarter-point hike",
+      "key": true
     }
   ]
 }
