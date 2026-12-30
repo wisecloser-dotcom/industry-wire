@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-30T11:02:13Z"
+    "updated": "2026-12-30T15:23:56Z"
   },
   "tape": [
     {
@@ -288,8 +288,25 @@
     },
     {
       "s": "banking",
-      "tag": "Deal",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Deal",
+      "lead": false,
       "new": true,
       "h": "Yes Bank approves an SMBC deal worth up to $7.5B that would hand the Japanese bank control",
       "sum": "On 30 Dec Yes Bank's board backed a plan for Sumitomo Mitsui Banking Corp to take up to Rs 53,180 crore of new shares at Rs 22.10 each and merge its four Indian branches into the bank. An open offer for up to 26% could lift SMBC's stake from 24.9% to 62%. Shareholders vote on 23 Jan.",
