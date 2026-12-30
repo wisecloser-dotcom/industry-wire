@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Evening edition",
-    "updated": "2026-12-30T15:23:56Z"
+    "updated": "2026-12-30T21:30:21Z"
   },
   "tape": [
     {
@@ -290,6 +290,23 @@
       "s": "banking",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "auto": true,
       "h": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
