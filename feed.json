@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Midday edition",
-    "updated": "2026-12-30T05:03:29Z"
+    "updated": "2026-12-30T07:15:36Z"
   },
   "tape": [
     {
@@ -145,8 +145,25 @@
   "stories": [
     {
       "s": "markets",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": true,
       "h": "Kospi slides on 2026's last session, set for its worst quarter in 26 years",
       "sum": "The Kospi was down 1.6% at 5,153 late on the morning of 30 Dec, its final session of 2026, leaving it about 25% lower since September but still up more than 20% for the year. Japan's Nikkei rose about 0.4% toward a roughly 20% annual gain, and Hong Kong's Hang Seng was up 0.95% at midday as BYD jumped 4.3%.",
@@ -223,8 +240,25 @@
     },
     {
       "s": "tech",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "CNBC",
+          "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Markets",
+      "lead": false,
       "new": true,
       "h": "Samsung heads for its worst quarter since 2000 as memory chip doubts deepen",
       "sum": "Samsung Electronics fell about 3% on 30 Dec, Seoul's last session of 2026, leaving it down 34% this quarter, its worst since 2000, while SK Hynix is set for its biggest quarterly drop since 2008. Analysts are trimming 2027 and 2028 forecasts on expected memory price declines and a possible AI slowdown.",
@@ -375,8 +409,25 @@
     },
     {
       "s": "fintech",
-      "tag": "Regulatory",
+      "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "South Korea blocks Naver’s US$11 billion takeover of crypto exchange operator",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "Straits Times",
+          "https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Regulatory",
+      "lead": false,
       "new": true,
       "h": "US judge halts stock perpetual futures at Kalshi, Coinbase and Bitnomial",
       "sum": "Judge Lorna Schofield in New York granted a preliminary injunction on 29 Dec staying the CFTC's approvals of single-stock perpetual futures, saying the agency acted unreasonably. The suit was brought by a group whose members include Cboe and Citadel Securities. The CFTC has seven days to comply; Kalshi's stock perps traded $10.75B of notional volume in November.",
