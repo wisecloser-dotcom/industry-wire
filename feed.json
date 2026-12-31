@@ -1,7 +1,7 @@
 {
   "edition": {
     "label": "Midday edition",
-    "updated": "2026-12-31T04:59:09Z"
+    "updated": "2026-12-31T08:49:05Z"
   },
   "tape": [
     {
@@ -479,6 +479,23 @@
       "s": "energy",
       "tag": "Breaking",
       "lead": true,
+      "new": true,
+      "auto": true,
+      "h": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
+      "sum": "",
+      "why": "",
+      "src": [
+        [
+          "OilPrice",
+          "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+          "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Breaking",
+      "lead": false,
       "new": true,
       "h": "Oil jumps 3.6% after the Houthis threaten a Riyadh tower and claim new Saudi strikes",
       "sum": "Brent rose 3.6% to $87.37 a barrel and WTI 3.7% to $79.15 early on 31 Dec after the Houthis urged people to leave Riyadh's 54-storey Al Majdoul Tower, prompting a brief Saudi danger alert. The group also claimed attacks on sites in Najran and Jazan and an Aramco pumping station east of Yanbu. Brent is up about 44% this year.",
