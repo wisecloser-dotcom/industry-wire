@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Evening edition",
-    "updated": "2027-01-01T10:59:09Z"
+    "label": "Morning edition",
+    "updated": "2027-01-01T23:48:54Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$49,400",
-      "chg": "−2.8%",
+      "val": "~$47,300",
+      "chg": "−2.5%",
       "dir": "down",
-      "asof": "Fri 1 Jan, 7pm SGT, 24h"
+      "asof": "Sat 2 Jan, 7:50am SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Tanker crew missing as Hormuz attacks continue",
-      "t": "three sailors are unaccounted for after a projectile hit a tanker off Oman, while Trump says new Iran strikes are not imminent."
+      "b": "US and Israel resume major strikes on Iran",
+      "t": "Trump confirmed the New Year's Day attack, Iran fired ballistic missiles at Israel, and Israeli airspace was closed to passenger flights."
     },
     {
-      "b": "AI-driven cyberattacks knock European banks offline",
-      "t": "at least 18 banks in six countries curbed online services, and Singapore says December incidents topped the previous four months combined."
+      "b": "Energy and crypto markets take the first hit",
+      "t": "Trump threatened Iran's energy sites if it targets regional energy, and bitcoin slid toward $47,000 before stock and oil trading resumes."
     },
     {
-      "b": "New rules arrive with 2027",
-      "t": "from New York and Illinois frontier AI safety laws and UK Basel 3.1 capital rules to a 15% US copper tariff."
+      "b": "AI-driven cyberattacks hit banks and hospitals",
+      "t": "at least 18 European banks curbed online services, and Singapore says December incidents topped the previous four months combined."
     }
   ],
   "sectors": [
@@ -246,22 +246,6 @@
     },
     {
       "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": true,
-      "h": "New York and Illinois start policing frontier AI labs as state AI laws take effect",
-      "sum": "New York's RAISE Act, in force from 1 Jan, requires frontier AI developers with over $500M in annual revenue to register with the state and report critical safety incidents within 72 hours, with fines up to $1M for a first offence. Illinois now requires similar disclosures before frontier models run there, and 72-hour incident alerts.",
-      "why": "With no federal AI law, state rules are becoming the compliance baseline for the biggest AI labs.",
-      "src": [
-        [
-          "Newsweek via Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
       "tag": "Policy",
       "lead": false,
       "new": false,
@@ -282,10 +266,42 @@
       ]
     },
     {
+      "s": "tech",
+      "tag": "Regulatory",
+      "lead": false,
+      "new": false,
+      "h": "New York and Illinois start policing frontier AI labs as state AI laws take effect",
+      "sum": "New York's RAISE Act, in force from 1 Jan, requires frontier AI developers with over $500M in annual revenue to register with the state and report critical safety incidents within 72 hours, with fines up to $1M for a first offence. Illinois now requires similar disclosures before frontier models run there, and 72-hour incident alerts.",
+      "why": "With no federal AI law, state rules are becoming the compliance baseline for the biggest AI labs.",
+      "src": [
+        [
+          "Newsweek via Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html",
+          "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
+      "tag": "Deal",
+      "lead": false,
+      "new": true,
+      "h": "Nvidia reportedly plans about $6.8B for Samsung Electro-Mechanics AI substrate plants",
+      "sum": "Nvidia plans to put about 9 trillion won, roughly $6.8B, into new Samsung Electro-Mechanics plants in Sejong and Busan that make advanced substrates for AI chips, KED Global reported on 31 Dec. Neither company has confirmed the figure; in November the Korean supplier said only that Nvidia would provide additional funding for the two plants.",
+      "why": "Substrates are a packaging bottleneck for AI processors, so funding suppliers directly helps Nvidia lock in capacity as demand grows.",
+      "src": [
+        [
+          "mlq.ai (KED Global report)",
+          "https://mlq.ai/news/nvidia-reportedly-to-invest-68b-in-samsung-electro-mechanics-plants/",
+          "31 Dec"
+        ]
+      ]
+    },
+    {
       "s": "banking",
       "tag": "Setback",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "At least 18 European banks curb online services as AI-driven cyberattacks surge",
       "sum": "At least 18 banks in six countries restricted online services over two weeks, The Record reports. Italy's CSE, which runs IT for over 200 banks, suspended online banking until 7am on 4 Jan after a Christmas Eve attack it blamed on AI. Italy logged 1,422 cyber incidents from 1 Oct to 28 Dec, against 137 a year earlier.",
       "why": "Outages at shared IT providers show how one weak link can cut off millions of customers, raising regulators' scrutiny of bank cyber defences.",
@@ -332,7 +348,7 @@
       "s": "banking",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "UK banks switch to Basel 3.1 capital rules as a 60% output floor begins",
       "sum": "The Prudential Regulation Authority's Basel 3.1 rules took effect on 1 Jan after three delays, limiting how far banks' internal models can cut risk-weighted assets. The output floor starts at 60% of the standardised figure, rising to 72.5% by 2030. New standardised market-risk approaches also start, with the FRTB internal models approach following in 2028.",
       "why": "Lenders relying on internal models may need more capital as the floor rises, which could weigh on lending capacity and shareholder payouts.",
@@ -351,22 +367,22 @@
     },
     {
       "s": "fintech",
-      "tag": "Markets",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Bitcoin slips toward $49,000 to start 2027 after its first back-to-back annual loss",
-      "sum": "Bitcoin hovered near $49,000 on 1 Jan, down about 4% in 24 hours as Iran strike fears and higher yields weighed, after ending 2026 roughly 43% lower, its first back-to-back annual loss. It sits about 60% below its October 2025 record above $126,000; about $90M of long futures positions were liquidated in 24 hours.",
-      "why": "A second losing year tests institutional appetite for crypto as Fed hikes and record thefts weigh on the sector into 2027.",
+      "new": true,
+      "h": "Bitcoin drops toward $47,000 as the US and Israel resume strikes on Iran",
+      "sum": "Bitcoin fell below $48,000 late on 1 Jan as reports of the strikes spread, and traded near $47,300 on Gemini at about 7:50am SGT on 2 Jan, roughly 2.5% lower over 24 hours. Ether slipped below $1,550, over $60M of long positions were liquidated and futures open interest fell about $760M.",
+      "why": "Trading through the holiday weekend, crypto is the first market to price the strikes, after ending 2026 down more than 40%.",
       "src": [
         [
-          "crypto.news",
-          "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+          "Global Eye 24",
+          "https://globaleye24.com/news/bitcoin-falls-toward-47-000-and-ether-below-1-550-on-iran-strikes-7966",
           "1 Jan"
         ],
         [
-          "AOL",
-          "https://www.aol.com/articles/bitcoin-gets-end-relief-historically-162432000.html",
-          "31 Dec"
+          "CryptoDaily",
+          "https://cryptodaily.co.uk/2027/01/bitcoin-price-could-drift-toward-43k-support-as-iran-strike-fears-grow",
+          "1 Jan"
         ]
       ]
     },
@@ -374,7 +390,7 @@
       "s": "fintech",
       "tag": "Milestone",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Bitcoin developers drop a contested rule from their Waystone quantum-security plan",
       "sum": "The Waystone team, in a change posted by developer Matt Corallo on 30 Dec, will let wallets rely on Bitcoin's existing signature scheme alone, dropping a requirement for stronger cryptography alongside it. Three draft proposals are open for review, with activation deferred. Bitcoin jumped as high as $51,636 on 31 Dec before giving up the gains.",
       "why": "A path to quantum resistance without freezing coins eases a long-running security worry for institutional holders.",
@@ -435,6 +451,27 @@
     },
     {
       "s": "biotech",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "FDA's drug centre approves a record 61 novel medicines in 2026, up from 46",
+      "sum": "The FDA's Center for Drug Evaluation and Research cleared 61 novel drugs in 2026, topping the previous high of 59 set in 2018 and up from 46 in 2025. About half were first-in-class, and cancer drugs were the largest group. The biologics centre approved nine more, mostly cell and gene therapies.",
+      "why": "A faster approval pace despite 2025 staff cuts brings new products to market sooner, supporting drugmaker revenue and biotech dealmaking.",
+      "src": [
+        [
+          "Managed Healthcare Executive",
+          "https://www.managedhealthcareexecutive.com/view/fda-approved-at-a-record-or-near-record-pace-in-2026",
+          "31 Dec"
+        ],
+        [
+          "FLCube",
+          "https://flcube.com/fda-cder-cleared-61-novel-drugs-in-2026-most-approvals-since-2014-half-first-in-class/",
+          "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "biotech",
       "tag": "Product",
       "lead": false,
       "new": false,
@@ -455,44 +492,28 @@
       ]
     },
     {
-      "s": "biotech",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "China's biotech out-licensing deals reach a record of nearly $190B in 2026",
-      "sum": "Chinese drugmakers signed more than 220 overseas licensing deals worth nearly $190B in 2026, a record, with upfront payments above $12B, according to a Korea Biotechnology Industry Organization report citing China Daily. The largest was AstraZeneca's pact with CSPC Pharmaceutical, worth up to $18.5B and covering obesity and type 2 diabetes treatments.",
-      "why": "Big drugmakers increasingly restock their pipelines from China, raising competition for US and European biotechs seeking partners and funding.",
-      "src": [
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/business/2026/12/31/chinas-biotech-licensing-deals-near-190-billion-in-record",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
       "s": "energy",
       "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Three crew missing after a projectile hits a tanker off Oman as Iran claims mine strikes",
-      "sum": "The Liberia-flagged supertanker Al Faya was struck about nine nautical miles north of Sohar late on 31 Dec; three crew, including two Indians, are unaccounted for, India's shipping minister said. Iran's military claimed nine tankers hit mines in Hormuz, which Reuters could not verify. Maritime monitor JMIC counts at least 22 vessels struck in the strait in December.",
-      "why": "Each strike near the world's main oil chokepoint lifts freight rates and war-risk insurance for Gulf exporters and the tankers serving them.",
+      "new": true,
+      "h": "Iran says four tankers hit mines as renewed US strikes raise the threat to Gulf energy",
+      "sum": "Iran's Revolutionary Guards navy said four tankers caught fire after hitting mines in and around Hormuz on 1 Jan, a claim not independently verified. Hours later Trump threatened to destroy Iran's energy infrastructure if it attacks energy sites in the region. UKMTO counted 217 transits through the area in the past week, about 75% below pre-conflict levels.",
+      "why": "Further mining or attacks on Gulf oil facilities would choke exports through a strait that carried a fifth of seaborne oil before the war.",
       "src": [
         [
-          "Express Tribune (Anadolu)",
-          "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
           "1 Jan"
         ],
         [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
-          "1 Jan"
+          "IntelliNews",
+          "https://www.intellinews.com/trump-threatens-to-destroy-irans-energy-sector/",
+          "2 Jan"
         ],
         [
-          "Straits",
-          "https://straits.live/",
-          "31 Dec"
+          "Axios",
+          "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "1 Jan"
         ]
       ]
     },
@@ -547,7 +568,7 @@
       "s": "autos",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "BYD's 2026 sales stall at 4.6 million as a 77% overseas surge offsets a slump at home",
       "sum": "BYD sold 4,605,774 new energy vehicles in 2026, up just 0.07% and short of the 5 million to 5.5 million goal it discussed with investors in May. Overseas sales rose 76.5% to a record 1.85 million, about 40% of the total, implying domestic sales fell about 23%. December sales rose 15.1% to 483,860.",
       "why": "Growth at the world's largest EV seller now rests on exports, increasing competition for carmakers in overseas markets.",
@@ -659,27 +680,6 @@
       ]
     },
     {
-      "s": "retail",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "China drops phones, TVs and fridges from its 2027 trade-in subsidy scheme",
-      "sum": "China's state planner and finance ministry extended consumer trade-in subsidies into 2027 on 29 Dec but dropped smartphones, tablets, televisions, refrigerators, computers and petrol cars, keeping electric vehicles, cleaning robots, kitchen gas appliances and water-saving fixtures. The 2026 scheme had 250 billion yuan and drove over 2.4 trillion yuan of sales; November retail sales rose just 0.5%.",
-      "why": "Losing subsidies could slow sales for Chinese appliance and phone makers just as consumer demand in the world's second-largest economy stays weak.",
-      "src": [
-        [
-          "Reuters via Business Recorder",
-          "https://www.brecorder.com/news/40455964/china-renews-consumer-goods-trade-in-scheme-but-leaves-out-smartphones-and-petrol-cars",
-          "30 Dec"
-        ],
-        [
-          "Longbridge",
-          "https://longbridge.com/en/news/310019948",
-          "30 Dec"
-        ]
-      ]
-    },
-    {
       "s": "media",
       "tag": "Markets",
       "lead": true,
@@ -744,26 +744,26 @@
     },
     {
       "s": "aero",
-      "tag": "Event",
+      "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Trump says new Iran strikes are not imminent as Tehran declares itself ready for war",
-      "sum": "Trump said renewed strikes were not imminent, telling Axios no decision had been made, after officials discussed options at Mar-a-Lago. Foreign Minister Araghchi said Iran was more ready for war than ever. US Central Command said blasts reported near Bandar Abbas were not US strikes; Qatar's emir discussed de-escalation in a call with Trump.",
-      "why": "A pause eases the risk of an immediate fuel and insurance shock for airlines, while demand for air defence and munitions stays high.",
+      "new": true,
+      "h": "US and Israel resume major strikes on Iran, and Tehran fires missiles at Israel",
+      "sum": "Trump confirmed a New Year's Day missile, air and drone attack on Iran, and the IDF said opening strikes hit military commanders and missile sites; blasts were reported in Tehran, Mashhad, Isfahan and other cities. Iran fired ballistic missiles at Israel within hours, and Israel closed its airspace and halted passenger flights.",
+      "why": "Renewed combat raises demand for munitions and air defence, while airspace closures and higher fuel costs squeeze airlines.",
       "src": [
         [
-          "The Jerusalem Post",
-          "https://www.jpost.com/international/article-920024",
+          "Axios",
+          "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
           "1 Jan"
         ],
         [
-          "Reuters via Business Standard",
-          "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
-          "1 Jan"
+          "The Times of Israel",
+          "https://www.timesofisrael.com/liveblog-january-2-2027/",
+          "2 Jan"
         ],
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+          "Bloomberg via Yahoo Finance",
+          "https://finance.yahoo.com/economy/policy/articles/us-israel-launch-fresh-air-230231789.html",
           "1 Jan"
         ]
       ]
@@ -798,7 +798,7 @@
       "s": "aero",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "FAA secures an option on up to 10% of air traffic AI startup Air Space Intelligence",
       "sum": "The FAA finalized an agreement on 31 Dec that could give the US government up to a 10% stake in Boston-based Air Space Intelligence, whose AI tool helps manage air traffic, the Wall Street Journal first reported. The FAA said the deal gives it priority access to key technology and widens its vendor base.",
       "why": "Equity stakes tied to federal contracts add a new condition for aerospace and air traffic suppliers bidding for government modernisation work.",
@@ -841,22 +841,6 @@
       "tag": "Data",
       "lead": false,
       "new": false,
-      "h": "Hong Kong home prices rise about 9.5% in 2026 while the Hang Seng falls 11%",
-      "sum": "Centaline's CCL index of secondary home prices slipped 0.16% to 157.81 in the latest week but finished 2026 up about 9.5%, while the Hang Seng Index lost 11%. Hong Kong Island led with a 14.8% gain. Centaline expects mild downward pressure near term, seeing the index near 155 in January as interest rates may rise further.",
-      "why": "Hong Kong's housing rebound contrasts with mainland China's slump, though higher borrowing costs threaten to cap gains in 2027.",
-      "src": [
-        [
-          "Dimsum Daily",
-          "https://www.dimsumdaily.hk/hong-kong-home-prices-outperform-hang-seng-index-in-2026-despite-slight-weekly-dip/",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
       "h": "China's new home sales in 50 cities fall 25.8% in December as the slump drags on",
       "sum": "New home transactions in 50 key Chinese cities rose 2.7% from November to about 10.55 million square metres in December but were 25.8% lower than a year earlier, China Index Academy data show. Sales in third- and fourth-tier cities fell 34.2%, and full-year 2026 volume in the 50 cities dropped 11.5%.",
       "why": "Falling sales keep Chinese developers short of cash as Vanke and others seek to restructure their debts.",
@@ -865,6 +849,22 @@
           "Zhitong via Longbridge",
           "https://longbridge.com/en/news/310178683",
           "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "China's resale home prices fall 6.1% in 2026 while new home prices edge up 1.7%",
+      "sum": "Average resale home prices across 100 Chinese cities fell 6.12% in 2026, a smaller drop than in 2025, ending December at 12,219 yuan per square metre, China Index Academy data show. New home prices rose 1.69% to an average 17,372 yuan, a gain 0.89 point smaller than the year before.",
+      "why": "Falling resale values erode household wealth and buyer confidence, keeping pressure on developers' sales.",
+      "src": [
+        [
+          "UDN (CNA)",
+          "https://udn.com/news/story/7333/9975464",
+          "1 Jan"
         ]
       ]
     },
@@ -899,6 +899,27 @@
       "tag": "Policy",
       "lead": false,
       "new": true,
+      "h": "Anwar keeps Umno ministers in cabinet but confirms Zahid is out ahead of 9 Jan vote",
+      "sum": "All Umno ministers will keep their posts except party president Ahmad Zahid Hamidi, Prime Minister Anwar Ibrahim said on 31 Dec, after Barisan Nasional withdrew support for his government on 21 Dec. The king had ordered ministers to stay until Parliament is dissolved. The first cabinet meeting of 2027 is on 6 Jan.",
+      "why": "The rift keeps early-election risk alive, after BN's exit pushed Malaysian shares lower and the ringgit to its weakest since November 2025.",
+      "src": [
+        [
+          "Malay Mail (Bernama)",
+          "https://www.malaymail.com/news/malaysia/2027/01/01/zahid-left-out-in-the-cold-as-anwar-confirms-umno-ministers-will-continue-duties/249138",
+          "1 Jan"
+        ],
+        [
+          "The Edge Malaysia",
+          "https://theedgemalaysia.com/node/830505",
+          "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
+      "new": false,
       "h": "Malaysia's Cybercrimes Act and e-invoicing for foreign online platforms take effect",
       "sum": "From 1 Jan, the Cybercrimes Act 2026 replaces the 1997 computer crimes law, with up to RM500,000 fines and seven years' jail for identity theft and deepfakes, and foreign e-commerce platforms must register for tax and issue e-invoices. SMEs' tax rate on the first RM150,000 falls to 14% for 2027, and the minimum wage rises to RM2,000 in June.",
       "why": "New compliance and wage costs land on Malaysian firms and foreign platforms, while the tax cut offers small businesses some relief.",
@@ -906,27 +927,6 @@
         [
           "The Edge Malaysia",
           "https://theedgemalaysia.com/node/831663",
-          "1 Jan"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Event",
-      "lead": false,
-      "new": false,
-      "h": "Malaysia launches Visit Malaysia 2027 with a record target of 47 million tourists",
-      "sum": "Malaysia kicked off Visit Malaysia 2027 on 1 Jan with welcome events at 12 airports, targeting a record 47 million international arrivals. Arrivals reached 39.5 million in the first 11 months of 2026, up 3.28%, and the full year is projected at 43 million. The campaign was extended partly to offset Hormuz route disruptions and last year's haze.",
-      "why": "More visitors would support Malaysian hotels, airlines and retailers and bring in foreign currency while the ringgit remains under pressure.",
-      "src": [
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2027/01/01/malaysia-kicks-off-vm2027-with-record-47-million-tourist-target/249155",
-          "1 Jan"
-        ],
-        [
-          "Malay Mail",
-          "https://www.malaymail.com/news/malaysia/2027/01/01/new-year-2027-in-kuala-lumpur-anwar-joins-huge-crowd-as-visit-malaysia-campaign-launches/249147",
           "1 Jan"
         ]
       ]
@@ -953,8 +953,8 @@
       "dow": "Sun",
       "day": "3",
       "mon": "Jan",
-      "ev": "Regional foreign ministers visit Tehran",
-      "note": "Qatar, Turkey, Saudi Arabia, Egypt and Pakistan to hold talks with Iranian officials, Axios reports",
+      "ev": "Six-nation talks in Tehran",
+      "note": "Foreign ministers of Pakistan, Turkey, Egypt, Saudi Arabia and Qatar expected, per Iranian state media; planned before the 1 Jan strikes",
       "key": false
     },
     {
@@ -978,7 +978,7 @@
       "day": "5",
       "mon": "Jan",
       "ev": "US JOLTS job openings and ISM manufacturing",
-      "note": "November data, 10am ET, with the ISM manufacturing index; CFTC also due to comply with the stock perpetuals ruling",
+      "note": "November JOLTS seen at 7.75M and December ISM manufacturing at 55.1, 11pm SGT",
       "key": false
     },
     {
@@ -987,6 +987,14 @@
       "mon": "Jan",
       "ev": "CES 2027 opens in Las Vegas",
       "note": "Runs to 9 Jan; eurozone flash December inflation also due",
+      "key": false
+    },
+    {
+      "dow": "Wed",
+      "day": "6",
+      "mon": "Jan",
+      "ev": "Malaysia's first cabinet meeting of 2027",
+      "note": "Umno ministers attend after BN withdrew support for Anwar's government",
       "key": false
     },
     {
@@ -1002,7 +1010,7 @@
       "day": "8",
       "mon": "Jan",
       "ev": "US December jobs report",
-      "note": "8:30am ET, 9:30pm SGT",
+      "note": "Forecast +70,000 after −6,000 in November, unemployment 4.1%; 9:30pm SGT",
       "key": true
     },
     {
