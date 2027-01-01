@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2027-01-01T04:48:08Z"
+    "label": "Evening edition",
+    "updated": "2027-01-01T10:59:09Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$48,700",
-      "chg": "−4.8%",
+      "val": "~$49,400",
+      "chg": "−2.8%",
       "dir": "down",
-      "asof": "Fri 1 Jan, 12:45pm SGT, 24h"
+      "asof": "Fri 1 Jan, 7pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "Trump says Iran strikes are not imminent",
-      "t": "but a tanker is hit off Oman and Iran claims more ships struck near Hormuz, after Brent ended 2026 up about 48%."
+      "b": "Tanker crew missing as Hormuz attacks continue",
+      "t": "three sailors are unaccounted for after a projectile hit a tanker off Oman, while Trump says new Iran strikes are not imminent."
     },
     {
-      "b": "Korea's exports double on AI chip demand",
-      "t": "hitting a record $141.3B in December and topping $1 trillion for 2026, even as memory stocks slumped in the fourth quarter."
+      "b": "AI-driven cyberattacks knock European banks offline",
+      "t": "at least 18 banks in six countries curbed online services, and Singapore says December incidents topped the previous four months combined."
     },
     {
-      "b": "New costs and rules arrive with 2027",
-      "t": "from a 15% US copper tariff and a 26% jump in UK energy bills to Malaysia's under-16 social media ban."
+      "b": "New rules arrive with 2027",
+      "t": "from New York and Illinois frontier AI safety laws and UK Basel 3.1 capital rules to a 15% US copper tariff."
     }
   ],
   "sectors": [
@@ -180,7 +180,7 @@
       "s": "markets",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's factories shrink for a third month as the official PMI edges up to 49.5",
       "sum": "China's official manufacturing PMI rose to 49.5 in December from 49.4, matching forecasts but staying below the 50 mark that separates growth from contraction for a third month. The non-manufacturing index rose to 50.0 from 49.7 and the composite to 50.4, while a high-tech manufacturing gauge stayed in growth at 50.4.",
       "why": "Soft factory demand in the world's biggest manufacturer weighs on commodity prices and on Asian suppliers heading into 2027.",
@@ -227,7 +227,7 @@
       "s": "tech",
       "tag": "Data",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "South Korea's December exports double to a record $141.3B as chip sales jump 258%",
       "sum": "South Korean exports rose 103.3% from a year earlier to $141.3B in December, beating the 87.9% rise forecast in a Reuters poll, as semiconductor shipments jumped 258.5% to a record $74.45B on AI server demand. Full-year exports rose 68.2% to $1.19 trillion, the first year above $1 trillion, with a record $404.8B trade surplus.",
       "why": "Record chip shipments show AI infrastructure spending still running hot, even as investors worry that memory prices are close to peaking.",
@@ -246,17 +246,17 @@
     },
     {
       "s": "tech",
-      "tag": "Markets",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Samsung and SK Hynix post their worst quarters in decades on fears memory prices will peak",
-      "sum": "Samsung shares fell 34.4% in the fourth quarter to 176,100 won, their worst quarter since 2000, and SK Hynix dropped 36.7%, its worst since 2008, as analysts forecast memory prices peaking between mid-2027 and 2028. TrendForce expects first-quarter DRAM contract prices to rise 3% to 8% but NAND prices to fall by as much.",
-      "why": "A turn in the memory cycle would hit two of the biggest winners of the AI build-out and the Korean market that leans on them.",
+      "new": true,
+      "h": "New York and Illinois start policing frontier AI labs as state AI laws take effect",
+      "sum": "New York's RAISE Act, in force from 1 Jan, requires frontier AI developers with over $500M in annual revenue to register with the state and report critical safety incidents within 72 hours, with fines up to $1M for a first offence. Illinois now requires similar disclosures before frontier models run there, and 72-hour incident alerts.",
+      "why": "With no federal AI law, state rules are becoming the compliance baseline for the biggest AI labs.",
       "src": [
         [
-          "Tech Times",
-          "https://www.techtimes.com/articles/333180/20261230/samsung-sk-hynix-stocks-sink-34-37-fourth-quarter-analysts-forecast-memory-price-peak.htm",
-          "30 Dec"
+          "Newsweek via Yahoo News",
+          "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html",
+          "31 Dec"
         ]
       ]
     },
@@ -283,8 +283,29 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Setback",
       "lead": true,
+      "new": true,
+      "h": "At least 18 European banks curb online services as AI-driven cyberattacks surge",
+      "sum": "At least 18 banks in six countries restricted online services over two weeks, The Record reports. Italy's CSE, which runs IT for over 200 banks, suspended online banking until 7am on 4 Jan after a Christmas Eve attack it blamed on AI. Italy logged 1,422 cyber incidents from 1 Oct to 28 Dec, against 137 a year earlier.",
+      "why": "Outages at shared IT providers show how one weak link can cut off millions of customers, raising regulators' scrutiny of bank cyber defences.",
+      "src": [
+        [
+          "The Record",
+          "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+          "31 Dec"
+        ],
+        [
+          "Newsweek via Yahoo News",
+          "https://www.yahoo.com/news/world/articles/italian-banks-face-four-day-171125960.html",
+          "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "banking",
+      "tag": "Rates",
+      "lead": false,
       "new": false,
       "h": "US 10-year yield ends 2026 at 5.21%, its highest year-end level since 1999",
       "sum": "The 10-year Treasury yield closed 2026 at 5.21%, up from 5.06% a day earlier, as oil jumped on reports of possible US strikes on Iran, while the 2-year yield ended at 4.98%. It is the first year-end close above 5% since 2001 and the highest since 1999, after two Fed rate hikes during the year.",
@@ -309,27 +330,22 @@
     },
     {
       "s": "banking",
-      "tag": "Rates",
+      "tag": "Regulatory",
       "lead": false,
-      "new": false,
-      "h": "Fed minutes show almost all officials see more hikes, with a couple open to bigger moves",
-      "sum": "Minutes of the 8-9 Dec meeting, which lifted rates to 4-4.25%, show almost all officials expect further increases and some saw merit in a half-point move. A couple said steps above a quarter point could suit 2027 if inflation, 3.8% in November, shows no convincing progress. Most judged disinflation had stalled. The next decision is on 27 Jan.",
-      "why": "A faster tightening path would lift borrowing costs for households and companies and keep pressure on bank funding and bond portfolios.",
+      "new": true,
+      "h": "UK banks switch to Basel 3.1 capital rules as a 60% output floor begins",
+      "sum": "The Prudential Regulation Authority's Basel 3.1 rules took effect on 1 Jan after three delays, limiting how far banks' internal models can cut risk-weighted assets. The output floor starts at 60% of the standardised figure, rising to 72.5% by 2030. New standardised market-risk approaches also start, with the FRTB internal models approach following in 2028.",
+      "why": "Lenders relying on internal models may need more capital as the floor rises, which could weigh on lending capacity and shareholder payouts.",
       "src": [
         [
-          "The National",
-          "https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/",
-          "30 Dec"
+          "Bank of England (PRA)",
+          "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement",
+          "20 Jan"
         ],
         [
-          "Yahoo Finance",
-          "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
-          "30 Dec"
-        ],
-        [
-          "Quartz",
-          "https://qz.com/fed-minutes-december-quarter-point-hike-half-point-123026",
-          "30 Dec"
+          "Consultancy.uk",
+          "https://www.consultancy.uk/news/46329/what-basel-31-will-change-for-uk-banks-in-2027",
+          "25 Nov"
         ]
       ]
     },
@@ -338,18 +354,39 @@
       "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin ends 2026 down about 43%, its first back-to-back annual loss",
-      "sum": "Bitcoin finished 2026 roughly 43% lower and about 60% below its October 2025 record above $126,000, after a late rally to $51,567 faded to near $49,000 on 31 Dec. Higher rates, a strong dollar, stalled US crypto legislation and security worries weighed, though US spot Bitcoin ETFs took in about $490M over the last five trading days.",
+      "h": "Bitcoin slips toward $49,000 to start 2027 after its first back-to-back annual loss",
+      "sum": "Bitcoin hovered near $49,000 on 1 Jan, down about 4% in 24 hours as Iran strike fears and higher yields weighed, after ending 2026 roughly 43% lower, its first back-to-back annual loss. It sits about 60% below its October 2025 record above $126,000; about $90M of long futures positions were liquidated in 24 hours.",
       "why": "A second losing year tests institutional appetite for crypto as Fed hikes and record thefts weigh on the sector into 2027.",
       "src": [
+        [
+          "crypto.news",
+          "https://crypto.news/why-bitcoin-price-down-today-january-1/",
+          "1 Jan"
+        ],
         [
           "AOL",
           "https://www.aol.com/articles/bitcoin-gets-end-relief-historically-162432000.html",
           "31 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "fintech",
+      "tag": "Milestone",
+      "lead": false,
+      "new": true,
+      "h": "Bitcoin developers drop a contested rule from their Waystone quantum-security plan",
+      "sum": "The Waystone team, in a change posted by developer Matt Corallo on 30 Dec, will let wallets rely on Bitcoin's existing signature scheme alone, dropping a requirement for stronger cryptography alongside it. Three draft proposals are open for review, with activation deferred. Bitcoin jumped as high as $51,636 on 31 Dec before giving up the gains.",
+      "why": "A path to quantum resistance without freezing coins eases a long-running security worry for institutional holders.",
+      "src": [
+        [
+          "Quartz",
+          "https://qz.com/bitcoin-50000-quantum-security-developers-agreement-123126",
+          "31 Dec"
         ],
         [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+          "investingLive",
+          "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
           "31 Dec"
         ]
       ]
@@ -367,27 +404,6 @@
           "Global Finance",
           "https://gfmag.com/news/corporate-wallets-face-transatlantic-crypto-split/",
           "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "fintech",
-      "tag": "Setback",
-      "lead": false,
-      "new": false,
-      "h": "Bittensor hack drains about $41M as 2026 crypto theft tops a record $10B",
-      "sum": "An attacker drained about 229,000 TAO tokens, worth $41.25M before the attack, from five Bittensor accounts on 30 Dec, security firm Arisk said, tying it to 19 incidents on at least 12 blockchains since September. Chainalysis counts over $10B stolen in 2026 to early December, more than double 2025, with North Korea-linked groups behind about 86%.",
-      "why": "Record thefts keep security at the centre of regulators' and institutions' concerns as crypto rules tighten in 2027.",
-      "src": [
-        [
-          "crypto.news",
-          "https://crypto.news/bittensor-hack-19-incidents-12-blockchains/",
-          "31 Dec"
-        ],
-        [
-          "CoinMarketCap (Chainalysis)",
-          "https://coinmarketcap.com/academy/article/chainalysis-crypto-theft-record-10-billion-2026",
-          "17 Dec"
         ]
       ]
     },
@@ -442,7 +458,7 @@
       "s": "biotech",
       "tag": "Deal",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "China's biotech out-licensing deals reach a record of nearly $190B in 2026",
       "sum": "Chinese drugmakers signed more than 220 overseas licensing deals worth nearly $190B in 2026, a record, with upfront payments above $12B, according to a Korea Biotechnology Industry Organization report citing China Daily. The largest was AstraZeneca's pact with CSPC Pharmaceutical, worth up to $18.5B and covering obesity and type 2 diabetes treatments.",
       "why": "Big drugmakers increasingly restock their pipelines from China, raising competition for US and European biotechs seeking partners and funding.",
@@ -459,24 +475,24 @@
       "tag": "Breaking",
       "lead": true,
       "new": false,
-      "h": "Tanker hit by a projectile off Oman as Iran claims more ships struck near Hormuz",
-      "sum": "A tanker reported an explosion from an unidentified projectile about nine nautical miles north of Sohar, Oman, with no casualties, UKMTO said. Iranian state media claimed six more tankers caught fire, blaming mines and illegal oil transfers, which no maritime authority has confirmed. The strait remains restricted, with just three transits recorded on 27 Dec.",
-      "why": "Each new strike near the world's main oil chokepoint pushes up freight rates and war-risk insurance costs for Gulf exporters and shippers.",
+      "h": "Three crew missing after a projectile hits a tanker off Oman as Iran claims mine strikes",
+      "sum": "The Liberia-flagged supertanker Al Faya was struck about nine nautical miles north of Sohar late on 31 Dec; three crew, including two Indians, are unaccounted for, India's shipping minister said. Iran's military claimed nine tankers hit mines in Hormuz, which Reuters could not verify. Maritime monitor JMIC counts at least 22 vessels struck in the strait in December.",
+      "why": "Each strike near the world's main oil chokepoint lifts freight rates and war-risk insurance for Gulf exporters and the tankers serving them.",
       "src": [
         [
-          "Gulf News",
-          "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+          "Express Tribune (Anadolu)",
+          "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz",
           "1 Jan"
         ],
         [
-          "Iran International",
-          "https://www.iranintl.com/en/liveblog/202612267802",
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
           "1 Jan"
         ],
         [
-          "Straits daily brief",
-          "https://straits.live/briefs/2027-01-01",
-          "1 Jan"
+          "Straits",
+          "https://straits.live/",
+          "31 Dec"
         ]
       ]
     },
@@ -510,7 +526,7 @@
       "s": "energy",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "UK energy price cap jumps 26% to £2,166 a year as Middle East conflict lifts gas prices",
       "sum": "Ofgem's cap for 1 Jan to 31 Mar rises by £443 to £2,166 a year for a typical household paying for gas and electricity by direct debit, with gas bills up 33% and electricity 19% from October. Ofgem says wholesale gas prices have roughly tripled since the conflict began; about 20 million households on variable tariffs are affected.",
       "why": "Higher bills squeeze UK household budgets and show how the Gulf conflict is feeding through to Europe's gas-dependent consumers.",
@@ -529,8 +545,29 @@
     },
     {
       "s": "autos",
-      "tag": "Policy",
+      "tag": "Data",
       "lead": true,
+      "new": true,
+      "h": "BYD's 2026 sales stall at 4.6 million as a 77% overseas surge offsets a slump at home",
+      "sum": "BYD sold 4,605,774 new energy vehicles in 2026, up just 0.07% and short of the 5 million to 5.5 million goal it discussed with investors in May. Overseas sales rose 76.5% to a record 1.85 million, about 40% of the total, implying domestic sales fell about 23%. December sales rose 15.1% to 483,860.",
+      "why": "Growth at the world's largest EV seller now rests on exports, increasing competition for carmakers in overseas markets.",
+      "src": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/",
+          "1 Jan"
+        ],
+        [
+          "Electric Vehicles",
+          "https://eletric-vehicles.com/byd/byd-misses-5-million-sales-guidance-as-china-slump-erases-overseas-surge/",
+          "1 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "autos",
+      "tag": "Policy",
+      "lead": false,
       "new": false,
       "h": "Trump raises tariffs on Canadian cars and core parts to 35%, short of the 50% threatened",
       "sum": "Trump signed a proclamation on 31 Dec lifting the tariff on Canadian passenger vehicles to 35% from 25% and setting 35% on core auto parts, effective within a week of a Commerce notice. USMCA-qualifying goods pay only on non-US content. Carney called the move entirely unjustified and said Canada will not hesitate to respond if it is implemented.",
@@ -557,7 +594,7 @@
       "s": "autos",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Leapmotor tops 1 million deliveries in 2026 as Xpeng posts a record December",
       "sum": "Leapmotor delivered a record 118,848 cars in December, up about 97% from a year earlier, taking its 2026 total to 1,003,337, up 68%; it targets 1.4 million in 2027. Xpeng delivered a record 60,252, up 61%, for fourth-quarter volume of 170,530, within its guidance, and 454,897 for the year, up 6%.",
       "why": "Leapmotor's jump past 1 million shows cheaper Chinese EV brands gaining ground as new national purchase subsidies start in 2027.",
@@ -575,32 +612,6 @@
         [
           "XPeng via StockTitan",
           "https://www.stocktitan.net/news/XPEV/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-02cyf9415s0j.html",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "autos",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Trump signs a 15-year ban on Chinese-linked cars and car software in the US",
-      "sum": "Trump signed the Connected Vehicle Security Act on 30 Dec, barring imports, sales and US production by carmakers over 25% Chinese-owned through 2029 and over 20% after. Chinese connected-car software is barred from model year 2027 and most hardware from 2030. BYD and Geely are shut out, Volvo relies on a revocable Commerce approval, and Commerce can extend the ban.",
-      "why": "Writing the ban into law locks Chinese carmakers out of the US long term and forces suppliers to purge Chinese software and parts.",
-      "src": [
-        [
-          "Startup Fortune",
-          "https://startupfortune.com/trump-signs-a-ban-on-chinese-cars-that-also-reaches-the-software-inside-them/",
-          "31 Dec"
-        ],
-        [
-          "Seoul Economic Daily",
-          "https://en.sedaily.com/world/2026/12/31/trump-signs-law-barring-chinese-cars-from-us-until-2042",
-          "31 Dec"
-        ],
-        [
-          "The National",
-          "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/",
           "31 Dec"
         ]
       ]
@@ -630,7 +641,7 @@
       "s": "retail",
       "tag": "Restructuring",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Poundstretcher moves toward administration, putting about 3,000 UK jobs at risk",
       "sum": "Poundstretcher filed a notice of intention to appoint administrators on 29 Dec, shielding its roughly 300 stores from creditor action for 10 working days while a Teneo-run sale seeks a buyer; owner Fortress backs the move. Advisers warn more UK retailers are likely to fail in 2027 after Poundland and Claire's went insolvent in 2026.",
       "why": "High costs and weak spending are pushing weaker UK high-street chains toward collapse, with advisers expecting more failures this year.",
@@ -693,7 +704,7 @@
       "s": "media",
       "tag": "Regulatory",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Malaysia bars under-16s from opening accounts on Facebook, Instagram, TikTok and YouTube",
       "sum": "From 1 Jan, under-16s in Malaysia can no longer register new accounts on the four platforms under the Online Safety Act, which covers licensed services with at least 8 million Malaysian users. The platforms begin phased age checks, flagging and verifying suspected minors, with full rollout due by 31 Mar. Malaysia is the second country after Australia to do this.",
       "why": "Age checks add compliance costs for Meta, Google and ByteDance and shrink a young audience prized by advertisers; the UK and France may follow.",
@@ -733,11 +744,11 @@
     },
     {
       "s": "aero",
-      "tag": "Breaking",
+      "tag": "Event",
       "lead": true,
       "new": false,
-      "h": "Trump says new Iran strikes are 'not imminent' as US denies blasts near Bandar Abbas",
-      "sum": "Arriving at a New Year's Eve gala at Mar-a-Lago, Trump said renewed strikes were not imminent but that Iran was misbehaving. Iranian media reported explosions near Bandar Abbas and on Qeshm Island, which US Central Command officials said were not US strikes. Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday, Axios reports.",
+      "h": "Trump says new Iran strikes are not imminent as Tehran declares itself ready for war",
+      "sum": "Trump said renewed strikes were not imminent, telling Axios no decision had been made, after officials discussed options at Mar-a-Lago. Foreign Minister Araghchi said Iran was more ready for war than ever. US Central Command said blasts reported near Bandar Abbas were not US strikes; Qatar's emir discussed de-escalation in a call with Trump.",
       "why": "A pause eases the risk of an immediate fuel and insurance shock for airlines, while demand for air defence and munitions stays high.",
       "src": [
         [
@@ -746,13 +757,13 @@
           "1 Jan"
         ],
         [
-          "Al Jazeera",
-          "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+          "Reuters via Business Standard",
+          "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html",
           "1 Jan"
         ],
         [
-          "Iran International",
-          "https://www.iranintl.com/en/liveblog/202612267802",
+          "Al Jazeera",
+          "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
           "1 Jan"
         ]
       ]
@@ -785,17 +796,22 @@
     },
     {
       "s": "aero",
-      "tag": "Data",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "Airbus heads for the low end of its 2026 delivery goal at over 850 jets, Bloomberg says",
-      "sum": "Airbus is on course to deliver more than 850 aircraft in 2026, at the low end of its target of about 870 give or take 20, after a December rush, Bloomberg reported on 30 Dec. Engine delays at RTX's Pratt & Whitney, parts shortages and A330neo problems weighed. Boeing had delivered 569 jets through November.",
-      "why": "Delivery shortfalls keep airlines waiting for new, fuel-efficient jets and delay cash for planemakers and their engine and parts suppliers.",
+      "new": true,
+      "h": "FAA secures an option on up to 10% of air traffic AI startup Air Space Intelligence",
+      "sum": "The FAA finalized an agreement on 31 Dec that could give the US government up to a 10% stake in Boston-based Air Space Intelligence, whose AI tool helps manage air traffic, the Wall Street Journal first reported. The FAA said the deal gives it priority access to key technology and widens its vendor base.",
+      "why": "Equity stakes tied to federal contracts add a new condition for aerospace and air traffic suppliers bidding for government modernisation work.",
       "src": [
         [
-          "Investing.com (Bloomberg report)",
-          "https://www.investing.com/news/stock-market-news/airbus-set-for-lowend-2026-delivery-target-of-850-jets--report-5107715",
-          "30 Dec"
+          "Reuters via MarketScreener",
+          "https://www.marketscreener.com/news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-ce7959d9da8ef321",
+          "31 Dec"
+        ],
+        [
+          "The Boston Globe",
+          "https://www.bostonglobe.com/2026/12/31/business/faa-finalizes-deal-potential-stake-ai-startup-air-space-intelligence/",
+          "31 Dec"
         ]
       ]
     },
@@ -824,7 +840,7 @@
       "s": "property",
       "tag": "Data",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Hong Kong home prices rise about 9.5% in 2026 while the Hang Seng falls 11%",
       "sum": "Centaline's CCL index of secondary home prices slipped 0.16% to 157.81 in the latest week but finished 2026 up about 9.5%, while the Hang Seng Index lost 11%. Hong Kong Island led with a 14.8% gain. Centaline expects mild downward pressure near term, seeing the index near 155 in January as interest rates may rise further.",
       "why": "Hong Kong's housing rebound contrasts with mainland China's slump, though higher borrowing costs threaten to cap gains in 2027.",
@@ -882,15 +898,15 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": false,
-      "h": "Singapore raises work pass salary floors and older workers' CPF rates from 1 Jan",
-      "sum": "New Employment Pass applicants must earn at least S$6,000 a month, or S$6,600 in financial services, up from S$5,600, while the S Pass floor rises to S$3,600 from S$3,300; renewals follow in 2028. CPF contribution rates rise 1.5 points for workers over 55 to 60 and 1 point for those over 60 to 65.",
-      "why": "Higher thresholds and contributions lift hiring costs for firms that rely on foreign professionals and older staff.",
+      "new": true,
+      "h": "Malaysia's Cybercrimes Act and e-invoicing for foreign online platforms take effect",
+      "sum": "From 1 Jan, the Cybercrimes Act 2026 replaces the 1997 computer crimes law, with up to RM500,000 fines and seven years' jail for identity theft and deepfakes, and foreign e-commerce platforms must register for tax and issue e-invoices. SMEs' tax rate on the first RM150,000 falls to 14% for 2027, and the minimum wage rises to RM2,000 in June.",
+      "why": "New compliance and wage costs land on Malaysian firms and foreign platforms, while the tax cut offers small businesses some relief.",
       "src": [
         [
-          "The Straits Times via Stomp",
-          "https://www.stomp.sg/trending-now/new-year-new-rules-whats-ahead-singapore-workers-and-bosses-2027",
-          "28 Dec"
+          "The Edge Malaysia",
+          "https://theedgemalaysia.com/node/831663",
+          "1 Jan"
         ]
       ]
     },
@@ -898,7 +914,7 @@
       "s": "sgmy",
       "tag": "Event",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Malaysia launches Visit Malaysia 2027 with a record target of 47 million tourists",
       "sum": "Malaysia kicked off Visit Malaysia 2027 on 1 Jan with welcome events at 12 airports, targeting a record 47 million international arrivals. Arrivals reached 39.5 million in the first 11 months of 2026, up 3.28%, and the full year is projected at 43 million. The campaign was extended partly to offset Hormuz route disruptions and last year's haze.",
       "why": "More visitors would support Malaysian hotels, airlines and retailers and bring in foreign currency while the ringgit remains under pressure.",
@@ -914,33 +930,9 @@
           "1 Jan"
         ]
       ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Policy",
-      "lead": false,
-      "new": true,
-      "h": "Singapore switches to satellite-based road pricing as ERP 2 replaces gantries",
-      "sum": "Singapore's ERP 2 system starts on 1 Jan, using satellite positioning and in-car units to charge vehicles at marked locations instead of gantries; 99% of eligible local vehicles had units by 1 Dec. Foreign vehicles without a unit pay a flat S$10 per ERP operational day, or S$3 for motorcycles, settled on exit at Woodlands or Tuas.",
-      "why": "The switch changes how every Singapore vehicle pays road charges and adds costs for cross-border drivers and hauliers without in-car units.",
-      "src": [
-        [
-          "DeepArrival",
-          "https://deeparrival.com/news/singapore-erp-2-january-1-2027-foreign-vehicles-flat-fee/",
-          "8 Dec"
-        ]
-      ]
     }
   ],
   "week": [
-    {
-      "dow": "Fri",
-      "day": "1",
-      "mon": "Jan",
-      "ev": "Copper tariff, chip export law and new state minimum wages take effect",
-      "note": "Also: Chinese-linked car ban, Medicare prices for 15 drugs, UK energy cap up 26%, Singapore's ERP 2 and Malaysia's under-16 social media ban; US, Singapore and Malaysia markets closed",
-      "key": true
-    },
     {
       "dow": "Sat",
       "day": "2",
@@ -970,8 +962,8 @@
       "day": "4",
       "mon": "Jan",
       "ev": "Singapore advance fourth-quarter GDP",
-      "note": "Q4 and full-year 2026 estimates, 8am; MTI forecasts about 6% growth for 2026; Tokyo and Seoul reopen",
-      "key": false
+      "note": "Q4 and full-year 2026 estimates, 8am; trade ministry forecasts about 6% growth for 2026; Italian banks run by CSE due back online at 7am CET",
+      "key": true
     },
     {
       "dow": "Tue",
@@ -985,8 +977,8 @@
       "dow": "Tue",
       "day": "5",
       "mon": "Jan",
-      "ev": "US JOLTS job openings",
-      "note": "November data, 10am ET; CFTC also due to comply with the stock perpetuals ruling",
+      "ev": "US JOLTS job openings and ISM manufacturing",
+      "note": "November data, 10am ET, with the ISM manufacturing index; CFTC also due to comply with the stock perpetuals ruling",
       "key": false
     },
     {
