@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Midday edition",
-    "updated": "2027-01-02T04:54:16Z"
+    "label": "Evening edition",
+    "updated": "2027-01-02T10:58:19Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,000",
-      "chg": "−3.5%",
+      "val": "~$47,100",
+      "chg": "−4.6%",
       "dir": "down",
-      "asof": "Sat 2 Jan, 12:55pm SGT, 24h"
+      "asof": "Sat 2 Jan, 6:45pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -54,25 +54,25 @@
       "asof": "Thu 31 Dec, 6pm MYT close"
     },
     {
-      "name": "Freeport-McMoRan",
-      "val": "$56.30",
-      "chg": "+12.53%",
-      "dir": "up",
-      "asof": "Thu 31 Dec close"
+      "name": "Ether",
+      "val": "~$1,523",
+      "chg": "−4.9%",
+      "dir": "down",
+      "asof": "Sat 2 Jan, 6:45pm SGT, 24h"
     }
   ],
   "bigpic": [
     {
-      "b": "Iran war resumes with strikes on leaders",
-      "t": "Iran confirmed Saeed Jalili was killed, Trump put Khamenei's survival at 50-50, and Iranian missiles targeted Israel and a Saudi base hosting US troops."
+      "b": "Iran strikes back across the Gulf",
+      "t": "A suspected drone strike set the US embassy in Riyadh alight, debris killed one person in Dubai, and Israel believes Mojtaba Khamenei is dead."
     },
     {
-      "b": "Gulf flights and oil routes take hits",
-      "t": "Emirates halted Dubai check-in, the US bombed an Iranian island near Hormuz, and on-chain oil contracts jumped over 7% before Sunday's futures reopening."
+      "b": "Gulf oil terminals become targets",
+      "t": "Iran's Guards threatened terminals loading tankers from 9:30pm SGT Saturday, as analysts see Brent heading toward $95 to $100 when futures reopen."
     },
     {
-      "b": "New-year rules raise costs for employers and landlords",
-      "t": "Singapore lifted work pass salary floors and senior CPF rates, and a US ban on big investors buying more homes starts on 7 Jan."
+      "b": "Crypto takes the first hit",
+      "t": "Bitcoin fell 4.6% in 24 hours to about $47,100 after US bitcoin ETFs recorded their first year of net outflows, at $7.29B."
     }
   ],
   "sectors": [
@@ -154,20 +154,25 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
-      "new": true,
-      "h": "On-chain oil contracts jump 7% ahead of the first regular trading since the Iran strikes",
-      "sum": "With exchanges shut for New Year's Day, Hyperliquid's on-chain crude contracts rose more than 7% to near $86 a barrel on Friday night, against Thursday's $80.87 WTI close. Regular oil futures reopen on Sunday evening US time and US stocks on Monday, after the S&P 500 fell for a fourth straight day on 31 Dec.",
+      "new": false,
+      "h": "Weekend oil trading points to a sharp jump when futures reopen on Sunday night",
+      "sum": "WTI rose nearly 8% in weekend trading on IG's platform and Hyperliquid's on-chain crude contracts climbed over 7% after the 1 Jan strikes, against Thursday's $80.87 WTI settle. Regular oil futures reopen on Sunday evening US time and US stocks on Monday, after the S&P 500 fell for a fourth straight day on 31 Dec.",
       "why": "Monday's open will show how far investors price a longer war into oil, airlines and inflation-sensitive stocks.",
       "src": [
+        [
+          "TimesLive (Reuters)",
+          "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+          "2 Jan"
+        ],
         [
           "Longbridge",
           "https://longbridge.com/en/news/310261976",
           "2 Jan"
         ],
         [
-          "Nacionale",
-          "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday",
-          "1 Jan"
+          "Unbiased Headlines",
+          "https://unbiasedheadlines.com/article/wti-crude-futures-jump-nearly-8-in-weekend-trading-after-us-israeli-strikes",
+          "2 Jan"
         ]
       ]
     },
@@ -246,6 +251,27 @@
     },
     {
       "s": "tech",
+      "tag": "Setback",
+      "lead": false,
+      "new": true,
+      "h": "Alphabet says a hacker stole code for two Gemini 4 models from a cloud test system",
+      "sum": "In a 29 Dec filing, Alphabet called it a material cybersecurity incident: an intruder exploited a flaw involving an employee credential to copy code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on 24 and 25 Dec. Google found no access to customer or training data; whether model weights were taken is undisclosed.",
+      "why": "Theft of frontier model code raises security demands on AI labs just as new state laws require fast incident reporting.",
+      "src": [
+        [
+          "CryptoSlate",
+          "https://cryptoslate.com/google-traces-gemini-4-code-theft-to-an-employee-credential-vulnerability/",
+          "29 Dec"
+        ],
+        [
+          "SCMP (Reuters)",
+          "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+          "30 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "tech",
       "tag": "Policy",
       "lead": false,
       "new": false,
@@ -262,22 +288,6 @@
           "Quartz (Bloomberg report)",
           "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026",
           "30 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "tech",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "New York and Illinois start policing frontier AI labs as state AI laws take effect",
-      "sum": "New York's RAISE Act, in force from 1 Jan, requires frontier AI developers with over $500M in annual revenue to register with the state and report critical safety incidents within 72 hours, with fines up to $1M for a first offence. Illinois now requires similar disclosures before frontier models run there, and 72-hour incident alerts.",
-      "why": "With no federal AI law, state rules are becoming the compliance baseline for the biggest AI labs.",
-      "src": [
-        [
-          "Newsweek via Yahoo News",
-          "https://www.yahoo.com/news/politics/articles/list-major-ai-laws-going-180559132.html",
-          "31 Dec"
         ]
       ]
     },
@@ -330,38 +340,38 @@
     },
     {
       "s": "banking",
-      "tag": "Regulatory",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "UK banks switch to Basel 3.1 capital rules as a 60% output floor begins",
-      "sum": "The Prudential Regulation Authority's Basel 3.1 rules took effect on 1 Jan after three delays, limiting how far banks' internal models can cut risk-weighted assets. The output floor starts at 60% of the standardised figure, rising to 72.5% by 2030. New standardised market-risk approaches also start, with the FRTB internal models approach following in 2028.",
-      "why": "Lenders relying on internal models may need more capital as the floor rises, which could weigh on lending capacity and shareholder payouts.",
+      "new": true,
+      "h": "SMBC to take control of India's Yes Bank with up to $5.7B of new capital",
+      "sum": "Sumitomo Mitsui Banking Corp will lift its Yes Bank stake from 24.9% to at least 62% through up to ₹53,180 crore ($5.7B) of new shares at ₹22.10 each, fold its four Indian branches into the lender and make an open offer for 26%. Shareholders vote on 23 Jan, and regulators in India and Japan must approve.",
+      "why": "Valued at up to $7.5B, the deal is the largest foreign investment in Indian financial services and deepens Japanese banks' push into India.",
       "src": [
         [
-          "Bank of England (PRA)",
-          "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/january/implementation-of-the-basel-3-1-final-rules-policy-statement",
-          "20 Jan"
-        ],
-        [
-          "Consultancy.uk",
-          "https://www.consultancy.uk/news/46329/what-basel-31-will-change-for-uk-banks-in-2027",
-          "25 Nov"
+          "Business Standard",
+          "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "fintech",
-      "tag": "Breaking",
+      "tag": "Markets",
       "lead": true,
       "new": false,
-      "h": "Bitcoin falls to about $46,400 as Iran strikes trigger $465M of crypto liquidations",
-      "sum": "Bitcoin fell as low as about $46,400 on Gemini and traded near $47,000 at about 1pm SGT on 2 Jan, down about 3.5% over 24 hours, after trading above $51,000 on 31 Dec. Ether slipped to about $1,535. Over $465M of positions, nearly $400M of them longs, were liquidated in 24 hours, Coinglass data show.",
+      "h": "Bitcoin slides 4.6% to about $47,100 as Iran strikes drive long liquidations",
+      "sum": "Bitcoin traded near $47,100 on Gemini at about 6:45pm SGT on 2 Jan, down 4.6% in 24 hours after a low near $46,400, and ether fell about 5% to $1,523. More than $465M of positions, nearly $400M of them longs, were liquidated in the first 24 hours after the strikes, Coinglass data showed.",
       "why": "Trading through the holiday weekend, crypto is the first market to price the strikes, after ending 2026 down more than 40%.",
       "src": [
         [
-          "Bitcoin.com News",
-          "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
-          "1 Jan"
+          "CoinCodex",
+          "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/",
+          "2 Jan"
+        ],
+        [
+          "The Crypto Times",
+          "https://www.cryptotimes.io/2027/01/02/bitcoin-price-today-bitcoin-enters-2027-near-46800-after-sharp-weekly-drop/",
+          "2 Jan"
         ],
         [
           "Global Eye 24",
@@ -372,22 +382,22 @@
     },
     {
       "s": "fintech",
-      "tag": "Milestone",
+      "tag": "Data",
       "lead": false,
-      "new": false,
-      "h": "Bitcoin developers drop a contested rule from their Waystone quantum-security plan",
-      "sum": "The Waystone team, in a change posted by developer Matt Corallo on 30 Dec, will let wallets rely on Bitcoin's existing signature scheme alone, dropping a requirement for stronger cryptography alongside it. Three draft proposals are open for review, with activation deferred. Bitcoin jumped as high as $51,636 on 31 Dec before giving up the gains.",
-      "why": "A path to quantum resistance without freezing coins eases a long-running security worry for institutional holders.",
+      "new": true,
+      "h": "US bitcoin ETFs post their first year of net outflows, losing $7.29B in 2026",
+      "sum": "US spot bitcoin funds shed a net $7.29B in 2026, their first annual outflow since launching in January 2024, led by $3.29B from Grayscale's Bitcoin Trust and $2.39B from BlackRock's IBIT. December outflows reached $1.54B after a record $6.2B in November, as bitcoin fell 43.6% over the year.",
+      "why": "Fading institutional demand removes a key buyer, and issuers such as 21Shares and ProShares are closing smaller crypto funds this month.",
       "src": [
         [
-          "Quartz",
-          "https://qz.com/bitcoin-50000-quantum-security-developers-agreement-123126",
-          "31 Dec"
+          "Yahoo Finance (CryptoProwl)",
+          "https://finance.yahoo.com/markets/crypto/articles/bitcoin-starts-2027-below-50k-183300481.html",
+          "1 Jan"
         ],
         [
-          "investingLive",
-          "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/",
-          "31 Dec"
+          "Coin Alert News",
+          "https://coinalertnews.com/news/2026/12/24/crypto-etf-liquidations-january-2027",
+          "24 Dec"
         ]
       ]
     },
@@ -435,21 +445,16 @@
     },
     {
       "s": "biotech",
-      "tag": "Milestone",
+      "tag": "Deal",
       "lead": false,
-      "new": false,
-      "h": "FDA's drug centre approves a record 61 novel medicines in 2026, up from 46",
-      "sum": "The FDA's Center for Drug Evaluation and Research cleared 61 novel drugs in 2026, topping the previous high of 59 set in 2018 and up from 46 in 2025. About half were first-in-class, and cancer drugs were the largest group. The biologics centre approved nine more, mostly cell and gene therapies.",
-      "why": "A faster approval pace despite 2025 staff cuts brings new products to market sooner, supporting drugmaker revenue and biotech dealmaking.",
+      "new": true,
+      "h": "Chinese drugmakers' overseas licensing deals hit a record near $190B in 2026",
+      "sum": "Chinese biotechs signed more than 220 overseas licensing deals in 2026 with a potential value of nearly $190B, including over $12B upfront, DXY Novent data cited by China Daily show, up from over 150 deals worth more than $130B in 2025. China supplied 51% of big-pharma deals with $50M-plus upfront through September, JPMorgan says.",
+      "why": "Big drugmakers increasingly fill pipelines with Chinese assets, raising competition for US and European biotechs seeking partners.",
       "src": [
         [
-          "Managed Healthcare Executive",
-          "https://www.managedhealthcareexecutive.com/view/fda-approved-at-a-record-or-near-record-pace-in-2026",
-          "31 Dec"
-        ],
-        [
-          "FLCube",
-          "https://flcube.com/fda-cder-cleared-61-novel-drugs-in-2026-most-approvals-since-2014-half-first-in-class/",
+          "China Daily",
+          "https://global.chinadaily.com.cn/a/202612/31/WS6b35a81de4b03ebf851a5539.html",
           "31 Dec"
         ]
       ]
@@ -458,20 +463,20 @@
       "s": "biotech",
       "tag": "Product",
       "lead": false,
-      "new": false,
-      "h": "Novo and Lilly cut US list prices from 1 Jan as Novo's Glemway reaches pharmacies",
-      "sum": "Novo Nordisk cuts the US list price of Wegovy by about half and Ozempic by about 35%, both to $675 a month, while Lilly cuts Basaglar by about 71% and Trulicity by 40%. Novo's newly approved Glemway, combining semaglutide and cagrilintide, reaches US pharmacies in early January at $149 for the first starter prescription, then $299.",
+      "new": true,
+      "h": "Lilly offers $100 off Zepbound starter fills as Novo's lower Wegovy price takes effect",
+      "sum": "Eli Lilly is giving eligible new and returning self-pay Zepbound patients $100 off each of their first two monthly fills from 1 Jan to 31 Mar. Novo Nordisk's cut in Wegovy's US list price to $675 a month from $1,349 took effect on 1 Jan, and its new Glemway combination reaches US pharmacies this month.",
       "why": "Lower list prices and cheaper new options intensify the obesity drug price war, cutting revenue per patient even as volumes grow.",
       "src": [
+        [
+          "TipRanks",
+          "https://www.tipranks.com/news/eli-lilly-lly-opens-the-new-year-by-launching-an-obesity-drug-discount-war-with-novo-nordisk",
+          "1 Jan"
+        ],
         [
           "Yahoo Finance (Stocktwits)",
           "https://finance.yahoo.com/healthcare/articles/weight-loss-wars-heat-ahead-130810157.html",
           "28 Dec"
-        ],
-        [
-          "Novo Nordisk via PR Newswire",
-          "https://www.prnewswire.com/news-releases/novo-nordisk-announces-significant-reduction-in-us-list-price-for-wegovy-ozempic-and-rybelsus-semaglutide-medicines-building-on-continued-efforts-to-expand-access-302695705.html",
-          "24 Feb"
         ]
       ]
     },
@@ -480,6 +485,53 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
+      "h": "Iran's Guards bar tanker loading at Gulf terminals and threaten ports that defy them",
+      "sum": "The Revolutionary Guards said terminals in the Gulf and Gulf of Oman that load tankers after 5pm Tehran time on 2 Jan, 9:30pm in Singapore, would be legitimate targets, and their navy chief vowed to strike violators. The Guards have not always acted on threats, Bloomberg notes; Trump has warned Iran against hitting regional energy sites.",
+      "why": "Threats to loading terminals put Gulf exports at risk, not just shipping lanes, just as oil markets prepare to reopen.",
+      "src": [
+        [
+          "Business Standard (Bloomberg)",
+          "https://www.business-standard.com/world-news/iran-threatens-to-target-gulf-oil-terminals-amid-renewed-regional-conflict-127010200302_1.html",
+          "2 Jan"
+        ],
+        [
+          "TimesLive (Reuters)",
+          "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+          "2 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Forecast",
+      "lead": false,
+      "new": false,
+      "h": "Analysts see Brent heading toward $95 to $100 after a 48% gain in 2026",
+      "sum": "Brent rose 7.13% to settle at $90.33 a barrel on 31 Dec, ending 2026 up about 48%, and WTI gained 5.9% to $80.87. Eurasia Group expects a spike to $100 or higher, and Umud Shokri of George Mason University sees Brent nearing $95; a pre-strike Reuters poll had forecast a 2027 average of $82.33.",
+      "why": "A renewed Gulf risk premium collides with forecasts of a 2027 surplus, raising costs for airlines, shippers and refiners.",
+      "src": [
+        [
+          "The National",
+          "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+          "2 Jan"
+        ],
+        [
+          "TimesLive (Reuters)",
+          "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/",
+          "2 Jan"
+        ],
+        [
+          "Unbiased Headlines",
+          "https://unbiasedheadlines.com/article/wti-crude-futures-jump-nearly-8-in-weekend-trading-after-us-israeli-strikes",
+          "2 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "energy",
+      "tag": "Event",
+      "lead": false,
+      "new": false,
       "h": "US drops a GBU-43 bomb on an Iranian island used to threaten Hormuz shipping",
       "sum": "CENTCOM said US forces dropped a GBU-43, known as the Mother of All Bombs, on an unnamed Iranian island the Revolutionary Guards used to threaten shipping in the Strait of Hormuz. Trump warned he would hit Iran's power plants if it attacks Gulf energy sites. Iran's navy claimed four tankers hit mines on 1 Jan, which is unverified.",
       "why": "Fighting around Hormuz raises the risk to a route that carried a fifth of seaborne oil before the war.",
@@ -497,53 +549,6 @@
         [
           "Gulf News",
           "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
-          "1 Jan"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Markets",
-      "lead": false,
-      "new": false,
-      "h": "Brent ends 2026 at $90.33 after a 7% jump, up about 48% for the year on Iran risk",
-      "sum": "Brent rose 7.13% to settle at $90.33 a barrel on 31 Dec and WTI 5.91% to $80.87 after reports that Trump is weighing renewed strikes on Iran, leaving Brent up about 48% in 2026 and WTI nearly 41%. The rally came even as US crude stocks rose about 5 million barrels against an expected draw.",
-      "why": "A renewed threat to Gulf supply adds a risk premium just as forecasts point to a large oil surplus in 2027.",
-      "src": [
-        [
-          "Tilt",
-          "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7",
-          "31 Dec"
-        ],
-        [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-          "31 Dec"
-        ],
-        [
-          "EnergyNow",
-          "https://energynow.com/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "energy",
-      "tag": "Regulatory",
-      "lead": false,
-      "new": false,
-      "h": "UK energy price cap jumps 26% to £2,166 a year as Middle East conflict lifts gas prices",
-      "sum": "Ofgem's cap for 1 Jan to 31 Mar rises by £443 to £2,166 a year for a typical household paying for gas and electricity by direct debit, with gas bills up 33% and electricity 19% from October. Ofgem says wholesale gas prices have roughly tripled since the conflict began; about 20 million households on variable tariffs are affected.",
-      "why": "Higher bills squeeze UK household budgets and show how the Gulf conflict is feeding through to Europe's gas-dependent consumers.",
-      "src": [
-        [
-          "Ofgem",
-          "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
-          "25 Nov"
-        ],
-        [
-          "Evening Standard via AOL",
-          "https://aol.co.uk/articles/more-retail-collapses-likely-2027-024523000.html",
           "1 Jan"
         ]
       ]
@@ -622,30 +627,30 @@
       ]
     },
     {
-      "s": "autos",
-      "tag": "Data",
-      "lead": false,
+      "s": "retail",
+      "tag": "Policy",
+      "lead": true,
       "new": true,
-      "h": "Nio sets an annual record and Li Auto beats guidance, but Xiaomi misses its 2026 goal",
-      "sum": "Nio delivered 35,581 cars in December, down 26%, but its fourth-quarter total of 104,150 topped guidance and 2026 deliveries rose 24% to a record 404,451. Li Auto's quarter of 115,828 also beat guidance, with 2026 up 0.7% to 409,264. Xiaomi sold over 430,000 cars, short of its 550,000 target.",
-      "why": "Diverging results point to consolidation among China's EV challengers as domestic demand cools.",
+      "h": "China renews consumer trade-in subsidies for 2027 but drops phones, TVs and petrol cars",
+      "sum": "China's planning agency and finance ministry renewed the trade-in scheme for 2027, keeping support for new energy vehicles and adding cleaning robots, water-saving fixtures and kitchen gas appliances, while dropping smartphones, tablets, fridges, TVs, computers and petrol cars of up to 2 litres. A first 40 billion yuan was released for local rollouts before the holidays.",
+      "why": "Electronics and appliance makers lose a subsidy that pulled demand forward, while car support now goes only to electric and hybrid models.",
       "src": [
         [
-          "CnEVPost",
-          "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/",
-          "1 Jan"
+          "BusinessDay (Reuters)",
+          "https://www.businessday.co.za/world/asia/2026-12-29-china-renews-consumer-goods-trade-in-subsidy-scheme-for-2027/",
+          "29 Dec"
         ],
         [
-          "CnEVPost",
-          "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026/",
-          "1 Jan"
+          "Xinhua",
+          "https://english.news.cn/20261230/6337dc05d2e84fe296cb43abd9456cba/c.html",
+          "30 Dec"
         ]
       ]
     },
     {
       "s": "retail",
       "tag": "Jobs",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "Minimum wages rise in 16 US states, lifting pay for about 6.6 million workers",
       "sum": "Sixteen states and about 50 cities and counties raise minimum wages on 1 Jan, adding about $4.3B a year in pay for 6.6 million workers, the Economic Policy Institute estimates. Washington's rate rises to $17.73, the highest state level, Michigan's $1.27 increase to $15 is the largest, and Nebraska's 26-cent rise is the smallest.",
@@ -751,25 +756,25 @@
       "s": "aero",
       "tag": "Breaking",
       "lead": true,
-      "new": false,
-      "h": "Iran confirms Saeed Jalili killed as US-Israeli strikes target its top leaders",
-      "sum": "Iranian state media said hardliner Saeed Jalili, the supreme leader's representative on the security council, was killed in Tehran, and Trump put the chance that Mojtaba Khamenei was killed at 50-50. Iran fired eight missile waves at Israel in three hours; the IDF reported no direct injuries, and Israel shut its airspace.",
-      "why": "A longer campaign raises demand for munitions and air defence, while airspace closures and costlier fuel squeeze airlines.",
+      "new": true,
+      "h": "US embassy in Riyadh catches fire and Dubai debris kills one as Iran strikes back",
+      "sum": "A suspected drone attack hit the US embassy compound in Riyadh at least twice, AP reported, starting a fire; no casualties were confirmed and US staff in Saudi Arabia were told to shelter in place. In Dubai, interception debris killed an Indian national and injured two, while Saudi Arabia and Jordan downed five and seven ballistic missiles.",
+      "why": "Attacks on diplomatic sites and Gulf cities raise demand for air defence and keep one of the world's busiest air corridors at risk.",
       "src": [
         [
-          "Gulf News",
-          "https://gulfnews.com/world/mena/key-iran-hardliner-saeed-jalili-killed-report-1.500803007",
+          "Sunday Guardian",
+          "https://sundayguardianlive.com/world/us-iran-war-latest-update-us-embassy-in-riyadh-on-fire-amid-iran-strikes-washington-halts-operations-as-strait-of-hormuz-shipping-faces-fresh-disruption-world-news-344243/",
           "2 Jan"
         ],
         [
-          "CBS News",
-          "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "Business Standard",
+          "https://www.business-standard.com/amp/india-news/indian-killed-2-injured-in-dubai-as-air-defence-debris-hits-building-127010200189_1.html",
           "2 Jan"
         ],
         [
-          "Tilt",
-          "https://tilt.now/news/story/2027-01-01-iran-fires-8th-missile-wave-at-israel-in-3-hours-as-tel-aviv-5lgdp7l2saunqcw4py0w0yxy0",
-          "1 Jan"
+          "Stars and Stripes",
+          "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+          "2 Jan"
         ]
       ]
     },
@@ -777,51 +782,51 @@
       "s": "aero",
       "tag": "Breaking",
       "lead": false,
-      "new": true,
-      "h": "Iran fires missiles at a Saudi base as Emirates halts Dubai check-in",
-      "sum": "Saudi Arabia said it intercepted five ballistic missiles fired from Iran toward Al Kharj, which hosts US troops, and reserved the right to respond. Emirates suspended check-in for Dubai departures until further notice after missile alerts and a partial closure of UAE airspace, while Israel, Iran and Iraq shut their skies.",
-      "why": "Gulf hub carriers are exposed again after about 85% of flights at Gulf airports were cancelled at the March 2026 peak.",
+      "new": false,
+      "h": "Israel tells the US it believes Iran's supreme leader was killed in a Mashhad strike",
+      "sum": "Axios reported that Israel told Washington it believes Mojtaba Khamenei was killed, with a US official citing convincing evidence he was in a building that was flattened; Iran has not commented. Iranian state media confirmed hardliner Saeed Jalili was killed in Tehran, and Trump told the New York Times the campaign will go on a long time.",
+      "why": "A longer campaign raises demand for munitions and air defence, while airspace closures and costlier fuel squeeze airlines.",
       "src": [
         [
-          "Business Standard",
-          "https://www.business-standard.com/amp/world-news/saudi-arabia-intercepts-5-iranian-missiles-says-reserve-right-to-respond-127010200093_1.html",
+          "Gulf News",
+          "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083",
           "2 Jan"
         ],
         [
           "Gulf News",
-          "https://gulfnews.com/business/aviation/dubai-flights-delayed-or-cancelled-after-partial-uae-airspace-closure-1.500803014",
+          "https://gulfnews.com/world/mena/key-iran-hardliner-saeed-jalili-killed-report-1.500803007",
           "2 Jan"
         ],
         [
-          "Business Today",
-          "https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02",
+          "ABC News (Australia)",
+          "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
           "2 Jan"
         ]
       ]
     },
     {
       "s": "aero",
-      "tag": "Markets",
+      "tag": "Setback",
       "lead": false,
       "new": false,
-      "h": "JetBlue sinks 13% and Frontier 10% as the oil spike hits airline and cruise stocks",
-      "sum": "JetBlue closed 13.13% lower at $2.91 and Frontier fell 10.29% on 31 Dec as oil jumped about 6%, while American and Southwest lost close to 4%. Norwegian, Carnival and Royal Caribbean fell 4% to 6% during the session. Airlines can raise fares only on unsold seats, so fuel spikes squeeze margins on trips already booked.",
-      "why": "Fuel is a top cost for carriers, and indebted low-cost airlines such as JetBlue have the least room to absorb a sustained oil shock.",
+      "h": "Gulf airspace closures disrupt flights as the US warns against travel to seven states",
+      "sum": "Emirates suspended check-in for Dubai departures until further notice after a partial closure of UAE airspace, while Iraq shut its skies for 24 hours and Israel halted civil aviation. The US raised Bahrain, Jordan, Kuwait, Oman, Qatar, Saudi Arabia and the UAE to its top do-not-travel level, and Austrian Airlines cancelled Middle East flights until 4 Jan.",
+      "why": "Gulf hub carriers are exposed again after about 85% of flights at Gulf airports were cancelled at the March 2026 peak.",
       "src": [
         [
-          "Investing.com",
-          "https://www.investing.com/news/stock-market-news/jetblue-and-frontier-plunge-over-11-as-oils-surge-hits-airline-and-cruise-stocks-5109014",
-          "31 Dec"
+          "The National",
+          "https://www.thenationalnews.com/news/uae/2027/01/02/uae-wakes-up-to-further-turmoil-as-strikes-on-iran-resume/",
+          "2 Jan"
         ],
         [
-          "Motley Fool",
-          "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/",
-          "31 Dec"
+          "MLQ",
+          "https://mlq.ai/news/emirates-cancels-58-flights-as-us-and-uk-warn-against-gulf-travel/",
+          "2 Jan"
         ],
         [
-          "StockTitan",
-          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
-          "31 Dec"
+          "ABC News (Australia)",
+          "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+          "2 Jan"
         ]
       ]
     },
@@ -829,7 +834,7 @@
       "s": "property",
       "tag": "Regulatory",
       "lead": true,
-      "new": true,
+      "new": false,
       "h": "US bars investors with 350 or more homes from buying more single-family houses from 7 Jan",
       "sum": "Under the ROAD to Housing Act, for-profit firms controlling at least 350 single-family homes generally cannot buy more from 7 Jan, with exceptions for build-to-rent, major renovations and senior housing. Violations cost up to $1M or three times the price, whichever is greater. Existing holdings need not be sold.",
       "why": "The ban caps the growth of large single-family rental landlords and pushes their expansion toward building new rental homes.",
@@ -842,6 +847,22 @@
         [
           "Money Instructor",
           "https://moneyinstructor.com/money/politics-economy/new-housing-law-january-7-2027-homeowners-buyers-renters/",
+          "1 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "property",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "China's top 100 developers' sales fall 13.3% in 2026 to 3.08 trillion yuan",
+      "sum": "Sales by China's 100 largest developers fell 13.3% to 3.0754 trillion yuan in 2026, a decline 5.2 points smaller than a year earlier, China Index Academy data show. Poly Development led with 232.2 billion yuan, just ahead of China Overseas Land at 231.83 billion, while Vanke slipped to 11th place.",
+      "why": "A narrower but continuing slide keeps pressure on developers' cash flow and on the land sales that fund local governments.",
+      "src": [
+        [
+          "VOCO News",
+          "https://news.vocofm.com/en/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/237675/",
           "1 Jan"
         ]
       ]
@@ -868,28 +889,12 @@
       ]
     },
     {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "China's resale home prices fall 6.1% in 2026 while new home prices edge up 1.7%",
-      "sum": "Average resale home prices across 100 Chinese cities fell 6.12% in 2026, a smaller drop than in 2025, ending December at 12,219 yuan per square metre, China Index Academy data show. New home prices rose 1.69% to an average 17,372 yuan, a gain 0.89 point smaller than the year before.",
-      "why": "Falling resale values erode household wealth and buyer confidence, keeping pressure on developers' sales.",
-      "src": [
-        [
-          "UDN (CNA)",
-          "https://udn.com/news/story/7333/9975464",
-          "1 Jan"
-        ]
-      ]
-    },
-    {
       "s": "sgmy",
       "tag": "Policy",
       "lead": true,
       "new": false,
       "h": "Anwar keeps Umno ministers in cabinet but confirms Zahid is out ahead of 9 Jan vote",
-      "sum": "All Umno ministers keep their posts except party president Ahmad Zahid Hamidi, Prime Minister Anwar Ibrahim said on 31 Dec, after Barisan Nasional withdrew support for his government on 21 Dec. The king ordered ministers to stay until Parliament is dissolved. Analysts warn Umno's 9 Jan assembly could split its divisions from top leaders.",
+      "sum": "All Umno ministers except party president Ahmad Zahid Hamidi keep their cabinet posts, Prime Minister Anwar Ibrahim confirmed, after Barisan Nasional withdrew support on 21 Dec. A proposal for Umno's 9 Jan special assembly would expel members who cooperate with the government and bar them from contesting on the party ticket.",
       "why": "The rift keeps early-election risk alive, after BN's exit pushed Malaysian shares lower and the ringgit to its weakest since November 2025.",
       "src": [
         [
@@ -898,14 +903,40 @@
           "1 Jan"
         ],
         [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-split-between-divisions-top-leaders-at-upcoming-general-assembly",
+          "The Vibes",
+          "https://www.thevibes.com/articles/news/131423/umno-assembly-to-test-party-unity-as-ministers-return-to-cabinet",
           "2 Jan"
         ],
         [
-          "The Edge Malaysia",
-          "https://theedgemalaysia.com/node/830505",
-          "21 Dec"
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-split-between-divisions-top-leaders-at-upcoming-general-assembly",
+          "2 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Markets",
+      "lead": false,
+      "new": true,
+      "h": "Singapore stocks post a record year-end close as Bursa Malaysia ends 2026 lower",
+      "sum": "The Straits Times Index closed 2026 at 4,846.56, a record for a final trading day, up about 4% for the year, its smallest gain since 2023. Malaysia's FBM KLCI rallied 1.15% on 31 Dec to 1,601.16 but ended about 4% below its first close of 2026, with net foreign selling nearing RM10B.",
+      "why": "Foreign outflows, a weaker ringgit and higher bond yields left Malaysian stocks lagging Singapore's as domestic political risk grows.",
+      "src": [
+        [
+          "UAnalyze",
+          "https://uanalyze.com.tw/articles/3659565922",
+          "31 Dec"
+        ],
+        [
+          "Malay Mail",
+          "https://www.malaymail.com/news/money/2026/12/31/bursa-malaysia-ends-2026-on-strong-footing-klci-reclaims-1600-level/249123",
+          "31 Dec"
+        ],
+        [
+          "The Star",
+          "https://www.thestar.com.my/business/business-news/2027/01/01/economy-roars-in-2026-but-bursa-stumbles",
+          "1 Jan"
         ]
       ]
     },
@@ -913,7 +944,7 @@
       "s": "sgmy",
       "tag": "Policy",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "Singapore lifts work pass salary floors and senior CPF rates from 1 Jan",
       "sum": "New Employment Pass applicants must now earn at least S$6,000 a month, or S$6,600 in financial services, rising to S$11,500 and S$12,700 at age 45; S Pass floors rise to S$3,600 and S$4,000. Renewals follow for passes expiring from 2028. CPF rates for workers above 55 to 65 rise by 1 to 1.5 points.",
       "why": "Higher foreign hiring and older-worker costs raise payroll bills for Singapore employers, especially banks and tech firms reliant on foreign talent.",
@@ -927,22 +958,6 @@
           "CPF Board",
           "https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers",
           "30 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Policy",
-      "lead": false,
-      "new": false,
-      "h": "Malaysia's Cybercrimes Act and e-invoicing for foreign online platforms take effect",
-      "sum": "From 1 Jan, the Cybercrimes Act 2026 replaces the 1997 computer crimes law, with up to RM500,000 fines and seven years' jail for identity theft and deepfakes, and foreign e-commerce platforms must register for tax and issue e-invoices. SMEs' tax rate on the first RM150,000 falls to 14% for 2027, and the minimum wage rises to RM2,000 in June.",
-      "why": "New compliance and wage costs land on Malaysian firms and foreign platforms, while the tax cut offers small businesses some relief.",
-      "src": [
-        [
-          "The Edge Malaysia",
-          "https://theedgemalaysia.com/node/831663",
-          "1 Jan"
         ]
       ]
     }
@@ -962,6 +977,14 @@
       "mon": "Jan",
       "ev": "Trump and security team brief reporters on Iran",
       "note": "9am ET at Mar-a-Lago, 10pm SGT",
+      "key": false
+    },
+    {
+      "dow": "Sat",
+      "day": "2",
+      "mon": "Jan",
+      "ev": "Iran's tanker-loading ban takes effect",
+      "note": "5pm Tehran time, 9:30pm SGT; Revolutionary Guards threaten Gulf terminals that keep loading",
       "key": false
     },
     {
