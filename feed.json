@@ -1,7 +1,7 @@
 {
   "edition": {
-    "label": "Morning edition",
-    "updated": "2027-01-01T23:48:54Z"
+    "label": "Midday edition",
+    "updated": "2027-01-02T04:54:16Z"
   },
   "tape": [
     {
@@ -41,10 +41,10 @@
     },
     {
       "name": "Bitcoin",
-      "val": "~$47,300",
-      "chg": "−2.5%",
+      "val": "~$47,000",
+      "chg": "−3.5%",
       "dir": "down",
-      "asof": "Sat 2 Jan, 7:50am SGT, 24h"
+      "asof": "Sat 2 Jan, 12:55pm SGT, 24h"
     },
     {
       "name": "USD/MYR",
@@ -63,16 +63,16 @@
   ],
   "bigpic": [
     {
-      "b": "US and Israel resume major strikes on Iran",
-      "t": "Trump confirmed the New Year's Day attack, Iran fired ballistic missiles at Israel, and Israeli airspace was closed to passenger flights."
+      "b": "Iran war resumes with strikes on leaders",
+      "t": "Iran confirmed Saeed Jalili was killed, Trump put Khamenei's survival at 50-50, and Iranian missiles targeted Israel and a Saudi base hosting US troops."
     },
     {
-      "b": "Energy and crypto markets take the first hit",
-      "t": "Trump threatened Iran's energy sites if it targets regional energy, and bitcoin slid toward $47,000 before stock and oil trading resumes."
+      "b": "Gulf flights and oil routes take hits",
+      "t": "Emirates halted Dubai check-in, the US bombed an Iranian island near Hormuz, and on-chain oil contracts jumped over 7% before Sunday's futures reopening."
     },
     {
-      "b": "AI-driven cyberattacks hit banks and hospitals",
-      "t": "at least 18 European banks curbed online services, and Singapore says December incidents topped the previous four months combined."
+      "b": "New-year rules raise costs for employers and landlords",
+      "t": "Singapore lifted work pass salary floors and senior CPF rates, and a US ban on big investors buying more homes starts on 7 Jan."
     }
   ],
   "sectors": [
@@ -154,6 +154,27 @@
       "s": "markets",
       "tag": "Markets",
       "lead": true,
+      "new": true,
+      "h": "On-chain oil contracts jump 7% ahead of the first regular trading since the Iran strikes",
+      "sum": "With exchanges shut for New Year's Day, Hyperliquid's on-chain crude contracts rose more than 7% to near $86 a barrel on Friday night, against Thursday's $80.87 WTI close. Regular oil futures reopen on Sunday evening US time and US stocks on Monday, after the S&P 500 fell for a fourth straight day on 31 Dec.",
+      "why": "Monday's open will show how far investors price a longer war into oil, airlines and inflation-sensitive stocks.",
+      "src": [
+        [
+          "Longbridge",
+          "https://longbridge.com/en/news/310261976",
+          "2 Jan"
+        ],
+        [
+          "Nacionale",
+          "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday",
+          "1 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "markets",
+      "tag": "Markets",
+      "lead": false,
       "new": false,
       "h": "Wall Street ends 2026 up 6.1%, its smallest annual gain in four years",
       "sum": "The S&P 500 fell 0.9% to 7,265.61 on 31 Dec as oil jumped, ending 2026 up 6.14% for a fourth straight annual gain, the smallest of the four. The Nasdaq rose 5.38% for the year and the Dow 3.03%. The S&P lost 1.08% in December, a fourth monthly decline in a row and the longest such streak since 2011.",
@@ -172,27 +193,6 @@
         [
           "AP via Pittsburgh Post-Gazette",
           "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "markets",
-      "tag": "Data",
-      "lead": false,
-      "new": false,
-      "h": "China's factories shrink for a third month as the official PMI edges up to 49.5",
-      "sum": "China's official manufacturing PMI rose to 49.5 in December from 49.4, matching forecasts but staying below the 50 mark that separates growth from contraction for a third month. The non-manufacturing index rose to 50.0 from 49.7 and the composite to 50.4, while a high-tech manufacturing gauge stayed in growth at 50.4.",
-      "why": "Soft factory demand in the world's biggest manufacturer weighs on commodity prices and on Asian suppliers heading into 2027.",
-      "src": [
-        [
-          "investingLive",
-          "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
-          "31 Dec"
-        ],
-        [
-          "Xinhua",
-          "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html",
           "31 Dec"
         ]
       ]
@@ -282,22 +282,6 @@
       ]
     },
     {
-      "s": "tech",
-      "tag": "Deal",
-      "lead": false,
-      "new": true,
-      "h": "Nvidia reportedly plans about $6.8B for Samsung Electro-Mechanics AI substrate plants",
-      "sum": "Nvidia plans to put about 9 trillion won, roughly $6.8B, into new Samsung Electro-Mechanics plants in Sejong and Busan that make advanced substrates for AI chips, KED Global reported on 31 Dec. Neither company has confirmed the figure; in November the Korean supplier said only that Nvidia would provide additional funding for the two plants.",
-      "why": "Substrates are a packaging bottleneck for AI processors, so funding suppliers directly helps Nvidia lock in capacity as demand grows.",
-      "src": [
-        [
-          "mlq.ai (KED Global report)",
-          "https://mlq.ai/news/nvidia-reportedly-to-invest-68b-in-samsung-electro-mechanics-plants/",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
       "s": "banking",
       "tag": "Setback",
       "lead": true,
@@ -369,19 +353,19 @@
       "s": "fintech",
       "tag": "Breaking",
       "lead": true,
-      "new": true,
-      "h": "Bitcoin drops toward $47,000 as the US and Israel resume strikes on Iran",
-      "sum": "Bitcoin fell below $48,000 late on 1 Jan as reports of the strikes spread, and traded near $47,300 on Gemini at about 7:50am SGT on 2 Jan, roughly 2.5% lower over 24 hours. Ether slipped below $1,550, over $60M of long positions were liquidated and futures open interest fell about $760M.",
+      "new": false,
+      "h": "Bitcoin falls to about $46,400 as Iran strikes trigger $465M of crypto liquidations",
+      "sum": "Bitcoin fell as low as about $46,400 on Gemini and traded near $47,000 at about 1pm SGT on 2 Jan, down about 3.5% over 24 hours, after trading above $51,000 on 31 Dec. Ether slipped to about $1,535. Over $465M of positions, nearly $400M of them longs, were liquidated in 24 hours, Coinglass data show.",
       "why": "Trading through the holiday weekend, crypto is the first market to price the strikes, after ending 2026 down more than 40%.",
       "src": [
         [
-          "Global Eye 24",
-          "https://globaleye24.com/news/bitcoin-falls-toward-47-000-and-ether-below-1-550-on-iran-strikes-7966",
+          "Bitcoin.com News",
+          "https://news.bitcoin.com/crypto-news/bitcoin-sinks-to-46-5k-as-us-and-israel-strike-iran/",
           "1 Jan"
         ],
         [
-          "CryptoDaily",
-          "https://cryptodaily.co.uk/2027/01/bitcoin-price-could-drift-toward-43k-support-as-iran-strike-fears-grow",
+          "Global Eye 24",
+          "https://globaleye24.com/news/bitcoin-falls-toward-47-000-and-ether-below-1-550-on-iran-strikes-7966",
           "1 Jan"
         ]
       ]
@@ -453,7 +437,7 @@
       "s": "biotech",
       "tag": "Milestone",
       "lead": false,
-      "new": true,
+      "new": false,
       "h": "FDA's drug centre approves a record 61 novel medicines in 2026, up from 46",
       "sum": "The FDA's Center for Drug Evaluation and Research cleared 61 novel drugs in 2026, topping the previous high of 59 set in 2018 and up from 46 in 2025. About half were first-in-class, and cancer drugs were the largest group. The biologics centre approved nine more, mostly cell and gene therapies.",
       "why": "A faster approval pace despite 2025 staff cuts brings new products to market sooner, supporting drugmaker revenue and biotech dealmaking.",
@@ -496,23 +480,23 @@
       "tag": "Breaking",
       "lead": true,
       "new": true,
-      "h": "Iran says four tankers hit mines as renewed US strikes raise the threat to Gulf energy",
-      "sum": "Iran's Revolutionary Guards navy said four tankers caught fire after hitting mines in and around Hormuz on 1 Jan, a claim not independently verified. Hours later Trump threatened to destroy Iran's energy infrastructure if it attacks energy sites in the region. UKMTO counted 217 transits through the area in the past week, about 75% below pre-conflict levels.",
-      "why": "Further mining or attacks on Gulf oil facilities would choke exports through a strait that carried a fifth of seaborne oil before the war.",
+      "h": "US drops a GBU-43 bomb on an Iranian island used to threaten Hormuz shipping",
+      "sum": "CENTCOM said US forces dropped a GBU-43, known as the Mother of All Bombs, on an unnamed Iranian island the Revolutionary Guards used to threaten shipping in the Strait of Hormuz. Trump warned he would hit Iran's power plants if it attacks Gulf energy sites. Iran's navy claimed four tankers hit mines on 1 Jan, which is unverified.",
+      "why": "Fighting around Hormuz raises the risk to a route that carried a fifth of seaborne oil before the war.",
       "src": [
         [
           "Gulf News",
-          "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
-          "1 Jan"
-        ],
-        [
-          "IntelliNews",
-          "https://www.intellinews.com/trump-threatens-to-destroy-irans-energy-sector/",
+          "https://gulfnews.com/world/mena/how-us-dropped-gbu-43-bomb-on-iran-island-used-by-irgc-to-threaten-hormuz-shipping-centcom-1.500802996",
           "2 Jan"
         ],
         [
-          "Axios",
-          "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+          "CBS News",
+          "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "2 Jan"
+        ],
+        [
+          "Gulf News",
+          "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
           "1 Jan"
         ]
       ]
@@ -638,6 +622,27 @@
       ]
     },
     {
+      "s": "autos",
+      "tag": "Data",
+      "lead": false,
+      "new": true,
+      "h": "Nio sets an annual record and Li Auto beats guidance, but Xiaomi misses its 2026 goal",
+      "sum": "Nio delivered 35,581 cars in December, down 26%, but its fourth-quarter total of 104,150 topped guidance and 2026 deliveries rose 24% to a record 404,451. Li Auto's quarter of 115,828 also beat guidance, with 2026 up 0.7% to 409,264. Xiaomi sold over 430,000 cars, short of its 550,000 target.",
+      "why": "Diverging results point to consolidation among China's EV challengers as domestic demand cools.",
+      "src": [
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2027/01/01/roundup-china-ev-deliveries-dec-2026/",
+          "1 Jan"
+        ],
+        [
+          "CnEVPost",
+          "https://cnevpost.com/2027/01/01/nio-deliveries-dec-2026/",
+          "1 Jan"
+        ]
+      ]
+    },
+    {
       "s": "retail",
       "tag": "Jobs",
       "lead": true,
@@ -746,25 +751,51 @@
       "s": "aero",
       "tag": "Breaking",
       "lead": true,
-      "new": true,
-      "h": "US and Israel resume major strikes on Iran, and Tehran fires missiles at Israel",
-      "sum": "Trump confirmed a New Year's Day missile, air and drone attack on Iran, and the IDF said opening strikes hit military commanders and missile sites; blasts were reported in Tehran, Mashhad, Isfahan and other cities. Iran fired ballistic missiles at Israel within hours, and Israel closed its airspace and halted passenger flights.",
-      "why": "Renewed combat raises demand for munitions and air defence, while airspace closures and higher fuel costs squeeze airlines.",
+      "new": false,
+      "h": "Iran confirms Saeed Jalili killed as US-Israeli strikes target its top leaders",
+      "sum": "Iranian state media said hardliner Saeed Jalili, the supreme leader's representative on the security council, was killed in Tehran, and Trump put the chance that Mojtaba Khamenei was killed at 50-50. Iran fired eight missile waves at Israel in three hours; the IDF reported no direct injuries, and Israel shut its airspace.",
+      "why": "A longer campaign raises demand for munitions and air defence, while airspace closures and costlier fuel squeeze airlines.",
       "src": [
         [
-          "Axios",
-          "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
-          "1 Jan"
-        ],
-        [
-          "The Times of Israel",
-          "https://www.timesofisrael.com/liveblog-january-2-2027/",
+          "Gulf News",
+          "https://gulfnews.com/world/mena/key-iran-hardliner-saeed-jalili-killed-report-1.500803007",
           "2 Jan"
         ],
         [
-          "Bloomberg via Yahoo Finance",
-          "https://finance.yahoo.com/economy/policy/articles/us-israel-launch-fresh-air-230231789.html",
+          "CBS News",
+          "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "2 Jan"
+        ],
+        [
+          "Tilt",
+          "https://tilt.now/news/story/2027-01-01-iran-fires-8th-missile-wave-at-israel-in-3-hours-as-tel-aviv-5lgdp7l2saunqcw4py0w0yxy0",
           "1 Jan"
+        ]
+      ]
+    },
+    {
+      "s": "aero",
+      "tag": "Breaking",
+      "lead": false,
+      "new": true,
+      "h": "Iran fires missiles at a Saudi base as Emirates halts Dubai check-in",
+      "sum": "Saudi Arabia said it intercepted five ballistic missiles fired from Iran toward Al Kharj, which hosts US troops, and reserved the right to respond. Emirates suspended check-in for Dubai departures until further notice after missile alerts and a partial closure of UAE airspace, while Israel, Iran and Iraq shut their skies.",
+      "why": "Gulf hub carriers are exposed again after about 85% of flights at Gulf airports were cancelled at the March 2026 peak.",
+      "src": [
+        [
+          "Business Standard",
+          "https://www.business-standard.com/amp/world-news/saudi-arabia-intercepts-5-iranian-missiles-says-reserve-right-to-respond-127010200093_1.html",
+          "2 Jan"
+        ],
+        [
+          "Gulf News",
+          "https://gulfnews.com/business/aviation/dubai-flights-delayed-or-cancelled-after-partial-uae-airspace-closure-1.500803014",
+          "2 Jan"
+        ],
+        [
+          "Business Today",
+          "https://www.businesstoday.in/world/story/us-israel-strikes-iran-4-countries-close-airspace-emirates-air-india-indigo-issue-advisories-576795-2027-01-02",
+          "2 Jan"
         ]
       ]
     },
@@ -795,30 +826,30 @@
       ]
     },
     {
-      "s": "aero",
-      "tag": "Deal",
-      "lead": false,
-      "new": false,
-      "h": "FAA secures an option on up to 10% of air traffic AI startup Air Space Intelligence",
-      "sum": "The FAA finalized an agreement on 31 Dec that could give the US government up to a 10% stake in Boston-based Air Space Intelligence, whose AI tool helps manage air traffic, the Wall Street Journal first reported. The FAA said the deal gives it priority access to key technology and widens its vendor base.",
-      "why": "Equity stakes tied to federal contracts add a new condition for aerospace and air traffic suppliers bidding for government modernisation work.",
+      "s": "property",
+      "tag": "Regulatory",
+      "lead": true,
+      "new": true,
+      "h": "US bars investors with 350 or more homes from buying more single-family houses from 7 Jan",
+      "sum": "Under the ROAD to Housing Act, for-profit firms controlling at least 350 single-family homes generally cannot buy more from 7 Jan, with exceptions for build-to-rent, major renovations and senior housing. Violations cost up to $1M or three times the price, whichever is greater. Existing holdings need not be sold.",
+      "why": "The ban caps the growth of large single-family rental landlords and pushes their expansion toward building new rental homes.",
       "src": [
         [
-          "Reuters via MarketScreener",
-          "https://www.marketscreener.com/news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-ce7959d9da8ef321",
-          "31 Dec"
+          "Latham & Watkins",
+          "https://www.lw.com/en/insights/21st-century-road-to-housing-act-becomes-law",
+          "11 Jul"
         ],
         [
-          "The Boston Globe",
-          "https://www.bostonglobe.com/2026/12/31/business/faa-finalizes-deal-potential-stake-ai-startup-air-space-intelligence/",
-          "31 Dec"
+          "Money Instructor",
+          "https://moneyinstructor.com/money/politics-economy/new-housing-law-january-7-2027-homeowners-buyers-renters/",
+          "1 Jan"
         ]
       ]
     },
     {
       "s": "property",
       "tag": "Rates",
-      "lead": true,
+      "lead": false,
       "new": false,
       "h": "US 30-year mortgage rate ends 2026 at 7.25%, more than a point above a year ago",
       "sum": "Freddie Mac's average 30-year fixed rate rose to 7.25% in the week to 31 Dec from 7.21%, a six-week high and up from 6.15% a year earlier, while the 15-year rate rose to 6.63%. Rates peaked at 7.40% in October after dipping below 6% in February. The rise adds about $292 a month on a $400,000 loan.",
@@ -841,22 +872,6 @@
       "tag": "Data",
       "lead": false,
       "new": false,
-      "h": "China's new home sales in 50 cities fall 25.8% in December as the slump drags on",
-      "sum": "New home transactions in 50 key Chinese cities rose 2.7% from November to about 10.55 million square metres in December but were 25.8% lower than a year earlier, China Index Academy data show. Sales in third- and fourth-tier cities fell 34.2%, and full-year 2026 volume in the 50 cities dropped 11.5%.",
-      "why": "Falling sales keep Chinese developers short of cash as Vanke and others seek to restructure their debts.",
-      "src": [
-        [
-          "Zhitong via Longbridge",
-          "https://longbridge.com/en/news/310178683",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "property",
-      "tag": "Data",
-      "lead": false,
-      "new": true,
       "h": "China's resale home prices fall 6.1% in 2026 while new home prices edge up 1.7%",
       "sum": "Average resale home prices across 100 Chinese cities fell 6.12% in 2026, a smaller drop than in 2025, ending December at 12,219 yuan per square metre, China Index Academy data show. New home prices rose 1.69% to an average 17,372 yuan, a gain 0.89 point smaller than the year before.",
       "why": "Falling resale values erode household wealth and buyer confidence, keeping pressure on developers' sales.",
@@ -870,37 +885,11 @@
     },
     {
       "s": "sgmy",
-      "tag": "Event",
+      "tag": "Policy",
       "lead": true,
       "new": false,
-      "h": "Singapore warns of a cyberattack surge as hospitals get ransom demands",
-      "sum": "PM Lawrence Wong said in his New Year message that December brought more cyber incidents than the previous four months combined, largely as AI changes how attacks are made. Some healthcare providers received ransom demands and did not pay. MAS and CSA traced a S$227,000 Maybank Singapore breach to two app authentication flaws and found none at other major banks.",
-      "why": "AI-driven attacks raise security costs for Singapore's banks and hospitals and test confidence in digital banking.",
-      "src": [
-        [
-          "Reuters via Yahoo Finance",
-          "https://finance.yahoo.com/economy/articles/singapore-pm-says-economy-grew-100348486.html",
-          "31 Dec"
-        ],
-        [
-          "MAS",
-          "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences",
-          "30 Dec"
-        ],
-        [
-          "Free Malaysia Today",
-          "https://www.freemalaysiatoday.com/category/world/2026/12/31/singapore-s-healthcare-sector-faces-rising-cyberattacks-ransom-demands",
-          "31 Dec"
-        ]
-      ]
-    },
-    {
-      "s": "sgmy",
-      "tag": "Policy",
-      "lead": false,
-      "new": true,
       "h": "Anwar keeps Umno ministers in cabinet but confirms Zahid is out ahead of 9 Jan vote",
-      "sum": "All Umno ministers will keep their posts except party president Ahmad Zahid Hamidi, Prime Minister Anwar Ibrahim said on 31 Dec, after Barisan Nasional withdrew support for his government on 21 Dec. The king had ordered ministers to stay until Parliament is dissolved. The first cabinet meeting of 2027 is on 6 Jan.",
+      "sum": "All Umno ministers keep their posts except party president Ahmad Zahid Hamidi, Prime Minister Anwar Ibrahim said on 31 Dec, after Barisan Nasional withdrew support for his government on 21 Dec. The king ordered ministers to stay until Parliament is dissolved. Analysts warn Umno's 9 Jan assembly could split its divisions from top leaders.",
       "why": "The rift keeps early-election risk alive, after BN's exit pushed Malaysian shares lower and the ringgit to its weakest since November 2025.",
       "src": [
         [
@@ -909,9 +898,35 @@
           "1 Jan"
         ],
         [
+          "Free Malaysia Today",
+          "https://www.freemalaysiatoday.com/category/nation/2027/01/02/umno-risks-split-between-divisions-top-leaders-at-upcoming-general-assembly",
+          "2 Jan"
+        ],
+        [
           "The Edge Malaysia",
           "https://theedgemalaysia.com/node/830505",
           "21 Dec"
+        ]
+      ]
+    },
+    {
+      "s": "sgmy",
+      "tag": "Policy",
+      "lead": false,
+      "new": true,
+      "h": "Singapore lifts work pass salary floors and senior CPF rates from 1 Jan",
+      "sum": "New Employment Pass applicants must now earn at least S$6,000 a month, or S$6,600 in financial services, rising to S$11,500 and S$12,700 at age 45; S Pass floors rise to S$3,600 and S$4,000. Renewals follow for passes expiring from 2028. CPF rates for workers above 55 to 65 rise by 1 to 1.5 points.",
+      "why": "Higher foreign hiring and older-worker costs raise payroll bills for Singapore employers, especially banks and tech firms reliant on foreign talent.",
+      "src": [
+        [
+          "Ministry of Manpower",
+          "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+          "3 Mar"
+        ],
+        [
+          "CPF Board",
+          "https://www.cpf.gov.sg/member/infohub/educational-resources/new-cpf-contribution-rates-for-senior-workers",
+          "30 Dec"
         ]
       ]
     },
@@ -942,6 +957,14 @@
       "key": false
     },
     {
+      "dow": "Sat",
+      "day": "2",
+      "mon": "Jan",
+      "ev": "Trump and security team brief reporters on Iran",
+      "note": "9am ET at Mar-a-Lago, 10pm SGT",
+      "key": false
+    },
+    {
       "dow": "Sun",
       "day": "3",
       "mon": "Jan",
@@ -958,12 +981,20 @@
       "key": false
     },
     {
+      "dow": "Sun",
+      "day": "3",
+      "mon": "Jan",
+      "ev": "Oil futures reopen",
+      "note": "First regular trading since the strikes, Sunday evening US time (Monday morning SGT)",
+      "key": true
+    },
+    {
       "dow": "Mon",
       "day": "4",
       "mon": "Jan",
       "ev": "Singapore advance fourth-quarter GDP",
       "note": "Q4 and full-year 2026 estimates, 8am; trade ministry forecasts about 6% growth for 2026; Italian banks run by CSE due back online at 7am CET",
-      "key": true
+      "key": false
     },
     {
       "dow": "Tue",
@@ -1003,6 +1034,14 @@
       "mon": "Jan",
       "ev": "Volkswagen pay talks resume",
       "note": "Next round in Hanover covering about 120,000 workers",
+      "key": false
+    },
+    {
+      "dow": "Thu",
+      "day": "7",
+      "mon": "Jan",
+      "ev": "US large-investor home purchase ban starts",
+      "note": "ROAD to Housing Act limits firms holding 350 or more single-family homes",
       "key": false
     },
     {
